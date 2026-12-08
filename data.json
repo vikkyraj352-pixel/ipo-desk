@@ -257,19 +257,24 @@
    "url": "https://ipowatch.in/monomark-engineering-ipo-details/"
   },
   {
+   "allot": "2026-12-16",
    "close": "2026-12-15",
-   "gmp": 0.7,
+   "gmp": 0.55,
    "gmpSources": {
     "IPO GMP Radar": 0.7,
-    "InvestorGain": 1.1
+    "InvestorGain": 1.1,
+    "Nifty Trader": 0.55
    },
    "high": 13,
    "id": "oravelstays",
    "lastSeen": "2026-12-08",
+   "list": "2026-12-18",
+   "lot": 1153,
    "low": 12,
    "name": "Oravel Stays (OYO)",
    "note": "Lot size and issue size not yet published.",
    "open": "2026-12-11",
+   "size": 3350,
    "url": "https://ipowatch.in/oravel-stays-ipo-details/"
   },
   {
@@ -378,5 +383,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-08T13:29:10+05:30"
+ "updatedAt": "2026-12-08T14:39:53+05:30"
 }
