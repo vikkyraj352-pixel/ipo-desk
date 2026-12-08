@@ -8,6 +8,21 @@
    "note": "Announced. Dates and price band to be announced."
   },
   {
+   "allot": "2026-11-23",
+   "close": "2026-11-20",
+   "gmp": 16.5,
+   "gmpSources": {
+    "Nifty Trader": 16.5
+   },
+   "id": "crystalcropprotection",
+   "lastSeen": "2026-12-08",
+   "list": "2026-11-26",
+   "lot": 55,
+   "name": "Crystal Crop Protection",
+   "open": "2026-11-18",
+   "size": 455.49
+  },
+  {
    "allot": "2026-12-08",
    "close": "2026-12-07",
    "gmp": 239,
@@ -30,6 +45,21 @@
    "url": "https://ipowatch.in/encube-ethicals-ipo-details/"
   },
   {
+   "allot": "2026-12-01",
+   "close": "2026-11-30",
+   "gmp": 1,
+   "gmpSources": {
+    "Nifty Trader": 1
+   },
+   "id": "foodlinkfbholdings",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-03",
+   "lot": 78,
+   "name": "Foodlink F&B Holdings (India)",
+   "open": "2026-11-26",
+   "size": 360.76
+  },
+  {
    "allot": "2026-12-10",
    "close": "2026-12-09",
    "gmp": 8,
@@ -45,7 +75,8 @@
    "low": 142,
    "name": "Gujarat Victory Forging",
    "open": "2026-12-07",
-   "size": 281.2
+   "size": 281.2,
+   "url": "https://ipowatch.in/gujarat-victory-forgings-ipo-details/"
   },
   {
    "gmp": null,
@@ -57,9 +88,10 @@
   {
    "allot": "2026-12-14",
    "close": "2026-12-11",
-   "gmp": 2.5,
+   "gmp": 2,
    "gmpSources": {
     "IPO Track": 3,
+    "IPO Watch": 2,
     "InvestorGain": 2.5,
     "Nifty Trader": 2.5
    },
@@ -113,29 +145,48 @@
    "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/"
   },
   {
+   "allot": "2026-11-25",
+   "close": "2026-11-23",
+   "gmp": 0.4,
+   "gmpSources": {
+    "Nifty Trader": 0.4
+   },
+   "id": "mahanadicoalfields",
+   "lastSeen": "2026-12-08",
+   "list": "2026-11-27",
+   "lot": 110,
+   "name": "Mahanadi Coalfields",
+   "open": "2026-11-19",
+   "size": 8981.12
+  },
+  {
+   "allot": "2026-12-04",
    "close": "2026-12-03",
    "gmp": 12,
    "gmpSources": {
-    "IPO Watch": 12
+    "IPO Watch": 12,
+    "Nifty Trader": 40
    },
    "high": 172,
    "id": "matangirubber",
    "lastSeen": "2026-12-08",
    "list": "2026-12-08",
+   "lot": 87,
    "low": 163,
    "name": "Matangi Rubber",
    "note": "Listing day. Listing price not captured in this snapshot.",
    "open": "2026-12-01",
+   "size": 125.16,
    "url": "https://ipowatch.in/matangi-rubber-ipo-details/"
   },
   {
    "allot": "2026-12-11",
    "close": "2026-12-10",
-   "gmp": 0,
+   "gmp": 28,
    "gmpSources": {
     "IPO GMP Radar": 28,
     "IPO Track": 29,
-    "IPO Watch": 0,
+    "IPO Watch": 28,
     "Nifty Trader": 28.5
    },
    "high": 240,
@@ -146,15 +197,17 @@
    "low": 225,
    "name": "Mehta Hitech Industries",
    "open": "2026-12-08",
-   "size": 153.5
+   "size": 153.5,
+   "url": "https://ipowatch.in/mehta-hitech-industries-ipo-details/"
   },
   {
    "allot": "2026-12-11",
    "close": "2026-12-10",
-   "gmp": 8,
+   "gmp": 5,
    "gmpSources": {
     "IPO GMP Radar": 4.5,
     "IPO Track": 15,
+    "IPO Watch": 5,
     "Nifty Trader": 8
    },
    "high": 222,
@@ -165,14 +218,16 @@
    "low": 211,
    "name": "Milestone Gears",
    "open": "2026-12-08",
-   "size": 975
+   "size": 975,
+   "url": "https://ipowatch.in/milestone-gears-ipo-details/"
   },
   {
    "allot": "2026-12-07",
    "close": "2026-12-04",
    "gmp": 10,
    "gmpSources": {
-    "IPO Watch": 10
+    "IPO Watch": 10,
+    "Nifty Trader": 18
    },
    "high": 65,
    "id": "monomarkengineering",
@@ -206,8 +261,9 @@
   {
    "allot": "2026-12-15",
    "close": "2026-12-14",
-   "gmp": 0,
+   "gmp": 8,
    "gmpSources": {
+    "IPO Watch": 8,
     "InvestorGain": 0,
     "Nifty Trader": 0
    },
@@ -258,7 +314,7 @@
    "low": 611,
    "name": "TMC Transformers (India)",
    "open": "2026-12-04",
-   "size": 549.79,
+   "size": 550,
    "sub": 0.55,
    "subNote": "8 Dec morning.",
    "url": "https://ipowatch.in/tmc-transformers-ipo-details/"
@@ -291,6 +347,7 @@
    "gmp": 5,
    "gmpSources": {
     "IPO Track": 7,
+    "IPO Watch": 5,
     "InvestorGain": 5,
     "Nifty Trader": 5
    },
@@ -307,5 +364,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-08T10:15:00+05:30"
+ "updatedAt": "2026-12-08T10:46:28+05:30"
 }
