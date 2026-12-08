@@ -74,7 +74,7 @@
    "gmp": 7,
    "gmpSources": {
     "IPO Watch": 7,
-    "Nifty Trader": 16
+    "Nifty Trader": 5.5
    },
    "high": 152,
    "id": "gujaratvictoryforging",
@@ -123,7 +123,7 @@
    "gmpSources": {
     "IPO Track": 15,
     "IPO Watch": 6,
-    "Nifty Trader": 15
+    "Nifty Trader": 4
    },
    "high": 473,
    "id": "integrismedtech",
@@ -201,7 +201,7 @@
     "IPO GMP Radar": 28,
     "IPO Track": 29,
     "IPO Watch": 26,
-    "Nifty Trader": 28.5
+    "Nifty Trader": 25
    },
    "high": 240,
    "id": "mehtahitechindustries",
@@ -323,7 +323,7 @@
    "gmpSources": {
     "IPO Track": 35,
     "IPO Watch": 15,
-    "Nifty Trader": 28
+    "Nifty Trader": 4.5
    },
    "high": 642,
    "id": "tmctransformers",
@@ -345,7 +345,7 @@
    "gmpSources": {
     "IPO Track": 2,
     "IPO Watch": 0,
-    "Nifty Trader": 2.5
+    "Nifty Trader": 0
    },
    "high": 175,
    "id": "travelstacktech",
@@ -383,5 +383,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-08T17:46:11+05:30"
+ "updatedAt": "2026-12-08T18:52:38+05:30"
 }
