@@ -219,7 +219,7 @@ const saveWatch = () => { try { localStorage.setItem('ipo-desk-watch', JSON.stri
 const expanded = new Set();
 
 function normalize(r) {
-  const q = Object.values(r.gmpSources || {}).filter((v) => typeof v === 'number');
+  const q = Object.values(r.gmpSources && typeof r.gmpSources === 'object' ? r.gmpSources : {}).filter((v) => typeof v === 'number');
   return { ...r, gmp: typeof r.gmp === 'number' ? r.gmp : null, gmpLo: q.length ? Math.min(...q) : null, gmpHi: q.length ? Math.max(...q) : null };
 }
 
@@ -300,8 +300,10 @@ function gmpCell(i) {
   const p = gmpPct(i);
   const cls = i.gmp > 0 ? 'gmp-pos' : i.gmp < 0 ? 'gmp-neg' : 'gmp-zero';
   const spread = i.gmpLo !== i.gmpHi ? ` · ₹${trim(i.gmpLo)} to ₹${trim(i.gmpHi)} across trackers` : '';
-  return `<div class="gmp-main num ${cls}">${i.gmp > 0 ? '+' : ''}₹${trim(i.gmp)} <span style="font-size:13px">(${p >= 0 ? '+' : ''}${p.toFixed(2)}%)</span></div>
-          <div class="sub-line">Est. listing ${inr(i.high + i.gmp, 2).replace(/\.00$/, '')}${spread}</div>`;
+  const pct = p == null ? '' : ` <span style="font-size:13px">(${p >= 0 ? '+' : ''}${p.toFixed(2)}%)</span>`;
+  const est = i.high ? `Est. listing ${inr(i.high + i.gmp, 2).replace(/\.00$/, '')}` : 'Price band TBA';
+  return `<div class="gmp-main num ${cls}">${i.gmp > 0 ? '+' : ''}₹${trim(i.gmp)}${pct}</div>
+          <div class="sub-line">${est}${spread}</div>`;
 }
 
 function subCell(i) {
@@ -422,17 +424,27 @@ function visible() {
   return list;
 }
 
+function safeRow(i) {
+  try { return row(i); } catch (e) {
+    console.error('Could not draw', i && i.id, e);
+    return `<article class="row"><div class="row-main"><div class="name-cell"><span class="nm">${esc((i && i.name) || 'Unknown issue')}</span></div></div></article>`;
+  }
+}
+
 function render() {
   renderFilters();
   const items = visible();
   const head = `<div class="head"><div>Company</div><div>Price band · Lot</div><div>GMP (unofficial)</div><div>Subscribed</div><div>Open – Close · Listing</div></div>`;
   document.getElementById('list').innerHTML = items.length
-    ? head + items.map(row).join('')
+    ? head + items.map(safeRow).join('')
     : `<div class="empty">${LOAD_ERROR ? 'No data loaded.' : filter === 'watch' ? 'Tap ☆ beside an issue to add it to your watchlist.' : 'No issues match.'}</div>`;
   document.querySelectorAll('.calc[data-id]').forEach(updateCalc);
 }
 
-function refresh() { TODAY = todayIST(); renderMeta(); renderStats(); render(); }
+function refresh() {
+  TODAY = todayIST();
+  for (const f of [renderMeta, renderStats, render]) { try { f(); } catch (e) { console.error(e); } }
+}
 
 async function load() {
   try {
