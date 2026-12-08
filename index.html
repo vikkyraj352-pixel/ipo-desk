@@ -3,174 +3,305 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Mainboard IPO tracker: GMP, price bands, lot sizes, subscription and key dates.">
+<meta name="description" content="IPO Desk: live-style terminal for Indian mainboard IPOs with GMP, subscription, price bands and key dates.">
+<meta name="color-scheme" content="dark">
 <title>IPO Desk</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
 <style>
-/* Layout: sticky toolbar over a dense, scannable ledger of issues; each row opens into timeline + lot calculator. */
+/* Terminal look: ink-navy ground, amber labels, green/red for up/down. Shapes: ticker tape, gauge, signal bars, Gantt calendar, price ladder. */
 :root {
-  --bg: #f2f4f6;
-  --surface: #ffffff;
-  --fg: #12181d;
-  --muted: #5b6770;
-  --line: #dde2e7;
-  --accent: #2f56d9;
-  --accent-soft: #e6ecfd;
-  --good: #14783a;
-  --good-soft: #e1f3e8;
-  --bad: #b8352c;
-  --bad-soft: #fbe6e4;
-  --warn: #8a5a00;
-  --warn-soft: #fbefd2;
-  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
-  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-data: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0e1317; --surface: #161d23; --fg: #e8edf1; --muted: #9aa7b1; --line: #26313a;
-    --accent: #86a1ff; --accent-soft: #1e2a4d;
-    --good: #55c985; --good-soft: #15301f; --bad: #ff8d84; --bad-soft: #3a1d1b;
-    --warn: #f0be5c; --warn-soft: #382b10;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #0e1317; --surface: #161d23; --fg: #e8edf1; --muted: #9aa7b1; --line: #26313a;
-  --accent: #86a1ff; --accent-soft: #1e2a4d;
-  --good: #55c985; --good-soft: #15301f; --bad: #ff8d84; --bad-soft: #3a1d1b;
-  --warn: #f0be5c; --warn-soft: #382b10;
   color-scheme: dark;
+  --bg: #070b12; --bg2: #0a101a; --panel: #0d1420; --line: #1b283b; --line2: #27374e;
+  --fg: #e7eef7; --muted: #8a9ab0; --dim: #5d6d84;
+  --amber: #ffb224; --amber-soft: rgba(255,178,36,.14);
+  --up: #26d98a; --up-soft: rgba(38,217,138,.13);
+  --down: #ff5d6c; --down-soft: rgba(255,93,108,.13);
+  --cyan: #53c7f0; --cyan-soft: rgba(83,199,240,.14);
+  --f-label: "Barlow Semi Condensed", "Arial Narrow", system-ui, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-num: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
 * { box-sizing: border-box; }
+html { background: var(--bg); }
 body {
-  background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 14px; line-height: 1.5;
-  padding-block: 20px 40px;
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  margin: 0; color: var(--fg); font: 14px/1.5 var(--f-body); min-height: 100vh;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(900px 320px at 85% -60px, rgba(255,178,36,.09), transparent),
+    linear-gradient(rgba(255,255,255,.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.022) 1px, transparent 1px);
+  background-size: auto, 40px 40px, 40px 40px;
 }
-.wrap { max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
-h1, h2 { font-family: var(--font-display); margin: 0; text-wrap: balance; }
-h1 { font-size: 28px; letter-spacing: -0.01em; }
-.num { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
-a { color: var(--accent); }
 button, input, select { font: inherit; color: inherit; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-
-header { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; justify-content: space-between; }
-.asof { color: var(--muted); font-size: 13px; }
-.asof b { color: var(--fg); font-weight: 500; }
-
-.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; min-width: 0; }
-.stat .k { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
-.stat .v { font-family: var(--font-display); font-size: 24px; font-weight: 700; margin-top: 2px; }
-.stat .s { color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
-
-.notice { background: var(--warn-soft); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; font-size: 13px; }
-.notice b { color: var(--warn); }
-
-.toolbar {
-  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
-  background: var(--bg); padding-block: 8px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+a { color: var(--cyan); }
+h1, h2 { margin: 0; }
+.num { font-family: var(--f-num); font-variant-numeric: tabular-nums; }
+.up { color: var(--up); } .dn { color: var(--down); } .flat { color: var(--muted); }
+.wrap {
+  max-width: 1240px; margin: 0 auto; padding-block: 8px 48px; display: flex; flex-direction: column; gap: 14px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
 }
+
+/* ticker tape */
+.tape { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 30; height: 34px; overflow: hidden; white-space: nowrap; background: #05080e; border-bottom: 1px solid var(--line2); display: flex; align-items: center; }
+.tape-track { display: inline-flex; animation: tape var(--dur, 40s) linear infinite; will-change: transform; }
+.tape:hover .tape-track { animation-play-state: paused; }
+.tk { display: inline-flex; gap: 8px; align-items: center; padding: 0 22px; border-right: 1px solid var(--line); font: 500 12.5px var(--f-num); }
+.tk b { font: 600 12.5px var(--f-label); letter-spacing: .07em; text-transform: uppercase; color: var(--fg); }
+.tk .px { color: var(--muted); }
+@keyframes tape { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .tape { overflow-x: auto; } .tape-track { animation: none; } }
+
+/* header */
+.top { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; padding-top: 14px; }
+.brand { display: flex; gap: 12px; align-items: center; }
+h1 { font: 700 32px/1 var(--f-label); letter-spacing: .1em; }
+h1 span { color: var(--amber); }
+.tag { color: var(--muted); font-size: 12.5px; letter-spacing: .04em; margin-top: 4px; }
+.clockbox { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; color: var(--muted); font: 500 13px var(--f-num); }
+.sess, .fresh { display: inline-flex; gap: 8px; align-items: center; border: 1px solid var(--line2); padding: 4px 10px; font: 600 11px var(--f-label); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.fresh { letter-spacing: .08em; }
+.led { width: 8px; height: 8px; border-radius: 50%; background: var(--dim); display: inline-block; flex: none; }
+.led.ok, .sess.on .led { background: var(--up); }
+.led.warn { background: var(--amber); } .led.bad { background: var(--down); }
+.sess.on { color: var(--up); }
+.pulse { animation: pulse 1.8s infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(38,217,138,.55); } 70% { box-shadow: 0 0 0 7px rgba(38,217,138,0); } 100% { box-shadow: 0 0 0 0 rgba(38,217,138,0); } }
+.sess.on .led { animation: pulse 1.8s infinite; }
+@media (prefers-reduced-motion: reduce) { .pulse, .sess.on .led { animation: none; } }
+
+/* panels */
+.panel { position: relative; background: var(--panel); border: 1px solid var(--line); padding: 14px 16px 16px; min-width: 0; }
+.panel::before, .panel::after { content: ""; position: absolute; width: 11px; height: 11px; border: 0 solid var(--amber); }
+.panel::before { top: -1px; left: -1px; border-top-width: 2px; border-left-width: 2px; }
+.panel::after { bottom: -1px; right: -1px; border-bottom-width: 2px; border-right-width: 2px; }
+.lab { font: 600 11px var(--f-label); letter-spacing: .18em; text-transform: uppercase; color: var(--amber); margin-bottom: 12px; }
+.lab2 { font: 600 11px var(--f-label); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); margin: 0 0 8px; }
+.empty-s { color: var(--muted); padding: 18px 0; }
+.hero { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr); }
+
+/* gauge */
+.gauge svg { width: 100%; max-width: 300px; display: block; margin: 0 auto; }
+.needle { transform-origin: 120px 118px; transform: rotate(var(--a)); }
+@media (prefers-reduced-motion: no-preference) { .needle { animation: sweep 1.3s cubic-bezier(.2,.8,.2,1) both; } }
+@keyframes sweep { from { transform: rotate(0deg); } }
+.g-read { text-align: center; margin-top: -6px; }
+.g-val { font: 700 30px/1.1 var(--f-num); }
+.g-sub { color: var(--muted); font-size: 12px; margin: 2px 0 8px; }
+
+/* heat tiers: shared by chips and signal bars */
+.t-hot { --c: #9dffcf; } .t-warm { --c: #26d98a; } .t-mild { --c: #22a874; } .t-low { --c: #53c7f0; }
+.t-flat { --c: #7d8ea6; } .t-neg { --c: var(--down); } .t-none { --c: var(--dim); }
+.hl { display: inline-block; color: var(--c); border: 1px solid var(--line2); padding: 0 7px; font: 600 11px/18px var(--f-label); letter-spacing: .12em; text-transform: uppercase; }
+.sig { display: inline-flex; align-items: flex-end; gap: 2px; height: 17px; }
+.sig i { display: block; width: 4px; background: var(--line2); }
+.sig i:nth-child(1) { height: 5px; } .sig i:nth-child(2) { height: 8px; } .sig i:nth-child(3) { height: 11px; } .sig i:nth-child(4) { height: 14px; } .sig i:nth-child(5) { height: 17px; }
+.sig i.on { background: var(--c); }
+
+/* issue board tiles */
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.tile { border: 1px solid var(--line); background: var(--bg2); padding: 10px 12px; min-width: 0; }
+.tile .k { display: flex; gap: 8px; align-items: center; font: 600 11px var(--f-label); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.tile .v { font: 700 30px/1.15 var(--f-num); margin-top: 4px; }
+.tile .s { color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+.shape-dia { width: 8px; height: 8px; background: var(--amber); transform: rotate(45deg); display: inline-block; flex: none; }
+.shape-sq { width: 8px; height: 8px; background: var(--cyan); display: inline-block; flex: none; }
+.shape-tri { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--up); display: inline-block; flex: none; }
+
+/* leaderboard */
+.ld { display: grid; grid-template-columns: 18px minmax(0, 1.1fr) minmax(0, 1fr) 66px; gap: 10px; align-items: center; width: 100%; background: none; border: 0; border-bottom: 1px solid var(--line); padding: 9px 0; text-align: left; }
+.ld:last-child { border-bottom: 0; }
+.ld:hover .ln { color: var(--amber); }
+.rk { color: var(--dim); font: 500 12px var(--f-num); }
+.ln { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lb { height: 8px; background: var(--bg2); position: relative; }
+.lb i { position: absolute; left: 0; top: 0; bottom: 0; }
+.lb i.up { background: var(--up); } .lb i.dn { background: var(--down); }
+.lv { text-align: right; font-weight: 500; }
+
+/* bidding calendar */
+.calscroll { overflow-x: auto; }
+.gantt { min-width: 760px; }
+.g-head, .g-row { display: grid; grid-template-columns: 190px minmax(0, 1fr); align-items: stretch; }
+.g-days { display: grid; grid-template-columns: repeat(var(--n), 1fr); }
+.d { display: flex; flex-direction: column; align-items: center; padding: 2px 0 6px; font: 500 12px var(--f-num); color: var(--muted); }
+.d small { font: 600 10px var(--f-label); letter-spacing: .1em; color: var(--dim); text-transform: uppercase; }
+.d.we { color: var(--dim); }
+.d.td { color: var(--amber); } .d.td small { color: var(--amber); }
+.g-row { width: 100%; background: none; border: 0; border-top: 1px solid var(--line); padding: 0; text-align: left; }
+.g-row:hover { background: rgba(255,255,255,.025); }
+.g-name { display: flex; gap: 8px; align-items: center; justify-content: space-between; padding: 0 12px 0 0; min-width: 0; font-weight: 500; position: sticky; left: 0; z-index: 3; background: var(--panel); }
+.g-name .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.g-name .gp { font: 500 12px var(--f-num); flex: none; }
+.g-track { position: relative; height: 32px; }
+.wk { position: absolute; top: 0; bottom: 0; background: rgba(255,255,255,.025); }
+.g-today { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--amber); opacity: .8; }
+.g-bar { position: absolute; top: 9px; height: 14px; }
+.g-bar.b-open { background: var(--cyan); box-shadow: 0 0 12px rgba(83,199,240,.45); }
+.g-bar.b-up { background: repeating-linear-gradient(135deg, var(--amber-soft) 0 5px, transparent 5px 10px); border: 1px solid var(--amber); }
+.g-bar.b-done { background: #34465f; }
+.g-link { position: absolute; top: 16px; border-top: 1px dashed var(--line2); }
+.mk-a { position: absolute; top: 11px; width: 9px; height: 9px; background: var(--amber); transform: translateX(-50%) rotate(45deg); }
+.mk-l { position: absolute; top: 9px; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 11px solid var(--up); transform: translateX(-50%); }
+.g-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 10px; color: var(--muted); font-size: 12px; align-items: center; }
+.g-legend span { display: inline-flex; gap: 7px; align-items: center; }
+.g-legend .sw { width: 22px; height: 10px; display: inline-block; position: static; }
+
+.notice { border: 1px solid var(--line2); background: var(--amber-soft); padding: 9px 14px; font-size: 13px; }
+.notice.ok { background: var(--panel); border-color: var(--line); color: var(--muted); }
+.notice b { color: var(--fg); }
+
+/* toolbar */
+.toolbar { position: sticky; top: calc(34px + env(safe-area-inset-top, 0px)); z-index: 20; background: var(--bg); padding-block: 8px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .seg { display: flex; flex-wrap: wrap; gap: 4px; }
-.chip {
-  border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 5px 12px; cursor: pointer; font-size: 13px;
-}
-.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
-:root[data-theme="dark"] .chip[aria-pressed="true"] { color: #0e1317; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .chip[aria-pressed="true"] { color: #0e1317; } }
+.chip { border: 1px solid var(--line2); background: transparent; color: var(--muted); padding: 5px 12px; font: 600 12px var(--f-label); letter-spacing: .1em; text-transform: uppercase; }
+.chip:hover { color: var(--fg); }
+.chip[aria-pressed="true"] { background: var(--amber); border-color: var(--amber); color: #1a1203; }
 .tools { display: flex; gap: 8px; margin-left: auto; flex-wrap: wrap; min-width: 0; }
-.tools input, .tools select {
-  background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; min-width: 0;
-}
+.tools input, .tools select { background: var(--panel); border: 1px solid var(--line2); padding: 6px 10px; min-width: 0; color-scheme: dark; }
 .tools input { width: 190px; max-width: 100%; }
-body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.legend { color: var(--muted); font-size: 12px; display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: center; }
+.legend b { color: var(--fg); font-weight: 500; }
 
-.list { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-.head, .row-main {
-  display: grid; gap: 12px; align-items: center; padding: 10px 14px;
-  grid-template-columns: minmax(0, 2.3fr) minmax(0, 1.2fr) minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1.5fr);
-}
-.head { color: var(--muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; border-bottom: 1px solid var(--line); }
-.row { border-bottom: 1px solid var(--line); }
+/* ledger */
+.list { background: var(--panel); border: 1px solid var(--line); }
+.head, .row-main { display: grid; gap: 14px; align-items: center; padding: 12px 16px; grid-template-columns: minmax(0, 2fr) minmax(0, 1.05fr) minmax(0, 1.7fr) minmax(0, 1.25fr) minmax(0, 1.5fr); }
+.head { background: var(--bg2); border-bottom: 1px solid var(--line); color: var(--dim); font: 600 11px var(--f-label); letter-spacing: .14em; text-transform: uppercase; }
+.row { border-bottom: 1px solid var(--line); scroll-margin-top: 110px; }
 .row:last-child { border-bottom: 0; }
+.row-main:hover { background: rgba(255,255,255,.02); }
 .row-main > * { min-width: 0; }
 .name-cell { display: flex; gap: 8px; align-items: flex-start; }
-.star { border: 0; background: none; cursor: pointer; font-size: 18px; line-height: 1; padding: 2px; color: var(--muted); }
-.star[aria-pressed="true"] { color: var(--warn); }
-.open-btn { border: 0; background: none; padding: 0; text-align: left; cursor: pointer; min-width: 0; }
-.open-btn .nm { font-weight: 600; font-size: 15px; display: block; overflow-wrap: anywhere; }
-.open-btn:hover .nm { color: var(--accent); }
-.pill { display: inline-block; font-size: 11.5px; font-weight: 500; border-radius: 999px; padding: 1px 8px; margin-top: 4px; }
-.p-open { background: var(--good-soft); color: var(--good); }
-.p-upcoming, .p-pipeline { background: var(--accent-soft); color: var(--accent); }
-.p-awaiting { background: var(--warn-soft); color: var(--warn); }
-.p-listing { background: var(--accent); color: #fff; }
-.p-listed { background: var(--line); color: var(--muted); }
+.star { border: 0; background: none; font-size: 18px; line-height: 1; padding: 2px; color: var(--dim); }
+.star[aria-pressed="true"] { color: var(--amber); }
+.open-btn { border: 0; background: none; padding: 0; text-align: left; min-width: 0; }
+.open-btn .nm { display: block; font-weight: 600; font-size: 15px; overflow-wrap: anywhere; }
+.open-btn:hover .nm { color: var(--amber); }
+.st { display: inline-flex; gap: 7px; align-items: center; margin-top: 5px; font: 600 11px var(--f-label); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.st.s-open { color: var(--up); } .st.s-open .led { background: var(--up); }
+.st.s-upcoming { color: var(--amber); } .st.s-upcoming .led { background: var(--amber); }
+.st.s-awaiting { color: var(--cyan); } .st.s-awaiting .led { background: var(--cyan); }
+.st.s-listing { color: var(--up); } .st.s-listing .led { background: var(--up); }
 .sub-line { color: var(--muted); font-size: 12px; }
-.gmp-pos { color: var(--good); } .gmp-neg { color: var(--bad); } .gmp-zero { color: var(--muted); }
-.gmp-main { font-weight: 500; font-size: 15px; }
-.bar { height: 4px; background: var(--line); border-radius: 2px; margin-top: 4px; overflow: hidden; }
-.bar i { display: block; height: 100%; background: var(--accent); }
+.g1 { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.gv { font: 500 18px var(--f-num); }
+.gp { font: 500 13px var(--f-num); }
+.g2 { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 4px; }
+.sbar { position: relative; height: 5px; background: var(--bg2); margin-top: 6px; }
+.sbar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--cyan); }
+.sbar b { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--amber); }
+.rail { display: flex; align-items: center; margin-bottom: 6px; }
+.rail .n { width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--dim); background: var(--panel); flex: none; }
+.rail .n.done { background: var(--up); border-color: var(--up); }
+.rail .n.now { background: var(--amber); border-color: var(--amber); }
+.rail .n.tba { border-style: dashed; }
+.rail u { flex: 1; height: 2px; background: var(--line2); }
+.rail u.fill { background: var(--up); }
 
-.detail { background: var(--bg); border-top: 1px solid var(--line); padding: 14px; display: grid; gap: 16px; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
-.detail h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 8px; }
+/* detail */
+.detail { background: var(--bg2); border-top: 1px dashed var(--line2); padding: 16px; display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.detail > div { min-width: 0; display: flex; flex-direction: column; gap: 18px; }
 .tl { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
 .tl li { display: grid; grid-template-columns: 14px 1fr auto; gap: 10px; align-items: center; }
-.tl .dot { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--muted); background: var(--bg); }
-.tl .done .dot { background: var(--good); border-color: var(--good); }
-.tl .now .dot { background: var(--accent); border-color: var(--accent); }
-.tl .when { font-family: var(--font-data); font-size: 13px; }
-.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 16px; margin-top: 14px; }
+.tl .dot { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--dim); background: var(--bg2); }
+.tl .done .dot { background: var(--up); border-color: var(--up); }
+.tl .now .dot { background: var(--amber); border-color: var(--amber); }
+.tl .when { font: 400 13px var(--f-num); }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; margin: 0; }
 .facts div { min-width: 0; overflow-wrap: anywhere; }
-.facts dt { color: var(--muted); font-size: 12px; }
+.facts dt { color: var(--dim); font: 600 11px var(--f-label); letter-spacing: .12em; text-transform: uppercase; }
 .facts dd { margin: 0; }
-.calc { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px; }
+.links { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; }
+.lad { position: relative; height: 76px; }
+.lad-track { position: absolute; left: 0; right: 0; top: 36px; height: 3px; background: var(--line2); }
+.lad-band { position: absolute; top: -4px; height: 11px; background: var(--amber-soft); border: 1px solid var(--amber); }
+.lad-delta { position: absolute; top: -1px; height: 5px; }
+.lad-delta.up { background: var(--up); } .lad-delta.dn { background: var(--down); }
+.lad-pin { position: absolute; top: 28px; width: 2px; height: 19px; transform: translateX(-50%); background: var(--fg); }
+.lad-pin.est.up { background: var(--up); } .lad-pin.est.dn { background: var(--down); }
+.lad-lbl { position: absolute; transform: translateX(-50%); white-space: nowrap; font: 500 11px var(--f-num); }
+.lad-lbl.top { top: 6px; color: var(--fg); } .lad-lbl.bot { top: 52px; }
+.spr { position: relative; height: 30px; }
+.spr-track { position: absolute; left: 0; right: 0; top: 14px; height: 2px; background: var(--line2); }
+.spr-range { position: absolute; top: 12px; height: 6px; background: var(--cyan-soft); border: 1px solid var(--cyan); }
+.spr-zero { position: absolute; top: 4px; bottom: 4px; width: 1px; background: var(--muted); }
+.spr-dot { position: absolute; top: 10px; width: 10px; height: 10px; border-radius: 50%; transform: translateX(-50%); background: var(--cyan); border: 2px solid var(--bg2); }
+.spr-dot.pri { background: var(--amber); }
+.qs { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted); }
+.qs .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--cyan); margin-right: 6px; }
+.qs .pri .dot { background: var(--amber); }
+.cat { display: grid; grid-template-columns: 52px minmax(0, 1fr) 64px; gap: 8px; align-items: center; font-size: 12px; margin-bottom: 6px; }
+.cat .tr { height: 7px; background: var(--panel); }
+.cat .tr i { display: block; height: 100%; background: var(--cyan); }
+.cat .v { text-align: right; font: 500 12px var(--f-num); }
+.calc { background: var(--panel); border: 1px solid var(--line); padding: 12px; }
 .calc label { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
-.calc input { width: 84px; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; text-align: right; }
+.calc input { width: 84px; background: var(--bg); border: 1px solid var(--line2); padding: 5px 8px; text-align: right; color-scheme: dark; }
 .calc dl { margin: 10px 0 0; display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; }
 .calc dt { color: var(--muted); }
 .calc dd { margin: 0; text-align: right; }
-.links { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; }
 .empty { padding: 28px; text-align: center; color: var(--muted); }
 
 footer { color: var(--muted); font-size: 12.5px; display: flex; flex-direction: column; gap: 8px; }
-footer p { margin: 0; max-width: 78ch; }
+footer p { margin: 0; max-width: 80ch; }
 
+@media (max-width: 1000px) { .hero { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 899px) {
   .head { display: none; }
-  .row-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; }
+  .row-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; }
   .name-cell { grid-column: 1 / -1; }
-  .cell::before { content: attr(data-label); display: block; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .cell::before { content: attr(data-label); display: block; color: var(--dim); font: 600 10px var(--f-label); letter-spacing: .14em; text-transform: uppercase; margin-bottom: 3px; }
   .detail { grid-template-columns: minmax(0, 1fr); }
-  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .g-head, .g-row { grid-template-columns: 124px minmax(0, 1fr); }
+  .gantt { min-width: 700px; }
+  .toolbar { position: static; }
   .tools { margin-left: 0; width: 100%; }
   .tools input { flex: 1 1 140px; width: auto; }
+  h1 { font-size: 26px; }
 }
-@media (prefers-reduced-motion: no-preference) { .bar i { transition: width .3s; } }
-
-html{color-scheme:light}
-body{margin:0}
-img{max-width:100%}
-[hidden]{display:none!important}
-.notice.ok { background: var(--surface); }
-.notice.ok b { color: var(--fg); }
 </style>
 </head>
 <body>
+
+<div class="tape" id="tape" aria-label="Grey market premium ticker"></div>
+
 <div class="wrap">
-  <header>
-    <div>
-      <h1>IPO Desk</h1>
-      <div class="asof">Mainboard issues on NSE and BSE</div>
+  <header class="top">
+    <div class="brand">
+      <svg width="42" height="42" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" fill="#0d1420" stroke="#27374e"/>
+        <g stroke-width="2" stroke-linecap="square">
+          <line x1="10" y1="10" x2="10" y2="31" stroke="#ff5d6c"/><rect x="7.5" y="16" width="5" height="10" fill="#ff5d6c" stroke="none"/>
+          <line x1="19" y1="8" x2="19" y2="28" stroke="#26d98a"/><rect x="16.5" y="13" width="5" height="10" fill="#26d98a" stroke="none"/>
+          <line x1="28" y1="5" x2="28" y2="24" stroke="#ffb224"/><rect x="25.5" y="8" width="5" height="10" fill="#ffb224" stroke="none"/>
+        </g>
+      </svg>
+      <div>
+        <h1>IPO <span>DESK</span></h1>
+        <div class="tag">Mainboard primary market · NSE · BSE</div>
+      </div>
     </div>
-    <div class="asof">Updated automatically · checked <b id="asof-text">…</b></div>
+    <div class="clockbox">
+      <span class="sess" id="session"></span>
+      <span class="num" id="clock"></span>
+      <span class="fresh" id="fresh"></span>
+    </div>
   </header>
 
-  <div class="stats" id="stats"></div>
+  <section class="hero">
+    <div class="panel"><h2 class="lab">Market pulse</h2><div class="gauge" id="gauge"></div></div>
+    <div class="panel"><h2 class="lab">Issue board</h2><div class="tiles" id="stats"></div></div>
+    <div class="panel"><h2 class="lab">Top GMP</h2><div id="leaders"></div></div>
+  </section>
+
+  <section class="panel">
+    <h2 class="lab">Calendar · bidding, allotment, listing</h2>
+    <div class="calscroll" id="cal"></div>
+  </section>
+
   <div class="notice" id="notice"></div>
 
   <div class="toolbar">
@@ -186,11 +317,17 @@ img{max-width:100%}
     </div>
   </div>
 
+  <div class="legend">
+    <span><span class="sig t-hot"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> <b>GMP heat</b> = GMP as % of upper band: HOT 20%+, WARM 10–20, MILD 4–10, LOW 1–4, FLAT ±1, NEGATIVE below −1.</span>
+    <span><b>Demand</b> = overall subscription: HEAVY 50x+, STRONG 10–50x, COVERED 1–10x, UNDER below 1x.</span>
+    <span>Indicators describe quotes. They are not recommendations.</span>
+  </div>
+
   <div class="list" id="list"></div>
 
   <footer>
     <p><b>Grey market premium is unofficial.</b> It comes from off-exchange dealing with no regulator, no price discovery and no dispute process. IPO Watch notes that SEBI advised investors on 23 Nov 2026 not to treat it as a guide to listing price. Read the red herring prospectus and use a SEBI-registered intermediary before you apply. This page is not investment advice.</p>
-    <p>Figures are read automatically from public tracker pages and can lag or contain errors. GMP shown is IPO Watch's latest quote where available, otherwise Nifty Trader's, with the spread across trackers underneath. Statuses recalculate from dates every time the page opens.</p>
+    <p>Figures are read automatically from public tracker pages and can lag or contain errors. GMP shown is IPO Watch's latest quote where available, otherwise Nifty Trader's, with the spread across trackers in each issue's detail. Statuses recalculate from dates every time the page opens.</p>
     <p id="srcs"></p>
     <p>Sources:
       <a href="https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/" target="_blank" rel="noopener">IPO Watch</a>,
@@ -203,12 +340,17 @@ img{max-width:100%}
 <script>
 /* ---- Helpers ---- */
 const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const WD = ['S','M','T','W','T','F','S'];
 const inr = (n, d = 0) => '₹' + Number(n).toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d });
 const trim = (n) => Number(n).toLocaleString('en-IN', { maximumFractionDigits: 2 });
 const fmtDate = (s) => { if (!s) return 'TBA'; const [y, m, d] = s.split('-').map(Number); return `${d} ${MONTHS[m-1]}`; };
 const todayIST = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+const isoMs = (s) => { const [y, m, d] = s.split('-').map(Number); return Date.UTC(y, m - 1, d); };
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const safeUrl = (u) => /^https?:\/\//.test(u || '') ? esc(u) : '';
+const sgn = (v) => (v > 0 ? '+' : v < 0 ? '−' : '');
+const dirCls = (v) => (v > 0 ? 'up' : v < 0 ? 'dn' : 'flat');
+const arrow = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '■');
 let TODAY = todayIST();
 
 let IPOS = [], META = null, STATUS = null, LOAD_ERROR = null;
@@ -217,12 +359,14 @@ let watch = new Set();
 try { watch = new Set(JSON.parse(localStorage.getItem('ipo-desk-watch') || '[]')); } catch (e) {}
 const saveWatch = () => { try { localStorage.setItem('ipo-desk-watch', JSON.stringify([...watch])); } catch (e) {} };
 const expanded = new Set();
+let calScrolled = false;
 
 function normalize(r) {
-  const q = Object.values(r.gmpSources && typeof r.gmpSources === 'object' ? r.gmpSources : {}).filter((v) => typeof v === 'number');
-  return { ...r, gmp: typeof r.gmp === 'number' ? r.gmp : null, gmpLo: q.length ? Math.min(...q) : null, gmpHi: q.length ? Math.max(...q) : null };
+  const src = r.gmpSources && typeof r.gmpSources === 'object' ? r.gmpSources : {};
+  const q = Object.values(src).filter((v) => typeof v === 'number');
+  return { ...r, gmpSources: src, gmp: typeof r.gmp === 'number' ? r.gmp : null, sub: typeof r.sub === 'number' ? r.sub : null,
+    gmpLo: q.length ? Math.min(...q) : null, gmpHi: q.length ? Math.max(...q) : null };
 }
-
 function statusOf(i) {
   if (!i.open) return 'pipeline';
   if (TODAY < i.open) return 'upcoming';
@@ -250,13 +394,145 @@ function ago(iso) {
   return h < 48 ? h + ' h ago' : Math.floor(h / 24) + ' days ago';
 }
 
+/* ---- Indicators (describe the quote; never a recommendation) ---- */
+function heat(p) {
+  if (p == null) return { k: 'none', label: 'No quote', n: 0 };
+  if (p >= 20) return { k: 'hot', label: 'Hot', n: 5 };
+  if (p >= 10) return { k: 'warm', label: 'Warm', n: 4 };
+  if (p >= 4) return { k: 'mild', label: 'Mild', n: 3 };
+  if (p > 1) return { k: 'low', label: 'Low', n: 2 };
+  if (p >= -1) return { k: 'flat', label: 'Flat', n: 1 };
+  return { k: 'neg', label: 'Negative', n: 0 };
+}
+function demand(x) {
+  if (x == null) return null;
+  if (x >= 50) return { k: 'hot', label: 'Heavy' };
+  if (x >= 10) return { k: 'warm', label: 'Strong' };
+  if (x >= 1) return { k: 'mild', label: 'Covered' };
+  return { k: 'flat', label: 'Under 1x' };
+}
+const sigHTML = (h) => `<span class="sig t-${h.k}" aria-hidden="true">${[1,2,3,4,5].map((n) => `<i${n <= h.n ? ' class="on"' : ''}></i>`).join('')}</span>`;
+
 const FILTERS = [['all','All'],['open','Open now'],['upcoming','Upcoming'],['awaiting','Awaiting listing'],['listed','Listed'],['watch','★ Watchlist']];
 
-/* ---- Render ---- */
+/* ---- Top-of-page pieces ---- */
+function renderTape() {
+  const el = document.getElementById('tape');
+  const items = IPOS.filter((i) => i.gmp != null && GROUP[statusOf(i)] !== 'listed')
+    .sort((a, b) => RANK[statusOf(a)] - RANK[statusOf(b)] || (gmpPct(b) ?? -999) - (gmpPct(a) ?? -999));
+  if (!items.length) { el.innerHTML = '<div class="tk"><b>Waiting for GMP quotes</b></div>'; return; }
+  const one = items.map((i) => {
+    const p = gmpPct(i), live = statusOf(i) === 'open';
+    return `<span class="tk">${live ? '<i class="led ok pulse"></i>' : ''}<b>${esc(i.name.split(' (')[0])}</b>${i.high ? `<span class="px">${inr(i.high)}</span>` : ''}<span class="${dirCls(i.gmp)}">${arrow(i.gmp)} ${sgn(i.gmp)}₹${trim(Math.abs(i.gmp))}${p == null ? '' : ` (${sgn(p)}${Math.abs(p).toFixed(2)}%)`}</span></span>`;
+  }).join('');
+  el.innerHTML = `<div class="tape-track" style="--dur:${Math.max(30, items.length * 7)}s">${one}<span aria-hidden="true">${one}</span></div>`;
+}
+
+const clockFmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', weekday: 'short', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' });
+function tick() {
+  const p = {};
+  clockFmt.formatToParts(new Date()).forEach((x) => { p[x.type] = x.value; });
+  document.getElementById('clock').textContent = `IST ${p.hour}:${p.minute}:${p.second}`;
+  const mins = Number(p.hour) * 60 + Number(p.minute);
+  const on = !['Sat', 'Sun'].includes(p.weekday) && mins >= 555 && mins < 930;
+  const s = document.getElementById('session');
+  s.className = 'sess' + (on ? ' on' : '');
+  s.title = 'Regular hours Mon to Fri, 9:15 to 15:30 IST. Exchange holidays are not tracked.';
+  s.innerHTML = `<i class="led"></i>${on ? 'Cash session open' : 'Cash session closed'}`;
+}
+
+function renderGauge() {
+  const el = document.getElementById('gauge');
+  const act = IPOS.filter((i) => gmpPct(i) !== null && GROUP[statusOf(i)] !== 'listed');
+  if (!act.length) { el.innerHTML = '<div class="empty-s">No active GMP quotes yet.</div>'; return; }
+  const avg = act.reduce((s, i) => s + gmpPct(i), 0) / act.length;
+  const MIN = -10, MAX = 40, cx = 120, cy = 118, r = 92;
+  const P = (th, rad) => [cx - rad * Math.cos(th * Math.PI / 180), cy - rad * Math.sin(th * Math.PI / 180)];
+  const th = (v) => (Math.max(MIN, Math.min(MAX, v)) - MIN) / (MAX - MIN) * 180;
+  const arc = (a, b, col) => {
+    const [x1, y1] = P(th(a) + 0.7, r), [x2, y2] = P(th(b) - 0.7, r);
+    return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} A${r} ${r} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}" fill="none" stroke="${col}" stroke-width="14"/>`;
+  };
+  const zones = [[-10, 0, '#ff5d6c'], [0, 4, '#31465f'], [4, 10, '#1f8f63'], [10, 20, '#26d98a'], [20, 40, '#9dffcf']];
+  const ticks = [0, 10, 20, 30].map((v) => { const [x, y] = P(th(v), r - 24); return `<text x="${x.toFixed(1)}" y="${(y + 3).toFixed(1)}" text-anchor="middle" font-size="9" fill="#8a9ab0" font-family="monospace">${v}</text>`; }).join('');
+  const h = heat(avg), a = th(avg).toFixed(1);
+  el.innerHTML = `<svg viewBox="0 0 240 142" role="img" aria-label="Average GMP ${avg.toFixed(1)} percent across ${act.length} active issues">
+      ${zones.map((z) => arc(...z)).join('')}${ticks}
+      <text x="${cx - r}" y="138" text-anchor="middle" font-size="10" fill="#8a9ab0" font-family="monospace">−10%</text>
+      <text x="${cx + r}" y="138" text-anchor="middle" font-size="10" fill="#8a9ab0" font-family="monospace">+40%</text>
+      <g class="needle" style="--a:${a}deg"><line x1="${cx}" y1="${cy}" x2="${cx - 72}" y2="${cy}" stroke="#e7eef7" stroke-width="3" stroke-linecap="round"/></g>
+      <circle cx="${cx}" cy="${cy}" r="7" fill="#e7eef7"/><circle cx="${cx}" cy="${cy}" r="3" fill="#0d1420"/>
+    </svg>
+    <div class="g-read"><div class="g-val ${dirCls(avg)}">${sgn(avg)}${Math.abs(avg).toFixed(1)}%</div>
+    <div class="g-sub">average GMP across ${act.length} active issues</div>
+    <span class="hl t-${h.k}">${h.label}</span></div>`;
+}
+
+function renderTiles() {
+  const names = (list, n = 2) => list.map((i) => esc(i.name.split(' (')[0])).slice(0, n).join(', ') + (list.length > n ? '…' : '');
+  const open = IPOS.filter((i) => statusOf(i) === 'open');
+  const up = IPOS.filter((i) => statusOf(i) === 'upcoming');
+  const soon = up.slice().sort((a, b) => a.open.localeCompare(b.open))[0];
+  const ann = IPOS.filter((i) => statusOf(i) === 'pipeline').length;
+  const aw = IPOS.filter((i) => statusOf(i) === 'awaiting');
+  const ls = IPOS.filter((i) => statusOf(i) === 'listing');
+  document.getElementById('stats').innerHTML = `
+    <div class="tile"><div class="k"><i class="led ok pulse"></i>Open now</div><div class="v num">${open.length}</div><div class="s">${names(open) || 'None'}</div></div>
+    <div class="tile"><div class="k"><i class="shape-dia"></i>Opening soon</div><div class="v num">${up.length}</div><div class="s">${soon ? 'Next: ' + esc(soon.name.split(' (')[0]) + ', ' + fmtDate(soon.open) : 'None scheduled'}${ann ? ` · ${ann} announced` : ''}</div></div>
+    <div class="tile"><div class="k"><i class="shape-sq"></i>Awaiting listing</div><div class="v num">${aw.length}</div><div class="s">${names(aw) || 'Nothing pending'}</div></div>
+    <div class="tile"><div class="k"><i class="shape-tri"></i>Listing today</div><div class="v num">${ls.length}</div><div class="s">${names(ls) || 'None'}</div></div>`;
+}
+
+function renderLeaders() {
+  const el = document.getElementById('leaders');
+  const top = IPOS.filter((i) => gmpPct(i) !== null && GROUP[statusOf(i)] !== 'listed').sort((a, b) => gmpPct(b) - gmpPct(a)).slice(0, 5);
+  if (!top.length) { el.innerHTML = '<div class="empty-s">No quotes yet.</div>'; return; }
+  const max = Math.max(...top.map((i) => Math.abs(gmpPct(i))), 1);
+  el.innerHTML = top.map((i, k) => {
+    const p = gmpPct(i);
+    return `<button class="ld" data-jump="${esc(i.id)}"><span class="rk">${k + 1}</span><span class="ln">${esc(i.name.split(' (')[0])}</span>
+      <span class="lb"><i class="${p < 0 ? 'dn' : 'up'}" style="width:${Math.max(2, Math.abs(p) / max * 100).toFixed(1)}%"></i></span>
+      <span class="lv num ${dirCls(p)}">${sgn(p)}${Math.abs(p).toFixed(1)}%</span></button>`;
+  }).join('');
+}
+
+function renderCal() {
+  const el = document.getElementById('cal');
+  const N = 15, back = 3, start = isoMs(TODAY) - back * 864e5, col = 100 / N;
+  const idx = (s) => Math.round((isoMs(s) - start) / 864e5);
+  const rows = IPOS.filter((i) => i.open && (i.list || i.close) && idx(i.list || i.close) >= 0 && idx(i.open) <= N - 1)
+    .sort((a, b) => a.open.localeCompare(b.open) || a.name.localeCompare(b.name)).slice(0, 14);
+  if (!rows.length) { el.innerHTML = '<div class="empty-s">No issues scheduled in this window.</div>'; return; }
+  const days = [...Array(N)].map((_, k) => { const d = new Date(start + k * 864e5); return { n: d.getUTCDate(), m: MONTHS[d.getUTCMonth()], wd: d.getUTCDay(), td: k === back }; });
+  const head = days.map((d, k) => `<span class="d${d.wd === 0 || d.wd === 6 ? ' we' : ''}${d.td ? ' td' : ''}"><b>${d.n}</b><small>${k === 0 || d.n === 1 ? d.m : WD[d.wd]}</small></span>`).join('');
+  const wk = days.map((d, k) => (d.wd === 0 || d.wd === 6 ? `<i class="wk" style="left:${(k * col).toFixed(2)}%;width:${col.toFixed(2)}%"></i>` : '')).join('');
+  const today = `<i class="g-today" style="left:${((back + 0.5) * col).toFixed(2)}%"></i>`;
+  const body = rows.map((i) => {
+    const s = statusOf(i), o = idx(i.open), c = idx(i.close || i.open), a = i.allot ? idx(i.allot) : null, l = i.list ? idx(i.list) : null;
+    const cls = s === 'open' ? 'b-open' : s === 'upcoming' || s === 'pipeline' ? 'b-up' : 'b-done';
+    const p = gmpPct(i);
+    let g = wk;
+    if (c >= 0 && o <= N - 1) {
+      const o2 = Math.max(0, o), c2 = Math.min(N - 1, c);
+      g += `<i class="g-bar ${cls}" title="${esc(i.name)} bidding ${fmtDate(i.open)} to ${fmtDate(i.close)}" style="left:${(o2 * col).toFixed(2)}%;width:${((c2 - o2 + 1) * col).toFixed(2)}%"></i>`;
+    }
+    if (l != null && l > c && l >= 0 && l <= N - 1) g += `<i class="g-link" style="left:${(Math.max(0, c + 1) * col).toFixed(2)}%;width:${((l + 0.5 - Math.max(0, c + 1)) * col).toFixed(2)}%"></i>`;
+    if (a != null && a >= 0 && a <= N - 1) g += `<i class="mk-a" title="Allotment ${fmtDate(i.allot)}" style="left:${((a + 0.5) * col).toFixed(2)}%"></i>`;
+    if (l != null && l >= 0 && l <= N - 1) g += `<i class="mk-l" title="Listing ${fmtDate(i.list)}" style="left:${((l + 0.5) * col).toFixed(2)}%"></i>`;
+    return `<button class="g-row" data-jump="${esc(i.id)}"><div class="g-name"><span class="nm">${esc(i.name.split(' (')[0])}</span>${p == null ? '' : `<span class="gp ${dirCls(p)}">${sgn(p)}${Math.abs(p).toFixed(0)}%</span>`}</div><div class="g-track">${g}${today}</div></button>`;
+  }).join('');
+  el.innerHTML = `<div class="gantt" style="--n:${N}"><div class="g-head"><div></div><div class="g-days">${head}</div></div>${body}</div>
+    <div class="g-legend"><span><i class="g-bar b-open sw"></i>Bidding open</span><span><i class="g-bar b-up sw"></i>Not yet open</span><span><i class="g-bar b-done sw"></i>Closed</span><span><i class="mk-a" style="position:static;transform:rotate(45deg)"></i>Allotment</span><span><i class="mk-l" style="position:static;transform:none"></i>Listing</span><span>Click a row for details</span></div>`;
+  if (!calScrolled && el.scrollWidth > el.clientWidth) {
+    el.scrollLeft = Math.max(0, el.scrollWidth * ((back + 0.5) / N) - el.clientWidth * 0.45);
+    calScrolled = true;
+  }
+}
+
 function renderMeta() {
-  const notice = document.getElementById('notice'), asof = document.getElementById('asof-text'), srcs = document.getElementById('srcs');
+  const notice = document.getElementById('notice'), srcs = document.getElementById('srcs'), fresh = document.getElementById('fresh');
   if (LOAD_ERROR) {
-    asof.textContent = 'never';
+    fresh.innerHTML = '<i class="led bad"></i>No data';
     notice.className = 'notice';
     notice.innerHTML = `<b>Could not load data.json (${esc(LOAD_ERROR)}).</b> If you opened this file directly from disk, serve the folder instead: run <span class="num">python -m http.server</span> in it and open <span class="num">localhost:8000</span>.`;
     srcs.textContent = '';
@@ -265,65 +541,100 @@ function renderMeta() {
   const checked = (STATUS && STATUS.checkedAt) || META.updatedAt;
   const ageH = (Date.now() - new Date(checked).getTime()) / 3600000;
   const failed = ((STATUS && STATUS.sources) || []).filter((s) => !s.ok && !s.optional);
-  asof.textContent = ago(checked);
+  const state = ageH > 6 ? 'bad' : failed.length ? 'warn' : 'ok';
+  fresh.innerHTML = `<i class="led ${state}"></i>Data checked ${ago(checked)}`;
   let html = `<b>Last checked ${ago(checked)}.</b> `;
-  let warn = false;
-  if (failed.length) { warn = true; html += `Could not read ${esc(failed.map((s) => s.name).join(', '))} on the last run, so some figures may be older. `; }
-  if (ageH > 6) { warn = true; html += `No successful refresh for ${Math.floor(ageH)} hours. `; }
+  if (failed.length) html += `Could not read ${esc(failed.map((s) => s.name).join(', '))} on the last run, so some figures may be older. `;
+  if (ageH > 6) html += `No successful refresh for ${Math.floor(ageH)} hours. `;
   if (META.updatedAt) html += `Figures last changed ${ago(META.updatedAt)}. `;
   html += 'Quotes move through the day, so confirm on the tracker links before acting.';
-  notice.className = warn ? 'notice' : 'notice ok';
+  notice.className = state === 'ok' ? 'notice ok' : 'notice';
   notice.innerHTML = html;
   srcs.innerHTML = STATUS && STATUS.sources ? 'This run: ' + STATUS.sources.map((s) => `${esc(s.name)} ${s.ok ? '✓' : (s.optional ? '(no data)' : '✗')}`).join(', ') + '.' : '';
 }
 
-function renderStats() {
-  const by = (g) => IPOS.filter((i) => GROUP[statusOf(i)] === g);
-  const open = by('open'), up = by('upcoming').filter((i) => i.open), aw = by('awaiting');
-  const withGmp = IPOS.filter((i) => gmpPct(i) !== null && GROUP[statusOf(i)] !== 'listed').sort((a, b) => gmpPct(b) - gmpPct(a))[0];
-  const nextOpen = up.slice().sort((a, b) => a.open.localeCompare(b.open))[0];
-  const short = (i) => esc(i.name.split(' (')[0]);
-  document.getElementById('stats').innerHTML = `
-    <div class="stat"><div class="k">Open now</div><div class="v num">${open.length}</div><div class="s">${open.map(short).slice(0,3).join(', ') || 'None'}${open.length > 3 ? '…' : ''}</div></div>
-    <div class="stat"><div class="k">Opening soon</div><div class="v num">${up.length}</div><div class="s">${nextOpen ? 'Next: ' + short(nextOpen) + ', ' + fmtDate(nextOpen.open) : 'None scheduled'}</div></div>
-    <div class="stat"><div class="k">Awaiting listing</div><div class="v num">${aw.length}</div><div class="s">${aw.length ? 'Closed, not yet listed' : 'Nothing pending'}</div></div>
-    <div class="stat"><div class="k">Highest GMP</div><div class="v num">${withGmp ? gmpPct(withGmp).toFixed(1) + '%' : '—'}</div><div class="s">${withGmp ? short(withGmp) : ''}</div></div>`;
-}
-
+/* ---- Ledger ---- */
 function renderFilters() {
   document.getElementById('filters').innerHTML = FILTERS.map(([k, t]) =>
     `<button class="chip" data-filter="${k}" aria-pressed="${filter === k}">${t}</button>`).join('');
 }
 
 function gmpCell(i) {
-  if (i.gmp == null) return `<span class="gmp-zero">No quotes yet</span>`;
-  const p = gmpPct(i);
-  const cls = i.gmp > 0 ? 'gmp-pos' : i.gmp < 0 ? 'gmp-neg' : 'gmp-zero';
-  const spread = i.gmpLo !== i.gmpHi ? ` · ₹${trim(i.gmpLo)} to ₹${trim(i.gmpHi)} across trackers` : '';
-  const pct = p == null ? '' : ` <span style="font-size:13px">(${p >= 0 ? '+' : ''}${p.toFixed(2)}%)</span>`;
-  const est = i.high ? `Est. listing ${inr(i.high + i.gmp, 2).replace(/\.00$/, '')}` : 'Price band TBA';
-  return `<div class="gmp-main num ${cls}">${i.gmp > 0 ? '+' : ''}₹${trim(i.gmp)}${pct}</div>
-          <div class="sub-line">${est}${spread}</div>`;
+  if (i.gmp == null) return `<span class="hl t-none">No quote</span>`;
+  const p = gmpPct(i), h = heat(p);
+  const est = i.high ? `<span class="sub-line">est ${inr(i.high + i.gmp, 2).replace(/\.00$/, '')}</span>` : '<span class="sub-line">band TBA</span>';
+  return `<div class="g1"><span class="gv ${dirCls(i.gmp)}">${sgn(i.gmp)}₹${trim(Math.abs(i.gmp))}</span>${p == null ? '' : `<span class="gp ${dirCls(p)}">${arrow(p)} ${Math.abs(p).toFixed(2)}%</span>`}</div>
+    <div class="g2">${sigHTML(h)}<span class="hl t-${h.k}">${h.label}</span>${est}</div>`;
 }
 
 function subCell(i) {
-  if (i.sub == null) return `<span class="sub-line">${GROUP[statusOf(i)] === 'upcoming' ? 'Not open' : '—'}</span>`;
+  const d = demand(i.sub);
+  const size = i.size ? `<div class="sub-line">₹${trim(i.size)} Cr issue</div>` : '';
+  if (!d) return `<span class="sub-line">${GROUP[statusOf(i)] === 'upcoming' ? 'Not open' : '—'}</span>${size}`;
   const w = Math.min(100, Math.log10(i.sub + 1) / Math.log10(201) * 100);
-  return `<div class="num" style="font-weight:500">${i.sub.toFixed(2)}x</div><div class="bar" aria-hidden="true"><i style="width:${w}%"></i></div>`;
+  return `<div class="g1"><span class="gv">${i.sub.toFixed(2)}x</span><span class="hl t-${d.k}">${d.label}</span></div>
+    <div class="sbar" aria-hidden="true"><i style="width:${w.toFixed(1)}%"></i><b style="left:${(Math.log10(2) / Math.log10(201) * 100).toFixed(1)}%"></b></div>${size}`;
 }
 
-function datesCell(i) {
-  if (!i.open) return '<span class="sub-line">TBA</span>';
-  return `<div class="num">${fmtDate(i.open)} – ${fmtDate(i.close)}</div>
-          <div class="sub-line">${i.list ? 'List ' + fmtDate(i.list) + (i.datesEst ? ' (est.)' : '') : 'Listing TBA'}</div>`;
+function railCell(i) {
+  if (!i.open) return '<span class="sub-line">Dates TBA</span>';
+  const ds = [i.open, i.close, i.allot, i.list];
+  const st = (d) => (!d ? 'tba' : d < TODAY ? 'done' : d === TODAY ? 'now' : '');
+  const parts = [];
+  ds.forEach((d, k) => {
+    if (k) parts.push(`<u class="${d && d <= TODAY ? 'fill' : ''}"></u>`);
+    parts.push(`<i class="n ${st(d)}"></i>`);
+  });
+  return `<div class="rail" aria-hidden="true">${parts.join('')}</div><div class="num" style="font-size:13px">${fmtDate(i.open)} – ${fmtDate(i.close)}</div>
+    <div class="sub-line">${i.list ? 'List ' + fmtDate(i.list) + (i.datesEst ? ' (est.)' : '') : 'Listing TBA'}</div>`;
 }
 
+/* ---- Detail pieces ---- */
 function timeline(i) {
   const steps = [['Opens', i.open], ['Closes', i.close], ['Allotment', i.allot], ['Listing', i.list]];
-  return `<ul class="tl">` + steps.map(([label, d], idx) => {
+  return `<ul class="tl">` + steps.map(([label, d], k) => {
     const cls = !d ? '' : (d < TODAY ? 'done' : d === TODAY ? 'now' : '');
-    return `<li class="${cls}"><span class="dot"></span><span>${label}</span><span class="when">${d ? fmtDate(d) + (i.datesEst && idx > 1 ? ' (est.)' : '') : 'TBA'}</span></li>`;
+    return `<li class="${cls}"><span class="dot"></span><span>${label}</span><span class="when">${d ? fmtDate(d) + (i.datesEst && k > 1 ? ' (est.)' : '') : 'TBA'}</span></li>`;
   }).join('') + `</ul>`;
+}
+
+function ladder(i) {
+  if (!i.high) return '';
+  const lo = i.low || i.high, est = i.gmp != null ? i.high + i.gmp : null;
+  const vals = [lo, i.high].concat(est != null ? [est] : []);
+  let mn = Math.min(...vals), mx = Math.max(...vals);
+  const pad = (mx - mn) * 0.22 || i.high * 0.06;
+  mn -= pad; mx += pad;
+  const pos = (v) => ((v - mn) / (mx - mn) * 100);
+  const dir = est == null ? '' : dirCls(est - i.high);
+  let h = `<div class="lad"><div class="lad-track"><div class="lad-band" style="left:${pos(lo).toFixed(1)}%;width:${Math.max(0.8, pos(i.high) - pos(lo)).toFixed(1)}%"></div>`;
+  if (est != null && est !== i.high) h += `<div class="lad-delta ${dir}" style="left:${Math.min(pos(i.high), pos(est)).toFixed(1)}%;width:${Math.abs(pos(est) - pos(i.high)).toFixed(1)}%"></div>`;
+  h += `</div><div class="lad-pin" style="left:${pos(i.high).toFixed(1)}%"></div><div class="lad-lbl top" style="left:${pos(i.high).toFixed(1)}%">ISSUE ${inr(i.high)}</div>`;
+  if (est != null) h += `<div class="lad-pin est ${dir}" style="left:${pos(est).toFixed(1)}%"></div><div class="lad-lbl bot ${dir}" style="left:${pos(est).toFixed(1)}%">EST ${inr(est, 2).replace(/\.00$/, '')}</div>`;
+  return h + `</div><div class="sub-line">Shaded: price band ${i.low ? inr(i.low) + ' to ' + inr(i.high) : inr(i.high)}. Estimate = upper band plus GMP.</div>`;
+}
+
+function spreadChart(i) {
+  const q = Object.entries(i.gmpSources || {}).filter(([, v]) => typeof v === 'number');
+  if (!q.length) return '';
+  const vs = q.map((x) => x[1]);
+  let mn = Math.min(0, ...vs), mx = Math.max(0, ...vs);
+  if (mx === mn) mx = mn + 1;
+  const pad = (mx - mn) * 0.12; mn -= pad; mx += pad;
+  const pos = (v) => ((v - mn) / (mx - mn) * 100).toFixed(1);
+  const pri = ['IPO Watch', 'Nifty Trader'].find((n) => n in i.gmpSources) || q[0][0];
+  return `<div class="spr"><div class="spr-track"></div><div class="spr-zero" style="left:${pos(0)}%" title="₹0"></div>
+    <div class="spr-range" style="left:${pos(Math.min(...vs))}%;width:${Math.max(0.8, pos(Math.max(...vs)) - pos(Math.min(...vs)))}%"></div>
+    ${q.map(([k, v]) => `<i class="spr-dot${k === pri ? ' pri' : ''}" title="${esc(k)} ₹${trim(v)}" style="left:${pos(v)}%"></i>`).join('')}</div>
+    <div class="qs">${q.map(([k, v]) => `<span class="${k === pri ? 'pri' : ''}"><i class="dot"></i>${esc(k)} <b class="num">₹${trim(v)}</b></span>`).join('')}</div>`;
+}
+
+function catBars(i) {
+  if (!i.subs || typeof i.subs !== 'object') return '';
+  const rows = [['QIB', i.subs.qib], ['NII', i.subs.nii], ['Retail', i.subs.retail]].filter(([, v]) => typeof v === 'number');
+  if (!rows.length) return '';
+  const mx = Math.max(...rows.map((r) => r[1]), 1);
+  return rows.map(([k, v]) => `<div class="cat"><span>${k}</span><span class="tr"><i style="width:${Math.max(1, Math.log10(v + 1) / Math.log10(mx + 1) * 100).toFixed(1)}%"></i></span><span class="v">${v.toFixed(2)}x</span></div>`).join('');
 }
 
 function calc(i) {
@@ -341,7 +652,6 @@ function calc(i) {
     <div class="sub-line" style="margin-top:8px">Retail applications are capped at ₹2,00,000. Gain ignores brokerage, taxes and allotment odds.</div>
   </div>`;
 }
-
 function updateCalc(box) {
   const i = IPOS.find((x) => x.id === box.dataset.id);
   if (!i) return;
@@ -350,25 +660,21 @@ function updateCalc(box) {
   const set = (k, v, cls) => { const el = box.querySelector(`[data-out="${k}"]`); el.textContent = v; el.className = cls || ''; };
   set('shares', shares.toLocaleString('en-IN'));
   set('amt', inr(amt));
-  set('gain', (g > 0 ? '+' : '') + inr(g, g % 1 ? 2 : 0), g > 0 ? 'gmp-pos' : g < 0 ? 'gmp-neg' : 'gmp-zero');
+  set('gain', (g > 0 ? '+' : '') + inr(g, g % 1 ? 2 : 0), dirCls(g));
   set('val', inr(amt + g, g % 1 ? 2 : 0));
 }
 
 function detail(i) {
-  const m = minInvest(i);
-  const quotes = Object.entries(i.gmpSources || {});
-  const subs = i.subs ? [['QIB', i.subs.qib], ['NII', i.subs.nii], ['Retail', i.subs.retail]].filter(([, v]) => v != null).map(([k, v]) => `${k} ${v.toFixed(2)}x`).join(' · ') : '';
+  const m = minInvest(i), lad = ladder(i), spr = spreadChart(i), cat = catBars(i);
   return `<div class="detail">
     <div>
-      <h2>Timeline</h2>
-      ${timeline(i)}
+      <div><h3 class="lab2">Timeline</h3>${timeline(i)}</div>
       <dl class="facts">
         <div><dt>Price band</dt><dd class="num">${i.low ? '₹' + i.low + ' – ₹' + i.high : 'TBA'}</dd></div>
         <div><dt>Lot size</dt><dd class="num">${i.lot ? i.lot + ' shares' : 'TBA'}</dd></div>
         <div><dt>Minimum application</dt><dd class="num">${m ? inr(m) : 'TBA'}</dd></div>
         <div><dt>Issue size</dt><dd class="num">${i.size ? '₹' + trim(i.size) + ' crore' : 'TBA'}</dd></div>
-        ${quotes.length ? `<div style="grid-column:1/-1"><dt>GMP by tracker</dt><dd class="num">${quotes.map(([k, v]) => `${esc(k)} ₹${trim(v)}`).join(' · ')}</dd></div>` : ''}
-        ${i.sub != null ? `<div style="grid-column:1/-1"><dt>Subscription</dt><dd><span class="num">${i.sub.toFixed(2)}x</span> <span class="sub-line">${esc(i.subNote || '')}</span>${subs ? `<div class="num sub-line">${subs}</div>` : ''}</dd></div>` : ''}
+        ${i.sub != null ? `<div style="grid-column:1/-1"><dt>Subscription</dt><dd><span class="num">${i.sub.toFixed(2)}x</span> <span class="sub-line">${esc(i.subNote || '')}</span></dd></div>` : ''}
         ${i.note ? `<div style="grid-column:1/-1"><dt>Note</dt><dd>${esc(i.note)}</dd></div>` : ''}
       </dl>
       <div class="links">
@@ -378,7 +684,12 @@ function detail(i) {
         <a href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=11" target="_blank" rel="noopener">SEBI RHP filings</a>
       </div>
     </div>
-    <div><h2>Lot calculator</h2>${calc(i)}</div>
+    <div>
+      ${lad ? `<div><h3 class="lab2">Price ladder</h3>${lad}</div>` : ''}
+      ${spr ? `<div><h3 class="lab2">GMP across trackers</h3>${spr}</div>` : ''}
+      ${cat ? `<div><h3 class="lab2">Subscription by category</h3>${cat}</div>` : ''}
+      <div><h3 class="lab2">Lot calculator</h3>${calc(i)}</div>
+    </div>
   </div>`;
 }
 
@@ -390,19 +701,25 @@ function row(i) {
         <button class="star" data-star="${id}" aria-pressed="${watch.has(i.id)}" aria-label="Watch ${nm}">${watch.has(i.id) ? '★' : '☆'}</button>
         <button class="open-btn" data-toggle="${id}" aria-expanded="${isOpen}">
           <span class="nm">${nm}</span>
-          <span class="pill p-${s}">${statusLabel(i, s)}</span>
+          <span class="st s-${s}"><i class="led${s === 'open' ? ' pulse' : ''}"></i>${statusLabel(i, s)}</span>
         </button>
       </div>
       <div class="cell" data-label="Price band · Lot">
         <div class="num">${i.low ? '₹' + i.low + ' – ' + i.high : 'TBA'}</div>
         <div class="sub-line">${i.lot ? i.lot + ' sh · ' + inr(m) : 'Lot TBA'}</div>
       </div>
-      <div class="cell" data-label="GMP (unofficial)">${gmpCell(i)}</div>
-      <div class="cell" data-label="Subscribed">${subCell(i)}${i.size ? `<div class="sub-line">₹${trim(i.size)} Cr issue</div>` : ''}</div>
-      <div class="cell" data-label="Open – Close · Listing">${datesCell(i)}</div>
+      <div class="cell" data-label="GMP · heat">${gmpCell(i)}</div>
+      <div class="cell" data-label="Demand">${subCell(i)}</div>
+      <div class="cell" data-label="Schedule">${railCell(i)}</div>
     </div>
     ${isOpen ? detail(i) : ''}
   </article>`;
+}
+function safeRow(i) {
+  try { return row(i); } catch (e) {
+    console.error('Could not draw', i && i.id, e);
+    return `<article class="row"><div class="row-main"><div class="name-cell"><span class="nm">${esc((i && i.name) || 'Unknown issue')}</span></div></div></article>`;
+  }
 }
 
 function visible() {
@@ -410,7 +727,7 @@ function visible() {
     const g = GROUP[statusOf(i)];
     if (filter === 'watch' && !watch.has(i.id)) return false;
     if (!['all', 'watch'].includes(filter) && g !== filter) return false;
-    return !query || i.name.toLowerCase().includes(query);
+    return !query || String(i.name).toLowerCase().includes(query);
   });
   const dateKey = (i) => i.open || '9999';
   list.sort((a, b) => {
@@ -424,17 +741,10 @@ function visible() {
   return list;
 }
 
-function safeRow(i) {
-  try { return row(i); } catch (e) {
-    console.error('Could not draw', i && i.id, e);
-    return `<article class="row"><div class="row-main"><div class="name-cell"><span class="nm">${esc((i && i.name) || 'Unknown issue')}</span></div></div></article>`;
-  }
-}
-
 function render() {
   renderFilters();
   const items = visible();
-  const head = `<div class="head"><div>Company</div><div>Price band · Lot</div><div>GMP (unofficial)</div><div>Subscribed</div><div>Open – Close · Listing</div></div>`;
+  const head = `<div class="head"><div>Company</div><div>Price band · Lot</div><div>GMP · heat</div><div>Demand</div><div>Schedule</div></div>`;
   document.getElementById('list').innerHTML = items.length
     ? head + items.map(safeRow).join('')
     : `<div class="empty">${LOAD_ERROR ? 'No data loaded.' : filter === 'watch' ? 'Tap ☆ beside an issue to add it to your watchlist.' : 'No issues match.'}</div>`;
@@ -443,7 +753,7 @@ function render() {
 
 function refresh() {
   TODAY = todayIST();
-  for (const f of [renderMeta, renderStats, render]) { try { f(); } catch (e) { console.error(e); } }
+  for (const f of [renderMeta, renderTape, renderGauge, renderTiles, renderLeaders, renderCal, render]) { try { f(); } catch (e) { console.error(e); } }
 }
 
 async function load() {
@@ -462,7 +772,17 @@ async function load() {
 }
 
 /* ---- Events ---- */
+function jump(id) {
+  filter = 'all'; query = '';
+  const q = document.getElementById('q'); if (q) q.value = '';
+  expanded.add(id);
+  render();
+  const r = document.querySelector(`.row[data-id="${id}"]`);
+  if (r && r.scrollIntoView) r.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
 document.addEventListener('click', (e) => {
+  const j = e.target.closest('[data-jump]');
+  if (j) { jump(j.dataset.jump); return; }
   const f = e.target.closest('[data-filter]');
   if (f) { filter = f.dataset.filter; render(); return; }
   const s = e.target.closest('[data-star]');
@@ -476,9 +796,10 @@ document.addEventListener('input', (e) => {
 });
 document.getElementById('sort').addEventListener('change', (e) => { sortBy = e.target.value; render(); });
 
+tick();
+setInterval(tick, 1000);
 load();
 setInterval(load, 5 * 60 * 1000);
 </script>
-
 </body>
 </html>
