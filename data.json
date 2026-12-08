@@ -1,0 +1,311 @@
+{
+ "ipos": [
+  {
+   "gmp": null,
+   "id": "atombergtechnologies",
+   "lastSeen": "2026-12-08",
+   "name": "Atomberg Technologies",
+   "note": "Announced. Dates and price band to be announced."
+  },
+  {
+   "allot": "2026-12-08",
+   "close": "2026-12-07",
+   "gmp": 239,
+   "gmpSources": {
+    "IPO Market": 220,
+    "IPO Watch": 239,
+    "Nifty Trader": 225
+   },
+   "high": 657,
+   "id": "encubeethicals",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-10",
+   "lot": 22,
+   "low": 625,
+   "name": "Encube Ethicals",
+   "open": "2026-12-03",
+   "size": 2830.79,
+   "sub": 21.46,
+   "subNote": "Intraday figure, 7 Dec 2:14 pm. Final not captured.",
+   "url": "https://ipowatch.in/encube-ethicals-ipo-details/"
+  },
+  {
+   "allot": "2026-12-10",
+   "close": "2026-12-09",
+   "gmp": 8,
+   "gmpSources": {
+    "IPO Watch": 8,
+    "Nifty Trader": 16
+   },
+   "high": 152,
+   "id": "gujaratvictoryforging",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-14",
+   "lot": 98,
+   "low": 142,
+   "name": "Gujarat Victory Forging",
+   "open": "2026-12-07",
+   "size": 281.2
+  },
+  {
+   "gmp": null,
+   "id": "hindustancocacola",
+   "lastSeen": "2026-12-08",
+   "name": "Hindustan Coca Cola",
+   "note": "Announced. Dates and price band to be announced."
+  },
+  {
+   "allot": "2026-12-14",
+   "close": "2026-12-11",
+   "gmp": 2.5,
+   "gmpSources": {
+    "IPO Track": 3,
+    "InvestorGain": 2.5,
+    "Nifty Trader": 2.5
+   },
+   "high": 130,
+   "id": "incredholdings",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-16",
+   "lot": 115,
+   "low": 123,
+   "name": "InCred Holdings",
+   "note": "Fresh issue of ₹750 crore plus an offer for sale of ₹744.05 crore.",
+   "open": "2026-12-09",
+   "size": 1494.05,
+   "url": "https://ipowatch.in/incred-holdings-ipo-details/"
+  },
+  {
+   "allot": "2026-12-09",
+   "close": "2026-12-08",
+   "gmp": 7,
+   "gmpSources": {
+    "IPO Track": 15,
+    "IPO Watch": 7,
+    "Nifty Trader": 15
+   },
+   "high": 473,
+   "id": "integrismedtech",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-11",
+   "lot": 31,
+   "low": 450,
+   "name": "Integris Medtech",
+   "open": "2026-12-04",
+   "size": 1112.6,
+   "sub": 0.23,
+   "subNote": "8 Dec morning.",
+   "url": "https://ipowatch.in/integris-medtech-ipo-details/"
+  },
+  {
+   "close": "2026-12-14",
+   "gmp": 0,
+   "gmpSources": {
+    "InvestorGain": 0
+   },
+   "high": 422,
+   "id": "lalbabaengineering",
+   "lastSeen": "2026-12-08",
+   "low": 400,
+   "name": "Lalbaba Engineering",
+   "note": "Price band reported by one tracker only. Lot size and issue size not yet published.",
+   "open": "2026-12-10",
+   "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/"
+  },
+  {
+   "close": "2026-12-03",
+   "gmp": 12,
+   "gmpSources": {
+    "IPO Watch": 12
+   },
+   "high": 172,
+   "id": "matangirubber",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-08",
+   "low": 163,
+   "name": "Matangi Rubber",
+   "note": "Listing day. Listing price not captured in this snapshot.",
+   "open": "2026-12-01",
+   "url": "https://ipowatch.in/matangi-rubber-ipo-details/"
+  },
+  {
+   "allot": "2026-12-11",
+   "close": "2026-12-10",
+   "gmp": 0,
+   "gmpSources": {
+    "IPO GMP Radar": 28,
+    "IPO Track": 29,
+    "IPO Watch": 0,
+    "Nifty Trader": 28.5
+   },
+   "high": 240,
+   "id": "mehtahitechindustries",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-15",
+   "lot": 60,
+   "low": 225,
+   "name": "Mehta Hitech Industries",
+   "open": "2026-12-08",
+   "size": 153.5
+  },
+  {
+   "allot": "2026-12-11",
+   "close": "2026-12-10",
+   "gmp": 8,
+   "gmpSources": {
+    "IPO GMP Radar": 4.5,
+    "IPO Track": 15,
+    "Nifty Trader": 8
+   },
+   "high": 222,
+   "id": "milestonegears",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-15",
+   "lot": 67,
+   "low": 211,
+   "name": "Milestone Gears",
+   "open": "2026-12-08",
+   "size": 975
+  },
+  {
+   "allot": "2026-12-07",
+   "close": "2026-12-04",
+   "gmp": 10,
+   "gmpSources": {
+    "IPO Watch": 10
+   },
+   "high": 65,
+   "id": "monomarkengineering",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-09",
+   "lot": 225,
+   "low": 60,
+   "name": "Monomark Engineering (India)",
+   "open": "2026-12-02",
+   "size": 175.5,
+   "sub": 139.82,
+   "subNote": "Final subscription.",
+   "url": "https://ipowatch.in/monomark-engineering-ipo-details/"
+  },
+  {
+   "close": "2026-12-15",
+   "gmp": 0.7,
+   "gmpSources": {
+    "IPO GMP Radar": 0.7,
+    "InvestorGain": 1.1
+   },
+   "high": 13,
+   "id": "oravelstays",
+   "lastSeen": "2026-12-08",
+   "low": 12,
+   "name": "Oravel Stays (OYO)",
+   "note": "Lot size and issue size not yet published.",
+   "open": "2026-12-11",
+   "url": "https://ipowatch.in/oravel-stays-ipo-details/"
+  },
+  {
+   "allot": "2026-12-15",
+   "close": "2026-12-14",
+   "gmp": 0,
+   "gmpSources": {
+    "InvestorGain": 0,
+    "Nifty Trader": 0
+   },
+   "high": 179,
+   "id": "socialworthtechnologies",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-17",
+   "lot": 83,
+   "low": 170,
+   "name": "Social Worth Technologies",
+   "open": "2026-12-10",
+   "size": 1418.81,
+   "url": "https://ipowatch.in/social-worth-technologies-ipo-details/"
+  },
+  {
+   "allot": "2026-12-07",
+   "close": "2026-12-04",
+   "gmp": 1,
+   "gmpSources": {
+    "IPO Watch": 1,
+    "Nifty Trader": 0.65
+   },
+   "high": 111,
+   "id": "swarababyproducts",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-09",
+   "lot": 135,
+   "low": 105,
+   "name": "Swara Baby Products",
+   "open": "2026-12-02",
+   "size": 799.88,
+   "url": "https://ipowatch.in/swara-baby-products-ipo-details/"
+  },
+  {
+   "allot": "2026-12-09",
+   "close": "2026-12-08",
+   "gmp": 14,
+   "gmpSources": {
+    "IPO Track": 35,
+    "IPO Watch": 14,
+    "Nifty Trader": 28
+   },
+   "high": 642,
+   "id": "tmctransformers",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-11",
+   "lot": 23,
+   "low": 611,
+   "name": "TMC Transformers (India)",
+   "open": "2026-12-04",
+   "size": 549.79,
+   "sub": 0.55,
+   "subNote": "8 Dec morning.",
+   "url": "https://ipowatch.in/tmc-transformers-ipo-details/"
+  },
+  {
+   "allot": "2026-12-09",
+   "close": "2026-12-08",
+   "gmp": 0,
+   "gmpSources": {
+    "IPO Track": 2,
+    "IPO Watch": 0,
+    "Nifty Trader": 2.5
+   },
+   "high": 175,
+   "id": "travelstacktech",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-11",
+   "lot": 85,
+   "low": 166,
+   "name": "Travelstack Tech",
+   "open": "2026-12-04",
+   "size": 662.65,
+   "sub": 0.26,
+   "subNote": "8 Dec morning.",
+   "url": "https://ipowatch.in/travelstack-tech-ipo-details/"
+  },
+  {
+   "allot": "2026-12-14",
+   "close": "2026-12-11",
+   "gmp": 5,
+   "gmpSources": {
+    "IPO Track": 7,
+    "InvestorGain": 5,
+    "Nifty Trader": 5
+   },
+   "high": 351,
+   "id": "veritasfinance",
+   "lastSeen": "2026-12-08",
+   "list": "2026-12-16",
+   "lot": 42,
+   "low": 333,
+   "name": "Veritas Finance",
+   "note": "Lender with working capital loans, home loans and used commercial vehicle loans.",
+   "open": "2026-12-09",
+   "size": 1183.57,
+   "url": "https://ipowatch.in/veritas-finance-ipo-details/"
+  }
+ ],
+ "updatedAt": "2026-12-08T10:15:00+05:30"
+}

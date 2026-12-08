@@ -1,0 +1,437 @@
+#!/usr/bin/env python3
+"""Refresh data.json with mainboard IPO details and GMP from public pages.
+
+Run locally:   python scripts/update.py
+Offline test:  python scripts/update.py --from-dir DIR --data /tmp/data.json --status-out /tmp/status.json
+               (DIR holds nifty.html, ipowatch.html, subs.html saved from the rendered pages)
+
+Design rules:
+  * Every source is optional. A failing source is reported in status.json and the
+    previous values are kept; nothing is overwritten with blanks.
+  * robots.txt is checked before each page is loaded. A disallowed page is skipped.
+  * The script exits 1 only when no non-optional source could be read at all.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import difflib
+import json
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+import urllib.robotparser
+from pathlib import Path
+
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+UA = "IPODeskBot/1.0 (personal IPO tracker; low-frequency, respects robots.txt)"
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+
+# Order matters: sources that create records come first, subscription last.
+SOURCES = [
+    {"name": "Nifty Trader", "kind": "nifty", "url": "https://www.niftytrader.in/ipo/gmp/mainboard", "pages": 2},
+    {"name": "IPO Watch", "kind": "ipowatch", "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/", "pages": 2},
+    {"name": "IPO Watch subscription", "kind": "subs", "url": "https://ipowatch.in/ipo-subscription-status-today", "pages": 1, "optional": True},
+]
+GMP_PRIORITY = ["IPO Watch", "Nifty Trader"]
+DETAIL_FIELDS = ("open", "close", "allot", "list", "low", "high", "lot", "size", "url")
+MON = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+
+
+# ---------------------------------------------------------------- parsing helpers
+def num(text):
+    m = re.search(r"\d[\d,]*\.?\d*", str(text or ""))
+    if not m:
+        return None
+    try:
+        return float(m.group().replace(",", ""))
+    except ValueError:
+        return None
+
+
+def to_int(text):
+    v = num(text)
+    return int(v) if v is not None else None
+
+
+def parse_gmp(text):
+    t = (text or "").strip()
+    v = num(t)
+    if v is None:
+        return None
+    if re.search(r"[-−]\s*₹?\s*\d", t):
+        v = -abs(v)
+    return v
+
+
+def parse_band(text):
+    vals = [float(x.replace(",", "")) for x in re.findall(r"\d[\d,]*\.?\d*", text or "")]
+    if not vals:
+        return None, None
+    return vals[0], vals[-1]
+
+
+def parse_full_date(text):
+    m = re.search(r"(\d{1,2})\s+([A-Za-z]{3})[a-z]*\s+(\d{4})", text or "")
+    if not m or m.group(2).lower() not in MON:
+        return None
+    try:
+        return dt.date(int(m.group(3)), MON[m.group(2).lower()], int(m.group(1))).isoformat()
+    except ValueError:
+        return None
+
+
+def infer_date(day, month, today):
+    best = None
+    for year in (today.year - 1, today.year, today.year + 1):
+        try:
+            d = dt.date(year, month, day)
+        except ValueError:
+            continue
+        if best is None or abs((d - today).days) < abs((best - today).days):
+            best = d
+    return best
+
+
+def parse_short_range(text, today):
+    parts = [(int(d), MON[m.lower()]) for d, m in re.findall(r"(\d{1,2})\s+([A-Za-z]{3})", text or "") if m.lower() in MON]
+    if len(parts) < 2:
+        return None, None
+    a, b = (infer_date(d, m, today) for d, m in parts[:2])
+    if a is None or b is None:
+        return None, None
+    return a.isoformat(), b.isoformat()
+
+
+def clean_name(text):
+    s = re.sub(r"\s+", " ", text or "").strip()
+    return re.sub(r"\s+IPO$", "", s, flags=re.I).strip()
+
+
+def norm_key(name):
+    s = (name or "").lower()
+    prev = None
+    while prev != s:
+        prev = s
+        s = re.sub(r"\([^()]*\)", " ", s)
+    s = re.sub(r"\b(ipo|limited|ltd|pvt|private|the)\b", " ", s)
+    return re.sub(r"[^a-z0-9]+", "", s)
+
+
+def match_key(key, known):
+    known = list(known)
+    if key in known:
+        return key
+    for k in known:
+        if len(key) >= 8 and len(k) >= 8 and (k.startswith(key) or key.startswith(k)):
+            return k
+    close = difflib.get_close_matches(key, known, n=1, cutoff=0.92)
+    return close[0] if close else None
+
+
+def extract_tables(html):
+    soup = BeautifulSoup(html, "html.parser")
+    tables = []
+    for t in soup.find_all("table"):
+        rows = []
+        for tr in t.find_all("tr"):
+            cells = tr.find_all(["th", "td"])
+            if not cells:
+                continue
+            row = []
+            for c in cells:
+                a = c.find("a", href=True)
+                row.append({"text": c.get_text(" ", strip=True), "href": a["href"] if a else None})
+            rows.append(row)
+        if len(rows) < 2:
+            continue
+        headers = [c["text"] for c in rows[0]]
+        body = [r for r in rows[1:] if len(r) == len(headers) and [c["text"] for c in r] != headers]
+        tables.append({"headers": headers, "rows": body})
+    return tables
+
+
+def idx(headers, includes, excludes=()):
+    for i, h in enumerate(headers):
+        h = h.lower()
+        if any(x in h for x in includes) and not any(x in h for x in excludes):
+            return i
+    return None
+
+
+# ---------------------------------------------------------------- source parsers
+def parse_nifty(pages, today):
+    """Nifty Trader mainboard GMP table: details plus GMP, no price band."""
+    out = []
+    for html in pages:
+        for t in extract_tables(html):
+            h = t["headers"]
+            ci, li, oi = idx(h, ("company",)), idx(h, ("lot",)), idx(h, ("open",))
+            if None in (ci, li, oi):
+                continue
+            gi, si = idx(h, ("gmp",)), idx(h, ("issue size", "issue price", "size"))
+            xi, ai, ei = idx(h, ("close",)), idx(h, ("allot",)), idx(h, ("listing",), ("est",))
+
+            def cell(r, i):
+                return r[i]["text"] if i is not None else ""
+
+            for r in t["rows"]:
+                name = clean_name(r[ci]["text"])
+                if not name:
+                    continue
+                size_txt = cell(r, si)
+                rec = {
+                    "name": name, "key": norm_key(name),
+                    "open": parse_full_date(cell(r, oi)), "close": parse_full_date(cell(r, xi)),
+                    "allot": parse_full_date(cell(r, ai)), "list": parse_full_date(cell(r, ei)),
+                    "lot": to_int(cell(r, li)),
+                    "size": num(size_txt) if "cr" in size_txt.lower() else None,
+                }
+                if gi is not None:
+                    rec["gmpSource"] = ("Nifty Trader", parse_gmp(cell(r, gi)))
+                out.append(rec)
+    return out
+
+
+def parse_ipowatch(pages, today):
+    """IPO Watch GMP table: price band, GMP, dates without a year, link to details."""
+    out = []
+    for html in pages:
+        for t in extract_tables(html):
+            h = t["headers"]
+            ni, ti = idx(h, ("ipo name",)), idx(h, ("type",))
+            gi, bi, di = idx(h, ("ipo gmp", "gmp")), idx(h, ("price band",)), idx(h, ("date",), ("updated",))
+            if None in (ni, ti, gi, bi, di):
+                continue
+            for r in t["rows"]:
+                if "mainboard" not in r[ti]["text"].lower():
+                    continue
+                name = clean_name(r[ni]["text"])
+                if not name:
+                    continue
+                low, high = parse_band(r[bi]["text"])
+                opn, cls = parse_short_range(r[di]["text"], today)
+                href = r[ni]["href"]
+                out.append({
+                    "name": name, "key": norm_key(name), "low": low, "high": high, "open": opn, "close": cls,
+                    "url": urllib.parse.urljoin("https://ipowatch.in", href) if href else None,
+                    "gmpSource": ("IPO Watch", parse_gmp(r[gi]["text"])),
+                })
+    return out
+
+
+def parse_subs(pages, today):
+    """Any table with QIB and Retail columns: subscription multiples by category."""
+    out = []
+    for html in pages:
+        for t in extract_tables(html):
+            h = t["headers"]
+            qi, ri = idx(h, ("qib",)), idx(h, ("retail", "rii"))
+            if qi is None or ri is None:
+                continue
+            ni = idx(h, ("company", "ipo", "name"))
+            ni = 0 if ni is None else ni
+            ti, hi = idx(h, ("total", "overall")), idx(h, ("nii", "hni", "non-inst"))
+            for r in t["rows"]:
+                name = clean_name(r[ni]["text"])
+                if not name:
+                    continue
+                subs = {"qib": num(r[qi]["text"]), "retail": num(r[ri]["text"])}
+                if hi is not None:
+                    subs["nii"] = num(r[hi]["text"])
+                subs = {k: v for k, v in subs.items() if v is not None}
+                total = num(r[ti]["text"]) if ti is not None else None
+                if total is None and not subs:
+                    continue
+                out.append({"name": name, "key": norm_key(name), "sub": total, "subs": subs})
+    return out
+
+
+PARSERS = {"nifty": parse_nifty, "ipowatch": parse_ipowatch, "subs": parse_subs}
+
+
+# ---------------------------------------------------------------- fetching
+def robots_ok(url):
+    p = urllib.parse.urlsplit(url)
+    robots_url = f"{p.scheme}://{p.netloc}/robots.txt"
+    rp = urllib.robotparser.RobotFileParser()
+    try:
+        with urllib.request.urlopen(urllib.request.Request(robots_url, headers={"User-Agent": UA}), timeout=20) as r:
+            rp.parse(r.read().decode("utf-8", "replace").splitlines())
+    except urllib.error.HTTPError as e:
+        if e.code in (404, 410):
+            return True
+        raise RuntimeError(f"robots.txt returned HTTP {e.code}")
+    return rp.can_fetch(UA, url)
+
+
+def fetch_rendered(url, pages=1):
+    """Load the page in headless Chromium (the tables are filled in by JavaScript)."""
+    from playwright.sync_api import sync_playwright  # imported late so tests do not need it
+
+    out = []
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_context(user_agent=UA).new_page()
+        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_selector("table tbody tr", timeout=30000)
+        out.append(page.content())
+        for _ in range(pages - 1):
+            nxt = page.locator("button, a").filter(has_text=re.compile(r"^\s*Next")).first
+            if nxt.count() == 0 or not nxt.is_enabled():
+                break
+            nxt.click()
+            page.wait_for_timeout(1500)
+            out.append(page.content())
+        browser.close()
+    return out
+
+
+def get_pages(src, from_dir):
+    if from_dir:
+        path = Path(from_dir) / f"{src['kind']}.html"
+        if not path.exists():
+            raise FileNotFoundError(path.name)
+        return [path.read_text(encoding="utf-8")]
+    if not robots_ok(src["url"]):
+        raise PermissionError("robots.txt disallows this page")
+    return fetch_rendered(src["url"], src.get("pages", 1))
+
+
+# ---------------------------------------------------------------- merging
+def pick_gmp(quotes):
+    for name in GMP_PRIORITY:
+        if name in quotes:
+            return quotes[name]
+    return next(iter(quotes.values())) if quotes else None
+
+
+def merge(existing, batches, today):
+    recs = {r["id"]: dict(r) for r in existing}
+    seen = set()
+    for source, rows, creates in batches:
+        for r in rows:
+            k = match_key(r["key"], recs.keys())
+            if k is None:
+                if not creates:
+                    continue
+                k = r["key"]
+                recs[k] = {"id": k, "name": r["name"]}
+            cur = recs[k]
+            seen.add(k)
+            for f in DETAIL_FIELDS:
+                if r.get(f) is not None:
+                    cur[f] = r[f]
+            if r.get("allot") or r.get("list"):
+                cur.pop("datesEst", None)
+            if "gmpSource" in r:
+                s, v = r["gmpSource"]
+                q = dict(cur.get("gmpSources") or {})
+                if v is None:
+                    q.pop(s, None)
+                else:
+                    q[s] = v
+                cur["gmpSources"] = q
+            if r.get("sub") is not None:
+                cur["sub"] = r["sub"]
+                cur["subNote"] = f"From {source}"
+                if r.get("subs"):
+                    cur["subs"] = r["subs"]
+    for k in seen:
+        recs[k]["lastSeen"] = today.isoformat()
+    for cur in recs.values():
+        cur["gmp"] = pick_gmp(cur.get("gmpSources") or {})
+    return list(recs.values())
+
+
+def prune(recs, today):
+    keep = []
+    for r in recs:
+        ref = r.get("list") or r.get("close") or r.get("open")
+        if ref:
+            if (today - dt.date.fromisoformat(ref)).days > 30:
+                continue
+        elif r.get("lastSeen") and (today - dt.date.fromisoformat(r["lastSeen"])).days > 21:
+            continue
+        keep.append(r)
+    return keep
+
+
+def apply_overrides(recs, overrides):
+    for r in recs:
+        for key in (r["id"], r["name"]):
+            if key in overrides:
+                r.update(overrides[key])
+    return recs
+
+
+def tidy(v):
+    if isinstance(v, float) and v.is_integer():
+        return int(v)
+    if isinstance(v, dict):
+        return {k: tidy(x) for k, x in v.items()}
+    if isinstance(v, list):
+        return [tidy(x) for x in v]
+    return v
+
+
+def load_json(path, default):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def dump(path, obj):
+    Path(path).write_text(json.dumps(obj, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+
+
+# ---------------------------------------------------------------- main
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--data", default=str(ROOT / "data.json"))
+    ap.add_argument("--status-out", default=str(ROOT / "status.json"))
+    ap.add_argument("--overrides", default=str(ROOT / "overrides.json"))
+    ap.add_argument("--from-dir", help="read nifty.html, ipowatch.html, subs.html from this folder instead of the web")
+    a = ap.parse_args(argv)
+
+    now = dt.datetime.now(IST)
+    today = now.date()
+    prev = load_json(a.data, {"ipos": []})
+    batches, status = [], []
+    for s in SOURCES:
+        entry = {"name": s["name"], "ok": False, "count": 0, "optional": bool(s.get("optional"))}
+        try:
+            rows = PARSERS[s["kind"]](get_pages(s, a.from_dir), today)
+            if not rows:
+                raise ValueError("no matching table rows found")
+            batches.append((s["name"], rows, s["kind"] != "subs"))
+            entry.update(ok=True, count=len(rows))
+        except Exception as e:  # noqa: BLE001 - every failure is reported, never fatal on its own
+            entry["error"] = f"{type(e).__name__}: {e}"[:200]
+        status.append(entry)
+
+    dump(a.status_out, {"checkedAt": now.isoformat(timespec="seconds"), "sources": status})
+    for e in status:
+        print(f"{'ok ' if e['ok'] else 'FAIL'} {e['name']}: {e['count']} rows" + (f" ({e['error']})" if e.get("error") else ""))
+    if not any(e["ok"] and not e["optional"] for e in status):
+        print("No required source could be read. data.json left unchanged.", file=sys.stderr)
+        return 1
+
+    recs = merge(prev.get("ipos", []), batches, today)
+    recs = apply_overrides(recs, load_json(a.overrides, {}))
+    recs = tidy(sorted(prune(recs, today), key=lambda r: r["id"]))
+    old = tidy(sorted(prev.get("ipos", []), key=lambda r: r["id"]))
+    changed = json.dumps(recs, sort_keys=True) != json.dumps(old, sort_keys=True)
+    if changed:
+        dump(a.data, {"updatedAt": now.isoformat(timespec="seconds"), "ipos": recs})
+    print(f"{len(recs)} issues, data {'changed' if changed else 'unchanged'}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

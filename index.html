@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Mainboard IPO tracker: GMP, price bands, lot sizes, subscription and key dates.">
+<title>IPO Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: sticky toolbar over a dense, scannable ledger of issues; each row opens into timeline + lot calculator. */
+:root {
+  --bg: #f2f4f6;
+  --surface: #ffffff;
+  --fg: #12181d;
+  --muted: #5b6770;
+  --line: #dde2e7;
+  --accent: #2f56d9;
+  --accent-soft: #e6ecfd;
+  --good: #14783a;
+  --good-soft: #e1f3e8;
+  --bad: #b8352c;
+  --bad-soft: #fbe6e4;
+  --warn: #8a5a00;
+  --warn-soft: #fbefd2;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1317; --surface: #161d23; --fg: #e8edf1; --muted: #9aa7b1; --line: #26313a;
+    --accent: #86a1ff; --accent-soft: #1e2a4d;
+    --good: #55c985; --good-soft: #15301f; --bad: #ff8d84; --bad-soft: #3a1d1b;
+    --warn: #f0be5c; --warn-soft: #382b10;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1317; --surface: #161d23; --fg: #e8edf1; --muted: #9aa7b1; --line: #26313a;
+  --accent: #86a1ff; --accent-soft: #1e2a4d;
+  --good: #55c985; --good-soft: #15301f; --bad: #ff8d84; --bad-soft: #3a1d1b;
+  --warn: #f0be5c; --warn-soft: #382b10;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 14px; line-height: 1.5;
+  padding-block: 20px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+h1, h2 { font-family: var(--font-display); margin: 0; text-wrap: balance; }
+h1 { font-size: 28px; letter-spacing: -0.01em; }
+.num { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+a { color: var(--accent); }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+header { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; justify-content: space-between; }
+.asof { color: var(--muted); font-size: 13px; }
+.asof b { color: var(--fg); font-weight: 500; }
+
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; min-width: 0; }
+.stat .k { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+.stat .v { font-family: var(--font-display); font-size: 24px; font-weight: 700; margin-top: 2px; }
+.stat .s { color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+
+.notice { background: var(--warn-soft); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; font-size: 13px; }
+.notice b { color: var(--warn); }
+
+.toolbar {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+  background: var(--bg); padding-block: 8px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+}
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.chip {
+  border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 5px 12px; cursor: pointer; font-size: 13px;
+}
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+:root[data-theme="dark"] .chip[aria-pressed="true"] { color: #0e1317; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .chip[aria-pressed="true"] { color: #0e1317; } }
+.tools { display: flex; gap: 8px; margin-left: auto; flex-wrap: wrap; min-width: 0; }
+.tools input, .tools select {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; min-width: 0;
+}
+.tools input { width: 190px; max-width: 100%; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+
+.list { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.head, .row-main {
+  display: grid; gap: 12px; align-items: center; padding: 10px 14px;
+  grid-template-columns: minmax(0, 2.3fr) minmax(0, 1.2fr) minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1.5fr);
+}
+.head { color: var(--muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; border-bottom: 1px solid var(--line); }
+.row { border-bottom: 1px solid var(--line); }
+.row:last-child { border-bottom: 0; }
+.row-main > * { min-width: 0; }
+.name-cell { display: flex; gap: 8px; align-items: flex-start; }
+.star { border: 0; background: none; cursor: pointer; font-size: 18px; line-height: 1; padding: 2px; color: var(--muted); }
+.star[aria-pressed="true"] { color: var(--warn); }
+.open-btn { border: 0; background: none; padding: 0; text-align: left; cursor: pointer; min-width: 0; }
+.open-btn .nm { font-weight: 600; font-size: 15px; display: block; overflow-wrap: anywhere; }
+.open-btn:hover .nm { color: var(--accent); }
+.pill { display: inline-block; font-size: 11.5px; font-weight: 500; border-radius: 999px; padding: 1px 8px; margin-top: 4px; }
+.p-open { background: var(--good-soft); color: var(--good); }
+.p-upcoming, .p-pipeline { background: var(--accent-soft); color: var(--accent); }
+.p-awaiting { background: var(--warn-soft); color: var(--warn); }
+.p-listing { background: var(--accent); color: #fff; }
+.p-listed { background: var(--line); color: var(--muted); }
+.sub-line { color: var(--muted); font-size: 12px; }
+.gmp-pos { color: var(--good); } .gmp-neg { color: var(--bad); } .gmp-zero { color: var(--muted); }
+.gmp-main { font-weight: 500; font-size: 15px; }
+.bar { height: 4px; background: var(--line); border-radius: 2px; margin-top: 4px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); }
+
+.detail { background: var(--bg); border-top: 1px solid var(--line); padding: 14px; display: grid; gap: 16px; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+.detail h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 8px; }
+.tl { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.tl li { display: grid; grid-template-columns: 14px 1fr auto; gap: 10px; align-items: center; }
+.tl .dot { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--muted); background: var(--bg); }
+.tl .done .dot { background: var(--good); border-color: var(--good); }
+.tl .now .dot { background: var(--accent); border-color: var(--accent); }
+.tl .when { font-family: var(--font-data); font-size: 13px; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 16px; margin-top: 14px; }
+.facts div { min-width: 0; overflow-wrap: anywhere; }
+.facts dt { color: var(--muted); font-size: 12px; }
+.facts dd { margin: 0; }
+.calc { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px; }
+.calc label { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+.calc input { width: 84px; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; text-align: right; }
+.calc dl { margin: 10px 0 0; display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; }
+.calc dt { color: var(--muted); }
+.calc dd { margin: 0; text-align: right; }
+.links { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; }
+.empty { padding: 28px; text-align: center; color: var(--muted); }
+
+footer { color: var(--muted); font-size: 12.5px; display: flex; flex-direction: column; gap: 8px; }
+footer p { margin: 0; max-width: 78ch; }
+
+@media (max-width: 899px) {
+  .head { display: none; }
+  .row-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; }
+  .name-cell { grid-column: 1 / -1; }
+  .cell::before { content: attr(data-label); display: block; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .detail { grid-template-columns: minmax(0, 1fr); }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tools { margin-left: 0; width: 100%; }
+  .tools input { flex: 1 1 140px; width: auto; }
+}
+@media (prefers-reduced-motion: no-preference) { .bar i { transition: width .3s; } }
+
+html{color-scheme:light}
+body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+.notice.ok { background: var(--surface); }
+.notice.ok b { color: var(--fg); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>IPO Desk</h1>
+      <div class="asof">Mainboard issues on NSE and BSE</div>
+    </div>
+    <div class="asof">Updated automatically · checked <b id="asof-text">…</b></div>
+  </header>
+
+  <div class="stats" id="stats"></div>
+  <div class="notice" id="notice"></div>
+
+  <div class="toolbar">
+    <div class="seg" id="filters" role="group" aria-label="Filter issues"></div>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Search company" aria-label="Search company">
+      <select id="sort" aria-label="Sort issues">
+        <option value="default">Sort: Status</option>
+        <option value="gmp">Sort: GMP %</option>
+        <option value="size">Sort: Issue size</option>
+        <option value="open">Sort: Open date</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="list" id="list"></div>
+
+  <footer>
+    <p><b>Grey market premium is unofficial.</b> It comes from off-exchange dealing with no regulator, no price discovery and no dispute process. IPO Watch notes that SEBI advised investors on 23 Nov 2026 not to treat it as a guide to listing price. Read the red herring prospectus and use a SEBI-registered intermediary before you apply. This page is not investment advice.</p>
+    <p>Figures are read automatically from public tracker pages and can lag or contain errors. GMP shown is IPO Watch's latest quote where available, otherwise Nifty Trader's, with the spread across trackers underneath. Statuses recalculate from dates every time the page opens.</p>
+    <p id="srcs"></p>
+    <p>Sources:
+      <a href="https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/" target="_blank" rel="noopener">IPO Watch</a>,
+      <a href="https://www.niftytrader.in/ipo/gmp/mainboard" target="_blank" rel="noopener">Nifty Trader</a>,
+      with seed values from InvestorGain, IPO GMP Radar, IPO Market and IPO Track.
+    </p>
+  </footer>
+</div>
+
+<script>
+/* ---- Helpers ---- */
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const inr = (n, d = 0) => '₹' + Number(n).toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d });
+const trim = (n) => Number(n).toLocaleString('en-IN', { maximumFractionDigits: 2 });
+const fmtDate = (s) => { if (!s) return 'TBA'; const [y, m, d] = s.split('-').map(Number); return `${d} ${MONTHS[m-1]}`; };
+const todayIST = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+const safeUrl = (u) => /^https?:\/\//.test(u || '') ? esc(u) : '';
+let TODAY = todayIST();
+
+let IPOS = [], META = null, STATUS = null, LOAD_ERROR = null;
+let filter = 'all', query = '', sortBy = 'default';
+let watch = new Set();
+try { watch = new Set(JSON.parse(localStorage.getItem('ipo-desk-watch') || '[]')); } catch (e) {}
+const saveWatch = () => { try { localStorage.setItem('ipo-desk-watch', JSON.stringify([...watch])); } catch (e) {} };
+const expanded = new Set();
+
+function normalize(r) {
+  const q = Object.values(r.gmpSources || {}).filter((v) => typeof v === 'number');
+  return { ...r, gmp: typeof r.gmp === 'number' ? r.gmp : null, gmpLo: q.length ? Math.min(...q) : null, gmpHi: q.length ? Math.max(...q) : null };
+}
+
+function statusOf(i) {
+  if (!i.open) return 'pipeline';
+  if (TODAY < i.open) return 'upcoming';
+  if (TODAY <= i.close) return 'open';
+  if (!i.list || TODAY < i.list) return 'awaiting';
+  if (TODAY === i.list) return 'listing';
+  return 'listed';
+}
+const STATUS_TEXT = { pipeline:'Announced', open:'Open', awaiting:'Awaiting listing', listing:'Listing today', listed:'Listed' };
+const RANK = { open:0, upcoming:1, pipeline:2, awaiting:3, listing:3, listed:4 };
+const GROUP = { open:'open', upcoming:'upcoming', pipeline:'upcoming', awaiting:'awaiting', listing:'awaiting', listed:'listed' };
+const gmpPct = (i) => (i.gmp == null || !i.high) ? null : i.gmp / i.high * 100;
+const minInvest = (i) => (i.lot && i.high) ? i.lot * i.high : null;
+function statusLabel(i, s) {
+  if (s === 'upcoming') return 'Opens ' + fmtDate(i.open);
+  if (s === 'open' && i.close === TODAY) return 'Closes today';
+  return STATUS_TEXT[s];
+}
+function ago(iso) {
+  const m = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+  if (!isFinite(m)) return 'at an unknown time';
+  if (m < 1) return 'just now';
+  if (m < 60) return m + ' min ago';
+  const h = Math.floor(m / 60);
+  return h < 48 ? h + ' h ago' : Math.floor(h / 24) + ' days ago';
+}
+
+const FILTERS = [['all','All'],['open','Open now'],['upcoming','Upcoming'],['awaiting','Awaiting listing'],['listed','Listed'],['watch','★ Watchlist']];
+
+/* ---- Render ---- */
+function renderMeta() {
+  const notice = document.getElementById('notice'), asof = document.getElementById('asof-text'), srcs = document.getElementById('srcs');
+  if (LOAD_ERROR) {
+    asof.textContent = 'never';
+    notice.className = 'notice';
+    notice.innerHTML = `<b>Could not load data.json (${esc(LOAD_ERROR)}).</b> If you opened this file directly from disk, serve the folder instead: run <span class="num">python -m http.server</span> in it and open <span class="num">localhost:8000</span>.`;
+    srcs.textContent = '';
+    return;
+  }
+  const checked = (STATUS && STATUS.checkedAt) || META.updatedAt;
+  const ageH = (Date.now() - new Date(checked).getTime()) / 3600000;
+  const failed = ((STATUS && STATUS.sources) || []).filter((s) => !s.ok && !s.optional);
+  asof.textContent = ago(checked);
+  let html = `<b>Last checked ${ago(checked)}.</b> `;
+  let warn = false;
+  if (failed.length) { warn = true; html += `Could not read ${esc(failed.map((s) => s.name).join(', '))} on the last run, so some figures may be older. `; }
+  if (ageH > 6) { warn = true; html += `No successful refresh for ${Math.floor(ageH)} hours. `; }
+  if (META.updatedAt) html += `Figures last changed ${ago(META.updatedAt)}. `;
+  html += 'Quotes move through the day, so confirm on the tracker links before acting.';
+  notice.className = warn ? 'notice' : 'notice ok';
+  notice.innerHTML = html;
+  srcs.innerHTML = STATUS && STATUS.sources ? 'This run: ' + STATUS.sources.map((s) => `${esc(s.name)} ${s.ok ? '✓' : (s.optional ? '(no data)' : '✗')}`).join(', ') + '.' : '';
+}
+
+function renderStats() {
+  const by = (g) => IPOS.filter((i) => GROUP[statusOf(i)] === g);
+  const open = by('open'), up = by('upcoming').filter((i) => i.open), aw = by('awaiting');
+  const withGmp = IPOS.filter((i) => gmpPct(i) !== null && GROUP[statusOf(i)] !== 'listed').sort((a, b) => gmpPct(b) - gmpPct(a))[0];
+  const nextOpen = up.slice().sort((a, b) => a.open.localeCompare(b.open))[0];
+  const short = (i) => esc(i.name.split(' (')[0]);
+  document.getElementById('stats').innerHTML = `
+    <div class="stat"><div class="k">Open now</div><div class="v num">${open.length}</div><div class="s">${open.map(short).slice(0,3).join(', ') || 'None'}${open.length > 3 ? '…' : ''}</div></div>
+    <div class="stat"><div class="k">Opening soon</div><div class="v num">${up.length}</div><div class="s">${nextOpen ? 'Next: ' + short(nextOpen) + ', ' + fmtDate(nextOpen.open) : 'None scheduled'}</div></div>
+    <div class="stat"><div class="k">Awaiting listing</div><div class="v num">${aw.length}</div><div class="s">${aw.length ? 'Closed, not yet listed' : 'Nothing pending'}</div></div>
+    <div class="stat"><div class="k">Highest GMP</div><div class="v num">${withGmp ? gmpPct(withGmp).toFixed(1) + '%' : '—'}</div><div class="s">${withGmp ? short(withGmp) : ''}</div></div>`;
+}
+
+function renderFilters() {
+  document.getElementById('filters').innerHTML = FILTERS.map(([k, t]) =>
+    `<button class="chip" data-filter="${k}" aria-pressed="${filter === k}">${t}</button>`).join('');
+}
+
+function gmpCell(i) {
+  if (i.gmp == null) return `<span class="gmp-zero">No quotes yet</span>`;
+  const p = gmpPct(i);
+  const cls = i.gmp > 0 ? 'gmp-pos' : i.gmp < 0 ? 'gmp-neg' : 'gmp-zero';
+  const spread = i.gmpLo !== i.gmpHi ? ` · ₹${trim(i.gmpLo)} to ₹${trim(i.gmpHi)} across trackers` : '';
+  return `<div class="gmp-main num ${cls}">${i.gmp > 0 ? '+' : ''}₹${trim(i.gmp)} <span style="font-size:13px">(${p >= 0 ? '+' : ''}${p.toFixed(2)}%)</span></div>
+          <div class="sub-line">Est. listing ${inr(i.high + i.gmp, 2).replace(/\.00$/, '')}${spread}</div>`;
+}
+
+function subCell(i) {
+  if (i.sub == null) return `<span class="sub-line">${GROUP[statusOf(i)] === 'upcoming' ? 'Not open' : '—'}</span>`;
+  const w = Math.min(100, Math.log10(i.sub + 1) / Math.log10(201) * 100);
+  return `<div class="num" style="font-weight:500">${i.sub.toFixed(2)}x</div><div class="bar" aria-hidden="true"><i style="width:${w}%"></i></div>`;
+}
+
+function datesCell(i) {
+  if (!i.open) return '<span class="sub-line">TBA</span>';
+  return `<div class="num">${fmtDate(i.open)} – ${fmtDate(i.close)}</div>
+          <div class="sub-line">${i.list ? 'List ' + fmtDate(i.list) + (i.datesEst ? ' (est.)' : '') : 'Listing TBA'}</div>`;
+}
+
+function timeline(i) {
+  const steps = [['Opens', i.open], ['Closes', i.close], ['Allotment', i.allot], ['Listing', i.list]];
+  return `<ul class="tl">` + steps.map(([label, d], idx) => {
+    const cls = !d ? '' : (d < TODAY ? 'done' : d === TODAY ? 'now' : '');
+    return `<li class="${cls}"><span class="dot"></span><span>${label}</span><span class="when">${d ? fmtDate(d) + (i.datesEst && idx > 1 ? ' (est.)' : '') : 'TBA'}</span></li>`;
+  }).join('') + `</ul>`;
+}
+
+function calc(i) {
+  const m = minInvest(i);
+  if (!m) return `<div class="calc"><div class="sub-line">Lot size or price band not published yet. The calculator appears once they are.</div></div>`;
+  const maxLots = Math.max(1, Math.floor(200000 / m));
+  return `<div class="calc" data-id="${esc(i.id)}">
+    <label for="lots-${esc(i.id)}"><span>Lots (retail max ${maxLots})</span><input id="lots-${esc(i.id)}" class="num lots" type="number" min="1" max="${maxLots}" value="1"></label>
+    <dl class="num">
+      <dt>Shares</dt><dd data-out="shares"></dd>
+      <dt>Application at upper band</dt><dd data-out="amt"></dd>
+      <dt>GMP gain (indicative)</dt><dd data-out="gain"></dd>
+      <dt>Value at est. listing</dt><dd data-out="val"></dd>
+    </dl>
+    <div class="sub-line" style="margin-top:8px">Retail applications are capped at ₹2,00,000. Gain ignores brokerage, taxes and allotment odds.</div>
+  </div>`;
+}
+
+function updateCalc(box) {
+  const i = IPOS.find((x) => x.id === box.dataset.id);
+  if (!i) return;
+  const lots = Math.max(1, Math.floor(Number(box.querySelector('input').value) || 1));
+  const shares = lots * i.lot, amt = shares * i.high, g = (i.gmp || 0) * shares;
+  const set = (k, v, cls) => { const el = box.querySelector(`[data-out="${k}"]`); el.textContent = v; el.className = cls || ''; };
+  set('shares', shares.toLocaleString('en-IN'));
+  set('amt', inr(amt));
+  set('gain', (g > 0 ? '+' : '') + inr(g, g % 1 ? 2 : 0), g > 0 ? 'gmp-pos' : g < 0 ? 'gmp-neg' : 'gmp-zero');
+  set('val', inr(amt + g, g % 1 ? 2 : 0));
+}
+
+function detail(i) {
+  const m = minInvest(i);
+  const quotes = Object.entries(i.gmpSources || {});
+  const subs = i.subs ? [['QIB', i.subs.qib], ['NII', i.subs.nii], ['Retail', i.subs.retail]].filter(([, v]) => v != null).map(([k, v]) => `${k} ${v.toFixed(2)}x`).join(' · ') : '';
+  return `<div class="detail">
+    <div>
+      <h2>Timeline</h2>
+      ${timeline(i)}
+      <dl class="facts">
+        <div><dt>Price band</dt><dd class="num">${i.low ? '₹' + i.low + ' – ₹' + i.high : 'TBA'}</dd></div>
+        <div><dt>Lot size</dt><dd class="num">${i.lot ? i.lot + ' shares' : 'TBA'}</dd></div>
+        <div><dt>Minimum application</dt><dd class="num">${m ? inr(m) : 'TBA'}</dd></div>
+        <div><dt>Issue size</dt><dd class="num">${i.size ? '₹' + trim(i.size) + ' crore' : 'TBA'}</dd></div>
+        ${quotes.length ? `<div style="grid-column:1/-1"><dt>GMP by tracker</dt><dd class="num">${quotes.map(([k, v]) => `${esc(k)} ₹${trim(v)}`).join(' · ')}</dd></div>` : ''}
+        ${i.sub != null ? `<div style="grid-column:1/-1"><dt>Subscription</dt><dd><span class="num">${i.sub.toFixed(2)}x</span> <span class="sub-line">${esc(i.subNote || '')}</span>${subs ? `<div class="num sub-line">${subs}</div>` : ''}</dd></div>` : ''}
+        ${i.note ? `<div style="grid-column:1/-1"><dt>Note</dt><dd>${esc(i.note)}</dd></div>` : ''}
+      </dl>
+      <div class="links">
+        ${safeUrl(i.url) ? `<a href="${safeUrl(i.url)}" target="_blank" rel="noopener">IPO Watch details</a>` : ''}
+        <a href="https://www.nseindia.com/market-data/all-upcoming-issues-ipo" target="_blank" rel="noopener">NSE issues</a>
+        <a href="https://www.bseindia.com/markets/publicIssues/currentIssues.aspx" target="_blank" rel="noopener">BSE issues</a>
+        <a href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=11" target="_blank" rel="noopener">SEBI RHP filings</a>
+      </div>
+    </div>
+    <div><h2>Lot calculator</h2>${calc(i)}</div>
+  </div>`;
+}
+
+function row(i) {
+  const s = statusOf(i), isOpen = expanded.has(i.id), m = minInvest(i), id = esc(i.id), nm = esc(i.name);
+  return `<article class="row" data-id="${id}">
+    <div class="row-main">
+      <div class="name-cell">
+        <button class="star" data-star="${id}" aria-pressed="${watch.has(i.id)}" aria-label="Watch ${nm}">${watch.has(i.id) ? '★' : '☆'}</button>
+        <button class="open-btn" data-toggle="${id}" aria-expanded="${isOpen}">
+          <span class="nm">${nm}</span>
+          <span class="pill p-${s}">${statusLabel(i, s)}</span>
+        </button>
+      </div>
+      <div class="cell" data-label="Price band · Lot">
+        <div class="num">${i.low ? '₹' + i.low + ' – ' + i.high : 'TBA'}</div>
+        <div class="sub-line">${i.lot ? i.lot + ' sh · ' + inr(m) : 'Lot TBA'}</div>
+      </div>
+      <div class="cell" data-label="GMP (unofficial)">${gmpCell(i)}</div>
+      <div class="cell" data-label="Subscribed">${subCell(i)}${i.size ? `<div class="sub-line">₹${trim(i.size)} Cr issue</div>` : ''}</div>
+      <div class="cell" data-label="Open – Close · Listing">${datesCell(i)}</div>
+    </div>
+    ${isOpen ? detail(i) : ''}
+  </article>`;
+}
+
+function visible() {
+  const list = IPOS.filter((i) => {
+    const g = GROUP[statusOf(i)];
+    if (filter === 'watch' && !watch.has(i.id)) return false;
+    if (!['all', 'watch'].includes(filter) && g !== filter) return false;
+    return !query || i.name.toLowerCase().includes(query);
+  });
+  const dateKey = (i) => i.open || '9999';
+  list.sort((a, b) => {
+    if (sortBy === 'gmp') return (gmpPct(b) ?? -999) - (gmpPct(a) ?? -999);
+    if (sortBy === 'size') return (b.size ?? -1) - (a.size ?? -1);
+    if (sortBy === 'open') return dateKey(b).localeCompare(dateKey(a));
+    const ra = RANK[statusOf(a)], rb = RANK[statusOf(b)];
+    if (ra !== rb) return ra - rb;
+    return ra >= 3 ? (b.list || '').localeCompare(a.list || '') : dateKey(a).localeCompare(dateKey(b));
+  });
+  return list;
+}
+
+function render() {
+  renderFilters();
+  const items = visible();
+  const head = `<div class="head"><div>Company</div><div>Price band · Lot</div><div>GMP (unofficial)</div><div>Subscribed</div><div>Open – Close · Listing</div></div>`;
+  document.getElementById('list').innerHTML = items.length
+    ? head + items.map(row).join('')
+    : `<div class="empty">${LOAD_ERROR ? 'No data loaded.' : filter === 'watch' ? 'Tap ☆ beside an issue to add it to your watchlist.' : 'No issues match.'}</div>`;
+  document.querySelectorAll('.calc[data-id]').forEach(updateCalc);
+}
+
+function refresh() { TODAY = todayIST(); renderMeta(); renderStats(); render(); }
+
+async function load() {
+  try {
+    const r = await fetch('data.json', { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    META = await r.json();
+    IPOS = (META.ipos || []).map(normalize);
+    LOAD_ERROR = null;
+  } catch (e) { LOAD_ERROR = String((e && e.message) || e); }
+  try {
+    const s = await fetch('status.json', { cache: 'no-store' });
+    STATUS = s.ok ? await s.json() : null;
+  } catch (e) { STATUS = null; }
+  refresh();
+}
+
+/* ---- Events ---- */
+document.addEventListener('click', (e) => {
+  const f = e.target.closest('[data-filter]');
+  if (f) { filter = f.dataset.filter; render(); return; }
+  const s = e.target.closest('[data-star]');
+  if (s) { const id = s.dataset.star; watch.has(id) ? watch.delete(id) : watch.add(id); saveWatch(); render(); return; }
+  const t = e.target.closest('[data-toggle]');
+  if (t) { const id = t.dataset.toggle; expanded.has(id) ? expanded.delete(id) : expanded.add(id); render(); }
+});
+document.addEventListener('input', (e) => {
+  if (e.target.id === 'q') { query = e.target.value.trim().toLowerCase(); render(); }
+  else if (e.target.classList && e.target.classList.contains('lots')) updateCalc(e.target.closest('.calc'));
+});
+document.getElementById('sort').addEventListener('change', (e) => { sortBy = e.target.value; render(); });
+
+load();
+setInterval(load, 5 * 60 * 1000);
+</script>
+
+</body>
+</html>
