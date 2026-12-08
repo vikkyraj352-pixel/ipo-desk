@@ -1,0 +1,84 @@
+name: Update data and deploy
+
+on:
+  schedule:
+    # Every 30 minutes from 07:30 to 22:00 IST (cron is in UTC). Edit to taste.
+    - cron: "*/30 2-16 * * *"
+  push:
+    branches: [main]
+    paths: [index.html, overrides.json, scripts/**, requirements.txt, .github/workflows/update.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Run tests
+        run: python -m unittest discover -s scripts -p "test_*.py"
+
+      - name: Refresh data
+        id: refresh
+        continue-on-error: true
+        run: python scripts/update.py
+
+      - name: Commit data if it changed
+        run: |
+          if ! git diff --quiet -- data.json; then
+            git config user.name "ipo-desk-bot"
+            git config user.email "ipo-desk-bot@users.noreply.github.com"
+            git add data.json
+            git commit -m "Update IPO data"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Build site folder
+        run: |
+          mkdir _site
+          cp index.html data.json _site/
+          cp status.json _site/ 2>/dev/null || true
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      # The site is still deployed with the last good data; this step only marks the run red so GitHub emails you.
+      - name: Flag the run if no source could be read
+        if: steps.refresh.outcome == 'failure'
+        run: |
+          echo "No required source could be read. See the Refresh data step."
+          exit 1
+
+  deploy:
+    needs: update
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
