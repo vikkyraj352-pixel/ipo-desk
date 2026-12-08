@@ -34,10 +34,10 @@
   {
    "allot": "2026-12-08",
    "close": "2026-12-07",
-   "gmp": 235,
+   "gmp": 237,
    "gmpSources": {
     "IPO Market": 220,
-    "IPO Watch": 235,
+    "IPO Watch": 237,
     "Nifty Trader": 225
    },
    "high": 657,
@@ -71,9 +71,9 @@
   {
    "allot": "2026-12-10",
    "close": "2026-12-09",
-   "gmp": 8,
+   "gmp": 7,
    "gmpSources": {
-    "IPO Watch": 8,
+    "IPO Watch": 7,
     "Nifty Trader": 16
    },
    "high": 152,
@@ -222,7 +222,7 @@
     "IPO GMP Radar": 4.5,
     "IPO Track": 15,
     "IPO Watch": 5,
-    "Nifty Trader": 8
+    "Nifty Trader": 5
    },
    "high": 222,
    "id": "milestonegears",
@@ -319,10 +319,10 @@
   {
    "allot": "2026-12-09",
    "close": "2026-12-08",
-   "gmp": 14,
+   "gmp": 15,
    "gmpSources": {
     "IPO Track": 35,
-    "IPO Watch": 14,
+    "IPO Watch": 15,
     "Nifty Trader": 28
    },
    "high": 642,
@@ -383,5 +383,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-08T15:14:47+05:30"
+ "updatedAt": "2026-12-08T17:46:11+05:30"
 }
