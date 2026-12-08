@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="IPO Desk: live-style terminal for Indian mainboard IPOs with GMP, subscription, price bands and key dates.">
 <meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#070b12">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="IPO Desk">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script data-goatcounter="https://ipodesk.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <title>IPO Desk</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
@@ -263,7 +272,6 @@ footer p { margin: 0; max-width: 80ch; }
   h1 { font-size: 26px; }
 }
 </style>
-<script data-goatcounter="https://ipodesk.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 
@@ -289,6 +297,7 @@ footer p { margin: 0; max-width: 80ch; }
       <span class="sess" id="session"></span>
       <span class="num" id="clock"></span>
       <span class="fresh" id="fresh"></span>
+      <button class="chip" id="install" hidden>Install app</button>
     </div>
   </header>
 
@@ -796,6 +805,26 @@ document.addEventListener('input', (e) => {
   else if (e.target.classList && e.target.classList.contains('lots')) updateCalc(e.target.closest('.calc'));
 });
 document.getElementById('sort').addEventListener('change', (e) => { sortBy = e.target.value; render(); });
+
+/* ---- Install as an app ---- */
+let deferredInstall = null;
+const installBtn = document.getElementById('install');
+const isStandalone = () => (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+if (typeof window !== 'undefined' && installBtn && !isStandalone()) {
+  window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferredInstall = e; installBtn.hidden = false; });
+  if (/iphone|ipad|ipod/i.test(navigator.userAgent)) { installBtn.textContent = 'Add to Home Screen'; installBtn.hidden = false; }
+  installBtn.addEventListener('click', async () => {
+    if (deferredInstall) {
+      deferredInstall.prompt();
+      try { await deferredInstall.userChoice; } catch (e) {}
+      deferredInstall = null; installBtn.hidden = true;
+    } else { window.alert('On iPhone or iPad: tap the Share button in Safari, then choose Add to Home Screen.'); }
+  });
+  window.addEventListener('appinstalled', () => { installBtn.hidden = true; });
+}
+if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+}
 
 tick();
 setInterval(tick, 1000);
