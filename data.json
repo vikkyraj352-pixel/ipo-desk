@@ -1,11 +1,20 @@
 {
  "ipos": [
   {
-   "gmp": null,
+   "allot": "2026-12-16",
+   "close": "2026-12-15",
+   "gmp": 16,
+   "gmpSources": {
+    "Nifty Trader": 16
+   },
    "id": "atombergtechnologies",
    "lastSeen": "2026-12-08",
+   "list": "2026-12-18",
+   "lot": 118,
    "name": "Atomberg Technologies",
-   "note": "Announced. Dates and price band to be announced."
+   "note": "Announced. Dates and price band to be announced.",
+   "open": "2026-12-11",
+   "size": 1329.57
   },
   {
    "allot": "2026-11-23",
@@ -130,18 +139,23 @@
    "url": "https://ipowatch.in/integris-medtech-ipo-details/"
   },
   {
+   "allot": "2026-12-15",
    "close": "2026-12-14",
-   "gmp": 0,
+   "gmp": 31,
    "gmpSources": {
-    "InvestorGain": 0
+    "InvestorGain": 0,
+    "Nifty Trader": 31
    },
    "high": 422,
    "id": "lalbabaengineering",
    "lastSeen": "2026-12-08",
+   "list": "2026-12-17",
+   "lot": 35,
    "low": 400,
    "name": "Lalbaba Engineering",
    "note": "Price band reported by one tracker only. Lot size and issue size not yet published.",
    "open": "2026-12-10",
+   "size": 967,
    "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/"
   },
   {
@@ -364,5 +378,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-08T10:46:28+05:30"
+ "updatedAt": "2026-12-08T13:29:10+05:30"
 }
