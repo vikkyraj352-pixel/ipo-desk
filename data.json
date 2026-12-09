@@ -3,9 +3,9 @@
   {
    "allot": "2026-12-16",
    "close": "2026-12-15",
-   "gmp": 26,
+   "gmp": 25,
    "gmpSources": {
-    "IPO Watch": 26,
+    "IPO Watch": 25,
     "Nifty Trader": 25
    },
    "high": 127,
@@ -38,10 +38,10 @@
   {
    "allot": "2026-12-08",
    "close": "2026-12-07",
-   "gmp": 224,
+   "gmp": 229,
    "gmpSources": {
     "IPO Market": 220,
-    "IPO Watch": 224,
+    "IPO Watch": 229,
     "Nifty Trader": 225
    },
    "high": 657,
@@ -123,10 +123,10 @@
   {
    "allot": "2026-12-09",
    "close": "2026-12-08",
-   "gmp": 4,
+   "gmp": 3,
    "gmpSources": {
     "IPO Track": 15,
-    "IPO Watch": 4,
+    "IPO Watch": 3,
     "Nifty Trader": 4
    },
    "high": 473,
@@ -201,11 +201,11 @@
   {
    "allot": "2026-12-11",
    "close": "2026-12-10",
-   "gmp": 24,
+   "gmp": 25,
    "gmpSources": {
     "IPO GMP Radar": 28,
     "IPO Track": 29,
-    "IPO Watch": 24,
+    "IPO Watch": 25,
     "Nifty Trader": 25
    },
    "high": 240,
@@ -368,10 +368,10 @@
   {
    "allot": "2026-12-14",
    "close": "2026-12-11",
-   "gmp": 5,
+   "gmp": 4,
    "gmpSources": {
     "IPO Track": 7,
-    "IPO Watch": 5,
+    "IPO Watch": 4,
     "InvestorGain": 5,
     "Nifty Trader": 5
    },
@@ -388,5 +388,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-09T12:25:30+05:30"
+ "updatedAt": "2026-12-09T16:20:21+05:30"
 }

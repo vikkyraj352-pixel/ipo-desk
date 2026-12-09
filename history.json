@@ -16,6 +16,14 @@
      "IPO Watch": 26,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-09T16:20+05:30",
+    25,
+    {
+     "IPO Watch": 25,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "crystalcropprotection": [
@@ -52,6 +60,15 @@
     {
      "IPO Market": 220,
      "IPO Watch": 224,
+     "Nifty Trader": 225
+    }
+   ],
+   [
+    "2026-12-09T16:20+05:30",
+    229,
+    {
+     "IPO Market": 220,
+     "IPO Watch": 229,
      "Nifty Trader": 225
     }
    ]
@@ -139,6 +156,15 @@
      "IPO Watch": 4,
      "Nifty Trader": 4
     }
+   ],
+   [
+    "2026-12-09T16:20+05:30",
+    3,
+    {
+     "IPO Track": 15,
+     "IPO Watch": 3,
+     "Nifty Trader": 4
+    }
    ]
   ],
   "lalbabaengineering": [
@@ -222,6 +248,16 @@
      "IPO GMP Radar": 28,
      "IPO Track": 29,
      "IPO Watch": 24,
+     "Nifty Trader": 25
+    }
+   ],
+   [
+    "2026-12-09T16:20+05:30",
+    25,
+    {
+     "IPO GMP Radar": 28,
+     "IPO Track": 29,
+     "IPO Watch": 25,
      "Nifty Trader": 25
     }
    ]
@@ -406,6 +442,16 @@
      "InvestorGain": 5,
      "Nifty Trader": 5
     }
+   ],
+   [
+    "2026-12-09T16:20+05:30",
+    4,
+    {
+     "IPO Track": 7,
+     "IPO Watch": 4,
+     "InvestorGain": 5,
+     "Nifty Trader": 5
+    }
    ]
   ]
  },
@@ -446,5 +492,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-09T12:25:30+05:30"
+ "updatedAt": "2026-12-09T16:20:21+05:30"
 }
