@@ -46,7 +46,7 @@ jobs:
 
       - name: Commit data if it changed
         run: |
-          FILES="data.json history.json archive.json news.json details/index.json"
+          FILES="data.json history.json archive.json news.json enriched.json details/index.json"
           if [ -n "$(git status --porcelain -- $FILES)" ]; then
             git config user.name "ipo-desk-bot"
             git config user.email "ipo-desk-bot@users.noreply.github.com"
@@ -60,7 +60,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html manifest.webmanifest sw.js *.png data.json config.json _site/
-          cp history.json archive.json news.json status.json _site/ 2>/dev/null || true
+          cp history.json archive.json news.json enriched.json status.json _site/ 2>/dev/null || true
           cp -r details _site/details
           cp status.json _site/ 2>/dev/null || true
 
