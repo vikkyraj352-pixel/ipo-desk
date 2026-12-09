@@ -1,0 +1,198 @@
+{
+ "gmp": {
+  "encubeethicals": [
+   [
+    "2026-12-08T10:15+05:30",
+    239,
+    {
+     "IPO Market": 220,
+     "IPO Watch": 239,
+     "Nifty Trader": 225
+    }
+   ]
+  ],
+  "gujaratvictoryforging": [
+   [
+    "2026-12-08T10:15+05:30",
+    8,
+    {
+     "IPO Watch": 8,
+     "Nifty Trader": 16
+    }
+   ]
+  ],
+  "incredholdings": [
+   [
+    "2026-12-08T10:15+05:30",
+    2.5,
+    {
+     "IPO Track": 3,
+     "InvestorGain": 2.5,
+     "Nifty Trader": 2.5
+    }
+   ]
+  ],
+  "integrismedtech": [
+   [
+    "2026-12-08T10:15+05:30",
+    7,
+    {
+     "IPO Track": 15,
+     "IPO Watch": 7,
+     "Nifty Trader": 15
+    }
+   ]
+  ],
+  "lalbabaengineering": [
+   [
+    "2026-12-08T10:15+05:30",
+    0,
+    {
+     "InvestorGain": 0
+    }
+   ]
+  ],
+  "matangirubber": [
+   [
+    "2026-12-08T10:15+05:30",
+    12,
+    {
+     "IPO Watch": 12
+    }
+   ]
+  ],
+  "mehtahitechindustries": [
+   [
+    "2026-12-08T10:15+05:30",
+    0,
+    {
+     "IPO GMP Radar": 28,
+     "IPO Track": 29,
+     "IPO Watch": 0,
+     "Nifty Trader": 28.5
+    }
+   ]
+  ],
+  "milestonegears": [
+   [
+    "2026-12-08T10:15+05:30",
+    8,
+    {
+     "IPO GMP Radar": 4.5,
+     "IPO Track": 15,
+     "Nifty Trader": 8
+    }
+   ]
+  ],
+  "monomarkengineering": [
+   [
+    "2026-12-08T10:15+05:30",
+    10,
+    {
+     "IPO Watch": 10
+    }
+   ]
+  ],
+  "oravelstays": [
+   [
+    "2026-12-08T10:15+05:30",
+    0.7,
+    {
+     "IPO GMP Radar": 0.7,
+     "InvestorGain": 1.1
+    }
+   ]
+  ],
+  "socialworthtechnologies": [
+   [
+    "2026-12-08T10:15+05:30",
+    0,
+    {
+     "InvestorGain": 0,
+     "Nifty Trader": 0
+    }
+   ]
+  ],
+  "swarababyproducts": [
+   [
+    "2026-12-08T10:15+05:30",
+    1,
+    {
+     "IPO Watch": 1,
+     "Nifty Trader": 0.65
+    }
+   ]
+  ],
+  "tmctransformers": [
+   [
+    "2026-12-08T10:15+05:30",
+    14,
+    {
+     "IPO Track": 35,
+     "IPO Watch": 14,
+     "Nifty Trader": 28
+    }
+   ]
+  ],
+  "travelstacktech": [
+   [
+    "2026-12-08T10:15+05:30",
+    0,
+    {
+     "IPO Track": 2,
+     "IPO Watch": 0,
+     "Nifty Trader": 2.5
+    }
+   ]
+  ],
+  "veritasfinance": [
+   [
+    "2026-12-08T10:15+05:30",
+    5,
+    {
+     "IPO Track": 7,
+     "InvestorGain": 5,
+     "Nifty Trader": 5
+    }
+   ]
+  ]
+ },
+ "sub": {
+  "encubeethicals": [
+   [
+    "2026-12-08T10:15+05:30",
+    21.46,
+    {}
+   ]
+  ],
+  "integrismedtech": [
+   [
+    "2026-12-08T10:15+05:30",
+    0.23,
+    {}
+   ]
+  ],
+  "monomarkengineering": [
+   [
+    "2026-12-08T10:15+05:30",
+    139.82,
+    {}
+   ]
+  ],
+  "tmctransformers": [
+   [
+    "2026-12-08T10:15+05:30",
+    0.55,
+    {}
+   ]
+  ],
+  "travelstacktech": [
+   [
+    "2026-12-08T10:15+05:30",
+    0.26,
+    {}
+   ]
+  ]
+ },
+ "updatedAt": "2026-12-08T10:15:00+05:30"
+}

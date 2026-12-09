@@ -82,6 +82,16 @@ class Parsers(unittest.TestCase):
         self.assertEqual((rows[1]["low"], rows[1]["high"], rows[1]["open"]), (625, 657, "2026-12-03"))
         self.assertEqual(rows[2]["gmpSource"], ("IPO Watch", 0))
 
+    def test_sme_guard(self):
+        self.assertTrue(U.is_sme("Foo Ltd SME IPO"))
+        self.assertTrue(U.is_sme("x", "NSE Emerge"))
+        self.assertTrue(U.is_sme("BSE SME"))
+        self.assertFalse(U.is_sme("Emergent Industries", "Mainboard"))
+        html = table(["#", "Company", "GMP", "Lot Size", "Open", "Close", "Issue Price"],
+                     [["1", "Tiny Co SME IPO", "+5", "1000", "08 Dec 2026", "10 Dec 2026", "₹20 Cr"],
+                      ["2", "Big Co IPO", "+5", "50", "08 Dec 2026", "10 Dec 2026", "₹900 Cr"]])
+        self.assertEqual([r["key"] for r in U.parse_nifty([html], TODAY)], ["bigco"])
+
     def test_subs(self):
         rows = U.parse_subs([SUBS], TODAY)
         enc = rows[0]
@@ -128,21 +138,62 @@ class Merge(unittest.TestCase):
         self.assertEqual(recs[0]["lot"], 23)
 
 
+class History(unittest.TestCase):
+    NOW = dt.datetime(2026, 12, 8, 10, 0, tzinfo=U.IST)
+
+    def rec(self, gmp, q=None):
+        return [{"id": "a", "gmp": gmp, "gmpSources": q or {"IPO Watch": gmp}}, {"id": "b", "gmp": None}]
+
+    def test_append_only_on_change(self):
+        h = {}
+        self.assertTrue(U.update_history(h, self.rec(10), self.NOW))
+        self.assertFalse(U.update_history(h, self.rec(10), self.NOW))
+        self.assertTrue(U.update_history(h, self.rec(12), self.NOW))
+        self.assertEqual([p[1] for p in h["gmp"]["a"]], [10, 12])
+        self.assertNotIn("b", h["gmp"])  # no quote, no point: nothing is invented
+        self.assertEqual(h["gmp"]["a"][0][0], "2026-12-08T10:00+05:30")
+
+    def test_tracker_change_counts(self):
+        h = {}
+        U.update_history(h, self.rec(10, {"IPO Watch": 10, "Nifty Trader": 8}), self.NOW)
+        self.assertTrue(U.update_history(h, self.rec(10, {"IPO Watch": 10, "Nifty Trader": 9}), self.NOW))
+
+    def test_subscription_history(self):
+        h = {}
+        r = [{"id": "a", "gmp": None, "sub": 2.5, "subs": {"retail": 3}}]
+        self.assertTrue(U.update_history(h, r, self.NOW))
+        self.assertFalse(U.update_history(h, r, self.NOW))
+        r[0]["sub"] = 4.0
+        self.assertTrue(U.update_history(h, r, self.NOW))
+        self.assertEqual([p[1] for p in h["sub"]["a"]], [2.5, 4.0])
+
+    def test_cap(self):
+        h = {}
+        for v in range(U.HISTORY_CAP + 20):
+            U.update_history(h, self.rec(v), self.NOW)
+        self.assertEqual(len(h["gmp"]["a"]), U.HISTORY_CAP)
+        self.assertEqual(h["gmp"]["a"][-1][1], U.HISTORY_CAP + 19)
+
+
 class Cli(unittest.TestCase):
     def test_end_to_end_and_failure(self):
         with tempfile.TemporaryDirectory() as d:
             d = Path(d)
             for name, html in (("nifty", NIFTY), ("ipowatch", IPOWATCH), ("subs", SUBS)):
                 (d / f"{name}.html").write_text(html, encoding="utf-8")
-            args = ["--from-dir", str(d), "--data", str(d / "data.json"), "--status-out", str(d / "status.json"), "--overrides", str(d / "none.json")]
+            args = ["--from-dir", str(d), "--data", str(d / "data.json"), "--status-out", str(d / "status.json"), "--overrides", str(d / "none.json"), "--history", str(d / "history.json")]
             self.assertEqual(U.main(args), 0)
             data = json.loads((d / "data.json").read_text())
             self.assertEqual(len(data["ipos"]), 4)
+            hist = json.loads((d / "history.json").read_text())
+            self.assertIn("encubeethicals", hist["gmp"])
+            hbefore = (d / "history.json").read_text()
             status = json.loads((d / "status.json").read_text())
             self.assertTrue(all(s["ok"] for s in status["sources"]))
             before = (d / "data.json").read_text()
             self.assertEqual(U.main(args), 0)
             self.assertEqual((d / "data.json").read_text(), before)  # unchanged run writes nothing
+            self.assertEqual((d / "history.json").read_text(), hbefore)  # and adds no history point
             empty = d / "empty"
             empty.mkdir()
             bad = ["--from-dir", str(empty), "--data", str(d / "data.json"), "--status-out", str(d / "status2.json")]

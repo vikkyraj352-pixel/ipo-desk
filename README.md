@@ -5,8 +5,9 @@ A GitHub Actions job refreshes `data.json` from public pages every 30 minutes an
 No server and no hosting bill.
 
 ```
-index.html               the site (reads data.json and status.json)
+index.html               the site: GMP tracker home page plus one page per IPO (#/ipo/<id>)
 data.json                the data; committed by the bot when it changes
+history.json             recorded GMP and subscription changes (append-only, starts the day recording began)
 overrides.json           your manual corrections, applied after every refresh
 scripts/update.py        fetches, parses and merges the sources
 scripts/test_update.py   offline tests
@@ -39,9 +40,11 @@ If every required source fails, the run is marked failed and GitHub emails you, 
 ```json
 {
   "encubeethicals": { "sub": 78.4, "subNote": "Final, from NSE" },
-  "milestonegears": { "lot": 67 }
+  "milestonegears": { "lot": 67, "registrar": "MUFG Intime India" }
 }
 ```
+
+`registrar` is optional. When it names MUFG/Link Intime, KFin, Bigshare, Skyline or Cameo, that IPO's **Allotment status** tab points its main button at that registrar's page; otherwise the button opens the BSE allotment page.
 
 ## Run it on your computer
 
@@ -54,6 +57,9 @@ python -m unittest discover -s scripts   # tests, no network needed
 ```
 
 ## How it behaves
+
+- Mainboard only. Rows marked SME / NSE Emerge are dropped at parse time and again before saving (`is_sme` in `update.py`, covered by tests).
+- GMP history is append-only: a point is saved only when a quote changes, and nothing is estimated or back-filled. Charts need two or more points.
 
 - Each source is read at most 2 pages per run, with a descriptive user agent, and `robots.txt` is checked first. A page that `robots.txt` disallows is skipped and reported.
 - A failing source never wipes data: previous values stay. A quote that a source stops showing is removed for that source only.

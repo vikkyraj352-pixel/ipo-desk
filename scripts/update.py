@@ -112,6 +112,14 @@ def clean_name(text):
     return re.sub(r"\s+IPO$", "", s, flags=re.I).strip()
 
 
+SME_RE = re.compile(r"\bSME\b|\bEmerge\b|\bSME\s*platform\b", re.I)
+
+
+def is_sme(*texts):
+    """True when any text marks the issue as an SME (NSE Emerge / BSE SME) listing. The site covers mainboard only."""
+    return any(SME_RE.search(t or "") for t in texts)
+
+
 def norm_key(name):
     s = (name or "").lower()
     prev = None
@@ -181,7 +189,7 @@ def parse_nifty(pages, today):
 
             for r in t["rows"]:
                 name = clean_name(r[ci]["text"])
-                if not name:
+                if not name or is_sme(*(c["text"] for c in r)):
                     continue
                 size_txt = cell(r, si)
                 rec = {
@@ -211,7 +219,7 @@ def parse_ipowatch(pages, today):
                 if "mainboard" not in r[ti]["text"].lower():
                     continue
                 name = clean_name(r[ni]["text"])
-                if not name:
+                if not name or is_sme(name, r[ti]["text"]):
                     continue
                 low, high = parse_band(r[bi]["text"])
                 opn, cls = parse_short_range(r[di]["text"], today)
@@ -390,12 +398,48 @@ def dump(path, obj):
     Path(path).write_text(json.dumps(obj, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
 
 
+# ---------------------------------------------------------------- GMP history
+HISTORY_CAP = 800  # points kept per issue
+
+
+def update_history(history, recs, now):
+    """Append a point whenever an issue's GMP (or any tracker's quote) changes. Nothing is ever estimated or back-filled.
+
+    history = {"gmp": {issue_id: [[iso_time, gmp, {tracker: quote}], ...]},
+               "sub": {issue_id: [[iso_time, overall_x, {category: x}], ...]}}
+    Returns True when something was added.
+    """
+    changed = False
+    book = history.setdefault("gmp", {})
+    subs = history.setdefault("sub", {})
+    stamp = now.isoformat(timespec="minutes")
+    for r in recs:
+        if r.get("sub") is not None:
+            spts = subs.setdefault(r["id"], [])
+            cats = dict(sorted((r.get("subs") or {}).items()))
+            if not spts or spts[-1][1] != r["sub"] or spts[-1][2] != cats:
+                spts.append([stamp, r["sub"], cats])
+                del spts[:-HISTORY_CAP]
+                changed = True
+        if r.get("gmp") is None:
+            continue
+        quotes = dict(sorted((r.get("gmpSources") or {}).items()))
+        pts = book.setdefault(r["id"], [])
+        if pts and pts[-1][1] == r["gmp"] and pts[-1][2] == quotes:
+            continue
+        pts.append([stamp, r["gmp"], quotes])
+        del pts[:-HISTORY_CAP]
+        changed = True
+    return changed
+
+
 # ---------------------------------------------------------------- main
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", default=str(ROOT / "data.json"))
     ap.add_argument("--status-out", default=str(ROOT / "status.json"))
     ap.add_argument("--overrides", default=str(ROOT / "overrides.json"))
+    ap.add_argument("--history", default=str(ROOT / "history.json"))
     ap.add_argument("--from-dir", help="read nifty.html, ipowatch.html, subs.html from this folder instead of the web")
     a = ap.parse_args(argv)
 
@@ -422,13 +466,19 @@ def main(argv=None):
         print("No required source could be read. data.json left unchanged.", file=sys.stderr)
         return 1
 
-    recs = merge(prev.get("ipos", []), batches, today)
+    recs = merge([r for r in prev.get("ipos", []) if not is_sme(r.get("name"))], batches, today)
+    recs = [r for r in recs if not is_sme(r.get("name"))]
     recs = apply_overrides(recs, load_json(a.overrides, {}))
     recs = tidy(sorted(prune(recs, today), key=lambda r: r["id"]))
     old = tidy(sorted(prev.get("ipos", []), key=lambda r: r["id"]))
     changed = json.dumps(recs, sort_keys=True) != json.dumps(old, sort_keys=True)
     if changed:
         dump(a.data, {"updatedAt": now.isoformat(timespec="seconds"), "ipos": recs})
+    hist = load_json(a.history, {})
+    if update_history(hist, recs, now):
+        hist["updatedAt"] = now.isoformat(timespec="seconds")
+        dump(a.history, hist)
+        print("GMP history updated")
     print(f"{len(recs)} issues, data {'changed' if changed else 'unchanged'}")
     return 0
 
