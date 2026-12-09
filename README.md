@@ -10,6 +10,7 @@ data.json                current issues; committed by the bot when it changes
 history.json             recorded GMP and subscription changes (append-only)
 archive.json             every issue after its listing day (feeds the Listed IPOs page)
 news.json                IPO headlines and forum posts (refreshed about hourly)
+enriched.json            third-party gap-fill from IPO Watch details pages (registrar, financials, EPS/NAV, peers, category subscription)
 details/<id>.json        per-IPO figures you enter from the RHP (financials, valuation, pros and cons)
 details/_template.json   copy this to start a details file
 config.json              optional: {"assistantUrl": "..."} switches the AI assistant on
@@ -87,6 +88,17 @@ Those figures are never scraped or estimated. For each IPO you want covered:
 3. Commit it. The workflow checks the file (`python -m unittest discover -s scripts` fails if a number is malformed), rebuilds `details/index.json` and redeploys. The Financials, Valuation, Pros & Cons and Scorecard tabs then fill in; P/E and growth also appear in Compare.
 
 What the tabs compute from your entries: revenue growth, EBITDA and PAT margins; P/E, P/B, market cap, EV and EV/EBITDA at the upper band (formulas are shown on the Valuation tab); the transparent 0 to 10 scorecard (rules shown on the tab; the two judgement metrics use scores you enter with a note). The `aiSummary` block is shown separately and labelled as AI-generated.
+
+## Automatic gap-fill from IPO Watch (third-party)
+
+Each refresh reads, for up to 6 active issues, the issue's own IPO Watch details page (the `url` in `data.json`; robots.txt is checked first, one request every 2 seconds, open and awaiting issues at most hourly, others daily). From its tables it takes the registrar, retail quota %, lead managers, the restated financial summary (total income, EBITDA, PAT, net worth, borrowings for up to three full years), EPS and NAV, the peer table, and category-wise subscription. Results go to `enriched.json` and fill **only what is empty**:
+
+- Registrar and category subscription are written into the issue's record when missing, so the Allotment and Subscription tabs use them.
+- Financials, valuation inputs and peers appear on their tabs **labelled "Third-party figures"**. A hand-entered `details/<id>.json` with real numbers always replaces them.
+- Debt-to-equity is calculated as borrowings ÷ net worth when not given. Market cap and EV/EBITDA stay empty (no post-issue share count or net debt on those pages).
+- Pros and cons, risk factors, litigation and promoter background are **not** available from trackers and stay "not added yet".
+
+The parsers read common table layouts defensively; if a page's layout is not recognised the issue is skipped and the footer status line shows "page read but no known table layout found" for that issue. If you see that, send me the issue name and I will adapt the parser. Chittorgarh is deliberately not used: its terms require written permission for public or commercial use of its content. If you obtain that permission, tell me and I can add it as a source.
 
 ## Listing prices and performance
 

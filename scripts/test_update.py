@@ -182,7 +182,7 @@ class Cli(unittest.TestCase):
             for name, html in (("nifty", NIFTY), ("ipowatch", IPOWATCH), ("subs", SUBS)):
                 (d / f"{name}.html").write_text(html, encoding="utf-8")
             args = ["--from-dir", str(d), "--data", str(d / "data.json"), "--status-out", str(d / "status.json"), "--overrides", str(d / "none.json"), "--history", str(d / "history.json"),
-                    "--archive", str(d / "archive.json"), "--news", str(d / "news.json"), "--root", str(d)]
+                    "--archive", str(d / "archive.json"), "--news", str(d / "news.json"), "--enriched", str(d / "enriched.json"), "--root", str(d)]
             self.assertEqual(U.main(args), 0)
             self.assertTrue((d / "details" / "index.json").exists())
             data = json.loads((d / "data.json").read_text())

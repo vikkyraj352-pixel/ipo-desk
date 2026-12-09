@@ -27,6 +27,7 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
+import enrich as E
 import extras as X
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -444,6 +445,7 @@ def main(argv=None):
     ap.add_argument("--history", default=str(ROOT / "history.json"))
     ap.add_argument("--archive", default=str(ROOT / "archive.json"))
     ap.add_argument("--news", default=str(ROOT / "news.json"))
+    ap.add_argument("--enriched", default=str(ROOT / "enriched.json"))
     ap.add_argument("--root", default=str(ROOT), help="folder that holds details/ (index is rebuilt there)")
     ap.add_argument("--from-dir", help="read nifty.html, ipowatch.html, subs.html from this folder instead of the web")
     a = ap.parse_args(argv)
@@ -473,9 +475,29 @@ def main(argv=None):
 
     recs = merge([r for r in prev.get("ipos", []) if not is_sme(r.get("name"))], batches, today)
     recs = [r for r in recs if not is_sme(r.get("name"))]
+    extra_status = []
+    # gap-filling from each issue's IPO Watch details page (third-party; fill-if-missing only; overrides below still win)
+    enriched_prev = load_json(a.enriched, {})
+    enriched = enriched_prev
+    if not a.from_dir:
+        verdicts = {}
+
+        def allowed(url):
+            host = urllib.parse.urlsplit(url).netloc
+            if host not in verdicts:
+                verdicts[host] = robots_ok(url)
+            return verdicts[host]
+
+        enriched, est, patches = E.refresh_enrichment(enriched_prev, recs, now, allowed=allowed)
+        extra_status += est
+        for r in recs:
+            r.update(patches.get(r["id"], {}))
+        if enriched != enriched_prev:
+            dump(a.enriched, enriched)
+            print(f"enriched: {len(enriched)} issues")
+
     ov = load_json(a.overrides, {})
     recs = apply_overrides(recs, ov)
-    extra_status = []
 
     # permanent archive of issues whose listing day has passed (feeds the History page)
     archive = load_json(a.archive, {})

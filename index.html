@@ -437,7 +437,7 @@ const short = (n) => String(n).split(' (')[0];
 let TODAY = todayIST();
 
 let IPOS = [], META = null, STATUS = null, HIST = { gmp: {}, sub: {} }, LOAD_ERROR = null;
-let ARCH = {}, NEWS = null, DETAILS = {}, DETAIL_IDS = [], CONFIG = { assistantUrl: '' }, CMP = [];
+let ARCH = {}, NEWS = null, DETAILS = {}, ENRICH = {}, MERGED = {}, DETAIL_IDS = [], CONFIG = { assistantUrl: '' }, CMP = [];
 let filter = 'all', query = '', sortBy = 'default';
 let watch = new Set();
 try { watch = new Set(JSON.parse(localStorage.getItem('ipo-desk-watch') || '[]')); } catch (e) {}
@@ -597,7 +597,7 @@ function renderMeta() {
   html += 'Confirm on the tracker links before acting.';
   notice.className = state === 'ok' ? 'notice ok' : 'notice';
   notice.innerHTML = html;
-  const ext = (STATUS && STATUS.sources || []).filter((x) => /^(Google News|Reddit|Prices):/.test(x.name)), core = (STATUS && STATUS.sources || []).filter((x) => !ext.includes(x));
+  const ext = (STATUS && STATUS.sources || []).filter((x) => /^(Google News|Reddit|Prices|IPO Watch details):/.test(x.name)), core = (STATUS && STATUS.sources || []).filter((x) => !ext.includes(x));
   srcs.innerHTML = STATUS && STATUS.sources ? 'This run: ' + core.map((s) => `${esc(s.name)} ${s.ok ? '✓' : (s.optional ? '(no data)' : '✗')}`).join(', ') + (ext.length ? `, news and price feeds ${ext.filter((x) => x.ok).length}/${ext.length} read` : '') + '.' : '';
 }
 
@@ -737,7 +737,8 @@ function tabOverview(i) {
         <div><dt>Issue size</dt><dd class="num">${i.size ? '₹' + trim(i.size) + ' crore' : 'TBA'}</dd></div>
         <div><dt>Segment</dt><dd>Mainboard</dd></div>
         <div><dt>Registrar</dt><dd>${i.registrar ? esc(i.registrar) : '<span class="na">Not captured yet</span>'}</dd></div>
-        ${i.note ? `<div style="grid-column:1/-1"><dt>Note</dt><dd>${esc(i.note)}</dd></div>` : ''}
+        ${D(i.id) && D(i.id)._third && D(i.id)._third.leadManagers ? `<div><dt>Lead managers</dt><dd>${D(i.id)._third.leadManagers.map(esc).join(', ')}</dd></div>` : ''}
+        ${i.offer ? '' : ''}${i.note ? `<div style="grid-column:1/-1"><dt>Note</dt><dd>${esc(i.note)}</dd></div>` : ''}
       </dl>
       <div class="links">
         ${safeUrl(i.url) ? `<a href="${safeUrl(i.url)}" target="_blank" rel="noopener">IPO Watch details</a>` : ''}
@@ -905,10 +906,28 @@ const pctS = (v, d = 1) => (v == null || !isFinite(v) ? '—' : sgn(v) + Math.ab
 const num = (v) => (typeof v === 'number' && isFinite(v) ? v : null);
 const median = (a) => { const s = a.filter((x) => num(x) != null).sort((x, y) => x - y); if (!s.length) return null; const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 const allIpo = (id) => IPOS.find((x) => x.id === id) || ARCH[id] || null;
-const D = (id) => DETAILS[id] || null;
+const hasFin = (f) => !!(f && Array.isArray(f.years) && ['revenue', 'ebitda', 'pat', 'netWorth', 'totalDebt', 'eps', 'roe', 'roce', 'debtEquity'].some((k) => Array.isArray(f[k]) && f[k].some((x) => num(x) != null)));
+const hasVal = (v) => !!(v && (['eps', 'bookValuePerShare', 'sharesPostIssue', 'ebitda', 'netDebt'].some((k) => num(v[k]) != null) || (Array.isArray(v.peers) && v.peers.some((p) => num(p.pe) != null || num(p.pb) != null || num(p.evEbitda) != null))));
+/* Hand-entered details/<id>.json (from the RHP) always wins; third-party IPO Watch figures from enriched.json only fill what is empty. */
+function D(id) {
+  if (id in MERGED) return MERGED[id];
+  const h = DETAILS[id] || null, e = ENRICH[id] || null;
+  if (!h && !e) return (MERGED[id] = null);
+  const out = { ...(h || {}) }, origin = {};
+  if (hasFin(h && h.financials)) origin.financials = 'rhp'; else if (e && e.financials) { out.financials = e.financials; origin.financials = 'third'; }
+  if (hasVal(h && h.valuation)) origin.valuation = 'rhp'; else if (e && e.valuation) { out.valuation = e.valuation; origin.valuation = 'third'; }
+  if (e && e.offer) out.offer = { ...e.offer, ...((h && h.offer && Object.fromEntries(Object.entries(h.offer).filter(([, v]) => v != null))) || {}) };
+  out._origin = origin;
+  out._third = e ? { label: e.source || 'IPO Watch', url: e.url, at: e.fetchedAt, leadManagers: e.leadManagers } : null;
+  return (MERGED[id] = out);
+}
 const srcLinks = (d) => (d && Array.isArray(d.sources) ? d.sources.filter((s) => safeUrl(s.url)).map((s) => `<a href="${safeUrl(s.url)}" target="_blank" rel="noopener">${esc(s.label || 'Source')}</a>`).join(' · ') : '');
 const naPanel = (i, what) => `<div class="empty-s"><b>${what} is not added yet for ${esc(short(i.name))}.</b><br>These figures come from the company's DRHP/RHP and are never scraped or estimated, so this tab stays empty rather than guessing. To add them, copy <span class="num">details/_template.json</span> to <span class="num">details/${esc(i.id)}.json</span> and fill it from the RHP (steps are in the README).</div>`;
-const asOfLine = (d) => (d ? `<div class="sub-line">Company-disclosed figures${d.asOf && !/^YYYY/.test(d.asOf) ? ', read on ' + esc(d.asOf) : ''}. ${srcLinks(d) ? 'Sources: ' + srcLinks(d) : 'No source link recorded.'}</div>` : '');
+const asOfLine = (d, key) => {
+  if (!d) return '';
+  if (key && d._origin && d._origin[key] === 'third' && d._third) return `<div class="sub-line"><b>Third-party figures</b> published by <a href="${safeUrl(d._third.url)}" target="_blank" rel="noopener">${esc(d._third.label)}</a>, read ${d._third.at ? stamp(d._third.at) : ''}. IPO Desk has not checked them against the RHP, so verify there. A hand-entered details file would replace them.</div>`;
+  return `<div class="sub-line">Company-disclosed figures${d.asOf && !/^YYYY/.test(d.asOf) ? ', read on ' + esc(d.asOf) : ''}. ${srcLinks(d) ? 'Sources: ' + srcLinks(d) : 'No source link recorded.'}</div>`;
+};
 
 /* ---- Financials ---- */
 function finCalc(f) {
@@ -919,6 +938,8 @@ function finCalc(f) {
     growth: rev.map((v, k) => (k && num(v) != null && num(rev[k - 1]) ? (v / rev[k - 1] - 1) * 100 : null)),
     ebm: rev.map((v, k) => (num(v) && num(eb[k]) != null ? eb[k] / v * 100 : null)),
     patm: rev.map((v, k) => (num(v) && num(pat[k]) != null ? pat[k] / v * 100 : null)),
+    deGiven: Array.isArray(f.debtEquity) && f.debtEquity.some((x) => num(x) != null),
+    de: y.map((_, k) => (Array.isArray(f.debtEquity) && num(f.debtEquity[k]) != null ? f.debtEquity[k] : (Array.isArray(f.totalDebt) && Array.isArray(f.netWorth) && num(f.totalDebt[k]) != null && num(f.netWorth[k]) ? f.totalDebt[k] / f.netWorth[k] : null))),
   };
 }
 function finChart(c) {
@@ -948,11 +969,11 @@ function tabFinancials(i) {
   if (!f || !Array.isArray(f.years) || !f.years.length) return naPanel(i, 'Financial analysis');
   const c = finCalc(f), arr = (k) => (Array.isArray(f[k]) ? f[k] : f.years.map(() => null));
   const rows = [['Revenue', c.rev, 1, 0], ['Revenue growth (calc.)', c.growth, 1, 1, '%'], ['EBITDA', c.eb, 1, 0], ['EBITDA margin (calc.)', c.ebm, 1, 1, '%'], ['PAT', c.pat, 1, 0], ['PAT margin (calc.)', c.patm, 1, 1, '%'],
-    ['EPS (₹)', arr('eps'), 2, 0], ['ROE (%)', arr('roe'), 1, 0], ['ROCE (%)', arr('roce'), 1, 0], ['Debt-to-equity (x)', arr('debtEquity'), 2, 0], ['Net worth', arr('netWorth'), 1, 0], ['Total debt', arr('totalDebt'), 1, 0], ['Cash', arr('cash'), 1, 0]];
+    ['EPS (₹)', arr('eps'), 2, 0], ['ROE (%)', arr('roe'), 1, 0], ['ROCE (%)', arr('roce'), 1, 0], [c.deGiven ? 'Debt-to-equity (x)' : 'Debt-to-equity (calc. = debt ÷ net worth)', c.de, 2, 0], ['Net worth', arr('netWorth'), 1, 0], ['Total debt', arr('totalDebt'), 1, 0], ['Cash', arr('cash'), 1, 0]];
   const body = rows.map(([k, a, dec, calc, suf]) => `<tr><td>${k}</td>${a.map((v) => `<td class="r num ${calc && num(v) != null ? dirCls(v) : ''}">${num(v) == null ? '<span class="na">n/a</span>' : (calc ? sgn(v) + Math.abs(v).toFixed(dec) : fmtN(v, dec)) + (suf || '')}</td>`).join('')}</tr>`).join('');
   return `<div class="cols"><div class="col"><div><h3 class="lab2">Financials (${esc(f.unit || '₹ crore')}${f.basis ? ', ' + esc(f.basis) : ''})</h3>
     <div class="tblwrap"><table class="tblx"><thead><tr><th></th>${c.y.map((y) => `<th class="r">${esc(y)}</th>`).join('')}</tr></thead><tbody>${body}</tbody></table></div>
-    ${asOfLine(d)}<div class="sub-line">"calc." rows are computed here from the disclosed figures. n/a means the filing figure was not entered, not that it is zero.</div></div></div>
+    ${asOfLine(d, 'financials')}<div class="sub-line">"calc." rows are computed here from the disclosed figures. n/a means the filing figure was not entered, not that it is zero.</div></div></div>
     <div class="col"><div><h3 class="lab2">Revenue, EBITDA and PAT</h3>${finChart(c) || '<div class="empty-s">No figures to chart.</div>'}</div></div></div>`;
 }
 
@@ -974,15 +995,16 @@ function tabValuation(i) {
   const c = valCalc(i, v, price), m = peerMedians(v);
   const vs = (a, b) => (a != null && b ? (a / b - 1) * 100 : null);
   const rows = [['P/E (x)', c.pe, m.pe, 'pe'], ['P/B (x)', c.pb, m.pb, 'pb'], ['EV/EBITDA (x)', c.evEbitda, m.evEbitda, 'evEbitda']];
-  const peers = (v.peers || []).map((p) => `<tr><td>${esc(p.name)}</td><td class="r num">${fmtN(p.pe, 1)}</td><td class="r num">${fmtN(p.pb, 1)}</td><td class="r num">${fmtN(p.evEbitda, 1)}</td><td class="sub-line">${esc(p.asOf && !/^YYYY/.test(p.asOf) ? p.asOf : '')} ${safeUrl(p.source) ? `<a href="${safeUrl(p.source)}" target="_blank" rel="noopener">source</a>` : ''}</td></tr>`).join('');
+  const xt = (v.peers || []).some((p) => num(p.eps) != null || num(p.ronw) != null);
+  const peers = (v.peers || []).map((p) => `<tr><td>${esc(p.name)}</td><td class="r num">${fmtN(p.pe, 1)}</td>${xt ? `<td class="r num">${fmtN(p.eps, 2)}</td><td class="r num">${fmtN(p.nav, 1)}</td><td class="r num">${fmtN(p.ronw, 1)}</td>` : `<td class="r num">${fmtN(p.pb, 1)}</td><td class="r num">${fmtN(p.evEbitda, 1)}</td>`}<td class="sub-line">${esc(p.asOf && !/^YYYY/.test(p.asOf) ? p.asOf : '')} ${safeUrl(p.source) ? `<a href="${safeUrl(p.source)}" target="_blank" rel="noopener">source</a>` : ''}</td></tr>`).join('');
   return `<div class="cols"><div class="col">
     <div><h3 class="lab2">IPO valuation at the upper band ${price ? inr(price) : '(price TBA)'}</h3>
       <div class="tblwrap"><table class="tblx"><thead><tr><th>Multiple</th><th class="r">IPO</th><th class="r">Peer median</th><th class="r">IPO vs median</th></tr></thead><tbody>
       ${rows.map(([k, a, b]) => `<tr><td>${k}</td><td class="r num">${fmtN(a, 1)}</td><td class="r num">${fmtN(b, 1)}</td><td class="r num ${dirCls(vs(a, b))}">${a != null && b ? pctS(vs(a, b), 0) + (vs(a, b) > 0 ? ' premium' : ' discount') : '—'}</td></tr>`).join('')}
       <tr><td>Market cap (₹ crore)</td><td class="r num">${fmtN(c.mcap, 0)}</td><td></td><td></td></tr>
       <tr><td>Enterprise value (₹ crore)</td><td class="r num">${fmtN(c.ev, 0)}</td><td></td><td></td></tr></tbody></table></div>
-      ${m.n < 3 ? `<div class="sub-line">Only ${m.n} peer${m.n === 1 ? '' : 's'} entered, so the median is weak evidence.</div>` : ''}${asOfLine(d)}</div>
-    <div><h3 class="lab2">Peers</h3>${peers ? `<div class="tblwrap"><table class="tblx"><thead><tr><th>Company</th><th class="r">P/E</th><th class="r">P/B</th><th class="r">EV/EBITDA</th><th>As of</th></tr></thead><tbody>${peers}</tbody></table></div>` : '<div class="empty-s">No peers entered.</div>'}</div>
+      ${m.n < 3 ? `<div class="sub-line">Only ${m.n} peer${m.n === 1 ? '' : 's'} entered, so the median is weak evidence.</div>` : ''}${asOfLine(d, 'valuation')}</div>
+    <div><h3 class="lab2">Peers</h3>${peers ? `<div class="tblwrap"><table class="tblx"><thead><tr><th>Company</th><th class="r">P/E</th>${xt ? '<th class="r">EPS</th><th class="r">NAV</th><th class="r">RoNW %</th>' : '<th class="r">P/B</th><th class="r">EV/EBITDA</th>'}<th>As of</th></tr></thead><tbody>${peers}</tbody></table></div>` : '<div class="empty-s">No peers entered.</div>'}</div>
   </div><div class="col"><div><h3 class="lab2">Methodology (financial year ${esc(v.fy || 'not stated')})</h3>
     <ul class="steps"><li>Price used: upper end of the price band.</li><li>P/E = price ÷ EPS. EPS: ${esc(v.epsBasis || 'as entered from the RHP')}${num(v.eps) != null ? ' (₹' + fmtN(v.eps, 2) + ')' : ' (not entered)'}.</li>
     <li>P/B = price ÷ book value per share${num(v.bookValuePerShare) != null ? ' (₹' + fmtN(v.bookValuePerShare, 2) + ')' : ' (not entered)'}.</li>
@@ -1028,8 +1050,8 @@ function scoreCard(i) {
   add('growth', 'Revenue growth', cagr == null ? null : `Revenue CAGR: ${cagr.toFixed(1)}%`, '≥30% → 10, ≥20 → 8, ≥12 → 6, ≥6 → 4, >0 → 2, else 0', cagr == null ? null : (cagr > 0 ? band(cagr, [[30, 10], [20, 8], [12, 6], [6, 4], [0.0001, 2]]) : 0));
   const c = f ? finCalc(f) : null, pm = c ? last(c.patm) : null;
   add('prof', 'Profitability', pm == null ? null : `Latest PAT margin: ${pm.toFixed(1)}%`, '≥20% → 10, ≥12 → 8, ≥8 → 6, ≥4 → 4, >0 → 2, else 0', pm == null ? null : (pm > 0 ? band(pm, [[20, 10], [12, 8], [8, 6], [4, 4], [0.0001, 2]]) : 0));
-  const de = f && last(f.debtEquity);
-  add('debt', 'Debt position', de == null ? null : `Latest debt-to-equity: ${de.toFixed(2)}x`, '≤0.1x → 10, ≤0.5 → 8, ≤1 → 6, ≤2 → 4, ≤3 → 2, else 0', de == null ? null : (de <= 0.1 ? 10 : de <= 0.5 ? 8 : de <= 1 ? 6 : de <= 2 ? 4 : de <= 3 ? 2 : 0));
+  const de = c ? last(c.de) : null;
+  add('debt', 'Debt position', de == null ? null : `Latest debt-to-equity: ${de.toFixed(2)}x${c.deGiven ? '' : ' (calc.)'}`, '≤0.1x → 10, ≤0.5 → 8, ≤1 → 6, ≤2 → 4, ≤3 → 2, else 0', de == null ? null : (de <= 0.1 ? 10 : de <= 0.5 ? 8 : de <= 1 ? 6 : de <= 2 ? 4 : de <= 3 ? 2 : 0));
   let vs = null, pe = null, mpe = null;
   if (v && i.high) { pe = valCalc(i, v, i.high).pe; mpe = peerMedians(v).pe; if (pe != null && mpe) vs = (pe / mpe - 1) * 100; }
   add('val', 'Valuation', vs == null ? null : `P/E ${pe.toFixed(1)}x vs peer median ${mpe.toFixed(1)}x (${pctS(vs, 0)})`, 'Discount ≥20% → 10, any discount → 7, premium ≤20% → 5, ≤50% → 3, more → 1', vs == null ? null : (vs <= -20 ? 10 : vs <= 0 ? 7 : vs <= 20 ? 5 : vs <= 50 ? 3 : 1));
@@ -1044,7 +1066,7 @@ function tabScorecard(i) {
   const rows = s.M.map((m) => `<tr><td>${m.name}</td><td>${m.input ? esc(m.input) : '<span class="na">Not enough data</span>'}</td>
     <td style="width:26%">${m.score == null ? '<span class="na">Not scored</span>' : `<div class="cat" style="grid-template-columns:minmax(0,1fr) 34px;margin:0"><span class="tr"><i style="width:${m.score * 10}%"></i></span><span class="v">${m.score}/10</span></div>`}</td></tr>`).join('');
   return `<div class="cols"><div class="col"><div><h3 class="lab2">Overall</h3>
-      ${s.overall == null ? `<div class="empty-s">Not enough data for an overall score: ${s.n} of 7 metrics could be scored and at least 4 are needed.</div>` : `<div class="kpi" style="max-width:260px"><div class="k">IPO scorecard</div><div class="v">${s.overall.toFixed(1)} / 10</div><div class="s">Average of ${s.n} scored metrics (equal weights)</div></div>`}
+      ${s.overall == null ? `<div class="empty-s">Not enough data for an overall score: ${s.n} of 7 metrics could be scored and at least 4 are needed.</div>` : `<div class="kpi" style="max-width:260px"><div class="k">IPO scorecard</div><div class="v">${s.overall.toFixed(1)} / 10</div><div class="s">Average of ${s.n} of 7 metrics, equal weights${s.n < 7 ? ' (partial: ' + (7 - s.n) + ' not scored for lack of data)' : ''}</div></div>`}
       <div class="tblwrap" style="margin-top:12px"><table class="tblx"><thead><tr><th>Metric</th><th>Input</th><th>Score</th></tr></thead><tbody>${rows}</tbody></table></div></div></div>
     <div class="col"><div><h3 class="lab2">How the score works</h3>
       <ul class="steps"><li>Each metric is scored 0 to 10 with the fixed rule shown in the table below. The rules are in <span class="num">index.html</span> for anyone to inspect.</li>
@@ -1280,6 +1302,7 @@ async function ensureDetails(ids) {
   await Promise.all(ids.map(async (id) => {
     if (id in DETAILS || !DETAIL_IDS.includes(id)) return;
     try { const r = await fetch(`details/${encodeURIComponent(id)}.json`, { cache: 'no-store' }); DETAILS[id] = r.ok ? await r.json() : null; } catch (e) { DETAILS[id] = null; }
+    delete MERGED[id];
   }));
 }
 async function route() {
@@ -1333,11 +1356,14 @@ async function load() {
     HIST = j && typeof j === 'object' ? { gmp: j.gmp || {}, sub: j.sub || {} } : { gmp: {}, sub: {} };
   } catch (e) { HIST = { gmp: {}, sub: {} }; }
   const opt = async (url) => { try { const r = await fetch(url, { cache: 'no-store' }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
-  const [arch, news, dix, cfg] = await Promise.all([opt('archive.json'), opt('news.json'), opt('details/index.json'), opt('config.json')]);
+  const [arch, news, dix, cfg, enr] = await Promise.all([opt('archive.json'), opt('news.json'), opt('details/index.json'), opt('config.json'), opt('enriched.json')]);
+  ENRICH = enr && typeof enr === 'object' && !Array.isArray(enr) ? enr : {};
+  Object.keys(MERGED).forEach((k) => delete MERGED[k]);
   ARCH = arch && typeof arch === 'object' && !Array.isArray(arch) ? Object.fromEntries(Object.entries(arch).filter(([k, v]) => v && v.name)) : {};
   NEWS = news && Array.isArray(news.items) ? news : null;
   DETAIL_IDS = dix && Array.isArray(dix.ids) ? dix.ids : [];
   Object.keys(DETAILS).forEach((k) => delete DETAILS[k]);
+  Object.keys(MERGED).forEach((k) => delete MERGED[k]);
   CONFIG = cfg && typeof cfg === 'object' ? { assistantUrl: /^https:\/\//.test(cfg.assistantUrl || '') ? cfg.assistantUrl : '' } : { assistantUrl: '' };
   refresh();
 }
