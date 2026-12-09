@@ -1,1 +1,534 @@
-{}
+{
+ "atombergtechnologies": {
+  "fetchedAt": "2026-12-09T17:16:16+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    -132.33,
+    -20.79,
+    -33.04
+   ],
+   "netWorth": [
+    201.44,
+    107.91,
+    222.04
+   ],
+   "pat": [
+    -199.08,
+    -117.41,
+    -148.88
+   ],
+   "revenue": [
+    825.93,
+    1000.65,
+    1324.03
+   ],
+   "totalDebt": [
+    159.6,
+    176.31,
+    257.53
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 10.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/atomberg-technologies-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 5.21,
+   "eps": -2.89,
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+   "fy": "FY2026"
+  }
+ },
+ "encubeethicals": {
+  "fetchedAt": "2026-12-09T17:16:16+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    297.6,
+    452.1,
+    663.3
+   ],
+   "netWorth": [
+    1258.4,
+    1512.8,
+    1953.6
+   ],
+   "pat": [
+    156.1,
+    249.6,
+    436.7
+   ],
+   "revenue": [
+    1098.2,
+    1369.0,
+    1911.8
+   ],
+   "totalDebt": [
+    228.1,
+    230.5,
+    221.7
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 35.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/encube-ethicals-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 64.29,
+   "eps": 14.32,
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+   "fy": "FY2026",
+   "peers": [
+    {
+     "eps": -6.44,
+     "evEbitda": null,
+     "name": "OneSource Specialty Pharma Limited",
+     "nav": 508.22,
+     "pb": null,
+     "pe": null,
+     "ronw": -1.26
+    },
+    {
+     "eps": 62.35,
+     "evEbitda": null,
+     "name": "Gland Pharma Limited",
+     "nav": 625.62,
+     "pb": null,
+     "pe": 54.09,
+     "ronw": 10.53
+    },
+    {
+     "eps": 15.52,
+     "evEbitda": null,
+     "name": "Rubicon Research Limited",
+     "nav": 77.1,
+     "pb": null,
+     "pe": 120.89,
+     "ronw": 26.97
+    },
+    {
+     "eps": 34.33,
+     "evEbitda": null,
+     "name": "Alembic Pharmaceutical s Limited",
+     "nav": 288.7,
+     "pb": null,
+     "pe": 29.69,
+     "ronw": 12.42
+    },
+    {
+     "eps": 48.26,
+     "evEbitda": null,
+     "name": "Glenmark Pharmaceutical s Limited",
+     "nav": 372.33,
+     "pb": null,
+     "pe": 56.86,
+     "ronw": 14.07
+    },
+    {
+     "eps": 60.34,
+     "evEbitda": null,
+     "name": "Aurobindo Pharma Limited",
+     "nav": 652.39,
+     "pb": null,
+     "pe": 30.03,
+     "ronw": 9.94
+    },
+    {
+     "eps": 50.09,
+     "evEbitda": null,
+     "name": "Zydus Lifesciences Limited",
+     "nav": 269.43,
+     "pb": null,
+     "pe": 23.81,
+     "ronw": 19.74
+    },
+    {
+     "eps": 50.41,
+     "evEbitda": null,
+     "name": "Dr. Reddy’s Laboratories Limited",
+     "nav": 453.98,
+     "pb": null,
+     "pe": 27.57,
+     "ronw": 11.75
+    },
+    {
+     "eps": 116.75,
+     "evEbitda": null,
+     "name": "Lupin Limited",
+     "nav": 489.98,
+     "pb": null,
+     "pe": 17.23,
+     "ronw": 26.9
+    }
+   ]
+  }
+ },
+ "gujaratvictoryforging": {
+  "fetchedAt": "2026-12-09T17:16:16+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    15.34,
+    28.38,
+    55.3
+   ],
+   "netWorth": [
+    64.32,
+    87.01,
+    134.25
+   ],
+   "pat": [
+    9.31,
+    20.38,
+    49.92
+   ],
+   "revenue": [
+    515.46,
+    614.11,
+    834.1
+   ],
+   "totalDebt": [
+    25.5,
+    26.73,
+    40.86
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 35.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/gujarat-victory-forgings-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 19.9,
+   "eps": 7.4,
+   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "fy": "FY2026",
+   "peers": [
+    {
+     "eps": 10.54,
+     "evEbitda": null,
+     "name": "Jain Resource Recycling Ltd",
+     "nav": 45.24,
+     "pb": null,
+     "pe": 27.52,
+     "ronw": 22.5
+    }
+   ]
+  }
+ },
+ "incredholdings": {
+  "fetchedAt": "2026-12-09T17:16:16+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    871.5,
+    1152.89,
+    1536.91
+   ],
+   "netWorth": [
+    3386.77,
+    3335.29,
+    4348.98
+   ],
+   "pat": [
+    309.04,
+    373.15,
+    415.73
+   ],
+   "revenue": [
+    1296.13,
+    1893.77,
+    2572.72
+   ],
+   "totalDebt": [
+    5017.15,
+    8358.51,
+    10968.13
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 35.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/incred-holdings-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 66.3,
+   "eps": 6.37,
+   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "fy": "FY2026",
+   "peers": [
+    {
+     "eps": 4.13,
+     "evEbitda": null,
+     "name": "SBFC Limited",
+     "nav": 32.73,
+     "pb": null,
+     "pe": 20.83,
+     "ronw": 14.18
+    },
+    {
+     "eps": 37.31,
+     "evEbitda": null,
+     "name": "Five-Star Business Finance Limited",
+     "nav": 248.32,
+     "pb": null,
+     "pe": 11.44,
+     "ronw": 16.06
+    },
+    {
+     "eps": 22.77,
+     "evEbitda": null,
+     "name": "SBI Cards & Payment Service Limited",
+     "nav": 165.18,
+     "pb": null,
+     "pe": 25.87,
+     "ronw": 14.6
+    },
+    {
+     "eps": 6.84,
+     "evEbitda": null,
+     "name": "Poonawalla Fincorp Limited",
+     "nav": 123.26,
+     "pb": null,
+     "pe": 75.29,
+     "ronw": 5.91
+    },
+    {
+     "eps": 14.41,
+     "evEbitda": null,
+     "name": "Aditya Birla Capital Limited",
+     "nav": 138.11,
+     "pb": null,
+     "pe": 29.63,
+     "ronw": 15.1
+    },
+    {
+     "eps": 30.97,
+     "evEbitda": null,
+     "name": "HDB Financial Services Limited",
+     "nav": 247.56,
+     "pb": null,
+     "pe": 18.07,
+     "ronw": 13.94
+    },
+    {
+     "eps": 30.6,
+     "evEbitda": null,
+     "name": "Bajaj Finance Limited",
+     "nav": 186.45,
+     "pb": null,
+     "pe": 37.08,
+     "ronw": 18.05
+    }
+   ]
+  }
+ },
+ "integrismedtech": {
+  "fetchedAt": "2026-12-09T17:16:16+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    190.45,
+    309.4,
+    412.38
+   ],
+   "netWorth": [
+    2681.02,
+    2752.52,
+    3789.75
+   ],
+   "pat": [
+    -4.88,
+    70.68,
+    291.65
+   ],
+   "revenue": [
+    1582.26,
+    1959.58,
+    2656.76
+   ],
+   "totalDebt": [
+    813.1,
+    1729.46,
+    832.46
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 10.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/integris-medtech-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 363.77,
+   "eps": 26.92,
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+   "fy": "FY2026",
+   "peers": [
+    {
+     "eps": 5.27,
+     "evEbitda": null,
+     "name": "Laxmi Dental Limited",
+     "nav": 43.95,
+     "pb": null,
+     "pe": 36.06,
+     "ronw": 12.0
+    },
+    {
+     "eps": 31.79,
+     "evEbitda": null,
+     "name": "Poly Medicure Limited",
+     "nav": 300.8,
+     "pb": null,
+     "pe": 51.55,
+     "ronw": 10.57
+    }
+   ]
+  }
+ },
+ "lalbabaengineering": {
+  "fetchedAt": "2026-12-09T17:16:16+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    71.84,
+    97.48,
+    150.34
+   ],
+   "netWorth": [
+    140.85,
+    181.63,
+    293.73
+   ],
+   "pat": [
+    26.61,
+    42.44,
+    71.36
+   ],
+   "revenue": [
+    600.44,
+    773.45,
+    1097.95
+   ],
+   "totalDebt": [
+    197.02,
+    264.72,
+    13.64
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 35.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 23.67,
+   "eps": 5.8,
+   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "fy": "FY2026",
+   "peers": [
+    {
+     "eps": 18.15,
+     "evEbitda": null,
+     "name": "Goodluck India Limited",
+     "nav": 448.56,
+     "pb": null,
+     "pe": 28.64,
+     "ronw": 12.9
+    },
+    {
+     "eps": 32.91,
+     "evEbitda": null,
+     "name": "Tube Investments of India Limited",
+     "nav": 398.61,
+     "pb": null,
+     "pe": 70.21,
+     "ronw": 9.59
+    },
+    {
+     "eps": 49.51,
+     "evEbitda": null,
+     "name": "Venus Pipes & Tubes Limited",
+     "nav": 322.69,
+     "pb": null,
+     "pe": 34.96,
+     "ronw": 16.99
+    },
+    {
+     "eps": 51.07,
+     "evEbitda": null,
+     "name": "Frontier Springs Limited",
+     "nav": 155.28,
+     "pb": null,
+     "pe": 29.66,
+     "ronw": 39.89
+    },
+    {
+     "eps": 4.02,
+     "evEbitda": null,
+     "name": "Jupiter Wagons Limited",
+     "nav": 69.69,
+     "pb": null,
+     "pe": 52.95,
+     "ronw": 5.97
+    },
+    {
+     "eps": 4.84,
+     "evEbitda": null,
+     "name": "Texmaco Rail & Engineering Limited",
+     "nav": 58.35,
+     "pb": null,
+     "pe": 25.17,
+     "ronw": 7.55
+    },
+    {
+     "eps": 9.12,
+     "evEbitda": null,
+     "name": "Titagarh Rail Systems Limited",
+     "nav": 179.53,
+     "pb": null,
+     "pe": 82.29,
+     "ronw": 5.18
+    }
+   ]
+  }
+ }
+}

@@ -192,6 +192,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 56
     }
+   ],
+   [
+    "2026-12-09T17:16+05:30",
+    51,
+    {
+     "IPO Watch": 51,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -492,5 +501,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-09T16:20:21+05:30"
+ "updatedAt": "2026-12-09T17:16:16+05:30"
 }
