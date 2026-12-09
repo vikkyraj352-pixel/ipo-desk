@@ -2,11 +2,12 @@ name: Update data and deploy
 
 on:
   schedule:
-    # Every 30 minutes from 07:30 to 22:00 IST (cron is in UTC). Edit to taste.
-    - cron: "*/30 2-16 * * *"
+    # Every 10 minutes from 07:30 to 22:00 IST (cron is in UTC). GitHub may delay or skip runs under load, so the site always
+    # shows the real "data checked" time. Each run takes about 1.5 minutes. Edit to taste (5 minutes is the minimum GitHub allows).
+    - cron: "*/10 2-16 * * *"
   push:
     branches: [main]
-    paths: [index.html, overrides.json, scripts/**, requirements.txt, .github/workflows/update.yml]
+    paths: [index.html, sw.js, manifest.webmanifest, config.json, overrides.json, details/**, scripts/**, requirements.txt, .github/workflows/update.yml]
   workflow_dispatch:
 
 permissions:
@@ -45,10 +46,11 @@ jobs:
 
       - name: Commit data if it changed
         run: |
-          if [ -n "$(git status --porcelain -- data.json history.json)" ]; then
+          FILES="data.json history.json archive.json news.json details/index.json"
+          if [ -n "$(git status --porcelain -- $FILES)" ]; then
             git config user.name "ipo-desk-bot"
             git config user.email "ipo-desk-bot@users.noreply.github.com"
-            git add data.json history.json
+            git add $FILES
             git commit -m "Update IPO data"
             git pull --rebase
             git push
@@ -57,8 +59,9 @@ jobs:
       - name: Build site folder
         run: |
           mkdir _site
-          cp index.html manifest.webmanifest sw.js *.png data.json _site/
-          cp history.json _site/ 2>/dev/null || true
+          cp index.html manifest.webmanifest sw.js *.png data.json config.json _site/
+          cp history.json archive.json news.json status.json _site/ 2>/dev/null || true
+          cp -r details _site/details
           cp status.json _site/ 2>/dev/null || true
 
       - uses: actions/configure-pages@v5
