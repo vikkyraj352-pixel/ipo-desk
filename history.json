@@ -8,6 +8,14 @@
      "IPO Watch": 0,
      "Nifty Trader": 16
     }
+   ],
+   [
+    "2026-12-09T12:25+05:30",
+    26,
+    {
+     "IPO Watch": 26,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "crystalcropprotection": [
@@ -149,6 +157,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 31
     }
+   ],
+   [
+    "2026-12-09T12:25+05:30",
+    50,
+    {
+     "IPO Watch": 50,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -195,6 +212,16 @@
      "IPO GMP Radar": 28,
      "IPO Track": 29,
      "IPO Watch": 26,
+     "Nifty Trader": 25
+    }
+   ],
+   [
+    "2026-12-09T12:25+05:30",
+    24,
+    {
+     "IPO GMP Radar": 28,
+     "IPO Track": 29,
+     "IPO Watch": 24,
      "Nifty Trader": 25
     }
    ]
@@ -254,6 +281,15 @@
      "InvestorGain": 1.1,
      "Nifty Trader": 0.55
     }
+   ],
+   [
+    "2026-12-09T12:25+05:30",
+    0.2,
+    {
+     "IPO GMP Radar": 0.7,
+     "InvestorGain": 1.1,
+     "Nifty Trader": 0.2
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -272,6 +308,15 @@
      "IPO Watch": 8,
      "InvestorGain": 0,
      "Nifty Trader": 0
+    }
+   ],
+   [
+    "2026-12-09T12:25+05:30",
+    7,
+    {
+     "IPO Watch": 7,
+     "InvestorGain": 0,
+     "Nifty Trader": 7
     }
    ]
   ],
@@ -401,5 +446,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-09T10:32:44+05:30"
+ "updatedAt": "2026-12-09T12:25:30+05:30"
 }

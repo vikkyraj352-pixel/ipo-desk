@@ -1,4 +1,1848 @@
 {
- "fetchedAt": null,
- "items": []
+ "fetchedAt": "2026-12-09T12:25:30+05:30",
+ "items": [
+  {
+   "date": "2026-12-09T12:18+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "Free Press Journal",
+   "tags": [],
+   "title": "Monomark Engineering Rewards IPO Investors With Stellar Debut, Shares Rally Over 27% Amid Strong Buying",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSFlNTHNjTlBCWFRsY0RSUFVRM3g2bzdYZjQySnVkQW9NMUZfbWtMLUlXMkdUVkthNW94cU5VeGNpZmVYSjhsbE9icGswcmNHd19RT2hhb2F5cklOcW5GOVBGWmNrNnVCQ2NrODREU2ttTHNoMzJjSFVSMGppa0JSNllIYTFZTWF5S0NKVmtLckZ6WE01VzZLeHlSZ1VONFc1SF8zd3lNd3FaeVJvaVhic2taUF96YTd3R3JjU21TZTZ6NWpaeTR5b0M2ZGdiRWJJNTU2NHYtQVByTWQ2RkMtTFNMeFB5Z9IB6wFBVV95cUxQYzc3cWRkZkQyMFZ5SlFDWlFiMWpmVllfclJkUG1Ud3E0N21qTHJyU1RqdXBBb2JHUlJnT05oSTZuS1BOM3RET0picmgzWEhKZDd3U0s5UTNxNVZLTl9EMFpnV010WHRMRjNtand2OXIyQ2FLcmJSMG1wNUpkV3l2cDhUNlRNMUFKVkIxUUY1cEVyOFEybmNHRTcwSng1NXI0ak9WZTBmbDhFZlQ4XzltRmk3ZXVNR2xtbjRKYXRoR0hRLUE4ZF9oSFNBWnBIZkdxS09FTFhRWDEtUm44anBpSjdURk54Nm80QlA0?oc=5"
+  },
+  {
+   "date": "2026-12-09T12:17+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Livemint",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "InCred Holdings IPO review: Should apply or avoid KKR-backed public issue? Price band, size, bid open dates and more",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUjRYOE1Jbi00VzFXbzZzSGppUzNudEItYlB4c1RqWUtmcC1vbmxKVmpLTHlaMkxrR3dMWUcxcjZjakVVRjZnTWdEa0NydVVjczhSNHJoRWEzYVU0Z18yNU5GQjhlQjA0NUs2T2V1VHcyRnVnR0s1LUJyZGdJTW1udkc2NDFHdVAza1VQWF9mUkxNV1lFYW9QRm1vZW9yY2RtajRQRDJTa05DcEtDckh2YUJsbDVhZFRXY3ZhWjh2ZEdUcDRyVERKbGpNSmhYc1FGSU5JSzdHNDVyeWFtR3ZCY2x4Q0tqX1lSdE5SaGhFVEVpUFdncGlLMmVzTTnSAYICQVVfeXFMUHV3VVI3UmJrZTBYZ3cxQTFyak9OdEg2VXRCdkstYXIzTXhBTmNrbktXYXBaVVRtbFBxRWZPaHVlRTMwVkVuQXNlY2Vtd1RNaVNaRFZhVWhtQ2NrQThjOWJlMEI1ZXNyRldVMzhzQUItd21wTHV6bWJqdGpsamctazNiVE9hUUdkczY3aE9DYzNtem1rbkpIUlJyNzY0M2tCOTRpYXAtem5JQlNYX1prWnN1ZFY2UjRkT2ZkVER3REliX3ExSzFMejE2MFpTbms2TFNrWnJiNDJHbjhEM3FEM2JoVGlmMGh2NzloYWw4d3pEMld1cXlnakNsT0JvOTdHSFFn?oc=5"
+  },
+  {
+   "date": "2026-12-09T12:03+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "InCred Holdings IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41dzBpSk1WbGR1NlY3T0tvU0lmNW5xbU4zUHh1dTQwRnM3NndFZHd4RXlHRDlhbnVlcnBpNVMyalJjTWVXc1ZjZHh5cG5PanIwN0I5WXlJekhtaUMz?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:55+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "InCred Holdings IPO subscribed 2% so far on Day 1",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ1JGUVdxdDRmSzFXem1vdGg1WGRkR0RGUnQ0Z0VIb3lPU3VaSW8yd1dzOTFmeWEzOXFSV2RpNGZxQlBNSzZfVFBWNzBRYllOOG80dFJSd0NVeDZZV25ocGJoVFFkQnhlWXJqaEl6alBndWU3SlZ0aTdhZGZIcHdOVlRsZllMWWttU211VjQwQkZ1aUxFZVZrVzZVcXJadkNVd284U1cxUkx4UG55eFHSAbMBQVVfeXFMTnZJc05xTVd2bU8yb0RzSHZNOVdCaFdTQ0RrXzVYX0lxN3Q0SHB6LWt0NFZHakJzaTBWZ214d1I0enNtUTlQSE11a2RCc1pKX3Q4MnByRFZtSTQxZERDNXJocHdyZlAwNjVIQTVMU2dZRTJ5a3Jxejk3aEd4OFo3LUE0alNnMlNrYnNJdUppblV2U296WTJ5VllpUVNzVjJBeVN4WmJVYWhsV19GM0ZtMGJFdlU?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:50+05:30",
+   "ids": [
+    "gujaratvictoryforging"
+   ],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Gujarat Victory Forging IPO Day 3: Rs 281-crore issue subscribed 1.58 times, NIIs lead demand",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPT3h4OWpRdzdPY05YN1kzYTcwY0xfS3ZZdGNBbVJSQVhkdFpEZW9xa0VVYU9FT1B2WmFISDMydnp1bmFrU0NNWi0xRzQtVGY4TzdYTVVNcWNYdkt2ZVhwb0Y5ZjR1NjhleFZVenFHVEV2Z0JWd1VidDQ2Sml2bGhmN01NdkJJMVN0ZkFYSEx5eTh3Zzl3S0VnTlloNVllRXZfU242VVl5RlB5ZU12cW5JN0JUVUpERV8zVHkxTnNWSXVkTnh1MGlQdHRMUkFwYVdUSTdodHlOc2RoMEJHQkRjaGhQVlJNQ1RSUXlDNUlJLXJiNkdfN1HSAfsBQVVfeXFMTkpJdEZoOFlPTWg4eWJGV1I4UlhiYU43UElsWTQwaEltMGpJSUhScERoc1RUaUxtTWVmYlpEa01vVzVULVh1Q1JaNmJRZjZOODhKWDZpczE4aWxMSlR6QmRWNkQtUUpBNXcwUWp4OHNhaGdkUV9HN0tWazcyWkliMkF4T1hQSFRrYTNYYy1Ndks3VjhmaVlWNHVOLWlfc1NFUHl2UEdTTkZ6TUltcmpmZmZmalRHaWI3UGNxSHpZbFd2Z042VUlpU1RVNEJsdVN5UU03WV90dVVZRHFIQW1jZjQxT3BISThiMldpdlozWUhpb3drdkZ3VDFnR28?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:49+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Atomberg Technologies IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44SmtERXhfUnBWeFo3WElSRUFsaGNDWjBRa20xQU9BTjNMQVBQTFd5d21rYkFTYmMwcXpCX1UzZkZVWHZ6V1NvQlkxV3JtWWFETWNUbndvd2w2MHp3M0xJ?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:48+05:30",
+   "ids": [
+    "monomarkengineering",
+    "swarababyproducts"
+   ],
+   "kind": "news",
+   "source": "The Daily Jagran",
+   "tags": [],
+   "title": "Monomark Engineering Soars, Swara Baby Products Flat on IPO Debut",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV29TNWxTVUZuWEJuWTV1OUpTcDBfeTd5Vy1uWHpNY0Q3em42bG94bC13QmRWUG16Y21jTUMyLXBKRW1QbmNWaldhYm9xeW14ZnE2aXZmVjlFTUpHeVprUmo1RS1LVndTNU1VclpiQVFsTDIxWW9rallRUGRRZVNQYmZrdEFGNlBPLWF5OTZsaUNhaG1lTXBTbGFlb29vMnZQNzRLWE5OWHlBX1paSnJ1TVdFWUVxc2NOcFhrNkdnYWQ0bmVVQ01HclI4QjBRMS1YRnfSAdgBQVVfeXFMTWd2eW5kUGIxdC02NVVaYWNTRFdzZnF4dkVLNmhIOFByc0h6djN4RlFBMy03aVFjTW1ZMUZzeXBQMS16a01SalNxWXB1amN3Y2d6eUJpZVNndVRSY2VBRWNaWnFsYXlOZmQxV1hhOGtwNkV3OHBhZERqWkJnQzNrbHdaVkhOVlA2bTFjVUJjR2NBTWlFc2Y0LUVfTmJoTFdYa2tWaEsxS05zOW1fN1lkQm9IN0Y0cnBmOXdRUFdiRENuRFF5U3Y2NnNUelR5em9qaGZZS1RkaWdX?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:46+05:30",
+   "ids": [
+    "mehtahitechindustries"
+   ],
+   "kind": "news",
+   "source": "scanx.trade",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Mehta Hitech Industries IPO Day 2: Subscribed 2.3x; NII demand surges to 4.04x",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbExsS3NFUnJYWUFXNC1iaE04bVZvOElhY1ZqbFlDT0JuM1dRbzFYTEgzMVVNcEVnVWtTbDA2V1FzRXNkRkF1ZEh5d21CTU1WQ1dtT2otZ1JWV2o1UDJPLUpNbk9udms5SElub1cwWGJvSDhmX1FOZ3A1UE1RdGVTZ21xbUdFSlZBcVVidW1lR0MzMkE4V2lIRTQ3VzBTVG1OMGJnbVhieE5JS21XQUNwMEtGQ18tbjBqenlqODlLTjFzR0NiRTJ0YXJyc0FDZjdlQ096RFU0XzNTTGc?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:45+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Mother Agri Food IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UZlBiZ0c4cGY0SWVFb2I1b0pkQWVnbzZQWFA2MVg5UU5WRFl2WDJ5QVczVnhnRjNJV1lIZ00tUGFPX1NJVUFjUFgtcTczUkJHNnJGSjREZUs?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:45+05:30",
+   "ids": [
+    "mehtahitechindustries"
+   ],
+   "kind": "news",
+   "source": "FlipItMoney",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Mehta Hitech Industries IPO oversubscribed 2x on Day 2 as retail, NIIs rush in",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT21Ga3NlNENvelhYYXNXbWtNTmFDdExBRzZOYWJzSW1QR2gwbV90N0RpdGh2U2YyS2pPNDZqd2ZsTVBSVDFWN0RmeHo2cUs2WWNCLVdNbDY2TjE5dWxMOG43YWpRdGdDV25lTmd3UEVQWXdMM0c5QlltOXJkY19RLUdjWkZwWXh3ZHZCWHVDb2JIWHhtckxsT1dqUkZwSlNPNV9lU0thUQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:40+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "scanx.trade",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "InCred Holdings IPO Day 1: Subscribed 0.02x; QIB demand at zero",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMnNfOGE4Nk5NM2RNcXJMSW9mckFwREJsTGYzZVVZemxHUWNRNXk2RVVJMHBUMFdwY213R21jWGplZ2dhYldxQnVRalFsN1oxb2FLUjFkcjU3aGFJNzZjd2NpUWV3NmxKRkJwYWRCTDlrM3RUT3djdW1UWkhEemhONnhydmt0SXhSblJfZldFZlVsbjBCUVNKSXhuNnZ3bWRKTE5YX3c1aWVTVHI1bEI2VVU4MDRZaG9DdjF6ekdhQ1ZDdjVMb3RpTFVCQnQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:40+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "scanx.trade",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Milestone Gears IPO Day 2: Subscribed 0.18x; QIB leads at 0.51x amid weak retail demand",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVUpIejdmM0dUci1IbzE3NVVsc3NyT19JSjBqUFhaejZKek5DV1JEdTZjZzVwOWQ0MTN3RUlNcWVTdVdGd2dxTkhYUnBiVmZmeDBmcE1IS1RtYms4SHF2d29uWkY0NWZacGgwQ2RhYzJjNlQ5ekNiZUpSTU9aMUMwbHd3QmhwMjhxQ0UzZUNkaDN5dzNna2F3eW4xOU5ZX0w0U2pCa0c4QW1PNWNrYlYwTUdrQXFzcUVLQnUtSXNQQUMzMmR1dzM0MTRac2RrNjRDS1Iw?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:40+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "Dailyhunt",
+   "tags": [],
+   "title": "Monomark Engineering shares list at over 18% premium on NSE; here's how much investors made per lot",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVzhodG5lYW8xSWI4ZzFFX3RJeEk2alVUUFZLRmNxMFd1SmpRX29BT1FFbmtVTlB5UE5SbjM3M1BMNzJNaHlPNE9kdG16SUFmS2VsbEhCbG1oRVNrR0xXTmpUQmtsT3BlVWlTTzZtU25FRHNUZHVobzA1cjlfSllkWlVmc21nLXZncmV5U0JHbXNDYnFRbEFuZnk0TFhZRUJSSEpFZWZQYmthZ1lkbXQ0c3FpclpweGZqcmw1a3drcUhoUFJiUnlhX3JWN1NEZWNsN0t1a3NTNVJWamtKOUZvdHFlMDNTZDF4eDBZNUdOWnRVLVhDVGxhS1oxY3J0Q090YkdhM1JZUjk?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:36+05:30",
+   "ids": [
+    "mehtahitechindustries"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [],
+   "title": "Mehta Hitech Industries IPO booked over 2x so far on Day 2; NIIs, retail investors drive demand",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbHhGWGxidWhpd0ZzWkZnVHNiQXJ5WU9xN3JhTmp6YlY3cUpBMWFqd3Zmd3hSQ2IxQ0UteW1fazQ1cy14Z2tUbWYtempQWHh2VzdMcmVxZDM0Sm5QSHl2cnhvXzhBTzRHcVdPOGtXWWl3MVBmYkVzZ0lKcEM5VXZrV05mUG5QcVN1TkZJQnlUUHB4QW5yc09LMkVQdndrelhLOEdnUmd2bnNOMzE5cERrQ3h5aENzVFp0TDJ0RmVMbXZfVXlmRWptZXdXMENOWjVtR3ZqcUpneUpYM2NmLU82NlhuekdFSGdEY1HSAe8BQVVfeXFMUFo0UENoanNIWUc5Y1VPZFJtZzM3X1FzcFZnc0dMcVJTak1Kb2MtcFRGYXhiaVY0YUFWWlFPeEwybDRLWU5EZlRrcE85ZWNDbGduOGphdHItYXZ4OXNjWEVUYVlrd3FkeDFqYUdDRlRnbUVWQnpWdFp0UFNBSWJkT1hoQldzM0ZnaWpLclJ3aTFvSWlXQkhzZ1ZqUzZDN3p0MndEUXBmZVhFOE55UlVrOG9jQndjZ0xhQi02VzhCa2h1cVFybDJtRjhDWnBVUGpENXQzVGtCci11SF9RRy1kNXhtcDVDU1l3UWQySVVCbVk?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:35+05:30",
+   "ids": [
+    "mehtahitechindustries"
+   ],
+   "kind": "news",
+   "source": "شبكة تواصل الإخبارية",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Mehta Hitech Industries IPO Day 2: Issue Subscribed Over 2 Times So Far; Check Status, Timeline, Other Details",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wbnZoS2ZrUjU5bGFhSk4xUkZrbXRtRG44eXBBQ2ZPZjRwWUdDakJaRlJWT0tOVUhKbkFwbVJWWERqcmVKZWtpbm9qR0Z3M2xtWERZ?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:32+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Upstox",
+   "tags": [
+    "Subscription",
+    "Announcement"
+   ],
+   "title": "InCred Holdings IPO subscribed 2% so far on Day 1; check price band and lot size",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQTB5ZXN5SEhTRklYWFQwMG9nS2czLVdTWmhnVG9BV2ttS2otSHNmQ3JXRDZzUjRfMzVxU1pVLVZwQjBIdmdmVkZuMXIxNjVwUDFpY2RidkhiR2ZEekh2Vkx3Ry1tN2lpVG16X0s1OGdwRWp6U2NCWVUxWGg5ZTJER19pVEo4UlRlZ2laRThkOXlndXI1UEdqZWVSNWZEMTNweWY0YVpqMnRKOXVIN3NjVkpwY2lwcS15RGFfYlBzbDltZEl3MXI1Z3JyNmpLZWJX?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:31+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "BW Businessworld",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Monomark Engineering Shares List At Upto 24% Premium After IPO Gets 140 Times Subscription",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTmhzRDJoYzNfWHktZFdDOThjMzJRRzNUX3FCSk5JWHpwV3k4blhUTlpMZFFnVmNUbG95TnRYdDBpamNxZnZhbzdKMTJWYnVsVVRCODhjRVRITHhiWm1RekNPZlBQeDlGRDR2Q1BzUlRQcGhfQnY5enFUSGFXNTIyRFYxMTJIU18zbDhkTVRsdm1makpHOUJoUHpDSHhDTk9DRU1LNFBLdmkzbGxTYTdjX1g0SWE4MFl2cU5UYTRwMFpfaFNnNVFmdFJGeXAyUQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:25+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "LinkedIn",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "KKR-backed InCred Holdings IPO opens today: Should you subscribe to the ₹1,494.05 crore issue? - CNBC TV18",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUotREhBMENiQXpJZFFaQVpkZ0c3cjktWFhVdHFyM0xMNTRxSlVFdm02UW1jckpObEhQV0gyRUJrUFBsZW1yUFRSMFU3NnF1SENMU1RZSzBuZ2NpT25KLVl3N2JQVzJGMVZmRmk4WFRZMTk3M2taTlI0aU9Qc3lBNnZRcXdVLUhkLTNMUVhFdU9RNVhiVExkMUpJNFJFeWhtT1hQbnJmemlYX0hLUkZvczNKVzhXOW80?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:19+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Kotak Neo",
+   "tags": [
+    "Subscription",
+    "Announcement"
+   ],
+   "title": "InCred IPO Subscription Status Day 1: KKR-Backed Lender Raises ₹445 Crore From Anchor Investors Ahead of Bidding",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RQXVaVWZ6TTNEbXQycjFaLWhpRF9FNkRfMDRNRnVfNUNBTWNXMXMxZXZ4SE41OEdUaEZ2djFzaTNpNjlyLU52LWJ5YVAwRFJHN1FQSDFJX3UtREtreWwyM1JZZm0xeWYtTElLUmV1Wjd3Y2ZP?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:15+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "FlipItMoney",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Integris Medtech IPO allotment: How to check status on BSE, NSE, registrar",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRDFqSVVRZHJna3oyTUFJTkVudU1DMGxBTHFISzRkMHR0MWVHRC1ycXlBRWlyRmk2WloyUnRDRmlwT3ViVWNSYlQzY0dxZmJpUG1mam1OTWFNNEU0S0pYWGpyUVRlRHBwaHJYWFJDYXdFZm83THNmcGhiQmE4RW5FbkJTTEhZTk5pNWNsU255em9iOWFIMFBaOFRkUTJieDg?oc=5"
+  },
+  {
+   "date": "2026-12-09T11:13+05:30",
+   "ids": [
+    "incredholdings",
+    "veritasfinance"
+   ],
+   "kind": "news",
+   "source": "ETV Bharat",
+   "tags": [
+    "Subscription",
+    "Allotment",
+    "Listing",
+    "Announcement"
+   ],
+   "title": "InCred Holdings IPO & Veritas Finance IPO Open For Subscription: Price, Allotment, Listing",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdTVEeTlUall6LU02WXBJSFR0eE5SR2hCUnZBaWJnQ2wyNjJBaF9CTE5rUGxRRHREWVhBUUZOalNSRlF1czJEcm9JaDBhVWRGOTNIcWg3MDU2M2NhZnU2RGQwd25YSC04aXNhdEZJS1hWTnplNDFCWWNwYmhtc2I2SXhwUV9qNmJMOTBsWkpMVXg3b1pFaUpDQUFyS3I5TnlNMzZKSDNtYTlWSU1LeE5uWHVWelZhcDFGdmMtOVVfdGI4ZlZUQnZ5MXZpd0o0TEF1S2hCVUhPTW4wRzVlSnE0d2xGajYyWkxQQVpRbU9iS1fSAfYBQVVfeXFMTVBzdGwwd096aWMxY3lYNnRsZGx1eUw0cnVwLWpmdmhZWHBNWkVQMXNpOUR4a21yOE40ZU43dGU0WjV6NnBXZGhWa1c5dWZRV2VURjlPMC1YT1QzSHlZSzdXUEllbmxOWHJrM3hSUUZHRDRyUW8tbzhsU1hTbVVITWJwR1R3WlFkSm5fTkpDOFl4QXk1MDVXYXR5TWZPRjJNNTBkaXE5YlNSWUVJSUV3dmJmUDF2UjFmbkhVcGtGN1liQ19LejlndF9tRDFMaGxKQTJpNVEzSC01Yl80NFRhWTE4LW9WQUt6YzFsQl9Nakdoc21SMkh3?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:55+05:30",
+   "ids": [
+    "gujaratvictoryforging"
+   ],
+   "kind": "news",
+   "source": "Groww",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Gujarat Victory Forging IPO Day 3: Subscription Status, Timeline & Key Issue Details",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNXNkeDVacDRsY2F5UWRMTnJLa3RKU3RicVRwdFZSUHA3d1E4dE1RNDN6bGNEeUlDQUZpSXJjWE4yVDIyN3J1czRTS1k2SWp0X2lkTlYyN2Q5S0hUWkxMb1lYZ0xuZzI0NHFQMHp3REdMZnNzbEIxWFlrS21jSWJqTDEwVDNyRDNlbGdkUE9xekNJSEVzbkpobmRRTnhKTlJha21UbW1HNFFFQQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:49+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "bwdisrupt",
+   "tags": [],
+   "title": "PhonePe Posts Rs 201 Cr Profit In H1 FY27, Revenue Rises 25%",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUxJNVFGOEQtNzlBMV9hWHg4NzRNclR1Y2dIX3EyLUFpNXd2clNLY3lLa3dOX1NSYU9jOGg0ZElXU3RaOW1rWE42RHZlRVVmLVhhWjJ2ZGRvMlFjSVQwS1ZjZ1g5NjlzTzBzWFRyVE9IZldZdlNrRDR4VTZyVEJEd2Ywb1ZlTVBYaFBYbk1fV0lEN2xQUHpoUk9KUWRJWjZI?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:41+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Mehta Hitech IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NVHZCVVZIbnBBVnJ2aURWazhoYTBCUGJhSlJDZUp6cHJmV05fMjBGWDczcXB5bW1FOTVqaFBzWlRzWWF3YUdWck5TRWNaTXM0NWRYMDNNamRlcWdWWFc1dEVyaW16UjQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:39+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "NDTV Profit",
+   "tags": [
+    "Listing"
+   ],
+   "title": "Monomark Engineering IPO Listing: Stock Lists At 18% Premium On D-Street Debut | Buy, Sell Or Hold?",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcklrVUk4OVFMeVA1anJtTWZScmNmLWxSNVNiOUcyckZhNjNlenZCYUJ2VUxjU0xGOWZYaGpVSXR0NDJNVjROekZIWDZxMkxRbE9xREM5ZEttWWROZEg3S1lOdGNyc3EyMXlBenJhMGlYOU84MFFMX01sdS1EUG84U1hUbzhRMDlqMmtDdkRpTkhONGNnaVR1ZVZMVzVTdG5EU2JYU3ZCdTNGMHZLQXhwa1ZCd3RXRWxWRkQ0S2xoaEdGOTJCY1lIQWdKeGZrMUZSeUNlUzVLSnBjd9IB4gFBVV95cUxNRFVQblZVNzNPcVJsS05OTXdaR1R0YUJEbU1HT0NOblR3SlNndWJIVFlFcmFPb1Zfd3NBaE1XVDdFeE9WcmRhNk1ncXNwREFOd2YxMFpOWF9zQXRRNXVnN1lCQ3M4dmtlMEtzdkhiVkZGLTFyOUg4TzdhRjUzMkFlVVVFeVg2X09tdV9QdktFb1pJQWhQekJPN0tKZ1lYV1BndDRaZUpMWEJ3UHdDRVBLWm9LdzFmVnZHSmxPSzBpYzcyeXpnTU1qTUQyQkN6UzBHdmV2V2lySDVWZlA0QjhFSUlR?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:36+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Integris Medtech IPO allotment today on BSE, NSE and registrar; here's how to check",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQWpiYzBHSExEQ2lXbWhDWUYwek9zUHVScjJSdk9pcFNvcUpzUkRrVWc5bEFZUE13d2R4VHBZaTM1aHJUejVad0FmbWFuLTZhcFB1NEp2SEVCc1RnT0tRWExtUGRGVE4tWllfWXB5V0VlSDI5QUJubTNyamNqVzVIMF9iMTAzVFJWdjNFQ08ySDBjRUN1aGYzOGNsWkRWb3AxdXFmUnFqTEZyRXZnYU1rMWNpbEtWR2NqalYyeksyay1VMXJid3BWaVZiWTJRRDltcEh6M25ZOFVDZ9IB3wFBVV95cUxOQVJHYkVyVEREZkZHYU50RTVSNVByOTRmNlVLOHYyZHgxTjJSQ1dZWFlqRkgzOUdqLWFuVW44MUNXaHNYX012bk9CT09JbjBFejVTR2FiSVQ2QlA4cHJseDlPdWRKZ0gyQno1SFAzSm9jbmltWC1UekpfWmdjcVVnM3pMOVJiMnRCdWZzVVhtbFlFejZPWVFVRnRxcUVyYmNyRnFBM3hqUGdmN21JclF5ZVBhekxCaVN4TFZXUUZoZ2VWYzk0NnVHUHNTS0tBSVkzelN2Y01JaFFjcUpKMzRN?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:33+05:30",
+   "ids": [
+    "oravelstays"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Oravel Stays (Oyo) IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xeUV2MS10R0IyOHRIa0NIdGwtLWhrZE1GWnhwUFd6czU5dHM4MHNjYUpFOUVUVkVDaUw3ZUMtSUY0ZndNNTlkanZnSVJVdHUxM1Q2cGRxOEs?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:25+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "HDFC Sky",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Integris Medtech IPO Result 2026: Check Allotment Status Online",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vWlF1YllvUy1meHdIcXVUU1RlTzlvS0JiSGx6NzZTNmh0Sy05bjVtZjloR01hWVJtUm9NWWxZYXExMHU4YlQ3dzk0ZG43RmJRTzFjQkh1dUd0ZVoxSE1LdktzWkFkbDFBODc1MlFwY2ZUSUJFR1E?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:25+05:30",
+   "ids": [
+    "matangirubber"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Matangi Rubber IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBUEtFaXRZT2ZoT2JqUmF2M2o2SjdWc0V4REVQT25EdnRnLU50cmtQelphajc1cVAzaEhqMXdRZ2lJNzhZOTI3VzczMTFSNTlIYkZ5Vml3?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:23+05:30",
+   "ids": [
+    "encubeethicals"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Encube Ethicals IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Tc1lMd1EzeV9lTWZiTm54Z192cnNuN2pIS3BGSVlXZ2hoMW42NmlpTE5DM1pLNlFTN0tJTjBNeFdaZE1zdm5qZnRDdmR4WjFaR05ya3JWUQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:19+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "ET Now",
+   "tags": [
+    "Listing"
+   ],
+   "title": "Monomark Engineering IPO listing: Shares make strong debut, lists at a premium on BSE, NSE",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUlFmc1pwSi0td0ZjRFpZanJpai1lSl9tM183LVhMclhROENpYVRKUGVQS19oaWZ5eWpBYjB6WkdmWTFOMDk1R1M3azd4UEVFc1d4WHBudXFiYk9odG9FXzYtZkgyWTJfNW9uMmMtSU9taW5QMV9VdjdMOFFibjhSYVVjQ1BRdFktbXQ4ZHpzcFdCWjRzb0ZxbGc3cEhyVGFPbFhFdGwwZG5MMll4NkUyZklmNHBMNE91a2NNd2ZZOXVqSW5zcEp6V1V2bXpNdUk2NndOc3N30gHbAUFVX3lxTE04LXJBay1Rc1NyVW5ZMmFQVFQ0VVZuM0psOHZKMUlmQ2d6V1Vnd0NQUE5EbHp2aV8wRExCcnBTWDNtc3daRExvTkJJeFcxWEtvMDdIUmcyNlhVcHVYcVJGOFVtU2pqRkRsWW1GdVJYMUpjZ21pNnB1ZDhwNUxRTkU3T09xXzRtektqZ3R3ejhnTlNKV3VOTnJlbVowRm9pR1FqZW5zUm1yTl9SMnFhcDVwVjBZYzhTZlhWTUhsdkxxSjluWVhOdTh2Yno3cjhfdThoQ2FYVWFOY1g2TQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:18+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "scanx.trade",
+   "tags": [
+    "Listing"
+   ],
+   "title": "Monomark Engineering IPO lists at ₹77 on NSE, up 18.5% from issue price",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVWdHRkJNcGFiVHNUMW4xdTl2cVFaLVo0Mmw3MURsNHZjUzhkNkctR2VCSXdQUE1FTUg3XzNUNmNfX3I3UEhRUEtINWE1ZnhYZVhYd0J6dGpoTlZyM1dpSlc5SEs2Rld4N2l3TTlFbXVqTk9lODJWTnBtbUc3RlBOUmIzMTU0ZEFscDRscXJGenF0cDhMSFFqSTF1aDlTYXJKNWViMDhwR2hBNjZ1WHZ5OWtib240MExjaTZ4cVA2MFU1STRhUmRvMEMtakV3WWcwZzUtYzJUcnY3cGs?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:14+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "NDTV Profit",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Milestone Gears IPO Day 2: Issue Subscribed 17% So Far; Check Subscription Status, Timeline, Other Details. Should You Apply?",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR3VuYzlNblJRMk5jTFNJQ3E1eml4UzdGWG4ydzFBX0xMQXN1ZzJiTHNBSGJKOW5Cb3dBeHhSMGt1VzZJMXg4ZFlXZW9QSGpHbkxjX01QbUc4OEFoTFhIS21odU1TOEd3Y0pfRzBNbldtOUJpX1VHNWNMMXhteFhMWl9zN0pWSjhYa1J2amJmdm0yOGpVSGxQbkxzdk9GUk83M3FzVDJuczV0ZjhpUWxZRXVLSFkzWDFlTkszZ0F1SGgzYk1LdWJ6cDU5cWFDYjdsVVFLeHpaazZ1SWtBNWpqZS1fTnRzaGYxY2VhcTFsMi1ISk110gH8AUFVX3lxTFBmUWQ4TkFxTUZsYnJ5NHR5c1RVa2tIWmlPZm04NzJkNUNoaDhLaDNWYW4teExmQWNYYnZ1ZkpEODU2SkVWaVNWWVM3VjBSQ0RhTm10VnVuOTF6Ynk1Zks2d3pUU0Y1MncwbGM0dkg4LWpzRXEtb09YMU1rbHBKWTU1UTZfN3VmMjctWFBuZ29FUXpucERoRmFxLXdIZV9JQUZ3M0NwaW1VcVdJS01XamVOS2JSYTJuUE1iSFozRThLbko4VmpMbU1YelhpUWU4X0xxOGtjZmZ0MEdLYUxlTVA1VlRwS080c21rQ1RKbUdfeGFXbjlQUHlKRXNneQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:12+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "CNBC TV18",
+   "tags": [
+    "Listing"
+   ],
+   "title": "Monomark Engineering makes strong debut, lists at up to 24% premium",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMkVZdzBZZlVCcXd2eFUwd2pCZUJRSnZkMzZCWVV4YVhqZ2c5Vjk2QVN1U1JnODRVQnJmRkREWWRzNEx6cmxuOTlUVTVYNExGaFJJUUVUem53ZXVSMlcxS3NLMzMxQ1dTdThFZlhrdFRxcW40X255TWlyOW80enFuTTdqZjdtaHRZR195a1ZQbDltWUw1bFFYRmppYUNXSUxaU1pheFVaT2RYRWp3bEdBMUdtOEVpaXZEU296MG9uYWNyZHlmWnZJ0gHHAUFVX3lxTE0yRVl3MFlmVUJxd3Z4VTB3akJlQlFKdmQzNkJZVXhhWGpnZzlWOTZBU3VTUmc4NFVCcmZGRERZZHM0THpybG45OVRVNVg0TEZoUklRRVR6bndldVIyVzFLc0szMzFDV1N1OEVmWGt0VHFxbjRfbnlNaXI5bzR6cW5NN2pmN21odFlHX3lrVlBsOW1ZTDVsUVhGamlhQ1dJTFpTWmF4VVpPZFhFandsR0ExR204RWlpdkRTb3owb25hY3JkeWZadkk?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:09+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Atomberg Technologies IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:08+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "Business Standard",
+   "tags": [],
+   "title": "Monomark Engineering shares list at a solid 24% premium over IPO price",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObWxnbGlKLVdPcUZ6LUpnenhFWTZMcTRvTU51UE0zMnBXT09BZ3JlUGtZU0c1S1oxNF9fUVhvc1g4VzNndkhNVnNydkphWG40Uk01Y0RNeEhtbzhMZ0oxLVc1NGRpUkN6ZGNMS3lTZHpLaFpaZkMyRXpDOFRXaDkzS0wzVVRaZVJ0ekxzNndzTGx3dXpyZGJUYjBtQ3cxXzRUMGgxMGdOQjNKeVBHcUwtUmNuNm1scWZsbk8zNGNDT2VCWmxkWEN3dzlJWnhpU0dORHfSAdcBQVVfeXFMTTlZSlExbklNczU1WjZJT2M4LXRzcnpBTU9zdFNoTERwbU5iN2lOcmt5TzdMSXUyZ1F2SnJLZ2RkWjZxZkdzcVpCMGxFdm9BeG96V2VPczQ2aVJ3TVBlM3RKZmU5ajV3NHpIVEFNSERRN2RsNUhFd3dnOE9WTHJFbEhnYk8yZGliX2dGTkRfMzlLRTQwZXZmV3hfd1lhQ3JSN1RqU3l3ZDJ4bkFyQjRITEVSazhvT3RXUzRZeFd5UzlPWGVKbF9PN3d3WGZYVXc2SnhicHlIVVU?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:07+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Mehta Hitech IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oT2lzWEluNHpfdmNYUXVibDJ1Q2tyOFlzZXF0X2RMdk9lSTg4ZHFJaVg5T3pPVU16MmdjcmsyeEJwTm9TalFFZ2E0akYtX2hiQnFxVEZuOVBUMG9KNmpaWktR?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:03+05:30",
+   "ids": [
+    "socialworthtechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Social Worth Technologies IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhSlZWNzBfNzEwVVFmTHJLdzJDWUVRLWp0aFFDMW5FYS1lMlFpNVprQ1pwUjAySjRLOThXejJoM3ZIM012YUR0SWRORzVnSWMzNHdnS0ZTVWc2Z1pJRWozem8yU2poSUJ4aXc?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:01+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Go Fashion IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wTEFVSjNTT2gtc2J2ekFiX0d0dGFlOUpjQVhlUDJjNzBxcmFNNmtNQXUzaDhYM3VJUU5JNThsaWxQNmRzNDNNbnJUcUhaSHFh?oc=5"
+  },
+  {
+   "date": "2026-12-09T10:00+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "شبكة تواصل الإخبارية",
+   "tags": [
+    "Subscription",
+    "Announcement"
+   ],
+   "title": "Gujarat Victory Forgings IPO Day 3: Check Subscription Status, Price Band, Timeline, And Other Details",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tRkctUUtlRDJLOVFoSXBVLW5zRzNBN2tNazhHbllaN1E5SmVzR0lubzFyYjFTLUZuZjh5R0tBbjdsUUhTaGo5dkV3R3loVmZScnQ0?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:57+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "Zee Business",
+   "tags": [
+    "Listing"
+   ],
+   "title": "Monomark Engineering makes strong debut, lists at 24% premium on BSE and 18% on NSE",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNmpvX1J5NzByR2ZTbWFnLTBzTEhMRGR1LW1XLTZWcmlUeVNUUWZKV1ppYmxUMXRzTFIxTnhwSUJ2RGpHakswaUsySXBadnd0V1dHS19QVDVJd0xDY1QtOHNFT1hhd0d4RmVQOE15bTVNR1VQbTJnTGc5YVRfbG9YQURsa09qUm0xNm1nanZzYTBqeXM4NkpTYUZGejZIVmt6cWFaZEdudEsxVGFsZGFub09pU29ZR29QdzlYNlFEdDUwWkdjRzZsQTJUMA?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:52+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [],
+   "title": "Monomark Engineering shares list at 24% premium on BSE — should you buy, sell or hold?",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNHZNR3R6NXZZWVM4bFFxZEpodDAybm92NjZ3bWJhZDdFYXBwb3hUR1dYNldOX2lIcFA1MlhqUlREVEFnRlVMZTdvTDNrTWpWN0FGYmtGQUtiY0ZmemxJdzcwREo2SzFzWW5tZU9Ja2dqbUp3dmk3ajI4OENGTnYwd011a01jOFhGLTNtd1c0emp6Y1pxalhSVHBMekprd21hVWdBeUJiaHk0b1d3TmRCR1d3MUpXNVRob1ItN29YSWljSUxMbU82ejhxOUZnSHlFS1QwUHhSYklNQdIB3wFBVV95cUxQZ0MxXzRKcjhobVJyNUlmQl9tMHNVRHFKZm9WOUVwQjBJUHpBaS1uVWt5ZkJmRFZXOXB0ZzduOWZFT2lrMm9QbmFkVmk4YmFuYWQxc0VuUHNLdzd6VmdMeWZiWHJnUXlDV196V3c4bkVpdDgybUJsdWpWbm96b3djREJ5VmttU3dIX0V3UEtrMnVaeWpzZVNLdzlfWVI5QUQ0alZJVTh1NXFhV3FQYVRLanZxS1ZHamF6YlRXa2hMTXhqVWY2Znl3ZmtkT0xRYno4WmY0NmRac2xGNEh2TTE4?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:47+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "IRFC IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Sc3ExOGhFVUF2Q1pzNFFYRjBING1xdkdqendjNnRTdWUxazZOWkgtMGFiVmIzekJSaFVQcHY3MDlyQTNQX3BRdg?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:34+05:30",
+   "ids": [
+    "lalbabaengineering"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Lalbaba Engineering IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPWDc3Rl9RNHQyTmtwWXprSldBSmVOQVBEcjV4XzNCeld5RE9JNHBnbFBSdjVDMHh2dGJpektiTDQxbGFuNkhKM1VIVHZYNE1CNEV2ZUZsWFk4dmtR?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:31+05:30",
+   "ids": [
+    "socialworthtechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Social Worth Technologies IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5dkVDZ3JRNUQ0NVVDaFlpRGplYThveVhwRGFEUEg4emdsNGtMOWFvUklnUlBMdWRvakc5VkE5NEpvdml0V1N2OGExa1ZjTl9yRzNySkZiQVc1V0ExYnFmQW5Lelc?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:30+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Trade Brains",
+   "tags": [
+    "Allotment",
+    "GMP",
+    "Announcement"
+   ],
+   "title": "InCred Holdings IPO Opens Today: Check the GMP, Price Band, Allotment Date and Other Key Details",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdTNldkNwVTdPUVZiUHU1Ty1FVVpFUXpjb01ldEstUF9XUF9hUVF1UG9Jd2RWVTc3aGx2UXpUeGVVX2U1NW9OdDhGRTVwSl8yY0otWFdJS3VBNVQtaEZlRi12d3VUdlNHYTBvZG9wYXlEUXQxWHhjNDBOdTZVRUZzb3dLVGtxX29pZU51OTRHTDhaM3VuT3ZOZnVfeGZKQlBGYndpQ0RRUmkxbnhNZTgwdUZNSkg1ZEpkLVV6ZFNHSDhqNlRTOXdCaFotd2kySXJpSGg1NGYyVQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:29+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Latent View Analytics IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mV2FRTTFZTWdrYUFZd1htWGxvQkV4SzZTaDdzSmZ3ZU1oanFuUXRZZ252OTI3MDB6Q1g4Qk5lTnR4dzBhWDU0NERCbVBHZzdYXzY1OWl0T2x0OWYwenVR?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:29+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "DAPS Advertising IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DSlRlRDNMeGdSN2d6ck9mWWFBRFlxZFZMS2Q3VTZtUzMzVkFLdF9JNFpwdTQ1Q29HenVTZWtzS0ZGZ3ZwVU8zMkFDWUtPU1pPaVB4LWl5TVA?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:29+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "InCred Holdings IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MTjNOb1JMV014V3Zsd1h6OVo2VTJlc2l6bTBGOUQzQjVTYlluQUlYVmRhbjMzTUJ0TERDUmxOTFZNVjVxcmpNTDhBSkRYLVJhRGl6QmZhWQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:28+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [],
+   "title": "Atomberg IPO: A91, Jungle Ventures, Inflexor set for up to 14x returns in Rs 905-crore OFS",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNjlYaFd0Sk9LZ05ZbzAxczN6QlU1eHFCZy1kSmhSM0ZIRDJ5M29VMTZsa1NuS3I4M296UXRSbEFvblVLZmNLM1RwS1NaS0ppMmJTOGQ0TXNaWE04VE0tQ0RlYnFHR05wc2t3SWhqZzlpeTdabjhyM25SbWR0WE5GZ2JiYkNBS24yUXVNOC11ektUTTV0ellDeFNTc3hLR2tGaEUyU3ZuTVNNa012UGpQSEY1WkdvSS1DVnlFWG0zSzhlMWRlZjVBVWMtX0JFaEFmZGlfakJMZEd4ZG42bXNhY1hpSEgtOTTSAewBQVVfeXFMTkkzV1dLMzZ1SE5UbXNFb0RPdHN4U0tIYll4cVluUW80X1Ayenl2YWlaaFBsMVRwOS1PdEtvRldpM1c4VURhbHlNM3N3dTlTaGR0bnpnWUpNNnJzam10bGo0YUVqYmpTVHV5bFF2OTJnRUw0QjZJLUw0bUo2Tzctc2dIel8xX3c3MWtfZ2F4TFRKU3FCeEFzWHpQTDZ6MF9qUXF1bGVNVHBDeERwUWZCZlR1VVZOSm5nbTBjTVduUUFZbGY2ZzB3ZkNZZXlwZ3VHTUc5aXRGUTIxVXF0c2JlbHI4UjFBTmhXaXQ2ZkE?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:24+05:30",
+   "ids": [
+    "integrismedtech",
+    "tmctransformers",
+    "travelstacktech"
+   ],
+   "kind": "news",
+   "source": "NDTV Profit",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "IPO Allotment Today: How To Check TMC Transformers, Travelstack Tech, Integris Medtech Status? Step-By-Step-Guide",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORFVsWkZBSHpIQ1VVSDJudzkzZmVVdVhyYTl6RzF0OVFyZjdDb2pOUW9ZNzA4ZlJJNzI3cVEyRHpGRUNHclVxb1dxbWNtTzNkUlN3bDRuUXJXNGxsTVMzTEJaaDUtdG5aMHkzbl9aaGJUSGprbFVsUmg1cGVHdG1XM0J6NWIwZGRmcWgxLVFveEYtYmx3LUxWQ3hGZzJ6SGNTSDRVTXlGUGpPZlI3NlViZ0RDeWcwZzd3eFRqWnp0a2NmWWVHQ3dRVFV2OTRhd0xhLUlvbHQ2RnJsRDgweWJxbUhPdk9uSlFl0gHwAUFVX3lxTE9MRkpxWXhSYlFYZFVTLXM3dnJjMkF3SUYxZzdQVTF3OWh3Qk0tUWVlaU05M1hlcmpMaXk2V1EyUXduWElFT0ttYk54bWI5enJPWXdtRi02Vk85d0N2ZzRsMnpXeXk1Nk5nU2N2RUZQMmVhNHZ6NFFvN3Y5WXVvbjFYS0JjYzJwVEQzMUdZSkQ5OTh2Y1U1ZVVfTlZZWHg5NHRRNE1IZTEyLXNVZE53SVpfSVZPVHZ2N2JOclAwbnN1QWY4UnVrVk1oYV9vaS1aWWt3ZWFpcHhmNXNpLWNmRVl4cldGMjBtc21rMUNIMlZabQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:23+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "Siliconindia",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Atomberg Technologies Sets IPO Price Band at Rs 120-127, Targets Rs 6,969 Crore Valuation",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbHZ1cU1zM05sS1JaVTh2T2phelA5ZU92MUxhcFVSdWhvQ3JGTlVVdi1VMVdfTS0td2ZnWjhjQXk0eERfRHJZUEQ0dFVoTEpqeGZCVERtbk9QTm83TlJYdkQyVzlkOFktWVBnOG1BdVJVTjJHV3BJYXlKSnV4SEtVV2ZHekVWNjM1M3FzUzhkWTRjLXNCZFFaTlRIcWlHTy1ObTVERVlXdUozMkNUZldUNEUwQ0RGY1ZaX0M1Z0FkVXU2dHoybERuWWFKTTlMdGRLYl9QMlJWbERUb2NrRTlSYlE0V1M?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:20+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Business Standard",
+   "tags": [],
+   "title": "InCred Holdings IPO review: Brokerages cautious on unsecured loan exposure",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVDMwX2ZnR0RGTnJfb0RaSXhuS0hQZU84YXpuVEh3cXJ4VVBwTGp3a0kzcnpMQThSSnJYcG1XakN3SWlOOVd1UTd2SWhxR0tqMnlDemJoZmN0SkVmZ2IyWTFtSms0WWNlcXJXYkNGVHdFRE10SWlJRW1KaFMyNzhFdUphQVhyZjFTbzNMZjc1RFAwX1VXckVXb21obEZCQm5HVEdhekVhYU02OTZEa2hiQ3dtMzBBUkw5Mnh3cEZ6NWxkakExV2VpVEx4TmRKa0ZBMFdkQWxBZ9IB3AFBVV95cUxOckk0MkJJV3RoaDFJSEY4TmxSYlJqSXJSOXlUUmNVbUYyQWFyRmY3dFhHbG1pdktxWUZGZDdsRWF3MkFKYi1TUzQxcDFfQUlWTXpsMlZmSEtuUV9UaDAwZmhVRHpSMzVocjBJTW9YcnJKaVNTOWwxakRfOVpzd2s0MHRXU0RtZVdoT3kyT2V5Mnl1c1RnRlhrWk1jNDUyQ3VPYno2STRPZnpYWkpLdHRfTFdTTmcxcDRZQUJpY3c5THBLM3k2MUloWXk2UGljS1BfNGJsV3BNNWRJVmZq?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:20+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "شبكة تواصل الإخبارية",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Incred Holdings Day 1: Issue Opens Today; Check Subscription Status, Timeline, Other Details",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56WXEySUpmbzBRTFVEQ3lmbjRTWmpCZVdjak1RN3dIT3VhM3dQU3E0RndsRnl0amt6Mk1hMmhSbFBYNGlvWklhM1JMbkI4Wmh5MUFj?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:12+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Business Standard",
+   "tags": [],
+   "title": "PhonePe swings to ₹201 crore profit in H1 FY27 ahead of planned IPO",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU1dVZkpTTnROaGV1OHpUZUlGUmtIVThNdE12ZjNUanB3dW1yck5ZUXdvbmRRUUk5ZkVqWFNZbnFVSmdvRUZrWlNvWDJUTHo0U05WNC1kTzc2YTJoRFp5U3lxYnF3N0NLa3NNX0o5bVZ2Q3N5NHFpVXo5U1ZwRHhJMWRxc3QySFdJRVROWVpxUUdGd2RuaFd2VDlQa2dWTmdMUmx6TDRYbkwzLTBvZjRRbklOUmZ6OFpSQlN0a3RaYUZ4UmQyZDBjVnhTQdIBywFBVV95cUxPU1dVZkpTTnROaGV1OHpUZUlGUmtIVThNdE12ZjNUanB3dW1yck5ZUXdvbmRRUUk5ZkVqWFNZbnFVSmdvRUZrWlNvWDJUTHo0U05WNC1kTzc2YTJoRFp5U3lxYnF3N0NLa3NNX0o5bVZ2Q3N5NHFpVXo5U1ZwRHhJMWRxc3QySFdJRVROWVpxUUdGd2RuaFd2VDlQa2dWTmdMUmx6TDRYbkwzLTBvZjRRbklOUmZ6OFpSQlN0a3RaYUZ4UmQyZDBjVnhTQQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:08+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "NDTV Profit",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Integris Medtech IPO: How To Check Allotment Status? Step-By-Step Guide",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUlRLWVYTDBCTm54OVoxcmpPMlZlNVhiVExFR01zbk9ZcWJ3SmFZQkpsQV8tbDhicmY5elJMMGI1QXRwRG9mWjhfMjMwR1FUT1YxczNEZzJJNHZKOWV2OEh5Vmp1ajJPNjE2TmRhQ1o3Z3BWcTFiOHZpbld4b2RRekRnV3U4bGNwRy1JVjVScGlEZ3laX2EyNkw3VVE4TVJfZmltdHBjTXdUZ0p3UG9hN1FPSdIBuwFBVV95cUxOd1J2dHhuYW9JOW5vWC1DWWRvTVBQRUF1QzB1YmlVTUQycWo3a3oyc3VQYk15YWZOR0xEX0JadzUzTWR1WVBIUUpwUVpjbzhJbVU1VlpPVjgzWnItUTFUMmlaRGVFTjlVY0Yzekx4X2U4b2tVbW5Rem45cTlyOWtpeVNjUVdiSnNPLURJTkRRSGM5d1NBcVFwVHFYVTIxaWpFSl9lLTl5ZjdFYjVEeGNwVDh6aG9sMFp0V2xj?oc=5"
+  },
+  {
+   "date": "2026-12-09T09:01+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Business Today",
+   "tags": [
+    "Subscription",
+    "Announcement"
+   ],
+   "title": "InCred Holdings IPO opens for subscription today: Should you apply or avoid? Check reviews & ratings",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMzRqTE0xYnlmNEkzY29wS3hvOFUzbGZrajRaZVNOSlIxWFQ1Rm1aSmE2STgtNElpUTdWdENEQ2czdnJBSF9Hc25MRHFMR1FjbjRYZFB0TXoxbjBhVW13eVF3ZUdhamVSamZpdlItR0pWUm83SndvOWxPVmhzdG9uLWo5cTZUVVdOak5yRHRyOW8wQUhNMnoxbG80REs4YkxMTlRjNUh5dFBBNTdrU3pnRHc5bEpnc0RvdzJmZ19zRENnRnlZanljTERWalRUanFlY2FTYzBITVVhTXJKQkZvVUpaVjllZzVXbWZjVHBtRzNzNGhKM19IcmxNTmRZVXJUTlHSAYICQVVfeXFMUDM0akxNMWJ5ZjRJM2NvcEt4bzhVM2xma2o0WmVTTkpSMVhUNUZtWkphNkk4LTRJaVE3VnRDRENnM3ZyQUhfR3NuTERxTEdRY240WGRQdE16MW4wYVVtd3lRd2VHYWplUmpmaXZSLUdKVlJvN0p3bzlsT1Zoc3Rvbi1qOXE2VFVXTmpOckR0cjlvMEFITTJ6MWxvNERLOGJMTE5UYzVIeXRQQTU3a1N6Z0R3OWxKZ3NEb3cyZmdfc0RDZ0Z5WWp5Y0xEVmpUVGpxZWNhU2MwSE1VYU1ySkJGb1VKWlY5ZWc1V21mY1RwbUczczRoSjNfSHJsTU5kWVVyVE5R?oc=5"
+  },
+  {
+   "date": "2026-12-09T08:57+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "ET Now",
+   "tags": [
+    "Subscription",
+    "Announcement"
+   ],
+   "title": "InCred Holdings IPO opens today: Should you subscribe? Check price band, lot size, and other details",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbUkzNjN5Mm1EdHhvNzJ0UFNGRXZCM2JDbWhkOGZVZ2F6NmJMTFpVQ1Z3T1pPcjRESjhmUGNaQ1lILThsRk4yM1NzWFUxSzdDWnNjT21aZEJySll3Q3NGbFVXYXZldkdjMjVIZTZaSDd4NzhreEpQRnYwY1EzSGZ4c0U0WGktZnp0R1JyaHowUjIza1EtTGpWaWdaX1BRQ1VrWjhqZ05oZFNrZnhVeUFlSGctdFAtZnNiWTdNd2xJWlBqdlQxcVUtcElSdWNKRGlwWGc3LWNORE5HMXFSa3NtOVZn0gHnAUFVX3lxTFBGUnRZTG9LaFNoTTFiRTZFbjU1SDctVVFmcDctdDJWRWJTZGplc3NwaFpFaUx6OVpTSFpoRDFWREJ1QW96U2hBX0gwRzFSSkxlSGxBWHpvcGpkcGVxcHJNeUR2UjFIMUlGWERvZGhkQVI0UmNOSHlLTjdFWnkwa04xZjNOeFl3WXljdTQxSVRJcnZMVnRXcFB2eUg2TFRoTmVsc05VVEwta0ZQc2VfaERZQmRsU01JU3dHd0FMcTZfZWp4WnMwRFlGMjNYNTNmajlkMEtia0M2bkE0VFRiNEdjTm1IXzZYbw?oc=5"
+  },
+  {
+   "date": "2026-12-09T08:47+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "BusinessLine",
+   "tags": [],
+   "title": "InCred Holdings IPO opens today: Here’s all you need to know",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcHVnUXR0bUlpRlM5V3RUek5laDFMNkt5TzZIZzdqd1BwQmd3NzQ2a0F1MHhTVnhKN1BKVG9lb3dSVjFqTHI4dG1lN1ZJbGdkdXVURHl6UlpDQmhVaUVVbkxkLVNQWFRUbmY5N3ZILWdsalIzNkg2b1VfdTM5LVluYnhtTDRDVGNOZHd4Z1BEUTRBUUJwMkNzVGVsRklBTi1kNWlWbEk1TGZTVEFnNnR4cWVwY0NVOTROdGVlOXNYN0TSAccBQVVfeXFMUDhFTFpfUnNfM1ZyOWNmN1RTd1RDYVlMZmRxd25zUHVKVG10bjQwd2dZNi1WTGZKdGNwVGFadmxuNXdDTDlVYUJJQ25Fd1lkMnhMUmtSeGo3MlQ5V2pVdWwtQTJtZ3JjMmFoQ2plM01hNWJ2ZnZsMjktZFNBZUItQm5DR1FLSDNlRDlUeFhsYUFyNmpqazc1Nng2OFFIcGVNN2tiM0NrVHFtRG5fREJOQXFWZkdycXdkc0MtQ0dyb3NRVDlpeUVPMA?oc=5"
+  },
+  {
+   "date": "2026-12-09T08:46+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [
+    "Subscription",
+    "Listing"
+   ],
+   "title": "Monomark Engineering listing today: Shares to debut after 139.82x subscription. What brokerages said about",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPdHk4NUFDTEFKTkJXc1JESTFXSDh2cjlXTGd5MkpWdFM2azM5NzBqc0MzZEJvekRiU05DbEh2UHZBYUdlZUhTQ29IbUtVd2xJbXJmSS1KNFFJTXJJdkVPNEJfY3d4YXlvZXFWTU54RktuSHFaR0E5UzFBRkVzN054c2JKZXdwUWFYVEV2ejhlaEhJbkNqMDl4cEEyWFdGVUlsUGN6S0R5WGY1NElya19hUjI1bEhxQnF5MWhySllVUUJnS0RqR00zeW9xVksteE4teXhkZFZEZzNib0tCZzdMQnp1LWhPMHBabHVOUUtJeTBObTZ5ZnF2b2RTaDlhLW1xR3F2akI3NzdQMk9KRm03S2E1T3lHNDlqMERNZVU4eVdkUdIBpwJBVV95cUxNQmpHYmJyM1czZzZERE8xTVRDSDFwS1pLV1BOUWEzMnpfdGV2bXBEcWlqdjRVTkx1NXJrc3RQSm00aG1OV0h5bnNxbHk4blVDYXJXSi1NdVo4QWlPVS1WcTZKOU1lNFN4RVpGUzhUUV9vNGlvN2daVWtDVUtZRDU5LTZMUlhTMG5fYU9tdHVoNFNabFVGM1VyUEl3eWkyd18tbkZLTURUZEsxalB2M3ZVTnZBOEoyUDlzcGJCVXJTV3dYUW1HUWpLQk5YZkhvQjNQZXB2LVlTd29rbkZWMk50Z3ZhOGdIVFNzMDdRM091LXlWS3RTZzF0TEZuWnY5WVRocFlqRVEzSjE2dkY4UWpsTkJNUFlqMG14VTFrWDh6R3dFWWxpeVNr?oc=5"
+  },
+  {
+   "date": "2026-12-09T08:32+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "KKR-backed InCred Holdings IPO opens today; Should you apply? Check price band, financials and brokerage v",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeEtmdnNnM05ueXlsSldndTFyWUdheVpONkx2Z2tWTDRxS2w1SmtGSDlMZTFObnVYUjJ5TklDQjFlUEMwNEZ1RGFJbEZUWnJRakZTd1AzRzhfVVhHVFV5VmlldnQ2bXpEaXQtSXFzUWxXdEJnVXBSSTJ4cGZtWkduZEljUW44UFhpdDJmLTZFMWFDN0tQRDJWUGsyOHRaN3g0TG1HbmtNYVRveEgwSXlIOTFtTlNMbDJheHlndDF1R2ZnSnBfTGJQOHdtR1FxVk1kUkRuVTFkajAxcWZtWU04b25EQmNJNzVZbnNubjBNd1BkeUNDdDVreGxTSUZrUUlySnVHMm9tTnJmM0nSAZACQVVfeXFMTUM0UFNsbVRSTXFRT2hHOFh1dVR2eUJDT2ZFdDZRV1dSaE1sUmtpcVpsM2djel90T1BULWhVZ3FvVXd1Mlo5c0I2SDlkam1mZUJiZnd6V0VFdG9zOGVoODdIRDc1Si1Fd2dxSW50Y0xsNWNMVnM3bXRfd09qNGZvX0tidmN4LUlHWnlrWjJFQThzanp0NHVTNUt4cDFSbXFpV244aVdwV1ZVQWhsRVh5WUtkSzRSemd6b01DbGVmU05mSXAybDRqWGYwYmFJalg0c2dUaW5uOVl3RG1UbHNPS2s2NmQxRnlyZ3g5Ymt3MjlOUUhJWXNBdk0xT0ZpSjFsem15dXhLeF81X1JDaXkyNU8?oc=5"
+  },
+  {
+   "date": "2026-12-09T08:31+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "News18",
+   "tags": [
+    "Listing",
+    "GMP"
+   ],
+   "title": "Monomark Engineering IPO Listing Today: GMP Signals 20% Premium; What Should Investors Expect?",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORkxZQ2RZQi1wdGk0YmNYWnlSRl9qNE5UZlVOU3QwQWFvZmVPWDI1Q2xnUmpGV3ZRakllUzFzRTBTdXA2U3ZidUxWcFItN3d5TXFiLWk4NXdKMjh6QjY1UWF1S3RpT2Q1dkRZZ3hPTmlYNUp2dm9WS1Ywa2djUGpZVllPclNqdWRNRHoyLVkwODZCc2VSS3c0MlJHODdGZ2RGZ253bDZvM3otMGxkZTBVSzgyUS1ENGxtaWFUSzl3VHo0UTZmTXJ2Ym5qcE9YT2lRN1BncFVSbVdIXzl1ekHSAeMBQVVfeXFMUGJXckRRalpLdDNqYndhQW54UXBIYlRlT0dkSm13bzVYd2F6MmRpcXFSNkNfMlEzOTBYRWM0VGx1U2tpZDJiaEwxZEZfcW85NFFkUW5nUXJJd3l2M2J0dy13OTlMZWhXU3hHb0NfX1ptb3VRWjFndVF3TTg5X2hDOUxmc1NCZW1FdmpqZmJwOTdkcWVacVY4ZjdIN1FjbzRBWjY3cl9RMGhvVVJUbnlTLUlGWXNmUjFPdkExTVZweDAwQXYwQmdoZk4za1RNZ1A5Rzc5cFE2MEtXcmc5Z253d3NPNnM?oc=5"
+  },
+  {
+   "date": "2026-12-09T08:17+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "tags": [],
+   "title": "InCred Group may consider entering insurance business, says Bhupinder Singh",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUFVoMjRscVFkWUhxVUZSNzF4X2dkU2s3Y3BzTW9YS2dud0JzMm9RU2o1a1RkbzZzakdNWkxVN2JqTHdEWjBpV3d5WlhTWklObzMxV0dQTnh1cWRLR3plUFNiUXdsNmh5b1JuamhsU3pfQzQyTGl4NlBQazZtenFuU2pHcmQ1THc2TVdQOUJSMWZfamc0emlnMjJrODJzRy1kZDliWTN1Q1FsZHczSC1EeUZEcF9MSVowcmZSS0NOWXN4MnpKQm9xYWZWSHkxV0FB0gHWAUFVX3lxTE9mYllPdWc3amhVcUlUdTB2TU5rVVRkdHpmT2pZUXBqMlZVVU9pc0FrZzFlR2hBbXpDbG9OdE5oT21wTXdPblhYbW5QTTdCZ3JxZ21scnU1UUdCRUlPOE9yVnRQNmNMQXBIanU3N2xwbjMxY05OZnJWdWJoTHQ0cDJCbEJJMVFQU0ZHRFJ4MjgxYU1CRG5vdlRNLWpQY1NZblphb3h5VGVSQTVZMm5MaXpHTHlqWVQ1Q0xkbXJPR3h6QUlwZmw0VzYxVmlVbFYyUlE0R09HMFE?oc=5"
+  },
+  {
+   "date": "2026-12-09T08:08+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Monomark Engineering IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRa08wTEFTb1NfS2gyQ2JPNHVfeHR4UlB6cTZTaGcwZXBHWXpjdlN6VmFZMGFFdXhDWm4tZU1jRmREakQ2am9VVi1MZzFuU2RYSWhJb1N3bHRKNFFzckE?oc=5"
+  },
+  {
+   "date": "2026-12-09T08:00+05:30",
+   "ids": [
+    "lalbabaengineering"
+   ],
+   "kind": "news",
+   "source": "PropNewsTime",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Lalbaba Engineering sets IPO price band, issue opens December 10",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVVFSSy1MdVNScnh1a2VlTzd1NlMyb01QMnpLQmNoblhBeFVKTU1PRTNNeFFJbzdXZ05Qb1N6TU5UcXhiUDFkSWpUbmxJMklQVDhLTkxtZzlZQk5JU3puRUJPZEc3ak82NW9JSERFNHRhNUZuRjhGWWdpNVFrYVA5SUdjM0s1c09IVnNCaWFJVkFpWHJzMUdubEM1S2VTRDhYaFFXbldTMDhKWHdBYkJ5YU41ZjRoQQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T07:59+05:30",
+   "ids": [
+    "tmctransformers"
+   ],
+   "kind": "news",
+   "source": "Upstox",
+   "tags": [
+    "Allotment",
+    "Listing"
+   ],
+   "title": "TMC Transformers IPO allotment status: How to check online on NSE, BSE and MUFG Intime India; listing date, time revealed",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOT2ZyVlppNDJhVlRQVTJ2ZkVLcGZNSl92dkZpSmVOSG1IeXF0NHJ2dkN2c2V6Q2FoS1BtMEJpTVROb0ZoQ0xJWVJNT0lCbVhORGRfeVRSeENvQ0liRVduRFh6N1VtY0Z1VUFqWmFfZ3VRS2lUSHFfSVZPNXJoUF9iYmRLWFJoZE5PbDlBa2ZEQUV0YXVXeFRxSXN4aG1DY1MxZWFQejVjZUgtcFplNUVua2cxbFNpOHFucDczSV85bENHcTF4UDRkZnhjRU1QM3J4cUtMRmd6V2k5TWhSQlFQcksyUTYtZzRSc1JRcl81dUhheW9kYll2TXBEeDlaNlN5NEdz?oc=5"
+  },
+  {
+   "date": "2026-12-09T07:48+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Integris MedTech IPO allotment today: Here's how to check status online on BSE, NSE and KFin Tech",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPODZFUFJmcFpvZG9kV2tmUFBieXgtSXRlZ1hDWWV1MDZEbl96ckNld1BkRFE3S3lhMXJ5ZHg3N21zcy1BeEhGa3ZJcTVYbkdMUV9RRm5mcEZsR1dGRDVKRGZWbThiaE1XSUQ4OEtyZWJfOUtxNloxMXVjYWplck9kdFpXU3UxTFFOSWcxdWFMVmV0Y0RQTng2NXhOQ2RPTkhndGs3NDJlMHNzWXRBUnZNbGRMZzVFNDV5cDhFX3d2R3MtLXNzRTBZNFA4dkdUb2htRVduX25wTDZaRjFFOFdJT2YyZEdYNDVocldRcXgyVTVKUGtjSnpXdFl1bldldkXSAf8BQVVfeXFMTzg2RVBSZnBab2RvZFdrZlBQYnl4LUl0ZWdYQ1lldTA2RG5fenJDZXdQZERRN0t5YTFyeWR4Nzdtc3MtQXhIRmt2SXE1WG5HTFFfUUZuZnBGbEdXRkQ1SkRmVm04YmhNV0lEODhLcmViXzlLcTZaMTF1Y2FqZXJPZHRaV1N1MUxRTklnMXVhTFZldGNEUE54NjV4TkNkT05IZ3RrNzQyZTBzc1l0QVJ2TWxkTGc1RTQ1eXA4RV93dkdzLS1zc0UwWTRQOHZHVG9obUVXbl9ucEw2WkYxRThXSU9mMmRHWDQ1aHJXUXF4MlU1SlBrY0p6V3RZdW5XZXZF?oc=5"
+  },
+  {
+   "date": "2026-12-09T07:39+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "Dailyhunt",
+   "tags": [
+    "Allotment",
+    "Listing"
+   ],
+   "title": "Integris MedTech IPO allotment: How to check status online on NSE, BSE and KFin Technologies; listing date, time here",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPbjVickdibXdvb3VLZGQzdHFfYmNGNncxa3kxdmxLenRHa2xNc2U5Q2MyenU5ZXgyZ2VzZnVyLVBvaTBCVDAzVFNMU1lHV3dmLTNaSmRheGswMW5GVHBJUThydWs3TXVDbWFoclNYekVOYVhKV3hUdGJaX0FyRzdheTF3RGJSc0hQT0tjY0ZDVTdhcTN2bm9BcjlhT3JZSmc2RGFtTmI0T3BURXpUdk9yWUw5OTRGUkRsQUxqVkxLUEE4dDV1dmdvcmo5UUVQX0dNVmd4T3d3WGhnaTVQVEFuZUZtMlBTc1pfYkNMWVhFMWh4b3hqaWdyQTBPZ291NEFzTkFhVlBEUkhLU244S3pCRlNHOHlHam52UEROSDRR?oc=5"
+  },
+  {
+   "date": "2026-12-09T07:32+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Integris Medtech IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lOVdYT21VNW42b0tpRkxscWNwdTNRRFhOM3dEX09vclVoMHlINFc0akNlUVp6WTJNc2xtbEZCOW4tVHhTOXR2VmxaYUloT3JfMmdlS1J6aTQ?oc=5"
+  },
+  {
+   "date": "2026-12-09T06:59+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "CNBC TV18",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "KKR-backed InCred Holdings IPO opens today: Should you subscribe to the ₹1,494.05 crore issue?",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUlqaW1MSmh1dTF0ZUxNNVFOaW1KX2dEZUNOWTdzZnFhZG93Nk9TMWthYUQ4WGJSdW5CUGFXU2p1QVRFcEIySEZtNU1fcG9US0NHNWhoRkhsUGFkNHZ6dWxPQl9CUUstaW5fbHZvTDhMRVZTZkRyWTJiODJkTEtBNEl0WWR4OGRCUW1GM0RDYWlpM3NrYmpkV3NwYmhya05NWVRUa3RBQjhPSGRSTlJaa1F0cDdpLUR4WXlLNHpSMnItZGtFUmZHSF82OGZLSzTSAdQBQVVfeXFMUDhsY05QaXc4d1FSUXNEQXpYZnFKYkFkakltUWUtNGlpVEczZVFGT1Q4VVBDTGxHLWtOa2RCM043VllOQUxYeHZ3ZTN0dHR1TUJtZENORUNua3VNWG5GR1ZyZ1NsYlRSOVIwd0IwMEZQWlFOaHJISEdXZWtsWGJfUmp4T0hWN2F2cHVRQ1dpbFBIck1xZ29KOUtxaWJEUFNJbjVfVldmQ2h5YjFfLWpKRlhXU1M1UzZkdkZsYm1qQWlnWHQzbG5YSHpwRWRjVWdjbHFzUVI?oc=5"
+  },
+  {
+   "date": "2026-12-09T06:59+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "TradingView",
+   "tags": [],
+   "title": "News by CNBC TV18 on TradingView, 2026-12-09 — cnbctv:4fa370f6c094b:0",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sc1ZmN1VxcWs5TTJjeExFZV9RNWZHdklHODBqbVZ4SkV0TjI5T2JXVE92ajZVeXZiUGhnTnloVkVxYjdHRWt0cDZaRl9Mc1FfUC16eFRPN2pWWC1na2oxd3E2VlQya1k?oc=5"
+  },
+  {
+   "date": "2026-12-09T06:44+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "شبكة تواصل الإخبارية",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "InCred Holdings IPO: Should You Subscribe? Check Lot Size, Minimum Investment, Reservation And More",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKdDBYTHJYSk9ocTExWmMtOG1LajlUaEE5M1BycDBxdmZlS3RTTUVHU2VKcVN5WFpKdThGWUY4Z2RlNEp2cXBhZDhkRkNNZ2M0WTRF?oc=5"
+  },
+  {
+   "date": "2026-12-09T05:47+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [],
+   "title": "Can InCred Holdings IPO deliver long-term growth for high-risk investors?",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbS1iR3RpeEsyTzMtTHA4bGhMdTNWbldoMUVSbTB0cXFKSWt1bE4waThhcXBocmd4cndtMXlOdFc4MGtDRFVvWHVMcGFtSHBqX3k3bUt4VGdKLXpnZ3plZUpmcFpSeGtKUkNWcWlnT21hbnFFN0dCRGNoODdYb091cXJYZ1hQTVpFQi1ydDhZQ05rNmZwU09ZQ01Xei0yWUxGNno0QWJrRTJxZ1czWTN5YWdjZ2loM2RpUHo2aGNIamMzWTJ1Sks5MExkbFA4VmZ3WnlVaEpMY0JrTHdhOTZOXzlOY1RqTEs00gHiAUFVX3lxTE5PdXJaZy1LWTlmeWhwd3Rxb29TVjhtOGpBNlBMNnN1bE1mLUdsX0JqMkIxNm1XLWlGM2lUYkdnUm1jZnBmc0VKUW5hd2pXQTQ1NC1kanhjZlc2ME9VQm9ENVNnaW5nMzk2dzdLR1k1X3ZOQjVscHRvZUYzbVI3eWtvLTFYdTNlMVdOb195a1hub0JHM0kzdWc1LVlxVTNYX0lCQ1A4cEw5NzdOZ3NSSFQzNV9Ob3RuZk0tY1VLSm5jSXVIek9KcTFoOGhCNFZIN0ZPdkVOTzRtbEQ3eVBDdmE3S2c?oc=5"
+  },
+  {
+   "date": "2026-12-09T05:25+05:30",
+   "ids": [
+    "travelstacktech"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Travelstack Tech IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KcXRFSDNjWjh4eFo0UnQyUWZSbXE5ZFJjUXFadlJVWFEyQ2tFLVkyZjFLR0JwdkN2V1lCQVpSYktJRklwcGNWcF9QTDloWEZRcF8yYUV4eko?oc=5"
+  },
+  {
+   "date": "2026-12-09T03:21+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "The Times of India",
+   "tags": [],
+   "title": "Atomberg seeks Rs 6,969 crore valuation in IPO",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ1RmSUtxOHdtOVpKbEcxd0NwN3dVLU1Ra1dvRmdOWlhmZlhBUzFxN1h5bVRlV3RNSTRzU0V0TUdURUJ3MEE2clQ5RFZlR2U1Skprc0M1NXc2dDV2TTNvWlZISi1faG12emVwVzQwaWZpY1NxQ2ZQWW1SRkI2bVVfSUZvMzRweXBfZzh5YUNaLUlDQ0NWS0l3blR1dzNFZVZtT2JUX3JVT0hVdWNoaFhNT283RmhDczBEelI0Nlh1dV92WUdoVkVyTTdtUdIB0AFBVV95cUxPUVBDaUVuVWpkSk9vbEJDemIwS3JqaW9kOXBzbXJSOUYtZU1vb2M0NkpPTEVpLTJ2TEtxMWZWWGVOS18zZDZ6UmY5NWpSczBqcGRCblhrdVI2NUZWWjZLMHF5R0RVaU81Vk55VlBqMWNiVHk3Qm9FR0ctQjZ5NHNreEJfVUY3bEU4SmlZUmJHdGlwa0FhSEFGT3pIWTZRdkZNYXlueUpiRHhZYXZzdTBPUUVwbmwzUXUxaTcwZGlSaU1PT2NfUjd4VUZ4QkJUTnQx?oc=5"
+  },
+  {
+   "date": "2026-12-09T02:29+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IndiaIPO",
+   "tags": [],
+   "title": "Closing Bell: Markets end flat after profit booking; realty shines, media stocks drag",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEluWjJkQVdielVKRUJ4VEgwNEM4LTFMQWhoMUlQQnNZSVJRYzE1cWdZTkpxTWpUS0NzTXF1dEgxUUdHOURzdndBQXFta1ZTdXFJbS1EUzZFeFZXaGZpeF9iTUVwdGlLRFNVY0hZQmRBOXFJMEhMemRJZnJhNExDdzN2WVQ2LXdPTUhfRGVOdTZUNmp3NFRxdWxPWm1WcWZJU1ltZGNMZ3JPYm96V2dMRk9MVVB2RVl4akE?oc=5"
+  },
+  {
+   "date": "2026-12-09T01:52+05:30",
+   "ids": [
+    "monomarkengineering"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [
+    "Listing"
+   ],
+   "title": "Monomark Engineering (India) Limited Listing Set for December 9",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS2ZoMDdOTkRnOFczZTNEZENkTzlTbUJIN2VnV0tvSVFFaXl3QTJmbkxWbG9tYnNMaTRsZk1GWUF1V2ttMDVHVGl0RWFjalJLeEhOV0lqZHl6TDNMUXVkZG10ell3MXJIWTlnN3lIWFFJek5YTjMtTlQzOXB2eWF3OUNhSGZPSE1ScWQ3UUt0Uk1rWkxuU0Y4azFFVTBmRm9oRzU2RWY0NGhLaFBPNzJSQg?oc=5"
+  },
+  {
+   "date": "2026-12-09T01:43+05:30",
+   "ids": [
+    "gujaratvictoryforging"
+   ],
+   "kind": "news",
+   "source": "Univest",
+   "tags": [
+    "Subscription",
+    "Allotment"
+   ],
+   "title": "Gujarat Victory Forging IPO Allotment Status: 1.25x Subscribed, Check Online",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWTFEUnE3OHF3dExqa0FQUzBlOXRwOUczWldpdmxBTTNVcWQyM25fekJfWTZzaXpEMlJwVmowdFE0MWlvaG1NSXNXYkJENFlPdVkyTl9ra1p6eDlpOFBhSnc2X1BMWW1pQWtFeElZYVloT092WnpxYklnaWlYU2VCa2dVMnpyRnNEbUE?oc=5"
+  },
+  {
+   "date": "2026-12-09T01:42+05:30",
+   "ids": [
+    "mehtahitechindustries"
+   ],
+   "kind": "news",
+   "source": "Univest",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Mehta Hitech Industries IPO Day 2 Subscription 9 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbF9SNW1mQms0OTU2cjBMTGFpSUhrbFRGbWl0MFFRU1JSbWxRdzZqSklnakUtS2FRNkRCX0ZydU10UWpFeGlCeTBVaUxpRmJSdHl0bllaU1p3Ul92SVNHLWQ0QUhlNzhqM1V0ekZ6OGl5SUpieDh6enJ4Q3JobHRIaFFyT2dZQjRidWtKUnM1Nk40OXRvWWtJSlRKRWZEUHV0dXFEdUpWUHFkOWc?oc=5"
+  },
+  {
+   "date": "2026-12-09T01:42+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "Univest",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Milestone Gears IPO Day 2 Subscription 9 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUEM4RzhrYTNqc2J0dE5JZlNTSzFKOHlQNkFGenUwanBpMEgxdUtWQnM3TExJZGJVTF9URk1pQWlaUFotemlQWEJQQmJqbDNEdHBMQ29BYlFkcEVyb0hyYTJtUnF4Y0t3Y2J3ektUdGJmZEszaUJXaVRRY0p1bkVYWk8xWEswWk41dHNGWXhBeXkyNV80OVgzLVJtS0NLbzhU?oc=5"
+  },
+  {
+   "date": "2026-12-09T01:40+05:30",
+   "ids": [
+    "gujaratvictoryforging"
+   ],
+   "kind": "news",
+   "source": "Univest",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Gujarat Victory Forging IPO Day 3 Subscription 9 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY2wtNjlHYWtoUklHX2pBdkUtOGdObm5TQ1hTbXVwU0dSTXVBd00tU3JyT2NXNUFTZldpXzFtMVp3aDlLMTY1dDdhdmZKV2NIM2dWR3VIakhYU3JXRGlFMjVmUkJaTW84ODNaU1kxUnlWSnZXcXlEUEt6MzR4bVlFTXlsZXYxUGlIUkczbnA3N216SVpRZ293X1ppV3JkdzhmWEJaVmhFOFFPZU0?oc=5"
+  },
+  {
+   "date": "2026-12-09T01:08+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Incred Holdings Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORGpuUkNkZENfa1V3U19ySURCaTBKaFF3UUVnZlF3VGU2NEJDQU1Wck9PY1R4b0w2S0pDbkNjcnZiWjlXQjNSOEFTeDVVZFo0QlBVZmRrVWdmZ1puUTVSWTRLbE1rWkpxTlYzMUdOTUZodGdPTVhJMTRWTFlIZGY3OTk3VS1YVlRiZGw2Zk95ek5DZjZvQlZtS0s5Qlc5NkppV0VWeUZB?oc=5"
+  },
+  {
+   "date": "2026-12-09T00:56+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Atomberg Technologies IPO Growth Is Shadowed by ₹148.88 Crore Loss",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1BDSDZ4OFZ4MTJKNnJaREVhZmUya0U5eHBvZVlrQzdkdjBSMHpuaG1CMnk1MHU0eTEyNkUzNFpOWWZjRTcyclRCcjV6aHdBU1BvQWJrQUNfanpDUXpodmdvdHN0MWxpR2dXaHR5bXJod0pHTjV6NFJ0QlZuMUdmdFR0OE5pUV9CaERmbXNDZ29ZRmZ4bnNwQ1dJcmhlUXZ6?oc=5"
+  },
+  {
+   "date": "2026-12-09T00:41+05:30",
+   "ids": [
+    "mehtahitechindustries"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Mehta Hitech Industries Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGhtWkhyc0dWSzBHRE1BSHhNeXNuVHFScG9Hcm1WV3A5S3p2d0s0dDVwRU4xVjVEemZXOEZGSWhuTmcwc0dmcWxQcmVncW1SQkF5emstalo5ZWdZbkRqY0J6WDRHY0ZmRmhzRFBQNWRlTTdya0szWHJ2MUdpNlpNTEJqT08wWnJ5Yk5nZjlxcmY1VnJyLTNHV0tpd2xLZ3Z1eFVKMA?oc=5"
+  },
+  {
+   "date": "2026-12-09T00:41+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Milestone Gears Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN1MxS3M2MHhacENsLUdTMzlYZElOLTNCQlRxY0NNcEM5LUZONlJQdTdhS0MzaWRXT1U3TEsyZ3lobjFpN1dpb3BJa2E4Y3ZsYm9Ma29JenBjUlkxRDRLQ1IzSXhxZ2I2REdNMEl6aDNvUmNDRk96RGh0b1RaTVBKZzl1Z3llTEczaEp3QXFyTjNjUDhDREQ3M1lR?oc=5"
+  },
+  {
+   "date": "2026-12-09T00:11+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "BW Businessworld",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Atomberg Technologies Fixes IPO Price Band At Rs 120-127; Issue To Open On 11 Dec",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUmNzdW44UWI4YzEzYUJzTGNPaWJ0REs4VjE1dmNmOUFlMnl5cjF2VExJSWZJUnFkQjZLWGZBaGRqOGdxazNLM082LURoYm54ampQdkNtaUZaRHl2QmdpX0hBeFMxb0dTNVI5b2pobEs2WFNNemR2ZTNna2NTay1YN3BvX251elctMXR2S0dLNm5aNmdvdHRFRmtEbEdjcDlNMmRLM2gyTFdXdFcyUUtwZUUwV2JnRjhreW44Y2xwdGVIdw?oc=5"
+  },
+  {
+   "date": "2026-12-08T23:56+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Atomberg Technologies Ltd – Share Price, Fundamentals & Ratios",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91dmp4dzhzRU9kSDVfUE5hR3BjWGNtOFlvR2ZpczE3bDNPSE9WNGFOcWxjNTJVZ0pEUWU4WXhuV2xnRmMtd2Yya1dCT09NTHk1THZKTjNwUWtPVUcybUx1VjlYUFZobk9Xem1JTkFYamFvNmVHQXc?oc=5"
+  },
+  {
+   "date": "2026-12-08T23:35+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "CNBC TV18",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "InCred Holdings raises ₹445 crore from 19 anchor investors ahead of December 9 IPO",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSWpxV3VRVkxWR0JlU0U0emRjV1pXY0lpdU1xTklRNi04TmtTd201T2hpY1BKNU5VeFdKRUxlMEdKbkxFWGdVaUFpMl85Nm1Rck1ZZGQwdEZydXRiT3dQaWhGZjNpZGo1VExOekNkNXBYa0JmTXlsLVZMWFRGVG5YWi1zOUpxMU5jNElWNURDX2xJcEgxZzVuYW4zSnBEQmdXTTRUOVF4b0MzTm05QUlsUnJwb0kyY19WTjRjZmItNEdFcURndFB1aNIBzgFBVV95cUxPd1JBSXQzcjQ3N1Fuc0didHctYzVISzhRcXRRbXM0eVdVMW9KZmNXU3piQVhrWnBmTVBpS0NfN3pRRmlsQnJBVjI5X3c4SzZacThQS0Y5UzFuX0VsejY5Q080MXBZNXZKRko1YjNZbVNQZDM1V0w5MXRXb1YxQmcwR1Z3clpTMTVNMWlIcEc5eUFlaFBKdVRyb0RtbjNKRlB0Z0pSTkdPRVdxdlZocVlxTk9LTDdQMldXRHpTTHQxX1VPNldaMk9fWUlrX0tIUQ?oc=5"
+  },
+  {
+   "date": "2026-12-08T23:33+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "InCred Holdings IPO: Why the price band, growth record and valuation have drawn investor attention",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTjNPZmZMdHpGaFpVbGlVVm0ydGlyb2FDSjRiYU51T2hGS00ydGYzaTZFcnhUcTFfelBrVWFybWptMDdRQURTSW9zSGRCY0hjbm5OY2M2Tll0Nm9uVlpYdTA2TGFuZld6dXNPbktCTUEybDhfb1dDeUhqZktWSjRwbFZ6MVdobHBmYmtjYnF3SWdLejV5VmRNb3VCa0Q4UmRfcjlrVTRIbW5QOTFSbS0wRXlHLVc3aUwzdXloYnZobFNkZDctYWp2QUFrWERaMDh5R0h1bEpYdVozUldRdmlRXzd3QnlzOFlRQzZPejJR0gHzAUFVX3lxTE56TDBSMHpHTVAwZnhuc2N3SGFqekpMS0lPMEtVcmI3S0VRV1QweVdaTWQ5UnJyWGxwTXdYaEZPbW5rdnA0QjVlNTdkYWpYR3ZGNWFwS2NGMXpQUjE2V2dBMWZ4WGxGcG9SbWV3dzJ2eDl6bFdKc3RvT0RkRk9VSFYyQ2lKaWR6WHRnWWN3Vmx2WW0wS3ZJOFZvU1cyMUt0TWpzRWlwX2JMajgtWThlV2M5SjZBYlBfQ3p5NTk2QlNFLXRJekp2Q2NobWJPbVRtbjJlaTR3d240VTR2aUtKbkZlWnpHbHQzZGhmX0dzdURJOFFFNA?oc=5"
+  },
+  {
+   "date": "2026-12-08T23:30+05:30",
+   "ids": [
+    "encubeethicals"
+   ],
+   "kind": "news",
+   "source": "INDmoney",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Encube Ethicals IPO: GMP, Price, Apply or Avoid",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yeGg0WTZVNHBGM3hOTm9jSG9JeEVTSlJIdUN0b1dpdmpCT29lcXhqUlNuZHZmQU9uV2k3LXpEM1RhNC14OVRkb3YyaDVCOE8waEEzTHI3eDY4X2JmalFwVVZR?oc=5"
+  },
+  {
+   "date": "2026-12-08T23:01+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Entrackr",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "InCred Holdings secures Rs 445 Cr from anchor investors ahead of Rs 1,494 Cr IPO",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVlLVmxmQXRCbWJ6U1pIT0V0dER1NWZzUDRreFZ3ZzZMS1F4SDkta3VOWllVaTFUSnowME5UWkNNWjhteTF6TllPSEE5bGduamowSzlVU0I2SHpXWHBHMEJDaTZsc1o3S2hBU2UtdEhxTTZaXzRKN0hmUWNaVGNCU0x6VXFfVUFpLUE5R0g1Um1jSzJ1a2NIcXIxb3A5dG9zVkFQajNCUnU4QnNueG5McHlIbGfSAbQBQVVfeXFMUElZS1ZsZkF0Qm1ielNaSE9FdHREdTVmc1A0a3hWd2c2TEtReEg5LWt1TlpZVWkxVEp6MDBOVFpDTVo4bXkxek5ZT0hBOWxnbmpqMEs5VVNCNkh6V1hwRzBCQ2k2bHNaN0toQVNlLXRIcU02Wl80SjdIZlFjWlRjQlNMelVxX1VBaS1BOUdINVJtY0sydWtjSHFyMW9wOXRvc1ZBUGozQlJ1OEJzbnhuTHB5SGxn?oc=5"
+  },
+  {
+   "date": "2026-12-08T22:32+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "شبكة تواصل الإخبارية",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "InCred Holdings Raises Rs 445 Crore From Anchor Investors Ahead Of IPO",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56bUg1bVl5a0xZMFhfQXV4N2dTc2tIZllPOEdpNTAtVWpfUUN6Yk1fLTBJNHlNZVAyMlZnYXF0SUk1Rk9xczBRb0pVWVhWeEZZaXFZ?oc=5"
+  },
+  {
+   "date": "2026-12-08T22:31+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Atomberg Technologies IPO GMP Varies Despite ₹148.88 Crore Loss",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVc1ZjhON3FfSVBFZDVIWDkwLUxrcWFyQUxadkNsMmpmREZ2WkMtR08zSnl1UTVGdkI5QkJESXpmQ2ltN1FLT245NHFFd2JoM0FpQVJtaWk2eV9vUkNITVdvNTZkM29jbERzUTdobmtyb29NNzZtWnpQQUFpZDVTNnRCSnVxZE5NdkJxc3p6WVlPVnA2ZFBOYTkwYlE?oc=5"
+  },
+  {
+   "date": "2026-12-08T22:28+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "InCred raises Rs 445 crore from anchors ahead of IPO; BlackRock, ADIA among buyers",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNzU5ZXlGZ0M2Q0dERkJHN0hPWG1hQXRGcG5YcWd6Q19ZUF92eHdQNXdsdkRIckZ3bXFtc0Rrdm0zTnZQSWYxcExqQ0cwTmlXaVN0WkJTbUxNMVhnaXBIbVVJRjNTMHMxdUpmWG9rcFZ5bUtmMG9Ja0ZEVGdWLThrbG1vQzNDVFlmazZWakRMaHFxdVI5S2dMV1BLRy1Jci1idV9oZlBleU9QYlFncE92dzVuVmNyZGNhRDVSWDFNNVJXT1NxTVkzUXRJNnBhcFMxN0MySDJyblZsUkZWZU1MRml1eVlHdmfSAewBQVVfeXFMUDZod2FVanBna295bVdCdk1tOU1ITi1EZ28zTlVSam1CSTBwWjc3WmhhMWNZSFFzdEhMVHdNc05Bel9sNnZLX21QblVjSTlkSGFzTWdXNjk1V3JPeFlPeDZmYWZUMllhNGxZWW91Qmd1SUUwZDlWUkN2QWpfQS1PTG16NG5rd1I0ZUFBQVgyb2hVZFNWVUZ3SzdFN29EN2tNUUloekU4OXhJS0hEV2xSRWhGSzh0SThsNFJvanhZZTY2d3g3a1d6NkFUdWZ4UjlDaE1QS200UFZXT2JIaDJCekVDbUVTWi1aMk01Sjc?oc=5"
+  },
+  {
+   "date": "2026-12-08T21:47+05:30",
+   "ids": [
+    "incredholdings",
+    "veritasfinance"
+   ],
+   "kind": "news",
+   "source": "ET Now",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "IPOs opening tomorrow: InCred Holdings, Veritas Finance raise Rs 800 crore from anchor investors; check price band and other details",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZDRPZU05akktdXNLMVpXNURXc1ZXb0RxQm9GRWV3R3FFZGkwYVh5a0lOQ0hBcUZWSGNKV0UwUEZ4NnlaMzZmelZKV29ROVMtWll0QWtIUGdTamtERjdHZGtRdlRpbFRNUllXQ0REdHYwQzB3eWVFTXo1RUd5TWVUNGdHR3M3aFM5alUwNEloeTNDb3cyaU1MTmdwTXNkRThKT1NteXBqWFRXYzY5dTBfeHR2N1Q5RWpiSWNYVHN5enR1ck9kbFVnTE1wcEJvb25MY3ZPbE41UkstbzVHWFg5bDg0dGZ0aEhFS0NlbEtUNkR2LTRSYVppZm12WU1OQXUtWTM5cGNmTnkwRTVpUld4ZTNMRdIBmAJBVV95cUxQaDNjQ1ZTRHZ2cG41UEJ0Ml80WEUweU1mbGtHMUNxblNTNG9UdDcyWWFSQzNBWHdzdzJyUndiaXIzOHBFQnFsLWJzNE1LelhyV3FTb2tDUGVJak5LTDA0ekxxNTdjeFhrUk1ZT2QxT2lhLTlvN0hPTTVqakJWQ1I2Wk5HV1dMNW9GNlhJa01pbVMxWkFucXlRakNJUmVOQWg3WUQxWWMyNzFFa1p1WHV1dnBiSjVVTjVKcWJfRUMtNVNXNlVUTmpmdlB2N0hqOWh6YlJjcV9qd2tUdm4tT1VYV3pHQVVUQWU4cS1ONGNQZ2hMOUk4VGpwRmR3S0JRMkF2QWJqcnVINDhPZkUyLUxfR0RFaEpGWFNI?oc=5"
+  },
+  {
+   "date": "2026-12-08T21:23+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "InCred Holdings raises Rs 445 crore from 18 anchor investors ahead of Rs 1,494-crore IPO",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSFVPQnhGVzVNbGFWSWZyV1lFSlZNcUY5YmdCVDNYTXhSQUJpT1U4d3ZnVGtCT2pOMzdPSzRLMFpxaEJvYUstM2x5TWF3VmlJbFZKWUFscWZKZ2syMHptcm5tMkUxRjRBTE1CaHJsS1ducWtSendfbC1zZWt6ZTc3a0t6bnpoLUpJcl9vS2VjVkdfdGtSOTZTUDFxYUl1eWN0WHhIMzFMUWpNZlZuY1JiOEJqUE14UVFjaGUtQ1RveFhiY0wxTy1vbHpMQWU0Ujg1dzBESk4yUDdPelROSUhwZWpkONIB6AFBVV95cUxNNlVsdUE1MW5VbVM3WWExUGRDeE5ZZlItNkRPSnlJV3p0dGd3Z0Y1eHBfVG1EMFQ0NXRqZ21pdWFwQTZ0MDhZRkstMndfY0VjRlgtU016c050aUwwa1NpZWlXUDJCeVVzekZRSk5QaHRoRWFmeFl1ZFhhRlNSOWR5MDRqMXdJdS1EYVpycWwyYjRJQzF3aGpubTlIOENETmdNbFVhNDJwa0JDeWtyM1BsX0ttNGtZVE5CTXE2SF9ZUVBTbDVDUzhIUE9FTlJ5ZmozVzJDbnUzZWN6NU4wQWwzbkJyVk1MMml2?oc=5"
+  },
+  {
+   "date": "2026-12-08T21:19+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Inc42",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "InCred Raises ₹445 Cr From Anchor Investors Ahead Of IPO",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTGZNbi1QSEVZdmFrOVBPMnUwQXhaTFFLNVFQZGhnTkpISlVjM3dKbGZZTUx6Ym5UR3NVNGJPVVFXWTNVM2xVZE5VVHlkdFprMENtdWNlak5kaGNIV1dIbmFuZF9TcGttV0ozaVpoRW90QWE3Z0lOVXpWS2VILUl6Wm5ELVpsYWpfTk5jQnBBMHZVZw?oc=5"
+  },
+  {
+   "date": "2026-12-08T21:08+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Rediff MoneyWiz",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "InCred Holdings Raises ₹445 Cr from Anchor Investors for IPO",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbF9SRl84TkFCSi1mYm1kYWVYaGc0RUxRaE5YT1ZTenkwVzUtT1J1ZGltdmZ4ZnFwX1ZWTHNDU3F2a1YxT1BmQUFQZ3RBeXpZWXAtVjE1QVlCVjF4SXF0R2kyWUNCRUQwQXhGdVliaFYxazVWYkM2cFNGeG1hZ3JLSHpkUlI5cGZSM3YwM2VkZm1YMHFpUkM5ZlN3aTFPU0o3Z1F2ZVJtUXQ2SkhrNEllOFNTX1Y1UdIBtgFBVV95cUxQbF9SRl84TkFCSi1mYm1kYWVYaGc0RUxRaE5YT1ZTenkwVzUtT1J1ZGltdmZ4ZnFwX1ZWTHNDU3F2a1YxT1BmQUFQZ3RBeXpZWXAtVjE1QVlCVjF4SXF0R2kyWUNCRUQwQXhGdVliaFYxazVWYkM2cFNGeG1hZ3JLSHpkUlI5cGZSM3YwM2VkZm1YMHFpUkM5ZlN3aTFPU0o3Z1F2ZVJtUXQ2SkhrNEllOFNTX1Y1UQ?oc=5"
+  },
+  {
+   "date": "2026-12-08T20:43+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "The Week",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Milestone Gears IPO subscribed 16 pc on day 1",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTdLcjZZMmNwX2tVNEU4TEYtejVPUDQzdHlkX2hHS1ZsWHU2OGhHVkFIVUhqYkl0blF3LWlPTGNCSFliUjRMMkl6cVhld2V2RFZKLVdKWkVyd3hLRHppR3VNUEw4R0locEtyd1VtczNBS05hRnlacDR2R1RlVkV1MFhodGFJaFFhR2NrbGlnWXFBTjNObHZrRlYxN004RlloemttY3NoV1pSUdIBrwFBVV95cUxQVS0wYk12NnpXTFd4eXM0Zm93aWRzd2cxTDJuSzc2alVCNnJpUlN0YXUtTXZwcXJCYWF2RzFRZDIwOUNNREs1ejk5UURSWDVORHlJdDFISHdGajlJNHUyVmJIb0JMZV9OeU1CLTE5eG42bzMwYkVoYzdWR3ZvS2ZRNVVNYXhuRHF5VFJCVFVqbEd0YUN6QW1GUmxhZjFWTGpMaTBLbk1MTTI4N1NBZWp3?oc=5"
+  },
+  {
+   "date": "2026-12-08T20:34+05:30",
+   "ids": [
+    "encubeethicals"
+   ],
+   "kind": "news",
+   "source": "FlipItMoney",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "How to Check Encube Ethicals IPO Allotment Status Online via MUFG, BSE, NSE",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRnZ4UFAzTXk2cjN5aVVMWFhjWE1CTXpWMjN4a1o2dmtvVGtaQ1N5QXZkZmluanphMG53cVlkMkpBUFc4M3c0RG50ZmJqUmdEbmV0Z1hqR3FxNXpjS09BcjFyemRPWFZLcmlENXFuU0xHSjVKUTZlRl8tV1ZrSE42YmJfVHl1MlZ4WEJaZEhkWnZ0X3RxZ1MtVk9vS3gya3VrUmc?oc=5"
+  },
+  {
+   "date": "2026-12-08T20:30+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "The Hindu",
+   "tags": [],
+   "title": "Atomberg Technologies unveils ₹1,330-crore IPO",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFR0dXdWc3dUUW5QV0FfWjBIUUNHWWljWjNXd3RibGpEa3pQaFRlNURYamxKUVVQMU51c1dLcWYtNlBIVmVyWm45ZHNfUkRhNElvVm52MXJiYmhVdEs1LWxXZzhkbXMtTWRrTTRyQjQ0cmpWa2ZyTGpjX1B6RXhrdWRqSVItc3FLU3I4M3Y2dkRNaWlENHI0UE5GcHo5d03SAaYBQVVfeXFMT3h6Z1FDTDRQSHVkQlBfR21RdlVTR1RKZlZOdzZwcTVobE1hUThrUk5haFJCTEY5U05SNmdkQUZwWU16ZnRTc2JIbGRqRU1vUEpSQi01RWU5VjhWT1B0NzdTQjNEcjRWeU1UX0RfQ19yc2lwVENYUTBQV0EyM1Q0MUtrTF9pUWhIMjB5eFNielR0cmRiTk5tdjdPaGJJVkNuc012OWhlZw?oc=5"
+  },
+  {
+   "date": "2026-12-08T19:59+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Sapphire Foods IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yYUtFYlg2UVhsNjgzM1dqWTNQb1hyTnpxUkE2SzE1NnRkZWM0bHEwSEJ3c2pjSWo4Q0ZXVEpXVnh6eHpoMzRMaDdfMU5LZGxOSU9UclZ3?oc=5"
+  },
+  {
+   "date": "2026-12-08T19:56+05:30",
+   "ids": [
+    "integrismedtech",
+    "tmctransformers",
+    "travelstacktech"
+   ],
+   "kind": "news",
+   "source": "ET Now",
+   "tags": [
+    "Subscription",
+    "GMP"
+   ],
+   "title": "TMC Transformers vs Travelstack Tech vs Integris MedTech IPO GMP: Which issue is fully subscribed on Day 3?",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSDVuX1BwUHVjOG9rUHg0VmFNRzc1Y2g4Zy0yZFM3WXQ2QllLMEExWHNrU1pycW9sTnZjRG12RGVIY29aNzJYbFRXbzE4dU5pdmg2SGo5dmZnZnNmQUNncFd3RmxzbGtPMnRocnQzUUtab2JhejJTUkdvTUVjbVA1TExlM21IWTRQc2xQTVJkbnFxSTMtNG0yN1BaM2FOLXkwVTRsQlBCUVZEbXVNcUdHSUVjd3EzS0xIcXlxTUs5cmgxNEY1Rjk4SlkxeWQ5a2lacGJ0OURGcVVPbHphdnpBbGh5Q1hjeXU2NzJOY05rTHM2cnfSAfgBQVVfeXFMT05hNk9qUUJXR3NpekEyLTVFTHkzcTIwRkpGNFBLV3Vyb011N3B5cldWdmxiTTNjaHhPQVVPaXZfeWVVV2gwc1dpa1loSWJjOS1NbGpiaUZETW5Ra0lNYUpEZEY3aWNGVS1UZVA2WkpsTF9LX1pqVEdja0NHbG9CeDVfMTdqY0FkX0hxb1VlT1ZLZGd1OWlqMlhOdVdmc3g5YTU3ZFA5U1d3V3RxWG5lcFVnNHFFbEhIRC1ac1JfdWxYZk1DQWVZZUF3UnFhOXA0ZU1CV0xSbnpFb2hITHhZYkZ3MVdBLUJaR1ZVSnRzelJFdG1MaGxQUkQ?oc=5"
+  },
+  {
+   "date": "2026-12-08T19:09+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Rediff MoneyWiz",
+   "tags": [],
+   "title": "Atomberg: Low China Reliance, IPO & Localization Strategy",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeklXTnFySnEtXzVXQndUOHNVc1BTcTNZQUZONHRGMHFHc0VuaEpqTHR6Y0JrTEFUTUhDVGdrRGRoaWlPU2plc3J5NkFIS2k5RktreWtYOEhITHV0cF9nQlV3LTVSOGRNUGhBU2NUdUpsNHVlSVJMRUdTcWdJRkJ6bXJldW4tZEp4dk1zUHMxNkhrcjJ5eVFpYWlLSUg0NVZ5M1hzYmk2TmHSAa4BQVVfeXFMTU9OLWpRWjg1eC1sR0FzYXhYV2VGODVvWnBZRkp5MFF1NGRGOFRkMGJHQVZiaTMzOHZoQkV5VXhiOFpNbjR2VFNxWXRsckNQRG9VNUhsbzNWVkY4dVJ5OUZOUVhIVmlPSzdmbWV6MGZtQUlwdTJ6ODhSZzUtRkhuUG51WHpjakcydnRtd19BWDhCUmhmOGZDWFVYZlVOY08wSlpEOVd4OHYyYzR2ZjlR?oc=5"
+  },
+  {
+   "date": "2026-12-08T19:00+05:30",
+   "ids": [
+    "veritasfinance"
+   ],
+   "kind": "news",
+   "source": "YouTube",
+   "tags": [],
+   "title": "IPO News Latest | InCred या Veritas IPO! मोटा मुनाफा कहां बनेगा? | InCred vs Veritas Finance IPO",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBNZ0NVMzdxZThsclN5LXJBaEVsTzF6aWRQYzEydTdkVUh5QjFXcGRMX3BPN1pvbFYzdXlRZnRmNUJUUQ?oc=5"
+  },
+  {
+   "date": "2026-12-08T18:52+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Zee Business",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "InCred Holdings IPO To Open On December 9: Price band, lot size, issue size, key dates & other details",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObFo3Zm52QWY2V3FESVBRZW9pTjlvVi00OE4yQWRwVnZuZkg5ZlVqRHhyZlhSNWhlTWZ1a3NnV3lUV1BYM1Fnb3U1TXZ2SF9UckpEWEZ5V2w1b2d2SGs1QzJWcHhtQU9vUmNPcVRQN0hvQWQwWGZUZm84enZKMjhBcW04SERmX0ZSYXFqcEhQelhIa0pVZDRoRENHUk4xaXJTVnJuUlJvNUNNNW5jZVp0eXR6Q0RjTml4WS1Ubkh4MWJDZEZuQ3dyTzZaVTRsT2lFak14cnBoMUl4aXM?oc=5"
+  },
+  {
+   "date": "2026-12-08T18:30+05:30",
+   "ids": [
+    "encubeethicals",
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "YouTube",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "IPO Latest News | Encube Ethicals IPO Allotment Today | Mehta Hitech & Milestone Gears IPO",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1CWXdibTkzbnNURHljdXpaMTVjWWNQcVJEam1tWmtiTThqaU9SMXBGOU5YVHd0TXpzTzRYdXh0TE5fUQ?oc=5"
+  },
+  {
+   "date": "2026-12-08T18:19+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "ET Now",
+   "tags": [],
+   "title": "Atomberg IPO: ₹1,330 Crore Issue, ₹7,000 Crore Valuation & Management Explains Growth Plans",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc254cGFOcjEtTGUtX3FFU200MzY2MmNXQXY1Yll6LVI3Y21IS2hYQi1SdEw5dFpiejktaHFmd1RMVWlJUFp3RVFDN19aTWYyUVk3VHJ4WVhDem1xRjhiRjNUS0xXQjZIdXFycXFkOGF6SGdXdjNjQkdnYUkwYmc4Nk5hUUVPdEdkcnpqeWdLckNEOVZZRHZ5Tjd4V3ZaZ1RJT2R3X1FJckpXaE53RXdLdFh5Zw?oc=5"
+  },
+  {
+   "date": "2026-12-08T18:13+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "Rediff MoneyWiz",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Integris MedTech IPO Subscribed Nearly 2 Times on Last Day",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdHBJWHRIQUlJaHdSVjdZVzhZZDBMY1M1TktCWE5yeFZHc2laNThCZkdjVzBGOUJpd3ZWOTFSSkh2NUV2QUlwVVRKdlhnSVh6N3dKaWszcW9NdzkzTlM2dm93WjAzbV96ZGljVnJ3SUVKRUp4UDV5RDJLai0wM21vcVdHZWdGNWFWSVJLV2JYVUppVkFBd1hYWDR6b3FWQkEtUWNMRWdIN0NPLWlQU1hV0gG0AUFVX3lxTFBJTE0zRHlGekNMYXJ2VE5rMmVqWlFhSzR2WVZmZ0k0Qy1GMV9hdHJRUEZQZUpXMWg1OW5oMWVyS0laUTlTVEFQZTE5UTVILXRWY1Yyb1NSTmQ4M0FmaEZFcWU3b2UyLTc0TVBFQjVLcDBpaTQ0ZFprT05fVER6Umd5Qm1vZmJXS3p1S180bUFlZkVGdG1UWHR6aHlOTzVSR3VjRGxuQmFqVEJHdXR3bXRSTVZ3WQ?oc=5"
+  },
+  {
+   "date": "2026-12-08T18:12+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "scanx.trade",
+   "tags": [],
+   "title": "Milestone Gears IPO: ₹728.10 crore FY26 revenue; opens Dec 08, 2026",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMzdiMkN2ckpQRTF6X1JZamRqS1oyVnUzVUxfamhjU0JyQlNwZXZOc05EUzJPRkI0VUF2eU9UT25ETFp3RUxUOHg5WDFJd0YtMk14Q2FOV1NrVFJEd0IzVk1RMmF1cm9IUzgxV2Q5Y1RYUnJPc3VPeldmaHJBRktaa29mc0d5Nm5lbzNuczRicGpZQnk2bFBveHFGVmNidlZWVDRYQmRvdl9Ea243RmEtb2ZwS3hzOGxhcGxDcFJsazllMHU4ejhyRHJnMHkxdW5NRlFN?oc=5"
+  },
+  {
+   "date": "2026-12-08T18:03+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "HDFC Sky",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Integris Medtech IPO Subscription Status Day 3: Issue Subscribed 1.97 Times",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MUjhYb0ZkRjExR1dfeEtUc3Fvb0lKNWd2OGhBdTgwQWJzbV9EZFNCYWVMZ3A1TlhESE1UazNqUWJDUVloUnFsa0N3WlhJQUtMc2VsbVhCcllKWlpJM0w4WmRGNU5IUGNGZzN0VEUzN1E4WkVrUlhETTV3NA?oc=5"
+  },
+  {
+   "date": "2026-12-08T18:01+05:30",
+   "ids": [
+    "gujaratvictoryforging"
+   ],
+   "kind": "news",
+   "source": "HDFC Sky",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Gujarat Victory Forging IPO Subscription Status Day 2: Issue Subscribed 1.25 Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaW1pSzZ0UTQtcUNkMm1HVjBaV3pTVF9kSFJzSVU5X3ZaMXBUeThINEpRcHlSSmRIZVdWb2lMWFluR09jLVdqV1h0UndaRUxpa3hSTE4wdDg3Yl9IdEUxaWtubnBmYUFzdTBqT2poRU4xVlJFeC1keks2ZlRQNS0yX2tEX3o?oc=5"
+  },
+  {
+   "date": "2026-12-08T18:01+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "HDFC Sky",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Milestone Gears IPO Subscription Status Day 1: Issue Subscribed 0.17 Times",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lLTZsMllaSlBhOXlWc2I3VVFJS2M1NHhxdmhQVnhRNUdqdzRoaHBaWFFBN1Uxal9pckc0Q21hcG1DbDExNlZhNURIcUtRdm91RHJocU9HRnd5MWo1eVMtU2JxcWVzTmhyZUNjX2xuZFhPTTZValU2NE53?oc=5"
+  },
+  {
+   "date": "2026-12-08T18:00+05:30",
+   "ids": [
+    "mehtahitechindustries"
+   ],
+   "kind": "news",
+   "source": "HDFC Sky",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Mehta Hitech Industries IPO Subscription Status Day 1: Issue Subscribed 1.30 Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUR2ZEtUSnZHMzB1TjFUMzhLRlRUM1lLZEpXcy1HU1JvMWVOLVVrdHFaVFk0SmYzSXhIX250dmQ1VUIwQjl4VGJteFFmaFN5emNBNDQxVXBTMnNneVJpblo4S0pJZUFlUTNpTWEtNWpYTTBWZ2l0Y0dvSlFxSzVIazBTS1U?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:52+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "Indianweb2.com",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Atomberg Technologies Limited’s IPO To Open on Friday, December 11, 2026",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzg1Ui0xX0JHZGlaOTRHdmFYQWNnbXJmaGI2djhLVl96ZXI0eVNyTWNCU1gzT3loM0dadFI2al9rWVlfSm1oUEx1MGt2MkZYTk82VjJVSWxwVS1SQXhsNmM3cEJabGhoeGcza1lwOWVHZ1ZfdDRwQ19fYXVJaGNNSzRTTQ?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:40+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Business Standard",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Atomberg fixes IPO price band at ₹120-127, issue to open on December 11",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORUhNbmFlTHh1TDBQWjg3a2RBaEo0SkItaEhRd0RlSVYxcHhKUDhHYXRUODhXZWpFZHJQdXRDS1NYQ3VuREZwQkJia1dkSFloamZRMkhReTNYdjl5SlZpNUdwT2xzc2dOQ1dXTkh3SHRyWjJXaWdFQjdGb29FSmJYZFc0TmlMLV9xNS1haHl2WFB5Z21xUmdjSXZ4ZDJGZGYwc3F3N2d4MHczVXY5WnMtNWgzdGM5REZzUjBOLVIwT3FNMGpVQTRONEowNGp0T1pm0gHWAUFVX3lxTFBHMXlMYzdPU0hKVEZoQUNCYTRHNDZ5RGp5RU9iMjNmMTBkMXNVeXRVakh1SVk4bEZYSU0tZ2tiZUl0TkRxZzNTdjl2UEJCTUNYcUlmc18xeWRuZ3hSa0Vxb2l0UU4teExvUDdFUk9Wa2Vpak9PdkFvcVMwbDdJbHhNZnIxWWFLWWdFTkU5bDl1cHlTakt6QkNTTEw4S1ZEbFlQR0FWVEk3OURvaDZkbDJGNjFvTjg4VWZmXzVVWEk3NWdxNFFqU0UxaElWZm9HdVJsbDBiYUE?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:38+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "ET Now",
+   "tags": [],
+   "title": "Integris Medtech Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 8 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOHZlVWk0VDU5a3Uyb3Fmb25qUURQa1gzQmZVcnJLcnliVVk1aVh0RC1KdlpuOHFSWm9MbFRUaE1uY1dUNXoyZ0xGVXFBNjk3SF9LRGtIRU5JY1JZTXlETk9NbElOUW5fNTVqbkItSkt5VmlkRjAyYWtwU2lDU1hXeDhZVnEzUQ?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:38+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "ET Now",
+   "tags": [],
+   "title": "Gujarat Victory Forgings Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 8 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVE51cHRPQ2dSVnpTaG54UVF5SVlta2Z3LWNveHR4c1g2cHhkQk5IMlk0NmswblVnTmJWMGJRQ2xKeE55RjZRLTJvNVRUNE1oT2FfTnZ0VkI1UlFGY1RwUk1hcENtRDBEQUdXRVRuTnAwRlNXYUdQdDlUcmJ5UlgtMEJIQUk3Zi15UHE5M1FLMDQ?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:38+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "ET Now",
+   "tags": [],
+   "title": "Milestone Gears Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 8 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNek1zTlB3U0F6MXRldl9HNEt0TTRYaVVHTHgzNXVOYlhrOWZpUWtWSGxacURhSEpiNDNxZHJvWkJKa3JYdG4xSjB2YWFxMU4tSEU5dmRBakVWMG1uSmZjVjZCSlVIa0tTTXhadF9rU25DaWduOGJ5UGJmOWJKZ0JnLUYyUjU?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:38+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "ET Now",
+   "tags": [],
+   "title": "Mehta Hitech Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 8 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVDd2MVp5cmFKSGh2bXdGVnlYM3kyVWgtR2xYOXBwZXh6cDZYckhzQXB1Skd2dXM0X2VQaEpNSGhSeEQ3OE9nV1BoZzlWY0lfSmtobURoY3lVaDVrNlZhSzBzWFo3UVMxNjdGNkllcXRzaGN1aDEycHExSDllTTZZaA?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:34+05:30",
+   "ids": [
+    "encubeethicals"
+   ],
+   "kind": "news",
+   "source": "Zee Business",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Encube Ethicals IPO Allotment: How to check your status on NSE and BSE | Step-by-step guide",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjlMSE1EcW5ydVZ2dU1mWjc4dUF2ZFBMcHBjYk02TXQ5VkVDM0RpeVRyclFWVTROT2Y5TFlDTkZ1MkZ1cWJfeFY0M3FyZ0lIUFhJbkI4VkhaWW1iUG9OYVVrYkFJa0xGTGdzMGc4b3ZPZzBha2t1Q21jWHRfOFZCRThQdmZYcGNiM2R6RW9Od0dEZnp5a2EtTC1CZkI5RkljeF9OeHRIc3RUdC1iX0hnY3djbk9vZzZURWtuOFk3ekNkWHFEQXVJWEtyOXM4UEct?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:31+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "TradingView",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Milestone Gears IPO Opens On 09 Dec; Raises Rs 292.5 Cr From Anchor Investors",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbXdVVll5MGQyMW5Ua3dfNFcwNUZFNktNUnJRbHRCSDFZYllFbGlhcmh0aWRLdFU3OGQyWE1ZeTlCai1saGtqb1piZ0VraXAtaW1ONUYtdGgyYVVXUkhkV1U1WXkySng0OWZTVWNYdXBnVi1vYWZNTEpjYWhIc05RSVlqU0JvRkEwUEpUOXpoaURQbm04cjNDWFF3Mm4yWFVPb2ZMNFcwZTRYa3dVcXdwQm5FQ2ZrN1VhQldabDdSdWlUSXVMM0dwLUZVNkhtQQ?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:27+05:30",
+   "ids": [
+    "mehtahitechindustries"
+   ],
+   "kind": "news",
+   "source": "Business Today",
+   "tags": [
+    "Subscription",
+    "Announcement"
+   ],
+   "title": "Mehta Hitech Industries IPO | Should You Subscribe? | Issue Size, Price Band and CNC Machinery",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZl95YXd1YkpXTmtLaDdEYTdvaWJOcUVlcXJMMExZdGt4NVN5aWNOZGlvSWZDSWI0Wi02Um9LODJBS3d3MGFRaFBQQmFteFotclZCdDJDUnBvOEdUWnJDaVZYTVpHdmJfdWJLa19JZzl4WGRrbmdmT2QxN0Z5a3pIT21hU1JkQk5Zc3BXeG5fbUhSLW55NzFXeUp3M2NVeW1sdkJtNDlyYk1ZRlM4RkNGMXVEOF9sTHJOQU9TWlBhMFZma1VYLW9uYXVYYWY3Y1k0Q09vUExPMFlkd2ZDQS1EczVDQngxeE5qNFJBNFVB0gHzAUFVX3lxTE5nMmxMY3MxTFdzZEE3V2hWX1ZwRURWTmVneFcyOTRkZkprOC1DeVpwZEtZTlJzN0UyT3pxRDFJSUJ0bFA0ejBhTGZEZHZJc0Vlak5xRXdZSlMyWDBwOGh0c3JUdFp3RmJYODlnZHYzS3I2SklkdFYwYk5yZWwyREhfeTRVamlqdm9BMVNiYmlnN2V0dm9JdXBnV3hrbno3X0hjTmM3TkpPRFN0YnpISHJHbHpVRmZQVnEwcE1fOVZvbGczMkxFaVgxNkQ1bnpUOHRUZVpPWWt1U05XQjVYYjdWU2hTa2lzaHllUEd3clhHVDlzYw?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:20+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Value Research",
+   "tags": [],
+   "title": "InCred Holdings IPO review: Why the lender is cheaper than peers",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTkVjWWF0LXB1NzN5RldjSHloY0lQS25aQUdtWVdGMFBrSkVSTGo0N3hzSEc2MTlXa0NoSG1URmJXVGNjcU1wZUhUTXltTGh4eHlZRFZocEFDZU5PQlB4VUV5T0xlVk1FcU9XNDdnWlRLUWtMOS1uUDdmS1BCT012TURzTUQ?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:12+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "Business Today",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Milestone Gears ₹975 Cr IPO Opens! Price Band, Lot Size & Kshitiz Mahajan’s Auto Sector Verdict",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOExjckk2TTBPNjF3T3Y2SGRLRUkyS2dGcEYtOEJ4NEFGcnF2WTFHVm5UMnFPWU4wWmE1eFoxT2VIdWdGdGRBeVdOamYtNHpsSGNaTGVPLXBZVnRvOWVuSmNTQVRiaVhWUGUyaEViZElwMV9Pa05CY1BTd1FWQUs4cGdTejdPVTJtdkhJQWxDeHlvYTdScTdWUzF6bnM3ZFZxZ0p4dlZtS1RsZUcyZk84SnZoN0hjSWIxUGh4VENKeHBXN1B1eHB2X2pqZW5KTzk2UjZvLXN3WG1lYU9ZV1d0ZElGaWR4XzljMzU1NW5uM2I5cHpJMFHSAfsBQVVfeXFMTXVsX0xFN3hXSER5bzZVUUhZd0JhbEp2eVFRSnpGZUNzYS1MdDU0TjJ1QTFFT19qS2k0V3V3WC0yNUpEYkNxYkttZWFkaXZHSlBhc0o3REJaSUVKN0ZFX2VQSXQ3UHFMUVNYTlQxV18tbjhjUFJBS1dQcWtRcG03YzlSYm0wNkdxLXJKZWYxODRmVHBCUnA5VUlyaC1sdGFaZ2lKUmtUYnNUZG5jTnhMV2dHNHhWN0pKd2JfMVZzaGk5THZ4UFdPXy0zdUJnb3EyWEpyc3N6dml5VHF1R1RfWHRBS0lEQlc1TUhwdjNWOHoyaExQeTdCaU9RdUE?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:06+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "Hindusthan Samachar English",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Atomberg Technologies Announces IPO Price Band and Lot Size; Public Issue to Open on December 11",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONlU1TG1LdXU2bUFGTGVGM3praTlFZk84MmMwTm05dFo1UG81UFBtUXdHLWRnOWJwNFZURm9aRUtSaWtGaTItVTZhQTh2WHJOc2FueVJoSnVDTHlkTlpCN2QtbmJNYUV2UXVJeTcxVEtKQl9tZV9kbzBGNFA3SUNoZ2ZoZm1IbFQ0eEE?oc=5"
+  },
+  {
+   "date": "2026-12-08T17:06+05:30",
+   "ids": [
+    "encubeethicals"
+   ],
+   "kind": "news",
+   "source": "Billionaires.Africa",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Indian billionaire Radhakishan Damani-backed Encube Ethicals IPO oversubscribed 82 times",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQjRENjhtMno5QkQ0UENxNl9JWEp4cTFTemNidGpMV2dqbVpBbnRrOUdUVVpsOUFoeXJzWHI0RGU3TEVUa2c2U3lmUzRBUEU0SUh2TE80YXZhb2hEcXo4NFh4WklpTWNjejJRX3IxOUhoQkxQQXR6YUpyZEh4VVVTT3V0ZU96cEJKWUhXcVk1cHV4dmNlMUtqVm5od3lhbEdvT29MRVJhRDBkbXMyV19zS1RINm4zUUFqVnE1dTlvQjRjV1dWQ01OcERrUkM?oc=5"
+  },
+  {
+   "date": "2026-12-08T16:49+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "The Covai Mail",
+   "tags": [],
+   "title": "InCred Holdings’ H1 FY27 profit jumps 65% to ₹320.5 Cr as it readies for its IPO",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnp5c0RoMzFjWmFNdGNjalZobmE0SFUzTGZYdEkzUTZtS2tDUmE0ZEtRbTBOS2pnZlpDb3pfcGFVNk5jRm9ySTBMRExQcHF6NXlVa25IcWdjT0VzZ3hGZVhfSm5WUS11N1NMVzNFY1AwTWxIaDlUZ1J3bnd4dkZvenZEb3UzSGtiN3M4X2VHck4tQnYxR3ZDT1AwRGlzZmhrTXBWYkZiZG1ZX1h5clE?oc=5"
+  },
+  {
+   "date": "2026-12-08T16:42+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Carlsberg India IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5"
+  },
+  {
+   "date": "2026-12-08T16:07+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "IndiaIPO",
+   "tags": [
+    "Listing",
+    "GMP",
+    "Announcement"
+   ],
+   "title": "Milestone Gears IPO GMP Today, Expected Listing Gain & Price Band",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rSzVPRnBJbWZDeTNvb3hFaVhrZFB6LXNNWjFhWkNrMW5hVXNMQWZpcHZIbi1OSl9FWmFhVmdwRlNzWF9yZjVaWWdqNlJUc2JMdUwwUFBhdGVEWmpxMElBV0N6UFJGZlhXYTlFOWtLZw?oc=5"
+  },
+  {
+   "date": "2026-12-08T15:53+05:30",
+   "ids": [
+    "matangirubber"
+   ],
+   "kind": "news",
+   "source": "ET Now",
+   "tags": [],
+   "title": "Matangi Rubber Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 8 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYUd6SVhCMElYbUlVSy0wcFpHRWY5V01fQTdSelBreS1ocWdqempkdjJQTU9oOUxjanhlb255TVdMaG9NNUIzclZwR3A2MGxYWTJxZDZLTjFBVVVIUk9maWc1Vy1XVFBDWFJwZzNOMURSMjlfbzlqZHkyVEE1djM2YmVFOA?oc=5"
+  },
+  {
+   "date": "2026-12-08T15:43+05:30",
+   "ids": [
+    "matangirubber"
+   ],
+   "kind": "news",
+   "source": "Dailyhunt",
+   "tags": [
+    "Listing"
+   ],
+   "title": "Matangi Rubber shares make flat listing at par with IPO issue price on NSE",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOHB4R3UtQkp5OFlqcXFKd1RDdEpoNG1jMllsa0N6bTg3MFVrdThMdy1wdTZ1U2hvS2FtbGxtenR0THVIa2l6UXJfMmpHTm10dl82WnBGa3l4WlE5N0I0dFkwb1VwOWhIR29UdVc1NlgwOVdEakpNSWRRQVFWTV9sbGlIZFlqc3AxbVZTbVhKMmdRTTA0ZV93ekhfR0pydHhucW44b0Q4c0djMGVYemtMa01hSU44RmdrbHR3QWhKQ0ZuRnNVZEdwWmkzdGZtd1U3VmZubzJvSm1nZjV5X1kyQTdSd2Q1cTNrUTdz?oc=5"
+  },
+  {
+   "date": "2026-12-08T15:03+05:30",
+   "ids": [
+    "encubeethicals"
+   ],
+   "kind": "news",
+   "source": "The Financial Express",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Encube Ethicals IPO Allotment Status: How to Check Online on MUFG Intime, BSE and NSE",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkhnSDY2YzFwLUNKUlJGdGN3T0VpYkhpczQ2bXNObXhPSkxoMnNoRVFoM0VZY1JOOU1IdEZRMFhqY3h3WUZiX1E1R3BTRml1Wlh6RTdUWVhmMzdoRWZFTm9ENV81cWloc0IyZmZFdnBsR3BSZEc2bmwtQkY3NzBodVRhRkJ1US1ISlBvMExKZ2xQZ0l0M0FzZF9sSUxSbWJ6TGhDWGl6bC1oN0hSLVV2blR0QUbSAbsBQVVfeXFMUElJc3lLYnNLNmVQYko5WmkyS0Jia01qUVV0V3JjdjhXdklINEFjVmNMTGVJZzF6dFJNZVFKWllGTG4ya2hPaXV5TENfdmRxQWNrenJsQnhrWkhnUFZ5a1J3MGJERUIxVkZubzdpVU8telM0OWtwQkVQOVpqVTJORi1kcjV1bnlXN0VXOVJlVEt2YWJjNHUwTzJEbDlvck5aajJXSkVzdWlickFhR082di1HR1RZMkRxNkpQNA?oc=5"
+  },
+  {
+   "date": "2026-12-08T14:59+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Atomberg Technologies Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mX0VvOEI4eUNSampabzdMckIxNHpvY3pzekZXZXNmd1hLYnFabENDTlFuVWlMRTFjSDB5RE9ZUEVqYW5wOG1sX0xBQklrcW1GcUxVd0JpRzNROWhTWFpEakg4WVpmLWlCZkJROFZ6R1czUlhka1lYZkY1SjRiTjA?oc=5"
+  },
+  {
+   "date": "2026-12-08T14:42+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "India Business Trade",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Atomberg IPO opens December 11, price band fixed at Rs 120-127",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSEgwYlZmYVRmY0R5R1N5SG9VSVpXWm42RXZBemlHdDdHQnlCYUFlRlFZWVk3N2ItU1dRa3ZvdDg2bExyYnRjcWFmZ0V2ekhkdklzRGNtVnpsZEZUUnlQRHdxZHVtamVldzNEczIzX2R4NTJTTkMxeHZlakhwRDZFbUx0RDBPNEc1bmF6aVkzY1E5VzBVSXNJZDFXQQ?oc=5"
+  },
+  {
+   "date": "2026-12-08T14:38+05:30",
+   "ids": [
+    "mehtahitechindustries",
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "Dailyhunt",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Mehta Hitech Industries, Milestone Gears IPOs open: Check Day 1 status, price band, lot size and key dates",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQOFlNbXNQQnotUmprR2ZNODEzMk9Kb2lNd2ZXVjRhRUhidGZjUUxRQVIycVVGcDY5eS0tNm9IWEF1TndXdWVoeDRpaEhEamN0Qi1sOUhYb1o5ZEp6OEFhMlljMUltUUhoVVBWbnVrMG12UTVvcTF3bkpfdlpjd1NwWks2X3hwTTZFWDU2YlhwU0JDbEpUSUpoUEZvWEpTai1jYVRGalRyWnlyc1J4SjBrWG1mMU5VUnhiY1hiU2lJM2FPakRyZlVrY0NqZzhPR2lHY09xUmVBZGx2cVFpSWk0aW1CcURlSHUzMWxDN29mVEVFbHR0M3h1RWw0akFhNnN5bWdfZUU2ZWQ0U2hKVzZUag?oc=5"
+  },
+  {
+   "date": "2026-12-08T14:32+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "PropNewsTime",
+   "tags": [],
+   "title": "InCred Holdings sets December 9 launch for INR 1,494 crore IPO, values company at up to INR 9,475 crore",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOE1FTjR0Z2dDMUF3SE9zUDR5VEtoT0ZxUkpaMHdtSS1rMjZZWnBUakM5d0M3ckdqdWl2SWNfTTlJQzJVdEtlN0xHNktSUnNXNkVVU1BfNlgtcl9QVms2YUdYMzNrZG14Zlk3TXMxcHFubTAwaW14NUFrN29fMm5DQXhDMFNwalFXOXBYcnlRaGROTUZDWWZmUEhnWjdhWXY0ZW1xTC1tRXlyZHNUczhiTmRNSDBoeUs2RUQwQXdncGVvMVVMR24zZnB6QW40aGtLQmxTbW4wdzdDb0hKbDBYV3Y5bE9POFotVXc?oc=5"
+  },
+  {
+   "date": "2026-12-08T14:24+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Livemint",
+   "tags": [],
+   "title": "InCred Holdings IPO: Strong loan growth, but at what risk?",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVTFkVDIxZERFNXkwVU9scUo3cll5czJfUW5vLThyM0NxdjF1bk1QM0ZDYTJwcVJGTV83VnpJZXQwNGtQRlFFaVktS2xWWEUyZWNxbFE5dzRHczU0a1FiNXdpcmRtUVd1X1UxamhkazBjMkk5U1BoQkdhUU1faXVmRjdiMkFjRURUV1MwNUZfNnBQRUJhM1d3ZnBINWN5VV9n0gGmAUFVX3lxTFA4LTJIdm5uNFNlWmpENGNMcUkxMHpHNkYyUTdPQXctT0dnOG40WVVHMHZESUFGczlGTEtZcXBWNm1uRElfejJRQldZc29PZ1VQVldTS1h5QWdvQkl1SHM0Q2c5bWtaT1BqNmtHNWdnSE14X0pHS1VER2Z5UEVURlBveGlfeWM4ZmRSX3RoRjBSNUNlYVZUenVLSVhHSnhrbTEzdGh2c2c?oc=5"
+  },
+  {
+   "date": "2026-12-08T14:19+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "India Infoline",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Atomberg IPO sets Rs 120-127 price band, with Rs 904.56 crore OFS",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVU5HYnVGaFBOZUhCWm96MnlDaEp5WW1lWkJKQ1NJVURfcWlKc2FrZ2lJUjE5MnVLRGJxTXZRSjhibmVQcGQ2VktlVWlwWHpyT3JUYnREQ1UxOGt2WFptWXhfY0Fuc05TQlZZcTVoY1RCaFg3VVBxek9TU2hWY0hXM2Q3T0NWdTAtdTcxUnluemtNcmJyUmxQVlRBYmxyV2V4TzhxckVB?oc=5"
+  },
+  {
+   "date": "2026-12-08T14:18+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "NDTV Profit",
+   "tags": [],
+   "title": "Atomberg IPO: Technology And New Categories To Drive Growth, Says Management",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeG9ZdTl2N3BmaTBwaEZkR0xYQjlmTkNLNDNZTVpKSTE2blZuZEJHM3N1N1J6UzVNYnZKQlhHSmFfV0psTUNIR19hWHBXQklCZFFWMlJSS2k1LWVOaW9oUHkzZGJjZnc2TV92aXRYZThtRDZxTWxEcEtXVXZ3Vmo0aEpUU05iZzM2eUozTWk1M00za1l3R1R0T1RBeG1DTkZGMU4wdm80R0lfcklNeDlQYXhMY3RLRE5fSnfSAcIBQVVfeXFMTjUwRjB6WnJ6aERYa01CWTE3bzI5OGFNOU1nVjlqeDhDTUhaWmNEZXcxbHdFeDY1U2xEc2lnRmZWU0M1UVg0ZkE5N0UwYzdnVzBFVTRzU0tYSmhpZGNubnExU3FLaDB3TXlHM0FPWU9HdW1yaENESDgwaDRPRFVVQVBtekJ0UjR6dkxIdVR3OFVER2RhV2Z0R2hFQy16bG1YSXhUYlQtMEg3RUpjRFAwamt0dWVHWWlLc0xPeXBUeFZ6WHc?oc=5"
+  },
+  {
+   "date": "2026-12-08T14:10+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Business Today",
+   "tags": [],
+   "title": "National Stock Exchange Of India Ltd Share Price",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdExIaHU2NElmaTQxdkNYOEgxNWlfWlR3TV9IOVcyci1DUHFlaTkwWlZiRjhLZkJEYnZ5QXlEZEljYWRvbzJxLTcwUmpjSk9FTUhZTGZUTUYzdjJUcjd4MGN2V0NGVS04aktuLS1SanNEb0R5VENrMy1ZbjliLTlSRS16eWZval91QWE1QUVxYWY4Z3FFLVE?oc=5"
+  },
+  {
+   "date": "2026-12-08T14:06+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Entrackr",
+   "tags": [],
+   "title": "A91 Partners to make 14X returns as Atomberg investors line up Rs 905 Cr IPO sell-off",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZk9hRGpiZGVrdU11OWxHa3N4YjdXVWJiakFISVZXdWpzLWs5eXNHMjhFdkd2V1JhNEdCVENhQWZsdC1JbUxxVmlrSWdzVC1iNGlmQUlHelNzWVhSWG5SNjhqV3BPR2RMbW90OTdpN1JxeU1oWjRBVUpuVE5BWjNldG5UVlkzNWt5SXowYllUcVhKdkdXM3Zkbk84X1Z3TmM3VjhaWUl3Wk5OYkwyT3J0VFB1ZDRqWGdaMGRfaFd6dEx5Q1VMMmktetIByAFBVV95cUxNZk9hRGpiZGVrdU11OWxHa3N4YjdXVWJiakFISVZXdWpzLWs5eXNHMjhFdkd2V1JhNEdCVENhQWZsdC1JbUxxVmlrSWdzVC1iNGlmQUlHelNzWVhSWG5SNjhqV3BPR2RMbW90OTdpN1JxeU1oWjRBVUpuVE5BWjNldG5UVlkzNWt5SXowYllUcVhKdkdXM3Zkbk84X1Z3TmM3VjhaWUl3Wk5OYkwyT3J0VFB1ZDRqWGdaMGRfaFd6dEx5Q1VMMmkteg?oc=5"
+  },
+  {
+   "date": "2026-12-08T14:05+05:30",
+   "ids": [
+    "integrismedtech",
+    "tmctransformers",
+    "travelstacktech"
+   ],
+   "kind": "news",
+   "source": "NewsBytes",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "TMC Transformers IPO fully subscribed, Integris Medtech, Travelstack Tech underwhelmed",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmo3TVhHTHlPU25oQnZmWk52YkNaaFdJSmZaRUxqbWZ4X1lXLThtWko3WFZEUnBrczNLTlAySkNJYWlpTG5kNTFkS1p4SXVUZ18xeDBhNnIyUUJsMl9YcmdkQVBULXZvOEZ2UTB4czRVcXVfUFAzbC0tS3Zvb2Vka05LSm9oVm50cWM3VFM4M184dkNSQ1E1aUx1RXQ5Q0ZMaWc5RzB4WTRtSnkteFpZMjJJV2xEamZaRWhCMkFSX093VEZ6aUNTbUFscU0?oc=5"
+  },
+  {
+   "date": "2026-12-08T13:49+05:30",
+   "ids": [
+    "gujaratvictoryforging"
+   ],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [],
+   "title": "Gujarat Victory Forging IPO Day 2: Rs 281-cr issue booked 95% so far, NII portion fully booked",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ1JGdE81RUZ5b1NLUm5TZ2daVi1YUUZtUkpxZ0YwT2FwTkVfQk91UHdiRzBlSVdhbVRpdENWd0Y2ZEh6MTNDNG50VWR3MWhpV1VsSk9CSk82cHd2YWphLXU3ZjM2S0Q0VHQzc3RGUUp4RHkxVGUtXzExZV9RMGpCZG5uRllld0cwNEVhUlk0MjZxWUZrUXhHQ0NzcVY0OWxGSV83UEtXa29NZVg3Y1hYbDdQRTJNQjRIcjZUZnNQUllNOVJJclR5N1JJcFJMOXpmZjg3T2cxUE15SzBHNHJWbGpFbGN3UVVLRHZZeGJDamNyVExmY2fSAfsBQVVfeXFMTkNqbFV2WjJwNzU1ZUFhOHJibms1d1hWU0R0YVo5MU9uMU1ERjBpcHVfV1ZKTFpJcHp3QWktZmx5M0ZNVTRGWS1JVjlmNDhud0NGSG1DUGhsTmx3c3JKVDIzUktGNm1PNmkxc3Z0WmxUTzE1cXJVOGllTHh4UDQ5TDI0dlMweE1OdXVqMkFFVThQTm9BaXpqNzQyVUpoQ21RQmdHYmRiY0VjU3ZuUW5tNnZkS0ZSMjc0VW9oZkdyOFQzcklNeW4zTG96bWxCb1NyZW5rVU1rTzV1aHFFcTF5UVdJSnpnX0I1b1ZPcFlMMktGY3prNUd0N1Ztckk?oc=5"
+  },
+  {
+   "date": "2026-12-08T13:49+05:30",
+   "ids": [
+    "integrismedtech",
+    "tmctransformers",
+    "travelstacktech"
+   ],
+   "kind": "news",
+   "source": "BusinessLine",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "3 IPOs close today: TMC Transformers fully subscribed, Integris Medtech and Travelstack Tech see weak demand",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQjQ3RjZkdXBuX01MQkdSSDFkeHloOVdZZ3pkbTlyOGtoaVlYRGJQSm91ZTE0TEFJbWxwUkZWc3ZlZWVEcURUUllja2RVdU1tZ0lFZTBZM0pRdVQ0by1mTkN5LVNlVC1qZ0ktY0lQZnhubEdjWG52ZkZhZ2t4VXpRcnc0V3lDQjFnWG1PZDQ5NU5uVWtyWnllUVBqWFdBZ2d1YmEyOVZYMVY0ZlVMMUd0MnFidHVSWDhNLWxOVm12V0gzZm5yeUx0LUhPNGJZS1pjaUZLam40M1ltSzljWnFUaVg5UERnejFuU0lCdnNrZVpiWnk0VVdZODF4R1dTYlFk0gGHAkFVX3lxTE51UEV6d2x4RDZmalVINzVBN1dGU2loaHlzNHh4UUtDNlBXME9OSGl2cTZzQ05FUmZKR3YwZkFZakE3dE1GNERIa21LYkN5VDhvU2VtTnVINF9OeHkxQkU4TmN2OUNTYnNKdnBPTS1sWDJvTWJfYTFZblNzU2ExYThUQVoyLUZaaURnbHVvTEEzN1NwTGI4cEl5eUJnLWpmaUtNSkt6MEdodnZsbHV0LUhiSTRoQ2pXMjZRcnMzWEU3bzNHSTNWelNWbUhCZEpvSmYxM0dEaEZ2V1g0X2ZJLVpTRjNyaFBDUTBIM19fcXlzVmlPeU5TUlg2OEdRWDIzNmJLNUJBWkRF?oc=5"
+  },
+  {
+   "date": "2026-12-08T13:38+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Storyboard18",
+   "tags": [],
+   "title": "Atomberg targets ₹6,969 crore valuation with ₹1,329 crore IPO; Fresh issue to fund marketing, R&D and debt repayment",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdEhLUkx3Zno0ZUpnb05wdEtGVFdGRnJTM1h0ZERNSFNsckpjQnQ3aDJiRkY1Y3pqWlRvNGh2WkJLWk9SSzFlVTVXWTI2UjQ4dVk0QWp2MzQyd204ek5ESjFxejZWZ0RhRUR1TEJYUjV2SlhHbFdHZUJrbEpGWXdxSDY1aUViLVAyWmRyNzFlLVVyYWp2TmFOVG1mRU5HSjVISDB1dUhLcG02Q0ZlVHZpS2xnaFJTOVZHeEJRdUpBUUdoS1Rz0gHKAUFVX3lxTE5VNzB3YU50V0ZGNkx0c3JmbDVlTG5pSUlseHMxRWhMeW9ER2dCQVVPXzFqUzJ5UE5mcTh6Y3BGRXA0eWdlSTZKZk9Sa3MweUZFZ2g0Q0wxRXV4TmpCRU5iSk1saHBQd3ktemZuSUE2UVdTbzA4NHdTMTA1RXFwN0QxYm9Gd3lITjVRcE1QMWtkczhkU1U2blVmeWJhdU5lZFJDTmhfRzFhbE5tSVVkS0M5V0FvWDA0RkNudENMVUlpcWlvM0E2bzRMV1E?oc=5"
+  },
+  {
+   "date": "2026-12-08T13:33+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "Kotak Neo",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Integris Medtech IPO Subscription Status Day 3: Retail Portion Fully Booked as ₹1,112.60 Crore Issue Sees Tepid Demand",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM1k4VHV5VC13V3Z2WlFxZzZuQUdkYnRTMDI2YVFmQlE5WjBOaGJ1cmx5VU9HNURXQ3FTNzhmTTdNZ1p1MTdaMExlaEdUZjdrMjdzS0F5T0V5YjZhbUQ2RXhlSmoyR2MwMlAycnFBczB4TElqWDRVajNWa1FYQnBZZFBn?oc=5"
+  },
+  {
+   "date": "2026-12-08T13:17+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "CNBC TV18",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Milestone Gears bets on EV growth, plans new plant after IPO to meet rising demand",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSXhIb0lJcVVyN0NfSnhuQVN2UkpVQm1EZVlES3pfV0pTSnhKLXJtVzU5NjdkQVNmS3ByeWt2U1RTWjBLX2tlWHpOOFRPM2tTeFF1N25fTVFLMWdxeWp5QnRuLTlETEoxN1pYQ0FwSzdyS1VGckVPb0gzMFdHWWVHZFFHVkIzMkd2bXpyRVFQUERBY0k2T2pkbS1heVhrbVduQkpvdUR1Z1J5R0gtMHN5NlR3NWhhVGJRejNaNTRvSXJTdzBoa3hxNEd3b2hrMlJtUVhnWmNJeV9pNlRaTHBzdlZoS0Jwd052d0ZZNE9iVU8xNGVG0gH6AUFVX3lxTE1sNFBVSm1FR2dldTloOTFCYkdoUDZXNUkxMWJSTWR4NF9tVlpxejEyTU9DWlRDY0NTdUFaSzA4bzJ1RWtHWHhQMlN6R0JCSzAwQ2otVXBOTlFMSGZBWG5DbE13ZWI4WU9RNm9xRmFidTlJTEpVak9EWmpmRjl4Q3YzeTF1Q0JpU3JJYko5THVVaGtlc2hzeUZURzRsMWV2N3BGbjR3ZFZ2Z2lCUk5MQkhienl0X3hhM3FrU2FLTmI3V0Z1RDdOTE8xbWptTjQyS1FQbGs2RGNsTy1VUGJySkxyajNLcTZpRnFnS2dXQ3piT1RYTFdXRUlEN1E?oc=5"
+  },
+  {
+   "date": "2026-12-08T13:07+05:30",
+   "ids": [
+    "milestonegears"
+   ],
+   "kind": "news",
+   "source": "Kalkine India",
+   "tags": [
+    "Subscription",
+    "Announcement"
+   ],
+   "title": "Milestone Gears IPO Opens for Public Subscription",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUGFQeXVHRHRXZGlnWU1DbTJCVFhMRW82UkpZS3Z1QnZ3dkJIcVlmNGVFSm54dWJ1VWVuanYzU2JfdDBndU4xcW5UOWdLQWF4QUI3aE5ub3ZseG5LOGdrS01DMkxwRnpzUURqS2h0VHI2R0VvQThFSnFWQmxGdzVGQlFaTW5RS3RzZ0NxdlhaZUZRZkl2MW05TkxFRWg4ek1USC1ybWlKdmp4c2RtQkVJWExHNlUyNG1NTjZ5QmxreEhKZ1ZxbUE?oc=5"
+  },
+  {
+   "date": "2026-12-08T12:59+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Kalkine India",
+   "tags": [],
+   "title": "Atomberg IPO: Fresh Issue, Offer for Sale and Business",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkxMelYwSjNjaVhZX29JX0RkR2R6OFFGRjlsYUV5aFlzMGJySDZENS1rUWNzUVRIb0lFY21CS1UxTkdUcjB3a1RoTzRHUWY5d19jX2NVSGgxckJtTVU3Yng1WHVZRWNheGpoQ3FVdVNQQ1IxVGE4aGkzVFJISE9uRFF5eWw4WlNGWG13NDVZdUlLTGJDOXJwWDVXS0wzOHNLZVU1a0pkVl9xX0U0RFV1N2VJTEpKbThiY2dHdUExUTA?oc=5"
+  }
+ ]
 }
