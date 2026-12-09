@@ -281,6 +281,36 @@ footer p { margin: 0; max-width: 80ch; }
   .pg-name { font-size: 24px; }
   .tab { padding: 8px 11px; }
 }
+
+.mainnav { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid var(--line2); }
+.mainnav a { padding: 8px 16px; font: 600 12.5px var(--f-label); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); text-decoration: none; border: 1px solid transparent; border-bottom: 0; margin-bottom: -1px; }
+.mainnav a:hover { color: var(--fg); }
+.mainnav a[aria-current="page"] { color: var(--amber); background: var(--panel); border-color: var(--line2); border-bottom: 1px solid var(--panel); }
+.nwl { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.nw { padding: 9px 0; border-bottom: 1px solid var(--line); }
+.nw:last-child { border-bottom: 0; }
+.nw a { color: var(--fg); text-decoration: none; font-weight: 500; overflow-wrap: anywhere; }
+.nw a:hover { color: var(--amber); text-decoration: underline; }
+.tagc { display: inline-block; border: 1px solid var(--line2); padding: 0 6px; font: 600 10px/16px var(--f-label); letter-spacing: .1em; text-transform: uppercase; color: var(--cyan); margin-left: 4px; }
+.calc label { margin: 0; }
+.calc [data-out] { text-align: right; }
+.calc [data-out].sub-line { text-align: left; margin-top: 6px; }
+.tblx td a, .tblx th a { color: var(--cyan); }
+.tblx tr td:first-child { overflow-wrap: anywhere; }
+.toolbar select { background: var(--panel); border: 1px solid var(--line2); padding: 6px 10px; color-scheme: dark; max-width: 100%; }
+#ai { position: fixed; z-index: 40; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); }
+.aipanel { width: min(380px, calc(100vw - 32px)); background: var(--panel); border: 1px solid var(--line2); display: flex; flex-direction: column; gap: 8px; padding: 12px; max-height: min(560px, 80vh); }
+.ai-h { display: flex; justify-content: space-between; align-items: center; }
+.ai-msgs { overflow-y: auto; min-height: 120px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.ai-m { padding: 8px 10px; font-size: 13px; overflow-wrap: anywhere; }
+.ai-m.u { background: var(--amber-soft); align-self: flex-end; max-width: 90%; }
+.ai-m.a { background: var(--bg2); border: 1px solid var(--line); }
+.ai-sug { display: flex; flex-wrap: wrap; gap: 4px; }
+.ai-sug .chip { padding: 3px 8px; font-size: 11px; }
+.ai-f { display: flex; gap: 6px; }
+.ai-f input { flex: 1; min-width: 0; background: var(--bg); border: 1px solid var(--line2); padding: 7px 10px; color-scheme: dark; }
+.ai-n { font-size: 11px; }
+@media (max-width: 899px) { .mainnav a { padding: 8px 11px; } }
 </style>
 </head>
 
@@ -313,6 +343,10 @@ footer p { margin: 0; max-width: 80ch; }
     </div>
   </header>
 
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-nav="home">GMP tracker</a><a href="#/compare" data-nav="compare">Compare</a><a href="#/history" data-nav="history">Listed IPOs</a><a href="#/news" data-nav="news">News</a>
+  </nav>
+
   <main id="home" class="stack">
     <section class="panel flush">
       <div class="sect-h">
@@ -342,6 +376,11 @@ footer p { margin: 0; max-width: 80ch; }
       <div class="calscroll" id="cal"></div>
     </section>
 
+    <section class="panel">
+      <h2 class="lab">Live news · IPO headlines and forum discussion</h2>
+      <div id="newshome"></div>
+    </section>
+
     <div class="notice" id="notice"></div>
   </main>
 
@@ -357,6 +396,24 @@ footer p { margin: 0; max-width: 80ch; }
       with seed values from InvestorGain, IPO GMP Radar, IPO Market and IPO Track.
     </p>
   </footer>
+</div>
+
+<div id="ai" hidden>
+  <button class="btn primary" id="aiopen" type="button">Ask IPO Desk AI</button>
+  <section id="aipanel" class="aipanel" hidden aria-label="IPO Desk AI assistant">
+    <div class="ai-h"><b>IPO Desk AI</b><button class="chip" id="aiclose" type="button" aria-label="Close assistant">Close</button></div>
+    <div id="aimsgs" class="ai-msgs" aria-live="polite"></div>
+    <div class="ai-sug">
+      <button class="chip" type="button" data-aiq="Explain this IPO in simple English.">Explain simply</button>
+      <button class="chip" type="button" data-aiq="What does this company do?">What it does</button>
+      <button class="chip" type="button" data-aiq="Explain its financial performance.">Financials</button>
+      <button class="chip" type="button" data-aiq="What are its major risks?">Risks</button>
+      <button class="chip" type="button" data-aiq="Explain its valuation.">Valuation</button>
+      <button class="chip" type="button" data-aiq="Summarise what is known from its RHP.">RHP summary</button>
+    </div>
+    <form id="aiform" class="ai-f"><input id="aiq" type="text" maxlength="600" placeholder="Ask about the IPO you are viewing" aria-label="Your question" autocomplete="off"><button class="btn primary" type="submit">Send</button></form>
+    <div class="sub-line ai-n">AI can be wrong. It only sees the data on this site, not the full RHP. Not investment advice.</div>
+  </section>
 </div>
 
 <script>
@@ -380,6 +437,7 @@ const short = (n) => String(n).split(' (')[0];
 let TODAY = todayIST();
 
 let IPOS = [], META = null, STATUS = null, HIST = { gmp: {}, sub: {} }, LOAD_ERROR = null;
+let ARCH = {}, NEWS = null, DETAILS = {}, DETAIL_IDS = [], CONFIG = { assistantUrl: '' }, CMP = [];
 let filter = 'all', query = '', sortBy = 'default';
 let watch = new Set();
 try { watch = new Set(JSON.parse(localStorage.getItem('ipo-desk-watch') || '[]')); } catch (e) {}
@@ -539,7 +597,8 @@ function renderMeta() {
   html += 'Confirm on the tracker links before acting.';
   notice.className = state === 'ok' ? 'notice ok' : 'notice';
   notice.innerHTML = html;
-  srcs.innerHTML = STATUS && STATUS.sources ? 'This run: ' + STATUS.sources.map((s) => `${esc(s.name)} ${s.ok ? '✓' : (s.optional ? '(no data)' : '✗')}`).join(', ') + '.' : '';
+  const ext = (STATUS && STATUS.sources || []).filter((x) => /^(Google News|Reddit|Prices):/.test(x.name)), core = (STATUS && STATUS.sources || []).filter((x) => !ext.includes(x));
+  srcs.innerHTML = STATUS && STATUS.sources ? 'This run: ' + core.map((s) => `${esc(s.name)} ${s.ok ? '✓' : (s.optional ? '(no data)' : '✗')}`).join(', ') + (ext.length ? `, news and price feeds ${ext.filter((x) => x.ok).length}/${ext.length} read` : '') + '.' : '';
 }
 
 /* ---- Home: GMP tracker ---- */
@@ -663,36 +722,8 @@ function spreadChart(i) {
     <div class="spr-range" style="left:${pos(Math.min(...vs))}%;width:${Math.max(0.8, pos(Math.max(...vs)) - pos(Math.min(...vs)))}%"></div>
     ${q.map(([k, v]) => `<i class="spr-dot${k === pri ? ' pri' : ''}" title="${esc(k)} ₹${trim(v)}" style="left:${pos(v)}%"></i>`).join('')}</div>`;
 }
-function calc(i) {
-  const m = minInvest(i);
-  if (!m) return `<div class="calc"><div class="sub-line">Lot size or price band not published yet. The calculator appears once they are.</div></div>`;
-  const maxLots = Math.max(1, Math.floor(200000 / m));
-  return `<div class="calc" data-id="${esc(i.id)}">
-    <label for="lots-${esc(i.id)}"><span>Lots (retail max ${maxLots})</span><input id="lots-${esc(i.id)}" class="num lots" type="number" min="1" max="${maxLots}" value="1"></label>
-    <dl class="num">
-      <dt>Shares</dt><dd data-out="shares"></dd>
-      <dt>Application at upper band</dt><dd data-out="amt"></dd>
-      <dt>GMP gain (unofficial, indicative)</dt><dd data-out="gain"></dd>
-      <dt>Value at est. listing</dt><dd data-out="val"></dd>
-    </dl>
-    <div class="sub-line" style="margin-top:8px">Retail applications are capped at ₹2,00,000. Gain ignores brokerage, taxes and allotment odds. It is not a prediction.</div>
-  </div>`;
-}
-function updateCalc(box) {
-  if (!box) return;
-  const i = IPOS.find((x) => x.id === box.dataset.id);
-  if (!i || !i.lot || !i.high) return;
-  const lots = Math.max(1, Math.floor(Number(box.querySelector('input').value) || 1));
-  const shares = lots * i.lot, amt = shares * i.high, g = (i.gmp || 0) * shares;
-  const set = (k, v, cls) => { const el = box.querySelector(`[data-out="${k}"]`); el.textContent = v; el.className = cls || ''; };
-  set('shares', shares.toLocaleString('en-IN'));
-  set('amt', inr(amt));
-  set('gain', (g > 0 ? '+' : '') + inr(g, g % 1 ? 2 : 0), dirCls(g));
-  set('val', inr(amt + g, g % 1 ? 2 : 0));
-}
-
 /* ---- IPO page: tabs ---- */
-const TABS = [['overview', 'Overview'], ['gmp', 'GMP'], ['subscription', 'Subscription'], ['allotment', 'Allotment status']];
+const TABS = [['overview', 'Overview'], ['gmp', 'GMP'], ['subscription', 'Subscription'], ['financials', 'Financials'], ['valuation', 'Valuation'], ['proscons', 'Pros & Cons'], ['scorecard', 'Scorecard'], ['compare', 'Comparison'], ['listing', 'Listing'], ['news', 'News'], ['calculators', 'Calculators'], ['allotment', 'Allotment status']];
 
 function tabOverview(i) {
   const m = minInvest(i), lad = ladder(i);
@@ -717,7 +748,7 @@ function tabOverview(i) {
     </div>
     <div class="col">
       ${lad ? `<div><h3 class="lab2">Price ladder</h3>${lad}</div>` : ''}
-      <div><h3 class="lab2">Lot calculator</h3>${calc(i)}</div>
+      <div><h3 class="lab2">Calculators</h3><div class="links"><a href="${ipoHref(i, 'calculators')}">Profit calculator and allotment estimator →</a></div></div>
     </div>
   </div>`;
 }
@@ -839,7 +870,7 @@ function tabAllotment(i) {
 
 function renderPage(id, tab) {
   const el = document.getElementById('page');
-  const i = IPOS.find((x) => x.id === id);
+  const i = allIpo(id);
   if (!i) {
     document.title = 'IPO not found · IPO Desk';
     el.innerHTML = `<a class="crumb" href="#/">← All IPOs</a><div class="panel" style="margin-top:14px"><div class="empty">${LOAD_ERROR ? 'Data has not loaded yet.' : 'That IPO is not in the tracker. Listed issues drop off 30 days after listing.'}</div></div>`;
@@ -848,7 +879,7 @@ function renderPage(id, tab) {
   if (!TABS.some((t) => t[0] === tab)) tab = 'overview';
   document.title = `${i.name} IPO · IPO Desk`;
   const s = statusOf(i), m = minInvest(i), p = gmpPct(i), e = estList(i), d = demand(i.sub);
-  const body = { overview: tabOverview, gmp: tabGmp, subscription: tabSubscription, allotment: tabAllotment }[tab](i);
+  const body = { overview: tabOverview, gmp: tabGmp, subscription: tabSubscription, financials: tabFinancials, valuation: tabValuation, proscons: tabProsCons, scorecard: tabScorecard, compare: tabCompare, listing: tabListing, news: tabNews, calculators: tabCalculators, allotment: tabAllotment }[tab](i);
   el.innerHTML = `<a class="crumb" href="#/">← All IPOs</a>
     <section class="panel" style="margin-top:14px">
       <div class="pg-head">
@@ -865,27 +896,423 @@ function renderPage(id, tab) {
     </section>
     <nav class="tabs" aria-label="IPO sections" style="margin-top:14px">${TABS.map(([k, t]) => `<a class="tab" href="${ipoHref(i, k === 'overview' ? '' : k)}"${k === tab ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
     <section class="panel" style="margin-top:-1px">${body}</section>`;
-  document.querySelectorAll('.calc[data-id]').forEach(updateCalc);
+  document.querySelectorAll('[data-calc]').forEach(calcUpdate);
+}
+
+/* ================= Phases 2 to 4 ================= */
+const fmtN = (v, d = 1) => (v == null || !isFinite(v) ? '—' : Number(v).toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d }));
+const pctS = (v, d = 1) => (v == null || !isFinite(v) ? '—' : sgn(v) + Math.abs(v).toFixed(d) + '%');
+const num = (v) => (typeof v === 'number' && isFinite(v) ? v : null);
+const median = (a) => { const s = a.filter((x) => num(x) != null).sort((x, y) => x - y); if (!s.length) return null; const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const allIpo = (id) => IPOS.find((x) => x.id === id) || ARCH[id] || null;
+const D = (id) => DETAILS[id] || null;
+const srcLinks = (d) => (d && Array.isArray(d.sources) ? d.sources.filter((s) => safeUrl(s.url)).map((s) => `<a href="${safeUrl(s.url)}" target="_blank" rel="noopener">${esc(s.label || 'Source')}</a>`).join(' · ') : '');
+const naPanel = (i, what) => `<div class="empty-s"><b>${what} is not added yet for ${esc(short(i.name))}.</b><br>These figures come from the company's DRHP/RHP and are never scraped or estimated, so this tab stays empty rather than guessing. To add them, copy <span class="num">details/_template.json</span> to <span class="num">details/${esc(i.id)}.json</span> and fill it from the RHP (steps are in the README).</div>`;
+const asOfLine = (d) => (d ? `<div class="sub-line">Company-disclosed figures${d.asOf && !/^YYYY/.test(d.asOf) ? ', read on ' + esc(d.asOf) : ''}. ${srcLinks(d) ? 'Sources: ' + srcLinks(d) : 'No source link recorded.'}</div>` : '');
+
+/* ---- Financials ---- */
+function finCalc(f) {
+  const y = f.years, g = (a) => (Array.isArray(a) ? a : y.map(() => null));
+  const rev = g(f.revenue), eb = g(f.ebitda), pat = g(f.pat);
+  return {
+    y, rev, eb, pat,
+    growth: rev.map((v, k) => (k && num(v) != null && num(rev[k - 1]) ? (v / rev[k - 1] - 1) * 100 : null)),
+    ebm: rev.map((v, k) => (num(v) && num(eb[k]) != null ? eb[k] / v * 100 : null)),
+    patm: rev.map((v, k) => (num(v) && num(pat[k]) != null ? pat[k] / v * 100 : null)),
+  };
+}
+function finChart(c) {
+  const series = [['Revenue', c.rev, 'var(--cyan)'], ['EBITDA', c.eb, 'var(--amber)'], ['PAT', c.pat, 'var(--up)']];
+  const vals = series.flatMap((s) => s[1]).filter((v) => num(v) != null);
+  if (!vals.length) return '';
+  const W = 560, H = 220, L = 50, R = 10, T = 14, B = 46;
+  const mx = Math.max(0, ...vals), mn = Math.min(0, ...vals), span = mx - mn || 1;
+  const y = (v) => T + (mx - v) / span * (H - T - B);
+  const gw = (W - L - R) / c.y.length, bw = Math.min(26, gw / 4);
+  let g = `<line x1="${L}" x2="${W - R}" y1="${y(0).toFixed(1)}" y2="${y(0).toFixed(1)}" stroke="var(--line2)"/>
+    <text x="${L - 6}" y="${(y(mx) + 4).toFixed(1)}" text-anchor="end">${fmtN(mx, 0)}</text>${mn < 0 ? `<text x="${L - 6}" y="${(y(mn) + 4).toFixed(1)}" text-anchor="end">${fmtN(mn, 0)}</text>` : ''}`;
+  c.y.forEach((yr, k) => {
+    const x0 = L + k * gw + gw / 2 - bw * 1.5;
+    series.forEach(([name, arr, col], s) => {
+      const v = num(arr[k]); if (v == null) return;
+      const top = Math.min(y(v), y(0)), h = Math.max(1, Math.abs(y(v) - y(0)));
+      g += `<rect x="${(x0 + s * bw).toFixed(1)}" y="${top.toFixed(1)}" width="${(bw - 2).toFixed(1)}" height="${h.toFixed(1)}" fill="${col}"><title>${esc(yr)} ${name}: ${fmtN(v, 1)}</title></rect>`;
+    });
+    g += `<text x="${(L + k * gw + gw / 2).toFixed(1)}" y="${H - 28}" text-anchor="middle">${esc(yr)}</text>`;
+  });
+  g += series.map(([n, , col], s) => `<rect x="${L + s * 90}" y="${H - 14}" width="10" height="10" fill="${col}"/><text x="${L + s * 90 + 14}" y="${H - 5}">${n}</text>`).join('');
+  return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Revenue, EBITDA and PAT by year">${g}</svg>`;
+}
+function tabFinancials(i) {
+  const d = D(i.id), f = d && d.financials;
+  if (!f || !Array.isArray(f.years) || !f.years.length) return naPanel(i, 'Financial analysis');
+  const c = finCalc(f), arr = (k) => (Array.isArray(f[k]) ? f[k] : f.years.map(() => null));
+  const rows = [['Revenue', c.rev, 1, 0], ['Revenue growth (calc.)', c.growth, 1, 1, '%'], ['EBITDA', c.eb, 1, 0], ['EBITDA margin (calc.)', c.ebm, 1, 1, '%'], ['PAT', c.pat, 1, 0], ['PAT margin (calc.)', c.patm, 1, 1, '%'],
+    ['EPS (₹)', arr('eps'), 2, 0], ['ROE (%)', arr('roe'), 1, 0], ['ROCE (%)', arr('roce'), 1, 0], ['Debt-to-equity (x)', arr('debtEquity'), 2, 0], ['Net worth', arr('netWorth'), 1, 0], ['Total debt', arr('totalDebt'), 1, 0], ['Cash', arr('cash'), 1, 0]];
+  const body = rows.map(([k, a, dec, calc, suf]) => `<tr><td>${k}</td>${a.map((v) => `<td class="r num ${calc && num(v) != null ? dirCls(v) : ''}">${num(v) == null ? '<span class="na">n/a</span>' : (calc ? sgn(v) + Math.abs(v).toFixed(dec) : fmtN(v, dec)) + (suf || '')}</td>`).join('')}</tr>`).join('');
+  return `<div class="cols"><div class="col"><div><h3 class="lab2">Financials (${esc(f.unit || '₹ crore')}${f.basis ? ', ' + esc(f.basis) : ''})</h3>
+    <div class="tblwrap"><table class="tblx"><thead><tr><th></th>${c.y.map((y) => `<th class="r">${esc(y)}</th>`).join('')}</tr></thead><tbody>${body}</tbody></table></div>
+    ${asOfLine(d)}<div class="sub-line">"calc." rows are computed here from the disclosed figures. n/a means the filing figure was not entered, not that it is zero.</div></div></div>
+    <div class="col"><div><h3 class="lab2">Revenue, EBITDA and PAT</h3>${finChart(c) || '<div class="empty-s">No figures to chart.</div>'}</div></div></div>`;
+}
+
+/* ---- Valuation ---- */
+function valCalc(i, v, price) {
+  const eps = num(v.eps), bv = num(v.bookValuePerShare), sh = num(v.sharesPostIssue), eb = num(v.ebitda), nd = num(v.netDebt);
+  const mcap = sh != null && price ? price * sh / 1e7 : null; // ₹ crore
+  const ev = mcap != null && nd != null ? mcap + nd : null;
+  return { pe: eps && price ? price / eps : null, pb: bv && price ? price / bv : null, mcap, ev, evEbitda: ev != null && eb ? ev / eb : null };
+}
+function peerMedians(v) {
+  const p = Array.isArray(v.peers) ? v.peers : [];
+  return { pe: median(p.map((x) => x.pe)), pb: median(p.map((x) => x.pb)), evEbitda: median(p.map((x) => x.evEbitda)), n: p.length };
+}
+function tabValuation(i) {
+  const d = D(i.id), v = d && d.valuation;
+  if (!v) return naPanel(i, 'Valuation inputs');
+  const price = i.high || null;
+  const c = valCalc(i, v, price), m = peerMedians(v);
+  const vs = (a, b) => (a != null && b ? (a / b - 1) * 100 : null);
+  const rows = [['P/E (x)', c.pe, m.pe, 'pe'], ['P/B (x)', c.pb, m.pb, 'pb'], ['EV/EBITDA (x)', c.evEbitda, m.evEbitda, 'evEbitda']];
+  const peers = (v.peers || []).map((p) => `<tr><td>${esc(p.name)}</td><td class="r num">${fmtN(p.pe, 1)}</td><td class="r num">${fmtN(p.pb, 1)}</td><td class="r num">${fmtN(p.evEbitda, 1)}</td><td class="sub-line">${esc(p.asOf && !/^YYYY/.test(p.asOf) ? p.asOf : '')} ${safeUrl(p.source) ? `<a href="${safeUrl(p.source)}" target="_blank" rel="noopener">source</a>` : ''}</td></tr>`).join('');
+  return `<div class="cols"><div class="col">
+    <div><h3 class="lab2">IPO valuation at the upper band ${price ? inr(price) : '(price TBA)'}</h3>
+      <div class="tblwrap"><table class="tblx"><thead><tr><th>Multiple</th><th class="r">IPO</th><th class="r">Peer median</th><th class="r">IPO vs median</th></tr></thead><tbody>
+      ${rows.map(([k, a, b]) => `<tr><td>${k}</td><td class="r num">${fmtN(a, 1)}</td><td class="r num">${fmtN(b, 1)}</td><td class="r num ${dirCls(vs(a, b))}">${a != null && b ? pctS(vs(a, b), 0) + (vs(a, b) > 0 ? ' premium' : ' discount') : '—'}</td></tr>`).join('')}
+      <tr><td>Market cap (₹ crore)</td><td class="r num">${fmtN(c.mcap, 0)}</td><td></td><td></td></tr>
+      <tr><td>Enterprise value (₹ crore)</td><td class="r num">${fmtN(c.ev, 0)}</td><td></td><td></td></tr></tbody></table></div>
+      ${m.n < 3 ? `<div class="sub-line">Only ${m.n} peer${m.n === 1 ? '' : 's'} entered, so the median is weak evidence.</div>` : ''}${asOfLine(d)}</div>
+    <div><h3 class="lab2">Peers</h3>${peers ? `<div class="tblwrap"><table class="tblx"><thead><tr><th>Company</th><th class="r">P/E</th><th class="r">P/B</th><th class="r">EV/EBITDA</th><th>As of</th></tr></thead><tbody>${peers}</tbody></table></div>` : '<div class="empty-s">No peers entered.</div>'}</div>
+  </div><div class="col"><div><h3 class="lab2">Methodology (financial year ${esc(v.fy || 'not stated')})</h3>
+    <ul class="steps"><li>Price used: upper end of the price band.</li><li>P/E = price ÷ EPS. EPS: ${esc(v.epsBasis || 'as entered from the RHP')}${num(v.eps) != null ? ' (₹' + fmtN(v.eps, 2) + ')' : ' (not entered)'}.</li>
+    <li>P/B = price ÷ book value per share${num(v.bookValuePerShare) != null ? ' (₹' + fmtN(v.bookValuePerShare, 2) + ')' : ' (not entered)'}.</li>
+    <li>Market cap = price × post-issue shares${num(v.sharesPostIssue) != null ? ' (' + fmtN(v.sharesPostIssue, 0) + ')' : ' (not entered)'} ÷ 1 crore.</li>
+    <li>Enterprise value = market cap + net debt${num(v.netDebt) != null ? ' (₹' + fmtN(v.netDebt, 0) + ' crore)' : ' (not entered)'}.</li>
+    <li>EV/EBITDA = EV ÷ EBITDA${num(v.ebitda) != null ? ' (₹' + fmtN(v.ebitda, 0) + ' crore)' : ' (not entered)'}.</li>
+    <li>Peer multiples are as entered, dated, from the sources shown. A blank means it was not available.</li></ul>
+    <div class="disc">Multiples describe the issue price against disclosed numbers. They are not a fair-value estimate or a recommendation.</div></div></div></div>`;
+}
+
+/* ---- Pros & cons ---- */
+function tabProsCons(i) {
+  const d = D(i.id), pc = d && d.prosCons, dis = pc && pc.disclosed;
+  const lst = (a) => (Array.isArray(a) && a.length ? `<ul class="steps">${a.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '<div class="na">Not entered</div>');
+  if (!dis && !(d && d.business)) return naPanel(i, 'Pros, cons and risk factors');
+  const ai = pc && pc.aiSummary && pc.aiSummary.text ? pc.aiSummary : null;
+  return `<div class="disc"><b>Company-disclosed</b> sections below are taken from the RHP and company filings. The <b>AI-generated summary</b> (if any) is separate, unofficial and can be wrong.</div>
+    ${d.business ? `<div style="margin-top:16px"><h3 class="lab2">Business (company-disclosed)</h3><p style="margin:0">${esc(d.business)}</p></div>` : ''}
+    <div class="cols" style="margin-top:16px"><div class="col">
+      <div><h3 class="lab2">Business strengths</h3>${lst(dis && dis.strengths)}</div>
+      <div><h3 class="lab2">Competitive advantages</h3>${lst(dis && dis.advantages)}</div>
+      <div><h3 class="lab2">Promoter background</h3>${dis && dis.promoters ? `<p style="margin:0">${esc(dis.promoters)}</p>` : '<div class="na">Not entered</div>'}</div>
+      <div><h3 class="lab2">Use of IPO proceeds</h3>${lst(dis && dis.proceeds)}</div>
+    </div><div class="col">
+      <div><h3 class="lab2">Business risks (RHP risk factors)</h3>${lst(dis && dis.risks)}</div>
+      <div><h3 class="lab2">Litigation and legal risks</h3>${lst(dis && dis.litigation)}</div>
+      <div><h3 class="lab2">AI-generated summary (not company-disclosed)</h3>${ai ? `<p style="margin:0">${esc(ai.text)}</p><div class="sub-line">Generated by ${esc(ai.generatedBy || 'an AI model')}${ai.date ? ', ' + esc(ai.date) : ''}. Check against the RHP.</div>` : '<div class="na">None added</div>'}</div>
+    </div></div>${asOfLine(d)}`;
+}
+
+/* ---- Scorecard ---- */
+const band = (v, steps) => { for (const [lim, sc] of steps) if (v >= lim) return sc; return 0; };
+function scoreCard(i) {
+  const d = D(i.id), f = d && d.financials, v = d && d.valuation, M = [];
+  const last = (a) => { if (!Array.isArray(a)) return null; for (let k = a.length - 1; k >= 0; k--) if (num(a[k]) != null) return a[k]; return null; };
+  const add = (key, name, input, rule, score) => M.push({ key, name, input, rule, score });
+  const roe = f && last(f.roe), roce = f && last(f.roce);
+  const ret = [roe, roce].filter((x) => x != null);
+  const retAvg = ret.length ? ret.reduce((a, b) => a + b, 0) / ret.length : null;
+  add('fin', 'Financial performance', retAvg == null ? null : `Avg of latest ROE/ROCE: ${retAvg.toFixed(1)}%`, '≥25% → 10, ≥20 → 8, ≥15 → 6, ≥10 → 4, ≥5 → 2, else 0', retAvg == null ? null : band(retAvg, [[25, 10], [20, 8], [15, 6], [10, 4], [5, 2]]));
+  let cagr = null;
+  if (f && Array.isArray(f.revenue)) { const r = f.revenue.map(num); const a = r.findIndex((x) => x != null && x > 0), b = r.length - 1 - [...r].reverse().findIndex((x) => x != null && x > 0); if (a >= 0 && b > a) cagr = (Math.pow(r[b] / r[a], 1 / (b - a)) - 1) * 100; }
+  add('growth', 'Revenue growth', cagr == null ? null : `Revenue CAGR: ${cagr.toFixed(1)}%`, '≥30% → 10, ≥20 → 8, ≥12 → 6, ≥6 → 4, >0 → 2, else 0', cagr == null ? null : (cagr > 0 ? band(cagr, [[30, 10], [20, 8], [12, 6], [6, 4], [0.0001, 2]]) : 0));
+  const c = f ? finCalc(f) : null, pm = c ? last(c.patm) : null;
+  add('prof', 'Profitability', pm == null ? null : `Latest PAT margin: ${pm.toFixed(1)}%`, '≥20% → 10, ≥12 → 8, ≥8 → 6, ≥4 → 4, >0 → 2, else 0', pm == null ? null : (pm > 0 ? band(pm, [[20, 10], [12, 8], [8, 6], [4, 4], [0.0001, 2]]) : 0));
+  const de = f && last(f.debtEquity);
+  add('debt', 'Debt position', de == null ? null : `Latest debt-to-equity: ${de.toFixed(2)}x`, '≤0.1x → 10, ≤0.5 → 8, ≤1 → 6, ≤2 → 4, ≤3 → 2, else 0', de == null ? null : (de <= 0.1 ? 10 : de <= 0.5 ? 8 : de <= 1 ? 6 : de <= 2 ? 4 : de <= 3 ? 2 : 0));
+  let vs = null, pe = null, mpe = null;
+  if (v && i.high) { pe = valCalc(i, v, i.high).pe; mpe = peerMedians(v).pe; if (pe != null && mpe) vs = (pe / mpe - 1) * 100; }
+  add('val', 'Valuation', vs == null ? null : `P/E ${pe.toFixed(1)}x vs peer median ${mpe.toFixed(1)}x (${pctS(vs, 0)})`, 'Discount ≥20% → 10, any discount → 7, premium ≤20% → 5, ≤50% → 3, more → 1', vs == null ? null : (vs <= -20 ? 10 : vs <= 0 ? 7 : vs <= 20 ? 5 : vs <= 50 ? 3 : 1));
+  const man = (k, name) => { const m = d && d.scorecard && d.scorecard[k]; add(k, name, m && m.score != null ? (m.note || 'Analyst score') : null, 'Entered by hand in the details file, with a note', m && m.score != null ? m.score : null); };
+  man('fundamentals', 'Business fundamentals'); man('risk', 'Risk factors (10 = lowest risk)');
+  const sc = M.filter((x) => x.score != null);
+  return { M, n: sc.length, overall: sc.length >= 4 ? sc.reduce((a, b) => a + b.score, 0) / sc.length : null };
+}
+function tabScorecard(i) {
+  if (!D(i.id)) return naPanel(i, 'Scorecard inputs');
+  const s = scoreCard(i);
+  const rows = s.M.map((m) => `<tr><td>${m.name}</td><td>${m.input ? esc(m.input) : '<span class="na">Not enough data</span>'}</td>
+    <td style="width:26%">${m.score == null ? '<span class="na">Not scored</span>' : `<div class="cat" style="grid-template-columns:minmax(0,1fr) 34px;margin:0"><span class="tr"><i style="width:${m.score * 10}%"></i></span><span class="v">${m.score}/10</span></div>`}</td></tr>`).join('');
+  return `<div class="cols"><div class="col"><div><h3 class="lab2">Overall</h3>
+      ${s.overall == null ? `<div class="empty-s">Not enough data for an overall score: ${s.n} of 7 metrics could be scored and at least 4 are needed.</div>` : `<div class="kpi" style="max-width:260px"><div class="k">IPO scorecard</div><div class="v">${s.overall.toFixed(1)} / 10</div><div class="s">Average of ${s.n} scored metrics (equal weights)</div></div>`}
+      <div class="tblwrap" style="margin-top:12px"><table class="tblx"><thead><tr><th>Metric</th><th>Input</th><th>Score</th></tr></thead><tbody>${rows}</tbody></table></div></div></div>
+    <div class="col"><div><h3 class="lab2">How the score works</h3>
+      <ul class="steps"><li>Each metric is scored 0 to 10 with the fixed rule shown in the table below. The rules are in <span class="num">index.html</span> for anyone to inspect.</li>
+      ${s.M.map((m) => `<li><b>${m.name}:</b> ${m.rule}</li>`).join('')}
+      <li>The overall score is the plain average of scored metrics. Metrics without data are skipped, never filled in.</li></ul>
+      <div class="disc">This is an analytical aid built on disclosed numbers, not a buy, sell or subscribe recommendation. Thresholds are simple rules of thumb and ignore sector differences.</div></div></div></div>`;
+}
+
+/* ---- Comparison ---- */
+function cmpFields(id) {
+  const i = allIpo(id); if (!i) return null;
+  const d = D(id), f = d && d.financials, v = d && d.valuation;
+  const c = f && Array.isArray(f.years) ? finCalc(f) : null, lastv = (a) => { if (!a) return null; for (let k = a.length - 1; k >= 0; k--) if (num(a[k]) != null) return a[k]; return null; };
+  const val = v && i.high ? valCalc(i, v, i.high) : null, s = i.subs || {};
+  const lp = num(i.listPrice), cmp = num(i.cmp);
+  return { i, price: i.high, size: i.size, pe: val && val.pe, growth: c && lastv(c.growth), patm: c && lastv(c.patm), sub: i.sub, qib: s.qib, nii: s.nii, ret: s.retail,
+    gmp: i.gmp, gmpp: gmpPct(i), lp, lg: lp != null && i.high ? (lp / i.high - 1) * 100 : null, cmpp: cmp != null && i.high ? (cmp / i.high - 1) * 100 : null };
+}
+function barRows(title, items, unit) {
+  const vals = items.map((x) => x.v).filter((v) => v != null);
+  if (!vals.length) return `<div><h3 class="lab2">${title}</h3><div class="na">No data for these issues</div></div>`;
+  const mx = Math.max(...vals.map(Math.abs), 0.0001);
+  return `<div><h3 class="lab2">${title}</h3>${items.map((x) => `<div class="cat" style="grid-template-columns:110px minmax(0,1fr) 70px"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(short(x.n))}</span><span class="tr">${x.v == null ? '' : `<i style="width:${Math.max(2, Math.abs(x.v) / mx * 100).toFixed(1)}%;background:${x.v < 0 ? 'var(--down)' : 'var(--cyan)'}"></i>`}</span><span class="v">${x.v == null ? '<span class="na">n/a</span>' : (unit === '%' ? pctS(x.v, 1) : fmtN(x.v, 2) + 'x')}</span></div>`).join('')}</div>`;
+}
+function compareBlock(ids, fixed) {
+  const F = ids.map(cmpFields).filter(Boolean);
+  const pool = [...IPOS, ...Object.values(ARCH).filter((a) => !IPOS.some((x) => x.id === a.id))];
+  const picker = `<div class="seg" role="group" aria-label="Choose IPOs to compare">${pool.map((x) => { const on = ids.includes(x.id); return `<button class="chip" data-cmp="${esc(x.id)}" aria-pressed="${on}"${x.id === fixed ? ' disabled' : ''}>${esc(short(x.name))}</button>`; }).join('')}</div>`;
+  if (F.length < 2) return `<div class="sub-line" style="margin-bottom:8px">Pick at least two issues (up to 5).</div>${picker}`;
+  const row = (label, fn, fmt) => `<tr><td>${label}</td>${F.map((x) => { const v = fn(x); return `<td class="r num ${typeof v === 'number' && /gain|%|growth|margin|gmp/i.test(label) ? dirCls(v) : ''}">${v == null ? '<span class="na">n/a</span>' : fmt(v)}</td>`; }).join('')}</tr>`;
+  return `<div class="tblwrap"><table class="tblx"><thead><tr><th></th>${F.map((x) => `<th class="r"><a href="${ipoHref(x.i)}">${esc(short(x.i.name))}</a></th>`).join('')}</tr></thead><tbody>
+    ${row('Issue price (upper band)', (x) => x.price, (v) => inr(v))}${row('Issue size', (x) => x.size, (v) => '₹' + trim(v) + ' Cr')}
+    ${row('P/E at issue price', (x) => x.pe, (v) => v.toFixed(1) + 'x')}${row('Revenue growth (latest year)', (x) => x.growth, (v) => pctS(v))}${row('PAT margin (latest year)', (x) => x.patm, (v) => pctS(v).replace('+', ''))}
+    ${row('Subscription overall', (x) => x.sub, (v) => v.toFixed(2) + 'x')}${row('QIB / NII / Retail', (x) => (x.qib != null || x.nii != null || x.ret != null ? [x.qib, x.nii, x.ret] : null), (v) => v.map((n) => (n == null ? '—' : n.toFixed(1))).join(' / '))}
+    ${row('Latest GMP (unofficial)', (x) => x.gmp, (v) => sgn(v) + '₹' + trim(Math.abs(v)))}${row('GMP %', (x) => x.gmpp, (v) => pctS(v, 2))}
+    ${row('Listing price', (x) => x.lp, (v) => inr2(v))}${row('Listing gain / loss', (x) => x.lg, (v) => pctS(v, 2))}${row('Market price vs issue price', (x) => x.cmpp, (v) => pctS(v, 2))}</tbody></table></div>
+    <div class="cols" style="margin-top:16px"><div class="col">${barRows('GMP % of issue price', F.map((x) => ({ n: x.i.name, v: x.gmpp })), '%')}${barRows('Listing gain / loss', F.map((x) => ({ n: x.i.name, v: x.lg })), '%')}</div>
+    <div class="col">${barRows('Overall subscription', F.map((x) => ({ n: x.i.name, v: x.sub })), 'x')}${barRows('Revenue growth', F.map((x) => ({ n: x.i.name, v: x.growth })), '%')}</div></div>
+    <div class="sub-line" style="margin-top:8px">n/a = not available. P/E, growth and margins appear only for issues that have a details file; listing price and market price need a symbol in overrides.json. Nothing is estimated.</div>
+    <div style="margin-top:14px"><h3 class="lab2">Add or remove issues</h3>${picker}</div>`;
+}
+function tabCompare(i) {
+  const ids = [i.id, ...CMP.filter((x) => x !== i.id)].slice(0, 5);
+  return compareBlock(ids, i.id);
+}
+function renderCompare(ids) {
+  document.getElementById('page').innerHTML = `<section class="panel" style="margin-top:14px"><h2 class="lab">Compare IPOs</h2>${compareBlock(ids, null)}</section>`;
+  document.title = 'Compare IPOs · IPO Desk';
+}
+
+/* ---- Listing performance ---- */
+function tabListing(i) {
+  const listed = i.list && i.list <= TODAY, lp = num(i.listPrice), cmp = num(i.cmp), p = i.perf || {};
+  const lastGmp = (() => { const h = gmpHist(i.id).filter((x) => !i.list || x[0].slice(0, 10) <= i.list); return h.length ? h[h.length - 1] : null; })();
+  if (!listed) return `<div class="empty-s">${esc(short(i.name))} ${i.list ? 'lists on ' + fmtDateY(i.list) + (i.datesEst ? ' (estimated)' : '') : 'has no listing date yet'}. After listing, this tab shows the actual listing price, gain or loss and later performance.</div>
+    ${i.gmp != null && i.high ? `<div class="sub-line">Until then the only guide is the unofficial GMP-implied price of ${inr2(i.high + i.gmp)}, which is not an exchange price.</div>` : ''}`;
+  const acts = [['Listing price', lp != null ? inr2(lp) : null], ['Listing gain / loss vs issue price', lp != null && i.high ? pctS((lp / i.high - 1) * 100, 2) : null, lp != null && i.high ? lp / i.high - 1 : null],
+    ['Latest market price', cmp != null ? inr2(cmp) + (i.cmpAt ? ' (close ' + fmtDateY(i.cmpAt) + ')' : '') : null], ['Market price vs issue price', cmp != null && i.high ? pctS((cmp / i.high - 1) * 100, 2) : null, cmp != null && i.high ? cmp / i.high - 1 : null],
+    ['After 1 week (vs issue price)', p.w1 != null ? pctS(p.w1, 2) : null, p.w1], ['After 1 month', p.m1 != null ? pctS(p.m1, 2) : null, p.m1], ['After 3 months', p.m3 != null ? pctS(p.m3, 2) : null, p.m3], ['After 1 year', p.y1 != null ? pctS(p.y1, 2) : null, p.y1]];
+  const cmpGmp = lp != null && lastGmp && i.high ? `<tr><td>Last recorded GMP-implied price vs actual listing</td><td class="r num">${inr2(i.high + lastGmp[1])} vs ${inr2(lp)}</td></tr>` : '';
+  return `<div class="cols"><div class="col"><div><h3 class="lab2">Since listing on ${fmtDateY(i.list)}</h3>
+    <div class="tblwrap"><table class="tblx"><tbody>${acts.map(([k, v, s]) => `<tr><td>${k}</td><td class="r num ${s != null ? dirCls(s) : ''}">${v == null ? '<span class="na">Not recorded</span>' : v}</td></tr>`).join('')}${cmpGmp}</tbody></table></div>
+    <div class="sub-line">${lp == null ? 'Listing and market prices are not recorded for this issue. Add its exchange symbol to overrides.json (for example "symbol": "ABC.NS") and the next refresh fills them from Yahoo Finance.' : `Prices: ${esc(i.priceSource || 'as entered')}. Listing price is the opening price of the first session. Performance is measured against the upper-band issue price.`}</div></div></div>
+    <div class="col"><div><h3 class="lab2">Pre-listing GMP</h3>${i.gmpPreList != null ? `<div class="kpi" style="max-width:260px"><div class="k">Last GMP seen before listing</div><div class="v ${dirCls(i.gmpPreList)}">${sgn(i.gmpPreList)}₹${trim(Math.abs(i.gmpPreList))}</div><div class="s">Unofficial. Compare with the actual listing price.</div></div>` : '<div class="na">Not recorded</div>'}</div></div></div>`;
+}
+
+/* ---- News ---- */
+const newsItem = (n) => `<li class="nw">${safeUrl(n.url) ? `<a href="${safeUrl(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>` : esc(n.title)}
+  <div class="sub-line">${esc(n.source || '')} · ${stamp(n.date)} · ${n.kind === 'discussion' ? 'Discussion' : 'News'}${(n.tags || []).map((t) => ` <span class="tagc">${esc(t)}</span>`).join('')}</div></li>`;
+const newsMeta = () => (NEWS && NEWS.fetchedAt ? `Feeds last read ${stamp(NEWS.fetchedAt)}. ` : 'News has not been fetched yet. ') + 'Headlines link to the original publisher or forum; IPO Desk does not host or vouch for them.';
+function tabNews(i) {
+  const items = ((NEWS && NEWS.items) || []).filter((n) => (n.ids || []).includes(i.id));
+  return `<h3 class="lab2">News and discussion mentioning ${esc(short(i.name))}</h3>${items.length ? `<ul class="nwl">${items.map(newsItem).join('')}</ul>` : '<div class="empty-s">No matching headlines in the last 30 days.</div>'}<div class="sub-line" style="margin-top:8px">${newsMeta()}</div>`;
+}
+function renderNewsHome() {
+  const el = document.getElementById('newshome'); if (!el) return;
+  const items = ((NEWS && NEWS.items) || []).slice(0, 8);
+  el.innerHTML = items.length ? `<ul class="nwl">${items.map(newsItem).join('')}</ul><div class="sub-line" style="margin-top:8px">${newsMeta()} <a href="#/news">All news and discussion →</a></div>` : `<div class="empty-s">No headlines yet. They appear after the next scheduled refresh. ${newsMeta()}</div>`;
+}
+let newsKind = 'all', newsQ = '';
+function renderNewsPage() {
+  document.title = 'IPO news · IPO Desk';
+  document.getElementById('page').innerHTML = `<section class="panel" style="margin-top:14px"><h2 class="lab">IPO news centre</h2>
+    <div class="toolbar" style="position:static"><div class="seg">${[['all', 'All'], ['news', 'News'], ['discussion', 'Forums and discussion']].map(([k, t]) => `<button class="chip" data-nk="${k}" aria-pressed="${newsKind === k}">${t}</button>`).join('')}</div>
+    <div class="tools"><input id="nq" type="search" placeholder="Search headlines" aria-label="Search headlines" value="${esc(newsQ)}"></div></div><div id="nres"></div></section>`;
+  renderNewsResults();
+}
+function renderNewsResults() {
+  const el = document.getElementById('nres'); if (!el) return;
+  const q = newsQ.toLowerCase();
+  const items = ((NEWS && NEWS.items) || []).filter((n) => (newsKind === 'all' || n.kind === newsKind) && (!q || n.title.toLowerCase().includes(q)));
+  el.innerHTML = (items.length ? `<ul class="nwl">${items.map(newsItem).join('')}</ul>` : '<div class="empty-s">No headlines match.</div>') + `<div class="sub-line" style="margin-top:8px">${newsMeta()} Duplicate headlines are removed.</div>`;
+}
+
+/* ---- Calculators ---- */
+function tabCalculators(i) {
+  const est = estList(i), dflt = est != null ? est : (i.high || '');
+  const retail = i.subs && num(i.subs.retail) != null ? i.subs.retail : (i.sub != null ? '' : '');
+  return `<div class="cols"><div class="col"><div><h3 class="lab2">IPO profit calculator</h3>
+    <div class="calc" data-calc="profit" data-id="${esc(i.id)}">
+      <label>Number of lots <input class="num" data-in="lots" type="number" min="1" step="1" value="1"></label>
+      <label style="margin-top:6px">Lot size (shares) <input class="num" data-in="lot" type="number" min="1" step="1" value="${i.lot || ''}"></label>
+      <label style="margin-top:6px">Issue price (₹) <input class="num" data-in="price" type="number" min="0" step="0.01" value="${i.high || ''}"></label>
+      <label style="margin-top:6px">Expected listing price (₹) <input class="num" data-in="exp" type="number" min="0" step="0.01" value="${dflt}"></label>
+      <div class="sub-line" style="margin-top:4px">The listing price is <b>your hypothetical input</b>, pre-filled from upper band + GMP. It is not a prediction.</div>
+      <dl class="num"><dt>Total investment</dt><dd data-out="inv"></dd><dt>Value at expected listing price</dt><dd data-out="val"></dd><dt>Estimated profit / loss</dt><dd data-out="pl"></dd><dt>Return</dt><dd data-out="ret"></dd></dl>
+      <div class="sub-line">Ignores brokerage, taxes, charges and whether you are allotted shares. Retail applications are capped at ₹2,00,000.</div></div></div></div>
+    <div class="col"><div><h3 class="lab2">Allotment probability estimator</h3>
+    <div class="calc" data-calc="allot" data-id="${esc(i.id)}">
+      <label>Retail subscription (times) <input class="num" data-in="sub" type="number" min="0" step="0.01" value="${retail}" placeholder="e.g. 12.5"></label>
+      <label style="margin-top:6px">Applications you will make (different PANs) <input class="num" data-in="n" type="number" min="1" step="1" value="1"></label>
+      <div class="sub-line" style="margin-top:6px">Optional, if you know them: valid retail applications and shares offered to retail.</div>
+      <label style="margin-top:6px">Valid applications <input class="num" data-in="apps" type="number" min="0" step="1" placeholder="optional"></label>
+      <label style="margin-top:6px">Shares offered to retail <input class="num" data-in="shares" type="number" min="0" step="1" value="${i.offer && num(i.offer.retailShares) != null ? i.offer.retailShares : ''}" placeholder="optional"></label>
+      <dl class="num"><dt>Chance per application</dt><dd data-out="p"></dd><dt>Chance of at least one allotment</dt><dd data-out="any"></dd></dl>
+      <div data-out="why" class="sub-line"></div></div>
+      <ul class="steps" style="margin-top:10px"><li>If retail is subscribed 1x or less, valid applications are generally allotted in full. Above 1x, allotment is by computer lottery for the minimum lot, roughly 1 ÷ subscription per application.</li>
+      <li>Applying for more lots does not improve lottery odds. Several applications from different PANs do, which is what the second box models.</li>
+      <li>With valid applications and shares offered, chance = lots available ÷ valid applications (capped at 100%).</li>
+      <li>This is an educational estimate under simple assumptions. Real results depend on valid-application counts, rejections and the registrar's lottery. <b>Allotment is never guaranteed.</b></li></ul></div></div></div>`;
+}
+function calcUpdate(box) {
+  if (!box) return;
+  const g = (k) => { const el = box.querySelector(`[data-in="${k}"]`); const v = el && el.value !== '' ? Number(el.value) : null; return v != null && isFinite(v) ? v : null; };
+  const set = (k, t, cls) => { const el = box.querySelector(`[data-out="${k}"]`); if (el) { el.textContent = t; el.className = (el.tagName === 'DIV' ? 'sub-line ' : '') + (cls || ''); } };
+  if (box.dataset.calc === 'profit') {
+    const lots = g('lots'), lot = g('lot'), price = g('price'), exp = g('exp');
+    if ([lots, lot, price, exp].some((x) => x == null)) { ['inv', 'val', 'pl', 'ret'].forEach((k) => set(k, '—')); return; }
+    const inv = lots * lot * price, val = lots * lot * exp, pl = val - inv;
+    set('inv', inr(inv, inv % 1 ? 2 : 0)); set('val', inr(val, val % 1 ? 2 : 0));
+    set('pl', (pl > 0 ? '+' : pl < 0 ? '−' : '') + inr(Math.abs(pl), pl % 1 ? 2 : 0), dirCls(pl)); set('ret', inv ? pctS(pl / inv * 100, 2) : '—', dirCls(pl));
+  } else {
+    const sub = g('sub'), n = Math.max(1, Math.floor(g('n') || 1)), apps = g('apps'), shares = g('shares'), i = IPOS.find((x) => x.id === box.dataset.id);
+    let p = null, why = '';
+    if (apps && shares && i && i.lot) { p = Math.min(1, (shares / i.lot) / apps); why = `Using ${fmtN(shares, 0)} shares ÷ lot ${i.lot} = ${fmtN(shares / i.lot, 0)} lots for ${fmtN(apps, 0)} valid applications.`; }
+    else if (sub != null) { p = sub <= 1 ? 1 : 1 / sub; why = sub <= 1 ? 'Retail is not oversubscribed, so valid applications are generally allotted.' : `Oversubscribed ${sub}x: about 1 in ${fmtN(sub, 1)} applications is picked in the lottery.`; }
+    else { set('p', '—'); set('any', '—'); set('why', 'Enter the retail subscription (see the Subscription tab) to estimate.'); return; }
+    set('p', (p * 100).toFixed(1) + '%'); set('any', ((1 - Math.pow(1 - p, n)) * 100).toFixed(1) + '%'); set('why', why);
+  }
+}
+
+/* ---- History database ---- */
+const HF = { fy: '', perf: '', size: '', sign: '', q: '' };
+const fyOf = (s) => { if (!s) return null; const [y, m] = s.split('-').map(Number); return m >= 4 ? `FY${y}-${String(y + 1).slice(2)}` : `FY${y - 1}-${String(y).slice(2)}`; };
+function historyRows() {
+  const map = {};
+  IPOS.filter((x) => x.list && x.list < TODAY).forEach((x) => { map[x.id] = x; });
+  Object.values(ARCH).forEach((a) => { map[a.id] = { ...(map[a.id] || {}), ...a }; });
+  return Object.values(map).sort((a, b) => (b.list || '').localeCompare(a.list || ''));
+}
+function histFilter(r) {
+  const lg = num(r.listPrice) != null && r.high ? (r.listPrice / r.high - 1) * 100 : null;
+  if (HF.fy && fyOf(r.list) !== HF.fy) return false;
+  if (HF.size === 'sm' && !(r.size < 500)) return false; if (HF.size === 'md' && !(r.size >= 500 && r.size < 2000)) return false; if (HF.size === 'lg' && !(r.size >= 2000)) return false;
+  if (HF.sign === 'gain' && !(lg != null && lg > 0)) return false; if (HF.sign === 'loss' && !(lg != null && lg < 0)) return false;
+  if (HF.perf === 'a' && !(lg != null && lg >= 20)) return false; if (HF.perf === 'b' && !(lg != null && lg >= 5 && lg < 20)) return false;
+  if (HF.perf === 'c' && !(lg != null && lg >= 0 && lg < 5)) return false; if (HF.perf === 'd' && !(lg != null && lg < 0)) return false;
+  if (HF.q && !String(r.name).toLowerCase().includes(HF.q.toLowerCase())) return false;
+  return true;
+}
+function renderHistoryPage() {
+  document.title = 'Listed IPOs · IPO Desk';
+  const all = historyRows(), fys = [...new Set(all.map((r) => fyOf(r.list)).filter(Boolean))].sort().reverse();
+  const sel = (k, opts) => `<select data-hf="${k}" aria-label="${k}">${opts.map(([v, t]) => `<option value="${v}"${HF[k] === v ? ' selected' : ''}>${t}</option>`).join('')}</select>`;
+  document.getElementById('page').innerHTML = `<section class="panel" style="margin-top:14px"><h2 class="lab">Listed mainboard IPOs · history</h2>
+    <div class="disc" style="margin-bottom:12px">This database starts when IPO Desk began recording and grows as issues list. Listing price and later performance appear only for issues with an exchange symbol in overrides.json. Missing values are shown as "—", never estimated. GMP is the last unofficial quote seen before listing.</div>
+    <div class="toolbar" style="position:static"><div class="tools" style="margin-left:0;width:100%">
+      ${sel('fy', [['', 'Financial year: all'], ...fys.map((f) => [f, f])])}
+      ${sel('perf', [['', 'Listing gain: all'], ['a', '≥ +20%'], ['b', '+5% to +20%'], ['c', '0 to +5%'], ['d', 'Below 0%']])}
+      ${sel('size', [['', 'Issue size: all'], ['sm', 'Under ₹500 Cr'], ['md', '₹500–2,000 Cr'], ['lg', '₹2,000 Cr and above']])}
+      ${sel('sign', [['', 'Gain or loss: all'], ['gain', 'Positive listing'], ['loss', 'Negative listing']])}
+      <input id="hq" type="search" placeholder="Search company" aria-label="Search company" value="${esc(HF.q)}"></div></div><div id="hres"></div></section>`;
+  renderHistoryResults();
+}
+function renderHistoryResults() {
+  const el = document.getElementById('hres'); if (!el) return;
+  const rows = historyRows().filter(histFilter);
+  const lgs = rows.map((r) => (num(r.listPrice) != null && r.high ? (r.listPrice / r.high - 1) * 100 : null));
+  const known = lgs.filter((x) => x != null);
+  const stats = `<div class="kpis"><div class="kpi"><div class="k">Issues</div><div class="v">${rows.length}</div><div class="s">${known.length} with listing price</div></div>
+    <div class="kpi"><div class="k">Average listing gain</div><div class="v ${known.length ? dirCls(known.reduce((a, b) => a + b, 0)) : ''}">${known.length ? pctS(known.reduce((a, b) => a + b, 0) / known.length, 1) : '—'}</div><div class="s">Simple average</div></div>
+    <div class="kpi"><div class="k">Positive listings</div><div class="v">${known.length ? Math.round(known.filter((x) => x > 0).length / known.length * 100) + '%' : '—'}</div><div class="s">${known.filter((x) => x > 0).length} of ${known.length}</div></div>
+    <div class="kpi"><div class="k">Best / worst</div><div class="v" style="font-size:16px">${known.length ? pctS(Math.max(...known), 1) + ' / ' + pctS(Math.min(...known), 1) : '—'}</div><div class="s">Listing gain</div></div></div>`;
+  const chart = known.length ? barRows('Listing gain by issue', rows.map((r, k) => ({ n: r.name, v: lgs[k] })).filter((x) => x.v != null), '%') : '';
+  const body = rows.map((r, k) => { const p = r.perf || {}; const cell = (v, f) => (v == null ? '<span class="na">—</span>' : f(v));
+    return `<tr><td><a href="${ipoHref(r)}">${esc(r.name)}</a></td><td class="r num">${r.high ? inr(r.high) : '—'}</td><td class="r num">${r.size ? '₹' + trim(r.size) + ' Cr' : '—'}</td>
+    <td class="r num ${dirCls(r.gmpPreList)}">${cell(r.gmpPreList, (v) => sgn(v) + '₹' + trim(Math.abs(v)))}</td><td class="r num">${cell(num(r.listPrice), inr2)}</td><td class="r num ${lgs[k] != null ? dirCls(lgs[k]) : ''}">${cell(lgs[k], (v) => pctS(v, 1))}</td>
+    <td class="r num">${fmtDate(r.list)}</td><td class="r num">${cell(num(r.cmp), inr2)}</td>${['w1', 'm1', 'm3', 'y1'].map((k2) => `<td class="r num ${p[k2] != null ? dirCls(p[k2]) : ''}">${cell(p[k2], (v) => pctS(v, 1))}</td>`).join('')}</tr>`; }).join('');
+  el.innerHTML = `${stats}<div style="margin-top:14px">${chart}</div><div class="tblwrap" style="margin-top:14px"><table class="tblx" style="min-width:880px"><thead><tr><th>Company</th><th class="r">Issue price</th><th class="r">Size</th><th class="r">GMP before listing</th><th class="r">Listing price</th><th class="r">Listing gain</th><th class="r">Listed</th><th class="r">Market price</th><th class="r">1W</th><th class="r">1M</th><th class="r">3M</th><th class="r">1Y</th></tr></thead>
+    <tbody>${body || '<tr><td colspan="12" class="empty-s">No listed issues recorded yet. Issues are added the day after they list.</td></tr>'}</tbody></table></div>
+    <div class="sub-line" style="margin-top:6px">1W / 1M / 3M / 1Y = market close that many days after listing versus the upper-band issue price, where available.</div>`;
+}
+
+/* ---- AI assistant (shown only when config.json has an assistantUrl) ---- */
+const CHAT = [];
+function aiContext() {
+  const parts = (location.hash || '').replace(/^#\/?/, '').split('/');
+  let ids = [];
+  if (parts[0] === 'ipo' && parts[1]) ids = [decodeURIComponent(parts[1])]; else if (parts[0] === 'compare' && parts[1]) ids = parts[1].split(',');
+  ids = [...new Set(ids.concat(CMP))].slice(0, 5);
+  const trimRec = (i) => { const o = {}; ['name', 'open', 'close', 'allot', 'list', 'low', 'high', 'lot', 'size', 'gmp', 'gmpSources', 'sub', 'subs', 'listPrice', 'cmp', 'perf', 'registrar'].forEach((k) => { if (i[k] != null) o[k] = i[k]; }); o.status = statusOf(i); return o; };
+  return {
+    today: TODAY,
+    issues: ids.map(allIpo).filter(Boolean).map((i) => ({ id: i.id, record: trimRec(i), details: D(i.id) || null,
+      news: ((NEWS && NEWS.items) || []).filter((n) => (n.ids || []).includes(i.id)).slice(0, 6).map((n) => ({ title: n.title, source: n.source, date: n.date, url: n.url })) })),
+  };
+}
+function renderChat() {
+  const box = document.getElementById('aimsgs'); if (!box) return;
+  box.innerHTML = CHAT.map((m) => `<div class="ai-m ${m.r}">${esc(m.t).replace(/\n/g, '<br>')}${m.s && m.s.length ? `<div class="sub-line">Based on: ${m.s.map(esc).join(' · ')}</div>` : ''}</div>`).join('') || '<div class="sub-line">Ask about the issue you are viewing: what the company does, its financials, risks, valuation, or compare it with another IPO. Answers use only the data on this site.</div>';
+  box.scrollTop = box.scrollHeight;
+}
+async function askAI(q) {
+  q = (q || '').trim(); if (!q || !CONFIG.assistantUrl) return;
+  CHAT.push({ r: 'u', t: q }); CHAT.push({ r: 'a', t: 'Thinking…' }); renderChat();
+  try {
+    const res = await fetch(CONFIG.assistantUrl, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ question: q.slice(0, 600), context: aiContext() }) });
+    const j = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(j.error || 'HTTP ' + res.status);
+    CHAT[CHAT.length - 1] = { r: 'a', t: String(j.answer || 'No answer returned.'), s: Array.isArray(j.sources) ? j.sources.slice(0, 8) : [] };
+  } catch (e) { CHAT[CHAT.length - 1] = { r: 'a', t: 'The assistant could not answer: ' + ((e && e.message) || e) }; }
+  renderChat();
+}
+function initAssistant() {
+  const wrap = document.getElementById('ai');
+  if (!wrap || !CONFIG.assistantUrl) { if (wrap) wrap.hidden = true; return; }
+  wrap.hidden = false; renderChat();
 }
 
 /* ---- Routing ---- */
-function route() {
+let routeSeq = 0;
+async function ensureDetails(ids) {
+  await Promise.all(ids.map(async (id) => {
+    if (id in DETAILS || !DETAIL_IDS.includes(id)) return;
+    try { const r = await fetch(`details/${encodeURIComponent(id)}.json`, { cache: 'no-store' }); DETAILS[id] = r.ok ? await r.json() : null; } catch (e) { DETAILS[id] = null; }
+  }));
+}
+async function route() {
+  const seq = ++routeSeq;
   const parts = (location.hash || '#/').replace(/^#\/?/, '').split('/').filter(Boolean).map((x) => { try { return decodeURIComponent(x); } catch (e) { return x; } });
   const home = document.getElementById('home'), page = document.getElementById('page');
-  if (parts[0] === 'ipo' && parts[1]) {
-    home.hidden = true; page.hidden = false;
-    try { renderPage(parts[1], parts[2] || 'overview'); } catch (e) { console.error(e); page.innerHTML = '<a class="crumb" href="#/">← All IPOs</a><div class="empty">Could not draw this page.</div>'; }
-  } else {
-    home.hidden = false; page.hidden = true;
+  document.querySelectorAll('.mainnav a').forEach((a) => a.removeAttribute('aria-current'));
+  const nav = (k) => { const a = document.querySelector(`.mainnav a[data-nav="${k}"]`); if (a) a.setAttribute('aria-current', 'page'); };
+  const kind = parts[0] === 'ipo' && parts[1] ? 'ipo' : ['compare', 'history', 'news'].includes(parts[0]) ? parts[0] : 'home';
+  let ids = [];
+  if (kind === 'ipo') ids = [parts[1], ...CMP];
+  if (kind === 'compare') { CMP = (parts[1] || '').split(',').filter((x) => x && allIpo(x)).slice(0, 5); ids = CMP; }
+  await ensureDetails(ids);
+  if (seq !== routeSeq) return;
+  if (kind === 'home') {
+    home.hidden = false; page.hidden = true; nav('home');
     document.title = 'IPO Desk · Indian mainboard IPO GMP tracker';
+    return;
   }
+  home.hidden = true; page.hidden = false; nav(kind === 'ipo' ? 'home' : kind);
+  try {
+    if (kind === 'ipo') renderPage(parts[1], parts[2] || 'overview');
+    else if (kind === 'compare') renderCompare(CMP);
+    else if (kind === 'history') renderHistoryPage();
+    else renderNewsPage();
+  } catch (e) { console.error(e); page.innerHTML = '<a class="crumb" href="#/">← All IPOs</a><div class="empty">Could not draw this page.</div>'; }
 }
 function onHash() { route(); window.scrollTo(0, 0); }
 
 function refresh() {
   TODAY = todayIST();
   const typing = document.activeElement && document.activeElement.closest && document.activeElement.closest('#page') && /INPUT/.test(document.activeElement.tagName);
-  for (const f of [renderMeta, renderTape, renderCal, renderHome, route]) { if (typing && f === route) continue; try { f(); } catch (e) { console.error(e); } }
+  for (const f of [renderMeta, renderTape, renderCal, renderHome, renderNewsHome, initAssistant, route]) { if (typing && f === route) continue; try { f(); } catch (e) { console.error(e); } }
 }
 
 async function load() {
@@ -905,12 +1332,32 @@ async function load() {
     const j = h.ok ? await h.json() : null;
     HIST = j && typeof j === 'object' ? { gmp: j.gmp || {}, sub: j.sub || {} } : { gmp: {}, sub: {} };
   } catch (e) { HIST = { gmp: {}, sub: {} }; }
+  const opt = async (url) => { try { const r = await fetch(url, { cache: 'no-store' }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
+  const [arch, news, dix, cfg] = await Promise.all([opt('archive.json'), opt('news.json'), opt('details/index.json'), opt('config.json')]);
+  ARCH = arch && typeof arch === 'object' && !Array.isArray(arch) ? Object.fromEntries(Object.entries(arch).filter(([k, v]) => v && v.name)) : {};
+  NEWS = news && Array.isArray(news.items) ? news : null;
+  DETAIL_IDS = dix && Array.isArray(dix.ids) ? dix.ids : [];
+  Object.keys(DETAILS).forEach((k) => delete DETAILS[k]);
+  CONFIG = cfg && typeof cfg === 'object' ? { assistantUrl: /^https:\/\//.test(cfg.assistantUrl || '') ? cfg.assistantUrl : '' } : { assistantUrl: '' };
   refresh();
 }
 
 /* ---- Events ---- */
 window.addEventListener('hashchange', onHash);
 document.addEventListener('click', (e) => {
+  const cm = e.target.closest('[data-cmp]');
+  if (cm) {
+    const id = cm.dataset.cmp, on = CMP.includes(id);
+    const base = (location.hash.match(/^#\/ipo\/([^/]+)/) || [])[1];
+    if (on) CMP = CMP.filter((x) => x !== id); else if (CMP.length < (base ? 4 : 5)) CMP.push(id);
+    if (/^#\/compare/.test(location.hash)) location.hash = '#/compare/' + CMP.map(encodeURIComponent).join(','); else route();
+    return;
+  }
+  const nk = e.target.closest('[data-nk]');
+  if (nk) { newsKind = nk.dataset.nk; renderNewsPage(); return; }
+  const aio = e.target.closest('#aiopen'); if (aio) { document.getElementById('aipanel').hidden = false; aio.hidden = true; document.getElementById('aiq').focus(); return; }
+  if (e.target.closest('#aiclose')) { document.getElementById('aipanel').hidden = true; document.getElementById('aiopen').hidden = false; return; }
+  const aq = e.target.closest('[data-aiq]'); if (aq) { askAI(aq.dataset.aiq); return; }
   const f = e.target.closest('[data-filter]');
   if (f) { filter = f.dataset.filter; renderHome(); return; }
   const s = e.target.closest('[data-star]');
@@ -918,8 +1365,13 @@ document.addEventListener('click', (e) => {
 });
 document.addEventListener('input', (e) => {
   if (e.target.id === 'q') { query = e.target.value.trim().toLowerCase(); renderHome(); }
-  else if (e.target.classList && e.target.classList.contains('lots')) updateCalc(e.target.closest('.calc'));
+  else if (e.target.id === 'nq') { newsQ = e.target.value.trim(); renderNewsResults(); }
+  else if (e.target.id === 'hq') { HF.q = e.target.value.trim(); renderHistoryResults(); }
+  else if (e.target.closest && e.target.closest('[data-calc]')) calcUpdate(e.target.closest('[data-calc]'));
 });
+document.addEventListener('change', (e) => { const k = e.target.dataset && e.target.dataset.hf; if (k) { HF[k] = e.target.value; renderHistoryResults(); } });
+document.addEventListener('submit', (e) => { if (e.target.id === 'aiform') { e.preventDefault(); const q = document.getElementById('aiq'); askAI(q.value); q.value = ''; } });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const p = document.getElementById('aipanel'); if (p && !p.hidden) { p.hidden = true; document.getElementById('aiopen').hidden = false; } } });
 document.getElementById('sort').addEventListener('change', (e) => { sortBy = e.target.value; renderHome(); });
 
 /* ---- Install as an app ---- */

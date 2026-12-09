@@ -1,5 +1,5 @@
 // Network first, so numbers are always fresh when online; falls back to the last saved copy when offline.
-const CACHE = 'ipo-desk-v2';
+const CACHE = 'ipo-desk-v3';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {

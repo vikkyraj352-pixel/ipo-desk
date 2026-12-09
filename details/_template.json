@@ -1,0 +1,119 @@
+{
+ "_readme": "Copy this file to details/<issue id>.json (the id is shown in data.json, e.g. encubeethicals). Fill ONLY figures you have read in the company's DRHP/RHP or filings; leave null where unknown. Never estimate. Run the tests (python -m unittest discover -s scripts) to validate the file. Delete this _readme key in your copy if you like.",
+ "asOf": "YYYY-MM-DD (date you read the documents)",
+ "sector": null,
+ "sources": [
+  {
+   "label": "RHP",
+   "url": "https://"
+  }
+ ],
+ "business": null,
+ "offer": {
+  "retailPercent": null,
+  "retailShares": null
+ },
+ "financials": {
+  "unit": "₹ crore",
+  "basis": "Restated consolidated",
+  "years": [
+   "FY2024",
+   "FY2025",
+   "FY2026"
+  ],
+  "revenue": [
+   null,
+   null,
+   null
+  ],
+  "ebitda": [
+   null,
+   null,
+   null
+  ],
+  "pat": [
+   null,
+   null,
+   null
+  ],
+  "eps": [
+   null,
+   null,
+   null
+  ],
+  "roe": [
+   null,
+   null,
+   null
+  ],
+  "roce": [
+   null,
+   null,
+   null
+  ],
+  "debtEquity": [
+   null,
+   null,
+   null
+  ],
+  "netWorth": [
+   null,
+   null,
+   null
+  ],
+  "totalDebt": [
+   null,
+   null,
+   null
+  ],
+  "cash": [
+   null,
+   null,
+   null
+  ]
+ },
+ "valuation": {
+  "fy": "FY2026",
+  "epsBasis": "Post-issue diluted EPS as disclosed",
+  "eps": null,
+  "bookValuePerShare": null,
+  "sharesPostIssue": null,
+  "ebitda": null,
+  "netDebt": null,
+  "peers": [
+   {
+    "name": "Listed peer name",
+    "pe": null,
+    "pb": null,
+    "evEbitda": null,
+    "asOf": "YYYY-MM-DD",
+    "source": "https://"
+   }
+  ]
+ },
+ "prosCons": {
+  "disclosed": {
+   "strengths": [],
+   "risks": [],
+   "advantages": [],
+   "promoters": null,
+   "proceeds": [],
+   "litigation": []
+  },
+  "aiSummary": {
+   "text": null,
+   "generatedBy": null,
+   "date": null
+  }
+ },
+ "scorecard": {
+  "fundamentals": {
+   "score": null,
+   "note": null
+  },
+  "risk": {
+   "score": null,
+   "note": null
+  }
+ }
+}

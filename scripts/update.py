@@ -27,6 +27,8 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
+import extras as X
+
 ROOT = Path(__file__).resolve().parent.parent
 UA = "IPODeskBot/1.0 (personal IPO tracker; low-frequency, respects robots.txt)"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -440,6 +442,9 @@ def main(argv=None):
     ap.add_argument("--status-out", default=str(ROOT / "status.json"))
     ap.add_argument("--overrides", default=str(ROOT / "overrides.json"))
     ap.add_argument("--history", default=str(ROOT / "history.json"))
+    ap.add_argument("--archive", default=str(ROOT / "archive.json"))
+    ap.add_argument("--news", default=str(ROOT / "news.json"))
+    ap.add_argument("--root", default=str(ROOT), help="folder that holds details/ (index is rebuilt there)")
     ap.add_argument("--from-dir", help="read nifty.html, ipowatch.html, subs.html from this folder instead of the web")
     a = ap.parse_args(argv)
 
@@ -468,12 +473,47 @@ def main(argv=None):
 
     recs = merge([r for r in prev.get("ipos", []) if not is_sme(r.get("name"))], batches, today)
     recs = [r for r in recs if not is_sme(r.get("name"))]
-    recs = apply_overrides(recs, load_json(a.overrides, {}))
+    ov = load_json(a.overrides, {})
+    recs = apply_overrides(recs, ov)
+    extra_status = []
+
+    # permanent archive of issues whose listing day has passed (feeds the History page)
+    archive = load_json(a.archive, {})
+    arch_changed = X.archive_listed(archive, recs, today)
+    apply_overrides(list(archive.values()), ov)
+
+    # listing price, market price and performance for issues with a `symbol` in overrides.json
+    if not a.from_dir:
+        ch1, st1 = X.refresh_prices(recs, now)
+        ch2, st2 = X.refresh_prices(list(archive.values()), now)
+        extra_status += st1 + st2
+        arch_changed = arch_changed or ch2
+
     recs = tidy(sorted(prune(recs, today), key=lambda r: r["id"]))
     old = tidy(sorted(prev.get("ipos", []), key=lambda r: r["id"]))
     changed = json.dumps(recs, sort_keys=True) != json.dumps(old, sort_keys=True)
     if changed:
         dump(a.data, {"updatedAt": now.isoformat(timespec="seconds"), "ipos": recs})
+    if arch_changed:
+        dump(a.archive, tidy(archive))
+        print(f"archive: {len(archive)} listed issues")
+
+    if not a.from_dir:
+        prev_news = load_json(a.news, {})
+        news, nst = X.refresh_news(prev_news, recs, now)
+        extra_status += nst
+        if news != prev_news:
+            dump(a.news, news)
+            print(f"news: {len(news.get('items', []))} items")
+    if X.write_details_index(a.root):
+        print("details index updated")
+    if extra_status:
+        for e in extra_status:
+            e["optional"] = True
+        dump(a.status_out, {"checkedAt": now.isoformat(timespec="seconds"), "sources": status + extra_status})
+        for e in extra_status:
+            print(f"{'ok ' if e['ok'] else 'FAIL'} {e['name']}: {e['count']}" + (f" ({e['error']})" if e.get("error") else ""))
+
     hist = load_json(a.history, {})
     if update_history(hist, recs, now):
         hist["updatedAt"] = now.isoformat(timespec="seconds")
