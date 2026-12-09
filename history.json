@@ -37,6 +37,15 @@
      "IPO Watch": 237,
      "Nifty Trader": 225
     }
+   ],
+   [
+    "2026-12-09T10:32+05:30",
+    224,
+    {
+     "IPO Market": 220,
+     "IPO Watch": 224,
+     "Nifty Trader": 225
+    }
    ]
   ],
   "foodlinkfbholdings": [
@@ -62,6 +71,14 @@
     7,
     {
      "IPO Watch": 7,
+     "Nifty Trader": 5.5
+    }
+   ],
+   [
+    "2026-12-09T10:32+05:30",
+    5,
+    {
+     "IPO Watch": 5,
      "Nifty Trader": 5.5
     }
    ]
@@ -103,6 +120,15 @@
     {
      "IPO Track": 15,
      "IPO Watch": 6,
+     "Nifty Trader": 4
+    }
+   ],
+   [
+    "2026-12-09T10:32+05:30",
+    4,
+    {
+     "IPO Track": 15,
+     "IPO Watch": 4,
      "Nifty Trader": 4
     }
    ]
@@ -285,6 +311,15 @@
      "IPO Watch": 15,
      "Nifty Trader": 4.5
     }
+   ],
+   [
+    "2026-12-09T10:32+05:30",
+    5,
+    {
+     "IPO Track": 35,
+     "IPO Watch": 5,
+     "Nifty Trader": 4.5
+    }
    ]
   ],
   "travelstacktech": [
@@ -366,5 +401,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-09T07:10:05+05:30"
+ "updatedAt": "2026-12-09T10:32:44+05:30"
 }
