@@ -1,5 +1,24 @@
 {
  "gmp": {
+  "atombergtechnologies": [
+   [
+    "2026-12-09T07:10+05:30",
+    0,
+    {
+     "IPO Watch": 0,
+     "Nifty Trader": 16
+    }
+   ]
+  ],
+  "crystalcropprotection": [
+   [
+    "2026-12-09T07:10+05:30",
+    16.5,
+    {
+     "Nifty Trader": 16.5
+    }
+   ]
+  ],
   "encubeethicals": [
    [
     "2026-12-08T10:15+05:30",
@@ -8,6 +27,24 @@
      "IPO Market": 220,
      "IPO Watch": 239,
      "Nifty Trader": 225
+    }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    237,
+    {
+     "IPO Market": 220,
+     "IPO Watch": 237,
+     "Nifty Trader": 225
+    }
+   ]
+  ],
+  "foodlinkfbholdings": [
+   [
+    "2026-12-09T07:10+05:30",
+    1,
+    {
+     "Nifty Trader": 1
     }
    ]
   ],
@@ -19,6 +56,14 @@
      "IPO Watch": 8,
      "Nifty Trader": 16
     }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    7,
+    {
+     "IPO Watch": 7,
+     "Nifty Trader": 5.5
+    }
    ]
   ],
   "incredholdings": [
@@ -27,6 +72,16 @@
     2.5,
     {
      "IPO Track": 3,
+     "InvestorGain": 2.5,
+     "Nifty Trader": 2.5
+    }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    2,
+    {
+     "IPO Track": 3,
+     "IPO Watch": 2,
      "InvestorGain": 2.5,
      "Nifty Trader": 2.5
     }
@@ -41,6 +96,15 @@
      "IPO Watch": 7,
      "Nifty Trader": 15
     }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    6,
+    {
+     "IPO Track": 15,
+     "IPO Watch": 6,
+     "Nifty Trader": 4
+    }
    ]
   ],
   "lalbabaengineering": [
@@ -50,6 +114,24 @@
     {
      "InvestorGain": 0
     }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    30,
+    {
+     "IPO Watch": 30,
+     "InvestorGain": 0,
+     "Nifty Trader": 31
+    }
+   ]
+  ],
+  "mahanadicoalfields": [
+   [
+    "2026-12-09T07:10+05:30",
+    0.4,
+    {
+     "Nifty Trader": 0.4
+    }
    ]
   ],
   "matangirubber": [
@@ -58,6 +140,14 @@
     12,
     {
      "IPO Watch": 12
+    }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    12,
+    {
+     "IPO Watch": 12,
+     "Nifty Trader": 40
     }
    ]
   ],
@@ -71,6 +161,16 @@
      "IPO Watch": 0,
      "Nifty Trader": 28.5
     }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    26,
+    {
+     "IPO GMP Radar": 28,
+     "IPO Track": 29,
+     "IPO Watch": 26,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "milestonegears": [
@@ -82,6 +182,16 @@
      "IPO Track": 15,
      "Nifty Trader": 8
     }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    5,
+    {
+     "IPO GMP Radar": 4.5,
+     "IPO Track": 15,
+     "IPO Watch": 5,
+     "Nifty Trader": 5
+    }
    ]
   ],
   "monomarkengineering": [
@@ -90,6 +200,14 @@
     10,
     {
      "IPO Watch": 10
+    }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    10,
+    {
+     "IPO Watch": 10,
+     "Nifty Trader": 18
     }
    ]
   ],
@@ -101,6 +219,15 @@
      "IPO GMP Radar": 0.7,
      "InvestorGain": 1.1
     }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    0.55,
+    {
+     "IPO GMP Radar": 0.7,
+     "InvestorGain": 1.1,
+     "Nifty Trader": 0.55
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -108,6 +235,15 @@
     "2026-12-08T10:15+05:30",
     0,
     {
+     "InvestorGain": 0,
+     "Nifty Trader": 0
+    }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    8,
+    {
+     "IPO Watch": 8,
      "InvestorGain": 0,
      "Nifty Trader": 0
     }
@@ -121,6 +257,14 @@
      "IPO Watch": 1,
      "Nifty Trader": 0.65
     }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    0,
+    {
+     "IPO Watch": 0,
+     "Nifty Trader": 0.65
+    }
    ]
   ],
   "tmctransformers": [
@@ -131,6 +275,15 @@
      "IPO Track": 35,
      "IPO Watch": 14,
      "Nifty Trader": 28
+    }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    15,
+    {
+     "IPO Track": 35,
+     "IPO Watch": 15,
+     "Nifty Trader": 4.5
     }
    ]
   ],
@@ -143,6 +296,15 @@
      "IPO Watch": 0,
      "Nifty Trader": 2.5
     }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    0,
+    {
+     "IPO Track": 2,
+     "IPO Watch": 0,
+     "Nifty Trader": 0
+    }
    ]
   ],
   "veritasfinance": [
@@ -151,6 +313,16 @@
     5,
     {
      "IPO Track": 7,
+     "InvestorGain": 5,
+     "Nifty Trader": 5
+    }
+   ],
+   [
+    "2026-12-09T07:10+05:30",
+    5,
+    {
+     "IPO Track": 7,
+     "IPO Watch": 5,
      "InvestorGain": 5,
      "Nifty Trader": 5
     }
@@ -194,5 +366,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-08T10:15:00+05:30"
+ "updatedAt": "2026-12-09T07:10:05+05:30"
 }
