@@ -40,6 +40,14 @@
      "IPO Watch": 29,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-10T14:58+05:30",
+    30,
+    {
+     "IPO Watch": 30,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "crystalcropprotection": [
@@ -187,6 +195,15 @@
     {
      "IPO Track": 15,
      "IPO Watch": 3,
+     "Nifty Trader": 4
+    }
+   ],
+   [
+    "2026-12-10T14:58+05:30",
+    4,
+    {
+     "IPO Track": 15,
+     "IPO Watch": 4,
      "Nifty Trader": 4
     }
    ]
@@ -564,5 +581,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-10T09:05:58+05:30"
+ "updatedAt": "2026-12-10T14:58:45+05:30"
 }
