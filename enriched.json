@@ -1203,5 +1203,144 @@
     }
    ]
   }
+ },
+ "travelstacktech": {
+  "fetchedAt": "2026-12-10T23:55:04+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    -109.87,
+    3.35,
+    17.64
+   ],
+   "netWorth": [
+    -572.81,
+    130.74,
+    193.45
+   ],
+   "pat": [
+    -114.07,
+    -6.27,
+    43.16
+   ],
+   "revenue": [
+    559.08,
+    725.22,
+    975.07
+   ],
+   "totalDebt": [
+    71.55,
+    41.46,
+    80.03
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 10.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/travelstack-tech-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 13.16,
+   "eps": 2.96,
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+   "fy": "FY2026",
+   "peers": [
+    {
+     "evEbitda": null,
+     "name": "NA",
+     "pb": null,
+     "pe": null
+    }
+   ]
+  }
+ },
+ "veritasfinance": {
+  "fetchedAt": "2026-12-10T23:55:04+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    900.31,
+    1046.45
+   ],
+   "netWorth": [
+    2783.18,
+    3127.66
+   ],
+   "pat": [
+    295.11,
+    330.4
+   ],
+   "revenue": [
+    1557.4,
+    1848.6
+   ],
+   "totalDebt": [
+    5629.24,
+    7374.1
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 35.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/veritas-finance-ipo-details/",
+  "valuation": {
+   "peers": [
+    {
+     "eps": 186.81,
+     "evEbitda": null,
+     "name": "Sundaram  Finance  Limited",
+     "nav": 1340.51,
+     "pb": null,
+     "pe": 23.15
+    },
+    {
+     "eps": 18.84,
+     "evEbitda": null,
+     "name": "Aptus  Value  Housing  Finance  India Limited",
+     "nav": 101.05,
+     "pb": null,
+     "pe": 9.78
+    },
+    {
+     "eps": 82.72,
+     "evEbitda": null,
+     "name": "Aavas  Financiers  Limited",
+     "nav": 637.07,
+     "pb": null,
+     "pe": 13.44,
+     "ronw": 13.96
+    },
+    {
+     "eps": 4.13,
+     "evEbitda": null,
+     "name": "SBFC  Finance  Limited",
+     "nav": 33.67,
+     "pb": null,
+     "pe": 20.73,
+     "ronw": 13.09
+    },
+    {
+     "eps": 37.31,
+     "evEbitda": null,
+     "name": "Five  Star  Business  Finance",
+     "nav": 250.03,
+     "pb": null,
+     "pe": 10.59,
+     "ronw": 16.09
+    }
+   ]
+  }
  }
 }
