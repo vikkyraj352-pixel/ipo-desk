@@ -107,12 +107,51 @@ def parse_financials(tables):
                 v = _pick(lab, *names)
                 return [to_num(v[k]) if v and k < len(v) else None for _, k in cols]
 
-            fin = {"unit": "₹ crore (as shown by IPO Watch)", "basis": "Restated figures as published by IPO Watch from the RHP",
-                   "years": [f"FY{y}" for y, _ in cols], "revenue": series("total income", "revenue"), "ebitda": series("ebitda"),
-                   "pat": series("profit after tax", "pat"), "netWorth": series("net worth"), "totalDebt": series("total borrowing", "borrowings")}
+            fin = {
+                "unit": "₹ crore (as shown by IPO Watch)",
+                "basis": "Restated figures as published by IPO Watch from the RHP",
+                "years": [f"FY{y}" for y, _ in cols],
+                "revenue": series("total income", "revenue"),
+                "ebitda": series("ebitda"),
+                "pat": series("profit after tax", "pat"),
+                "netWorth": series("net worth"),
+                "totalDebt": series("total borrowing", "borrowings"),
+            }
+            for field, labels in (
+                ("eps", ("eps", "earnings per share")),
+                ("roe", ("roe", "ronw", "return on net worth", "return on equity")),
+                ("roce", ("roce", "return on capital")),
+                ("cash", ("cash and cash", "cash & bank", "cash and bank", "cash")),
+            ):
+                vals = series(*labels)
+                if any(x is not None for x in vals):
+                    fin[field] = vals
             if any(x is not None for k in ("revenue", "pat") for x in fin[k]):
                 return fin
     return None
+
+
+def parse_kpi_series(tables):
+    """Extract multi-year EPS, RoNW/ROE, and ROCE from IPO Watch's KPI table when present."""
+    for rows in tables:
+        lab = _by_label(rows)
+        if not (_pick(lab, "eps") and _pick(lab, "nav", "net asset", "ronw", "roe", "p/e")):
+            continue
+        head = rows[0][1:]
+        cols = [(fy_of(h), k) for k, h in enumerate(head)]
+        cols = sorted({y: k for y, k in cols if y}.items())
+        if not cols:
+            continue
+        out = {}
+        for field, names in (("eps", ("eps",)), ("roe", ("ronw", "roe")), ("roce", ("roce",))):
+            v = _pick(lab, *names)
+            if v:
+                by_fy = {f"FY{y}": to_num(v[k]) for y, k in cols if k < len(v) and to_num(v[k]) is not None}
+                if by_fy:
+                    out[field] = by_fy
+        if out:
+            return out
+    return {}
 
 
 def parse_kpi(tables, high):
@@ -255,6 +294,12 @@ def parse_issue_page(html, issue):
     out = {}
     fin = parse_financials(tables)
     if fin:
+        kpi_s = parse_kpi_series(tables)
+        for field in ("eps", "roe", "roce"):
+            if field not in fin and field in kpi_s:
+                vals = [kpi_s[field].get(y) for y in fin["years"]]
+                if any(x is not None for x in vals):
+                    fin[field] = vals
         out["financials"] = fin
     kpi = parse_kpi(tables, issue.get("high"))
     peers = parse_peers(tables, issue.get("name"))
