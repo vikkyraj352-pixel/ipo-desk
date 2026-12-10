@@ -1,9 +1,9 @@
-"""Fill gaps (registrar, quota, restated financials, EPS/NAV, peers, category subscription) from each issue's IPO Watch details page.
+"""Fill gaps (registrar, quota, restated financials, EPS/NAV, peers, category subscription, business/pros/cons)
+from each issue's IPO Watch details page.
 
 These are THIRD-PARTY figures that IPO Watch compiles from the RHP. They are stored in enriched.json with the source and read time,
 shown on the site with that label, and are always overridden by anything entered by hand in details/<id>.json.
-Nothing is estimated: a field is stored only when a table cell was read and parsed. Parsers are defensive: an unrecognised layout
-yields nothing for that section instead of a wrong value.
+Nothing is estimated: a field is stored only when a table cell or list section was read and parsed.
 """
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ MAX_PAGES_PER_RUN = 6
 PAUSE_SECONDS = 2.0
 LIVE_REFRESH_MIN = 55          # subscription changes while bidding, so re-read open / awaiting issues hourly
 STATIC_REFRESH_HOURS = 24      # financials rarely change; re-read once a day while the issue is active
-SECTIONS = ("financials", "valuation", "offer", "registrar", "leadManagers", "subs")
+SECTIONS = ("financials", "valuation", "offer", "registrar", "leadManagers", "subs", "business", "prosCons")
 
 
 def to_num(text):
@@ -287,6 +287,60 @@ def parse_subscription(tables):
     return None
 
 
+def parse_narrative(soup):
+    """Extract About/Business overview, Strengths/Pros, Risks/Cons, Promoters, and Objects of Issue from headings & lists."""
+    body = soup.find("article") or soup.find("main") or soup.body
+    if not body:
+        return None, None
+    sections = {}
+    for h in body.find_all(["h2", "h3", "h4", "strong", "b"]):
+        if h.name in ("strong", "b") and h.parent and h.parent.name not in ("p", "div", "li"):
+            continue
+        title = _label(h.get_text(" ", strip=True))
+        if not title or len(title) > 90:
+            continue
+        bucket = None
+        if any(w in title for w in ("strength", "competitive advantage", "key highlight", "positive", "pros")):
+            bucket = "strengths"
+        elif any(w in title for w in ("risk", "weakness", "concern", "challenge", "cons")):
+            bucket = "risks"
+        elif any(w in title for w in ("object of", "objects of", "use of proceed", "purpose of")):
+            bucket = "proceeds"
+        elif "promoter" in title:
+            bucket = "promoters"
+        elif any(w in title for w in ("about ", "company overview", "business overview", "overview")):
+            bucket = "business"
+        if not bucket or bucket in sections:
+            continue
+        items, paras = [], []
+        anchor = h.parent if h.name in ("strong", "b") else h
+        for sib in anchor.find_next_siblings():
+            if sib.name in ("h2", "h3", "h4", "table"):
+                break
+            if sib.name in ("ul", "ol"):
+                for li in sib.find_all("li", recursive=False):
+                    txt = re.sub(r"\s+", " ", li.get_text(" ", strip=True)).strip()
+                    if 8 <= len(txt) <= 450:
+                        items.append(txt)
+                if items:
+                    break
+            elif sib.name == "p":
+                txt = re.sub(r"\s+", " ", sib.get_text(" ", strip=True)).strip()
+                if len(txt) >= 25 and not txt.lower().startswith(("read also", "click here", "disclaimer")):
+                    paras.append(txt)
+                if len(paras) >= 2:
+                    break
+        if bucket in ("strengths", "risks", "proceeds"):
+            vals = items or paras
+            if vals:
+                sections[bucket] = vals[:8]
+        elif paras:
+            sections[bucket] = " ".join(paras)[:900]
+    biz = sections.pop("business", None)
+    dis = {k: v for k, v in sections.items() if v}
+    return biz, ({"disclosed": dis} if dis else None)
+
+
 def parse_issue_page(html, issue):
     """Returns only the sections that could be read. `parsed` lists them for the status line."""
     soup = BeautifulSoup(html, "html.parser")
@@ -308,6 +362,11 @@ def parse_issue_page(html, issue):
     for key, val in (("offer", parse_offer(tables)), ("registrar", parse_registrar(soup, tables)), ("leadManagers", parse_leads(soup, tables)), ("subs", parse_subscription(tables))):
         if val:
             out[key] = val
+    biz, pros_cons = parse_narrative(soup)
+    if biz:
+        out["business"] = biz
+    if pros_cons:
+        out["prosCons"] = pros_cons
     return out
 
 
