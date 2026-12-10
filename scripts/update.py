@@ -6,10 +6,10 @@ Offline test:  python scripts/update.py --from-dir DIR --data /tmp/data.json --s
                (DIR holds nifty.html, ipowatch.html, subs.html saved from the rendered pages)
 
 Design rules:
-  * Every source is optional. A failing source is reported in status.json and the
+- Every source is optional. A failing source is reported in status.json and the
     previous values are kept; nothing is overwritten with blanks.
-  * robots.txt is checked before each page is loaded. A disallowed page is skipped.
-  * The script exits 1 only when no non-optional source could be read at all.
+- robots.txt is checked before each page is loaded. A disallowed page is skipped.
+- The script exits 1 only when no non-optional source could be read at all.
 """
 from __future__ import annotations
 
@@ -39,6 +39,8 @@ SOURCES = [
     {"name": "Nifty Trader", "kind": "nifty", "url": "https://www.niftytrader.in/ipo/gmp/mainboard", "pages": 2},
     {"name": "IPO Watch", "kind": "ipowatch", "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/", "pages": 2},
     {"name": "IPO Watch subscription", "kind": "subs", "url": "https://ipowatch.in/ipo-subscription-status-today", "pages": 1, "optional": True},
+    {"name": "Chittorgarh subscription", "kind": "subs", "url": "https://www.chittorgarh.com/report/ipo-subscription-status-live-bidding-data-bse-nse/21/", "pages": 1, "optional": True},
+    {"name": "InvestorGain subscription", "kind": "subs", "url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/", "pages": 1, "optional": True},
 ]
 GMP_PRIORITY = ["IPO Watch", "Nifty Trader"]
 DETAIL_FIELDS = ("open", "close", "allot", "list", "low", "high", "lot", "size", "url")
@@ -246,14 +248,28 @@ def parse_subs(pages, today):
                 continue
             ni = idx(h, ("company", "ipo", "name"))
             ni = 0 if ni is None else ni
-            ti, hi = idx(h, ("total", "overall")), idx(h, ("nii", "hni", "non-inst"))
+            ti = idx(h, ("total", "overall"))
+            hi = idx(h, ("nii", "hni", "non-inst"), ("bnii", "snii", "big", "small"))
+            bi = idx(h, ("bnii", "big nii", "above 10"))
+            si = idx(h, ("snii", "small nii", "below 10"))
+            ei = idx(h, ("emp",))
+            shi = idx(h, ("shareholder", "sh"))
+
             for r in t["rows"]:
+                if is_sme(*(c["text"] for c in r)):
+                    continue
                 name = clean_name(r[ni]["text"])
                 if not name:
                     continue
-                subs = {"qib": num(r[qi]["text"]), "retail": num(r[ri]["text"])}
-                if hi is not None:
-                    subs["nii"] = num(r[hi]["text"])
+                subs = {
+                    "qib": num(r[qi]["text"]),
+                    "retail": num(r[ri]["text"]),
+                    "nii": num(r[hi]["text"]) if hi is not None else None,
+                    "bnii": num(r[bi]["text"]) if bi is not None else None,
+                    "snii": num(r[si]["text"]) if si is not None else None,
+                    "employee": num(r[ei]["text"]) if ei is not None else None,
+                    "shareholder": num(r[shi]["text"]) if shi is not None else None,
+                }
                 subs = {k: v for k, v in subs.items() if v is not None}
                 total = num(r[ti]["text"]) if ti is not None else None
                 if total is None and not subs:
@@ -347,11 +363,14 @@ def merge(existing, batches, today):
                 else:
                     q[s] = v
                 cur["gmpSources"] = q
-            if r.get("sub") is not None:
-                cur["sub"] = r["sub"]
+            if r.get("sub") is not None or r.get("subs"):
+                if r.get("sub") is not None:
+                    cur["sub"] = r["sub"]
                 cur["subNote"] = f"From {source}"
                 if r.get("subs"):
-                    cur["subs"] = r["subs"]
+                    merged_subs = dict(cur.get("subs") or {})
+                    merged_subs.update(r["subs"])
+                    cur["subs"] = merged_subs
     for k in seen:
         recs[k]["lastSeen"] = today.isoformat()
     for cur in recs.values():
