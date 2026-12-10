@@ -1,12 +1,17 @@
 {
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-10T18:24:21+05:30",
+  "fetchedAt": "2026-12-11T00:15:36+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
     -132.33,
     -20.79,
     -33.04
+   ],
+   "eps": [
+    null,
+    null,
+    -2.89
    ],
    "netWorth": [
     201.44,
@@ -22,6 +27,11 @@
     825.93,
     1000.65,
     1324.03
+   ],
+   "roe": [
+    null,
+    null,
+    -67.05
    ],
    "totalDebt": [
     159.6,
