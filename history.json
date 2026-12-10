@@ -32,6 +32,14 @@
      "IPO Watch": 26,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-10T09:05+05:30",
+    29,
+    {
+     "IPO Watch": 29,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "crystalcropprotection": [
@@ -112,6 +120,14 @@
     5,
     {
      "IPO Watch": 5,
+     "Nifty Trader": 5.5
+    }
+   ],
+   [
+    "2026-12-10T09:05+05:30",
+    1,
+    {
+     "IPO Watch": 1,
      "Nifty Trader": 5.5
     }
    ]
@@ -209,6 +225,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 56
     }
+   ],
+   [
+    "2026-12-10T09:05+05:30",
+    65,
+    {
+     "IPO Watch": 65,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -277,6 +302,16 @@
      "IPO Watch": 25,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-10T09:05+05:30",
+    24,
+    {
+     "IPO GMP Radar": 28,
+     "IPO Track": 29,
+     "IPO Watch": 24,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "milestonegears": [
@@ -340,6 +375,16 @@
     0.2,
     {
      "IPO GMP Radar": 0.7,
+     "InvestorGain": 1.1,
+     "Nifty Trader": 0.2
+    }
+   ],
+   [
+    "2026-12-10T09:05+05:30",
+    0,
+    {
+     "IPO GMP Radar": 0.7,
+     "IPO Watch": 0,
      "InvestorGain": 1.1,
      "Nifty Trader": 0.2
     }
@@ -469,6 +514,16 @@
      "InvestorGain": 5,
      "Nifty Trader": 5
     }
+   ],
+   [
+    "2026-12-10T09:05+05:30",
+    3,
+    {
+     "IPO Track": 7,
+     "IPO Watch": 3,
+     "InvestorGain": 5,
+     "Nifty Trader": 5
+    }
    ]
   ]
  },
@@ -509,5 +564,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-09T19:51:00+05:30"
+ "updatedAt": "2026-12-10T09:05:58+05:30"
 }

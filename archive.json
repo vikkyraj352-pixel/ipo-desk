@@ -8,7 +8,7 @@
    "Nifty Trader": 9
   },
   "id": "bombaycoatedspecialsteels",
-  "lastSeen": "2026-12-09",
+  "lastSeen": "2026-12-10",
   "list": "2026-11-05",
   "name": "Bombay Coated & Special Steels",
   "open": "2026-10-29",
@@ -23,7 +23,7 @@
    "Nifty Trader": 16.5
   },
   "id": "crystalcropprotection",
-  "lastSeen": "2026-12-09",
+  "lastSeen": "2026-12-10",
   "list": "2026-11-26",
   "lot": 55,
   "name": "Crystal Crop Protection",
@@ -39,7 +39,7 @@
    "Nifty Trader": 1
   },
   "id": "foodlinkfbholdings",
-  "lastSeen": "2026-12-09",
+  "lastSeen": "2026-12-10",
   "list": "2026-12-03",
   "lot": 78,
   "name": "Foodlink F&B Holdings (India)",
@@ -55,7 +55,7 @@
    "Nifty Trader": 0.4
   },
   "id": "mahanadicoalfields",
-  "lastSeen": "2026-12-09",
+  "lastSeen": "2026-12-10",
   "list": "2026-11-27",
   "lot": 110,
   "name": "Mahanadi Coalfields",
@@ -73,7 +73,7 @@
   },
   "high": 172,
   "id": "matangirubber",
-  "lastSeen": "2026-12-09",
+  "lastSeen": "2026-12-10",
   "list": "2026-12-08",
   "lot": 87,
   "low": 163,
@@ -82,5 +82,47 @@
   "open": "2026-12-01",
   "size": 125.16,
   "url": "https://ipowatch.in/matangi-rubber-ipo-details/"
+ },
+ "monomarkengineering": {
+  "allot": "2026-12-07",
+  "close": "2026-12-04",
+  "gmp": 10,
+  "gmpPreList": 10,
+  "gmpSources": {
+   "IPO Watch": 10,
+   "Nifty Trader": 18
+  },
+  "high": 65,
+  "id": "monomarkengineering",
+  "lastSeen": "2026-12-10",
+  "list": "2026-12-09",
+  "lot": 225,
+  "low": 60,
+  "name": "Monomark Engineering (India)",
+  "open": "2026-12-02",
+  "size": 175.5,
+  "sub": 139.82,
+  "subNote": "Final subscription.",
+  "url": "https://ipowatch.in/monomark-engineering-ipo-details/"
+ },
+ "swarababyproducts": {
+  "allot": "2026-12-07",
+  "close": "2026-12-04",
+  "gmp": 0,
+  "gmpPreList": 0,
+  "gmpSources": {
+   "IPO Watch": 0,
+   "Nifty Trader": 0.65
+  },
+  "high": 111,
+  "id": "swarababyproducts",
+  "lastSeen": "2026-12-10",
+  "list": "2026-12-09",
+  "lot": 135,
+  "low": 105,
+  "name": "Swara Baby Products",
+  "open": "2026-12-02",
+  "size": 799.88,
+  "url": "https://ipowatch.in/swara-baby-products-ipo-details/"
  }
 }
