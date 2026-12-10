@@ -146,6 +146,14 @@
      "IPO Watch": 1,
      "Nifty Trader": 5.5
     }
+   ],
+   [
+    "2026-12-10T20:21+05:30",
+    0,
+    {
+     "IPO Watch": 0,
+     "Nifty Trader": 5.5
+    }
    ]
   ],
   "incredholdings": [
@@ -212,6 +220,15 @@
     {
      "IPO Track": 15,
      "IPO Watch": 4,
+     "Nifty Trader": 4
+    }
+   ],
+   [
+    "2026-12-10T20:21+05:30",
+    13,
+    {
+     "IPO Track": 15,
+     "IPO Watch": 13,
      "Nifty Trader": 4
     }
    ]
@@ -356,6 +373,16 @@
      "IPO Watch": 25,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-10T20:21+05:30",
+    23,
+    {
+     "IPO GMP Radar": 28,
+     "IPO Track": 29,
+     "IPO Watch": 23,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "milestonegears": [
@@ -375,6 +402,16 @@
      "IPO GMP Radar": 4.5,
      "IPO Track": 15,
      "IPO Watch": 5,
+     "Nifty Trader": 5
+    }
+   ],
+   [
+    "2026-12-10T20:21+05:30",
+    1,
+    {
+     "IPO GMP Radar": 4.5,
+     "IPO Track": 15,
+     "IPO Watch": 1,
      "Nifty Trader": 5
     }
    ]
@@ -516,6 +553,15 @@
      "IPO Watch": 5,
      "Nifty Trader": 4.5
     }
+   ],
+   [
+    "2026-12-10T20:21+05:30",
+    13,
+    {
+     "IPO Track": 35,
+     "IPO Watch": 13,
+     "Nifty Trader": 4.5
+    }
    ]
   ],
   "travelstacktech": [
@@ -617,5 +663,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-10T18:24:21+05:30"
+ "updatedAt": "2026-12-10T20:21:58+05:30"
 }
