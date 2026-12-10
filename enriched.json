@@ -739,13 +739,18 @@
   }
  },
  "milestonegears": {
-  "fetchedAt": "2026-12-10T23:39:26+05:30",
+  "fetchedAt": "2026-12-11T00:35:28+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
     70.56,
     96.31,
     138.96
+   ],
+   "eps": [
+    null,
+    null,
+    3.17
    ],
    "netWorth": [
     104.1,
@@ -761,6 +766,16 @@
     535.99,
     546.89,
     734.14
+   ],
+   "roce": [
+    null,
+    null,
+    14.48
+   ],
+   "roe": [
+    null,
+    null,
+    20.91
    ],
    "totalDebt": [
     315.25,
@@ -920,13 +935,18 @@
   }
  },
  "oravelstays": {
-  "fetchedAt": "2026-12-10T23:39:26+05:30",
+  "fetchedAt": "2026-12-11T00:35:28+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
     1279.98,
     953.43,
     2885.07
+   ],
+   "eps": [
+    null,
+    null,
+    0.66
    ],
    "netWorth": [
     1856.55,
@@ -942,6 +962,11 @@
     5541.59,
     6325.89,
     9697.93
+   ],
+   "roe": [
+    null,
+    null,
+    15.17
    ],
    "totalDebt": [
     3602.97,
@@ -1006,13 +1031,18 @@
   }
  },
  "socialworthtechnologies": {
-  "fetchedAt": "2026-12-10T23:39:26+05:30",
+  "fetchedAt": "2026-12-11T00:35:28+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
     265.89,
     357.09,
     647.78
+   ],
+   "eps": [
+    null,
+    null,
+    8.6
    ],
    "netWorth": [
     1038.36,
@@ -1028,6 +1058,11 @@
     780.09,
     1224.86,
     1601.47
+   ],
+   "roe": [
+    null,
+    null,
+    14.95
    ],
    "totalDebt": [
     1434.45,
