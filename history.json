@@ -329,6 +329,16 @@
      "IPO Watch": 24,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-10T16:41+05:30",
+    25,
+    {
+     "IPO GMP Radar": 28,
+     "IPO Track": 29,
+     "IPO Watch": 25,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "milestonegears": [
@@ -581,5 +591,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-10T14:58:45+05:30"
+ "updatedAt": "2026-12-10T16:41:12+05:30"
 }
