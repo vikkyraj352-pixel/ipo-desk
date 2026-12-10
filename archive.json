@@ -12,7 +12,16 @@
   "list": "2026-11-05",
   "name": "Bombay Coated & Special Steels",
   "open": "2026-10-29",
-  "size": 183
+  "size": 183,
+  "sub": 63.89,
+  "subNote": "From Chittorgarh subscription",
+  "subs": {
+   "bnii": 192.94,
+   "nii": 166.44,
+   "qib": 37.32,
+   "retail": 35.46,
+   "snii": 113.44
+  }
  },
  "crystalcropprotection": {
   "allot": "2026-11-23",
@@ -28,7 +37,18 @@
   "lot": 55,
   "name": "Crystal Crop Protection",
   "open": "2026-11-18",
-  "size": 455.49
+  "size": 455.49,
+  "sub": 17.68,
+  "subNote": "From InvestorGain subscription",
+  "subs": {
+   "bnii": 45.19,
+   "employee": 8.67,
+   "nii": 27.11,
+   "qib": 15.81,
+   "retail": 9.71,
+   "shareholder": 27.11,
+   "snii": 27.11
+  }
  },
  "foodlinkfbholdings": {
   "allot": "2026-12-01",
@@ -44,7 +64,17 @@
   "lot": 78,
   "name": "Foodlink F&B Holdings (India)",
   "open": "2026-11-26",
-  "size": 360.76
+  "size": 360.76,
+  "sub": 3.1,
+  "subNote": "From InvestorGain subscription",
+  "subs": {
+   "bnii": 2.81,
+   "nii": 3.32,
+   "qib": 1.77,
+   "retail": 7.31,
+   "shareholder": 3.32,
+   "snii": 3.32
+  }
  },
  "mahanadicoalfields": {
   "allot": "2026-11-25",
@@ -60,7 +90,18 @@
   "lot": 110,
   "name": "Mahanadi Coalfields",
   "open": "2026-11-19",
-  "size": 8981.12
+  "size": 8981.12,
+  "sub": 1.52,
+  "subNote": "From InvestorGain subscription",
+  "subs": {
+   "bnii": 0.62,
+   "employee": 0.22,
+   "nii": 0.75,
+   "qib": 4.95,
+   "retail": 0.48,
+   "shareholder": 0.75,
+   "snii": 0.75
+  }
  },
  "matangirubber": {
   "allot": "2026-12-04",
@@ -81,6 +122,16 @@
   "note": "Listing day. Listing price not captured in this snapshot.",
   "open": "2026-12-01",
   "size": 125.16,
+  "sub": 218.26,
+  "subNote": "From InvestorGain subscription",
+  "subs": {
+   "bnii": 597.39,
+   "nii": 386.69,
+   "qib": 166.19,
+   "retail": 115.63,
+   "shareholder": 386.69,
+   "snii": 386.69
+  },
   "url": "https://ipowatch.in/matangi-rubber-ipo-details/"
  },
  "monomarkengineering": {
@@ -102,7 +153,15 @@
   "open": "2026-12-02",
   "size": 175.5,
   "sub": 139.82,
-  "subNote": "Final subscription.",
+  "subNote": "From InvestorGain subscription",
+  "subs": {
+   "bnii": 274.43,
+   "nii": 263.26,
+   "qib": 133.27,
+   "retail": 87.35,
+   "shareholder": 263.26,
+   "snii": 263.26
+  },
   "url": "https://ipowatch.in/monomark-engineering-ipo-details/"
  },
  "swarababyproducts": {
@@ -123,6 +182,17 @@
   "name": "Swara Baby Products",
   "open": "2026-12-02",
   "size": 799.88,
+  "sub": 0.7,
+  "subNote": "From InvestorGain subscription",
+  "subs": {
+   "bnii": 0.43,
+   "employee": 1.88,
+   "nii": 0.31,
+   "qib": 1.69,
+   "retail": 0.3,
+   "shareholder": 0.31,
+   "snii": 0.39
+  },
   "url": "https://ipowatch.in/swara-baby-products-ipo-details/"
  }
 }

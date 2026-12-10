@@ -56,6 +56,14 @@
      "IPO Watch": 35,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-10T23:30+05:30",
+    42,
+    {
+     "IPO Watch": 42,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "crystalcropprotection": [
@@ -282,6 +290,15 @@
     72,
     {
      "IPO Watch": 72,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
+   ],
+   [
+    "2026-12-10T23:30+05:30",
+    84,
+    {
+     "IPO Watch": 84,
      "InvestorGain": 0,
      "Nifty Trader": 56
     }
@@ -627,11 +644,82 @@
   ]
  },
  "sub": {
+  "crystalcropprotection": [
+   [
+    "2026-12-10T23:30+05:30",
+    17.68,
+    {
+     "bnii": 45.19,
+     "employee": 8.67,
+     "nii": 27.11,
+     "qib": 15.81,
+     "retail": 9.71,
+     "shareholder": 27.11,
+     "snii": 27.11
+    }
+   ]
+  ],
   "encubeethicals": [
    [
     "2026-12-08T10:15+05:30",
     21.46,
     {}
+   ],
+   [
+    "2026-12-10T23:30+05:30",
+    85.96,
+    {
+     "bnii": 77.62,
+     "employee": 6.19,
+     "nii": 43.21,
+     "qib": 237.95,
+     "retail": 8.31,
+     "shareholder": 43.21,
+     "snii": 43.21
+    }
+   ]
+  ],
+  "foodlinkfbholdings": [
+   [
+    "2026-12-10T23:30+05:30",
+    3.1,
+    {
+     "bnii": 2.81,
+     "nii": 3.32,
+     "qib": 1.77,
+     "retail": 7.31,
+     "shareholder": 3.32,
+     "snii": 3.32
+    }
+   ]
+  ],
+  "gujaratvictoryforging": [
+   [
+    "2026-12-10T23:30+05:30",
+    2.98,
+    {
+     "bnii": 6.41,
+     "nii": 4.89,
+     "qib": 1.45,
+     "retail": 2.61,
+     "shareholder": 4.89,
+     "snii": 4.89
+    }
+   ]
+  ],
+  "incredholdings": [
+   [
+    "2026-12-10T23:30+05:30",
+    0.71,
+    {
+     "bnii": 0.15,
+     "employee": 0.3,
+     "nii": 0.15,
+     "qib": 2.19,
+     "retail": 0.13,
+     "shareholder": 0.15,
+     "snii": 0.15
+    }
    ]
   ],
   "integrismedtech": [
@@ -639,6 +727,89 @@
     "2026-12-08T10:15+05:30",
     0.23,
     {}
+   ],
+   [
+    "2026-12-10T23:30+05:30",
+    1.97,
+    {
+     "bnii": 2.72,
+     "nii": 3.12,
+     "qib": 1.52,
+     "retail": 2,
+     "shareholder": 3.12,
+     "snii": 3.12
+    }
+   ]
+  ],
+  "lalbabaengineering": [
+   [
+    "2026-12-10T23:30+05:30",
+    0.41,
+    {
+     "bnii": 0.54,
+     "nii": 0.86,
+     "qib": 0.06,
+     "retail": 0.51,
+     "shareholder": 0.86,
+     "snii": 0.86
+    }
+   ]
+  ],
+  "mahanadicoalfields": [
+   [
+    "2026-12-10T23:30+05:30",
+    1.52,
+    {
+     "bnii": 0.62,
+     "employee": 0.22,
+     "nii": 0.75,
+     "qib": 4.95,
+     "retail": 0.48,
+     "shareholder": 0.75,
+     "snii": 0.75
+    }
+   ]
+  ],
+  "matangirubber": [
+   [
+    "2026-12-10T23:30+05:30",
+    218.26,
+    {
+     "bnii": 597.39,
+     "nii": 386.69,
+     "qib": 166.19,
+     "retail": 115.63,
+     "shareholder": 386.69,
+     "snii": 386.69
+    }
+   ]
+  ],
+  "mehtahitechindustries": [
+   [
+    "2026-12-10T23:30+05:30",
+    83.03,
+    {
+     "bnii": 270.35,
+     "employee": 5.4,
+     "nii": 227.9,
+     "qib": 65.14,
+     "retail": 35.41,
+     "snii": 142.98
+    }
+   ]
+  ],
+  "milestonegears": [
+   [
+    "2026-12-10T23:30+05:30",
+    1.06,
+    {
+     "bnii": 0.22,
+     "nii": 0.47,
+     "qib": 2.87,
+     "retail": 0.34,
+     "shareholder": 0.47,
+     "snii": 0.47
+    }
    ]
   ],
   "monomarkengineering": [
@@ -646,6 +817,48 @@
     "2026-12-08T10:15+05:30",
     139.82,
     {}
+   ],
+   [
+    "2026-12-10T23:30+05:30",
+    139.82,
+    {
+     "bnii": 274.43,
+     "nii": 263.26,
+     "qib": 133.27,
+     "retail": 87.35,
+     "shareholder": 263.26,
+     "snii": 263.26
+    }
+   ]
+  ],
+  "socialworthtechnologies": [
+   [
+    "2026-12-10T23:30+05:30",
+    0.32,
+    {
+     "bnii": 0.01,
+     "employee": 0.84,
+     "nii": 0.02,
+     "qib": 1.05,
+     "retail": 0.04,
+     "shareholder": 0.02,
+     "snii": 0.02
+    }
+   ]
+  ],
+  "swarababyproducts": [
+   [
+    "2026-12-10T23:30+05:30",
+    0.7,
+    {
+     "bnii": 0.43,
+     "employee": 1.88,
+     "nii": 0.31,
+     "qib": 1.69,
+     "retail": 0.3,
+     "shareholder": 0.31,
+     "snii": 0.39
+    }
    ]
   ],
   "tmctransformers": [
@@ -653,6 +866,19 @@
     "2026-12-08T10:15+05:30",
     0.55,
     {}
+   ],
+   [
+    "2026-12-10T23:30+05:30",
+    3.5,
+    {
+     "bnii": 5.56,
+     "employee": 2.5,
+     "nii": 4.87,
+     "qib": 1.98,
+     "retail": 5.35,
+     "shareholder": 4.87,
+     "snii": 4.87
+    }
    ]
   ],
   "travelstacktech": [
@@ -660,8 +886,34 @@
     "2026-12-08T10:15+05:30",
     0.26,
     {}
+   ],
+   [
+    "2026-12-10T23:30+05:30",
+    0.96,
+    {
+     "bnii": 0.09,
+     "nii": 0.17,
+     "qib": 1.42,
+     "retail": 0.81,
+     "shareholder": 0.17,
+     "snii": 0.17
+    }
+   ]
+  ],
+  "veritasfinance": [
+   [
+    "2026-12-10T23:30+05:30",
+    0.32,
+    {
+     "bnii": 0.04,
+     "nii": 0.04,
+     "qib": 1,
+     "retail": 0.06,
+     "shareholder": 0.04,
+     "snii": 0.04
+    }
    ]
   ]
  },
- "updatedAt": "2026-12-10T20:21:58+05:30"
+ "updatedAt": "2026-12-10T23:30:42+05:30"
 }
