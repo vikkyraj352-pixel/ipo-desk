@@ -39,9 +39,12 @@ IPOWATCH = table(
     ],
 )
 SUBS = table(
-    ["IPO Name", "QIB", "NII", "Retail", "Total"],
-    [["Encube Ethicals", "27.41x", "50.76x", "5.66x", "21.46x"], ["Tmc Transformers (India)", "—", "0.44x", "1.50x", "0.40x"],
-     ["Unknown Co", "1x", "1x", "1x", "1x"]],
+    ["IPO Name", "QIB", "NII", "bNII", "sNII", "Retail", "Employee", "Total"],
+    [
+        ["Encube Ethicals", "27.41x", "50.76x", "61.20x", "29.88x", "5.66x", "2.10x", "21.46x"],
+        ["Tmc Transformers (India)", "—", "0.44x", "—", "—", "1.50x", "—", "0.40x"],
+        ["Unknown Co", "1x", "1x", "1x", "1x", "1x", "1x", "1x"],
+    ],
 )
 
 
@@ -95,7 +98,10 @@ class Parsers(unittest.TestCase):
     def test_subs(self):
         rows = U.parse_subs([SUBS], TODAY)
         enc = rows[0]
-        self.assertEqual((enc["sub"], enc["subs"]), (21.46, {"qib": 27.41, "nii": 50.76, "retail": 5.66}))
+        self.assertEqual(
+            (enc["sub"], enc["subs"]),
+            (21.46, {"qib": 27.41, "nii": 50.76, "bnii": 61.2, "snii": 29.88, "retail": 5.66, "employee": 2.1}),
+        )
         self.assertEqual(rows[1]["subs"], {"nii": 0.44, "retail": 1.5})
 
 
