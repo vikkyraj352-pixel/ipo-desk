@@ -674,7 +674,7 @@
   }
  },
  "milestonegears": {
-  "fetchedAt": "2026-12-10T22:03:27+05:30",
+  "fetchedAt": "2026-12-10T23:39:26+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -769,7 +769,7 @@
   }
  },
  "monomarkengineering": {
-  "fetchedAt": "2026-12-09T17:50:34+05:30",
+  "fetchedAt": "2026-12-10T23:39:26+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -855,7 +855,7 @@
   }
  },
  "oravelstays": {
-  "fetchedAt": "2026-12-09T17:50:34+05:30",
+  "fetchedAt": "2026-12-10T23:39:26+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -941,7 +941,7 @@
   }
  },
  "socialworthtechnologies": {
-  "fetchedAt": "2026-12-09T17:50:34+05:30",
+  "fetchedAt": "2026-12-10T23:39:26+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1031,6 +1031,175 @@
      "pb": null,
      "pe": 35.56,
      "ronw": 18.35
+    }
+   ]
+  }
+ },
+ "swarababyproducts": {
+  "fetchedAt": "2026-12-10T23:39:26+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    153.59,
+    162.72,
+    192.77
+   ],
+   "netWorth": [
+    319.36,
+    399.92,
+    553.22
+   ],
+   "pat": [
+    93.97,
+    80.67,
+    95.59
+   ],
+   "revenue": [
+    766.61,
+    959.67,
+    1212.44
+   ],
+   "totalDebt": [
+    260.08,
+    354.82,
+    443.06
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 35.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/swara-baby-products-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 22.65,
+   "eps": 3.91,
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+   "fy": "FY2026",
+   "peers": [
+    {
+     "evEbitda": null,
+     "name": "NA",
+     "pb": null,
+     "pe": null
+    }
+   ]
+  }
+ },
+ "tmctransformers": {
+  "fetchedAt": "2026-12-10T23:39:26+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    22.39,
+    66.69,
+    133.05
+   ],
+   "netWorth": [
+    55.42,
+    102.04,
+    205.33
+   ],
+   "pat": [
+    15.1,
+    46.65,
+    95.71
+   ],
+   "revenue": [
+    248.0,
+    273.16,
+    419.65
+   ],
+   "totalDebt": [
+    22.86,
+    20.7,
+    117.42
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 10.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/tmc-transformers-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 26.27,
+   "eps": 13.51,
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+   "fy": "FY2026",
+   "peers": [
+    {
+     "eps": 9.07,
+     "evEbitda": null,
+     "name": "Transformers & Rectifiers India Limited",
+     "nav": 51.4,
+     "pb": null,
+     "pe": 37.56,
+     "ronw": 19.34
+    },
+    {
+     "eps": 301.85,
+     "evEbitda": null,
+     "name": "Voltamp Transformers Limited",
+     "nav": 1771.06,
+     "pb": null,
+     "pe": 34.65,
+     "ronw": 18.07
+    },
+    {
+     "eps": 27.17,
+     "evEbitda": null,
+     "name": "Atlanta Electricals Limited",
+     "nav": 120.84,
+     "pb": null,
+     "pe": 67.46,
+     "ronw": 31.52
+    },
+    {
+     "eps": 138.25,
+     "evEbitda": null,
+     "name": "Shilchar Technologies Limited",
+     "nav": 429.05,
+     "pb": null,
+     "pe": 33.22,
+     "ronw": 37.91
+    },
+    {
+     "eps": 2.69,
+     "evEbitda": null,
+     "name": "Marsons Limited",
+     "nav": 12.64,
+     "pb": null,
+     "pe": 43.59,
+     "ronw": 27.23
+    },
+    {
+     "eps": 87.36,
+     "evEbitda": null,
+     "name": "Indo Tech Transformers Limited",
+     "nav": 351.89,
+     "pb": null,
+     "pe": 33.27,
+     "ronw": 51.43
+    },
+    {
+     "eps": 35.03,
+     "evEbitda": null,
+     "name": "Danish Power Limited",
+     "nav": 234.32,
+     "pb": null,
+     "pe": 29.31,
+     "ronw": 17.76
     }
    ]
   }
