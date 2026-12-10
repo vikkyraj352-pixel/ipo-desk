@@ -974,16 +974,24 @@ const asOfLine = (d, key) => {
 };
 
 /* ---- Financials ---- */
-function finCalc(f) {
+function finCalc(f, v) {
   const y = f.years, g = (a) => (Array.isArray(a) ? a : y.map(() => null));
-  const rev = g(f.revenue), eb = g(f.ebitda), pat = g(f.pat);
+  const rev = g(f.revenue), eb = g(f.ebitda), pat = g(f.pat), nw = g(f.netWorth);
+  const roeGiven = Array.isArray(f.roe) && f.roe.some((x) => num(x) != null);
+  const epsArr = g(f.eps).slice();
+  if (!epsArr.some((x) => num(x) != null) && v && num(v.eps) != null && epsArr.length) {
+    const idx = v.fy ? y.indexOf(v.fy) : y.length - 1;
+    if (idx >= 0) epsArr[idx] = v.eps;
+  }
   return {
-    y, rev, eb, pat,
-    growth: rev.map((v, k) => (k && num(v) != null && num(rev[k - 1]) ? (v / rev[k - 1] - 1) * 100 : null)),
-    ebm: rev.map((v, k) => (num(v) && num(eb[k]) != null ? eb[k] / v * 100 : null)),
-    patm: rev.map((v, k) => (num(v) && num(pat[k]) != null ? pat[k] / v * 100 : null)),
+    y, rev, eb, pat, eps: epsArr,
+    growth: rev.map((val, k) => (k && num(val) != null && num(rev[k - 1]) ? (val / rev[k - 1] - 1) * 100 : null)),
+    ebm: rev.map((val, k) => (num(val) && num(eb[k]) != null ? eb[k] / val * 100 : null)),
+    patm: rev.map((val, k) => (num(val) && num(pat[k]) != null ? pat[k] / val * 100 : null)),
+    roeGiven,
+    roe: y.map((_, k) => (roeGiven ? (Array.isArray(f.roe) ? f.roe[k] : null) : (num(pat[k]) != null && num(nw[k]) ? pat[k] / nw[k] * 100 : null))),
     deGiven: Array.isArray(f.debtEquity) && f.debtEquity.some((x) => num(x) != null),
-    de: y.map((_, k) => (Array.isArray(f.debtEquity) && num(f.debtEquity[k]) != null ? f.debtEquity[k] : (Array.isArray(f.totalDebt) && Array.isArray(f.netWorth) && num(f.totalDebt[k]) != null && num(f.netWorth[k]) ? f.totalDebt[k] / f.netWorth[k] : null))),
+    de: y.map((_, k) => (Array.isArray(f.debtEquity) && num(f.debtEquity[k]) != null ? f.debtEquity[k] : (Array.isArray(f.totalDebt) && num(f.totalDebt[k]) != null && num(nw[k]) ? f.totalDebt[k] / nw[k] : null))),
   };
 }
 function finChart(c) {
@@ -1011,9 +1019,22 @@ function finChart(c) {
 function tabFinancials(i) {
   const d = D(i.id), f = d && d.financials;
   if (!f || !Array.isArray(f.years) || !f.years.length) return naPanel(i, 'Financial analysis');
-  const c = finCalc(f), arr = (k) => (Array.isArray(f[k]) ? f[k] : f.years.map(() => null));
-  const rows = [['Revenue', c.rev, 1, 0], ['Revenue growth (calc.)', c.growth, 1, 1, '%'], ['EBITDA', c.eb, 1, 0], ['EBITDA margin (calc.)', c.ebm, 1, 1, '%'], ['PAT', c.pat, 1, 0], ['PAT margin (calc.)', c.patm, 1, 1, '%'],
-    ['EPS (₹)', arr('eps'), 2, 0], ['ROE (%)', arr('roe'), 1, 0], ['ROCE (%)', arr('roce'), 1, 0], [c.deGiven ? 'Debt-to-equity (x)' : 'Debt-to-equity (calc. = debt ÷ net worth)', c.de, 2, 0], ['Net worth', arr('netWorth'), 1, 0], ['Total debt', arr('totalDebt'), 1, 0], ['Cash', arr('cash'), 1, 0]];
+  const c = finCalc(f, d && d.valuation), arr = (k) => (Array.isArray(f[k]) ? f[k] : f.years.map(() => null));
+  const rows = [
+    ['Revenue', c.rev, 1, 0],
+    ['Revenue growth (calc.)', c.growth, 1, 1, '%'],
+    ['EBITDA', c.eb, 1, 0],
+    ['EBITDA margin (calc.)', c.ebm, 1, 1, '%'],
+    ['PAT', c.pat, 1, 0],
+    ['PAT margin (calc.)', c.patm, 1, 1, '%'],
+    ['EPS (₹)', c.eps, 2, 0],
+    [c.roeGiven ? 'ROE (%)' : 'ROE (calc. = PAT ÷ net worth)', c.roe, 1, 1, '%'],
+    ['ROCE (%)', arr('roce'), 1, 0],
+    [c.deGiven ? 'Debt-to-equity (x)' : 'Debt-to-equity (calc. = debt ÷ net worth)', c.de, 2, 0],
+    ['Net worth', arr('netWorth'), 1, 0],
+    ['Total debt', arr('totalDebt'), 1, 0],
+    ['Cash', arr('cash'), 1, 0]
+  ];
   const body = rows.map(([k, a, dec, calc, suf]) => `<tr><td>${k}</td>${a.map((v) => `<td class="r num ${calc && num(v) != null ? dirCls(v) : ''}">${num(v) == null ? '<span class="na">n/a</span>' : (calc ? sgn(v) + Math.abs(v).toFixed(dec) : fmtN(v, dec)) + (suf || '')}</td>`).join('')}</tr>`).join('');
   return `<div class="cols"><div class="col"><div><h3 class="lab2">Financials (${esc(f.unit || '₹ crore')}${f.basis ? ', ' + esc(f.basis) : ''})</h3>
     <div class="tblwrap"><table class="tblx"><thead><tr><th></th>${c.y.map((y) => `<th class="r">${esc(y)}</th>`).join('')}</tr></thead><tbody>${body}</tbody></table></div>
@@ -1085,14 +1106,15 @@ function scoreCard(i) {
   const d = D(i.id), f = d && d.financials, v = d && d.valuation, M = [];
   const last = (a) => { if (!Array.isArray(a)) return null; for (let k = a.length - 1; k >= 0; k--) if (num(a[k]) != null) return a[k]; return null; };
   const add = (key, name, input, rule, score) => M.push({ key, name, input, rule, score });
-  const roe = f && last(f.roe), roce = f && last(f.roce);
+  const c = f ? finCalc(f, v) : null;
+  const roe = c ? last(c.roe) : null, roce = f && last(f.roce);
   const ret = [roe, roce].filter((x) => x != null);
   const retAvg = ret.length ? ret.reduce((a, b) => a + b, 0) / ret.length : null;
   add('fin', 'Financial performance', retAvg == null ? null : `Avg of latest ROE/ROCE: ${retAvg.toFixed(1)}%`, '≥25% → 10, ≥20 → 8, ≥15 → 6, ≥10 → 4, ≥5 → 2, else 0', retAvg == null ? null : band(retAvg, [[25, 10], [20, 8], [15, 6], [10, 4], [5, 2]]));
   let cagr = null;
   if (f && Array.isArray(f.revenue)) { const r = f.revenue.map(num); const a = r.findIndex((x) => x != null && x > 0), b = r.length - 1 - [...r].reverse().findIndex((x) => x != null && x > 0); if (a >= 0 && b > a) cagr = (Math.pow(r[b] / r[a], 1 / (b - a)) - 1) * 100; }
   add('growth', 'Revenue growth', cagr == null ? null : `Revenue CAGR: ${cagr.toFixed(1)}%`, '≥30% → 10, ≥20 → 8, ≥12 → 6, ≥6 → 4, >0 → 2, else 0', cagr == null ? null : (cagr > 0 ? band(cagr, [[30, 10], [20, 8], [12, 6], [6, 4], [0.0001, 2]]) : 0));
-  const c = f ? finCalc(f) : null, pm = c ? last(c.patm) : null;
+  const pm = c ? last(c.patm) : null;
   add('prof', 'Profitability', pm == null ? null : `Latest PAT margin: ${pm.toFixed(1)}%`, '≥20% → 10, ≥12 → 8, ≥8 → 6, ≥4 → 4, >0 → 2, else 0', pm == null ? null : (pm > 0 ? band(pm, [[20, 10], [12, 8], [8, 6], [4, 4], [0.0001, 2]]) : 0));
   const de = c ? last(c.de) : null;
   add('debt', 'Debt position', de == null ? null : `Latest debt-to-equity: ${de.toFixed(2)}x${c.deGiven ? '' : ' (calc.)'}`, '≤0.1x → 10, ≤0.5 → 8, ≤1 → 6, ≤2 → 4, ≤3 → 2, else 0', de == null ? null : (de <= 0.1 ? 10 : de <= 0.5 ? 8 : de <= 1 ? 6 : de <= 2 ? 4 : de <= 3 ? 2 : 0));
@@ -1123,7 +1145,7 @@ function tabScorecard(i) {
 function cmpFields(id) {
   const i = allIpo(id); if (!i) return null;
   const d = D(id), f = d && d.financials, v = d && d.valuation;
-  const c = f && Array.isArray(f.years) ? finCalc(f) : null, lastv = (a) => { if (!a) return null; for (let k = a.length - 1; k >= 0; k--) if (num(a[k]) != null) return a[k]; return null; };
+  const c = f && Array.isArray(f.years) ? finCalc(f, v) : null, lastv = (a) => { if (!a) return null; for (let k = a.length - 1; k >= 0; k--) if (num(a[k]) != null) return a[k]; return null; };
   const val = v && i.high ? valCalc(i, v, i.high) : null, s = i.subs || {};
   const lp = num(i.listPrice), cmp = num(i.cmp);
   return { i, price: i.high, size: i.size, pe: val && val.pe, growth: c && lastv(c.growth), patm: c && lastv(c.patm), sub: i.sub, qib: s.qib, nii: s.nii, ret: s.retail,
