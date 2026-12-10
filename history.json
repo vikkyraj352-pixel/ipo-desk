@@ -48,6 +48,14 @@
      "IPO Watch": 30,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-10T18:24+05:30",
+    35,
+    {
+     "IPO Watch": 35,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "crystalcropprotection": [
@@ -251,6 +259,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 56
     }
+   ],
+   [
+    "2026-12-10T18:24+05:30",
+    72,
+    {
+     "IPO Watch": 72,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -443,6 +460,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 7
     }
+   ],
+   [
+    "2026-12-10T18:24+05:30",
+    3,
+    {
+     "IPO Watch": 3,
+     "InvestorGain": 0,
+     "Nifty Trader": 7
+    }
    ]
   ],
   "swarababyproducts": [
@@ -591,5 +617,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-10T16:41:12+05:30"
+ "updatedAt": "2026-12-10T18:24:21+05:30"
 }
