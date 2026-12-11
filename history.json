@@ -197,6 +197,14 @@
      "IPO Watch": 0,
      "Nifty Trader": 5.5
     }
+   ],
+   [
+    "2026-12-11T12:30+05:30",
+    0.5,
+    {
+     "IPO Watch": 0.5,
+     "Nifty Trader": 5.5
+    }
    ]
   ],
   "incredholdings": [
@@ -225,6 +233,16 @@
     {
      "IPO Track": 3,
      "IPO Watch": 1,
+     "InvestorGain": 2.5,
+     "Nifty Trader": 2.5
+    }
+   ],
+   [
+    "2026-12-11T12:30+05:30",
+    1.25,
+    {
+     "IPO Track": 3,
+     "IPO Watch": 1.25,
      "InvestorGain": 2.5,
      "Nifty Trader": 2.5
     }
@@ -550,6 +568,16 @@
      "InvestorGain": 1.1,
      "Nifty Trader": 0.2
     }
+   ],
+   [
+    "2026-12-11T12:30+05:30",
+    0.6,
+    {
+     "IPO GMP Radar": 0.7,
+     "IPO Watch": 0.6,
+     "InvestorGain": 1.1,
+     "Nifty Trader": 0.2
+    }
    ]
   ],
   "sillvertonindustries": [
@@ -613,6 +641,14 @@
     0,
     {
      "IPO Watch": 0
+    }
+   ],
+   [
+    "2026-12-11T12:30+05:30",
+    0,
+    {
+     "IPO Watch": 0,
+     "Nifty Trader": 0
     }
    ]
   ],
@@ -748,6 +784,19 @@
      "shareholder": 0.43,
      "snii": 0.47
     }
+   ],
+   [
+    "2026-12-11T12:30+05:30",
+    0.73,
+    {
+     "bnii": 0.48,
+     "employee": 0.48,
+     "nii": 1.33,
+     "qib": 0,
+     "retail": 2.14,
+     "shareholder": 1.33,
+     "snii": 1.28
+    }
    ]
   ],
   "crystalcropprotection": [
@@ -758,6 +807,19 @@
      "bnii": 45.19,
      "employee": 8.67,
      "nii": 27.11,
+     "qib": 15.81,
+     "retail": 9.71,
+     "shareholder": 27.11,
+     "snii": 27.11
+    }
+   ],
+   [
+    "2026-12-11T12:30+05:30",
+    17.68,
+    {
+     "bnii": 45.19,
+     "employee": 8.67,
+     "nii": 39.16,
      "qib": 15.81,
      "retail": 9.71,
      "shareholder": 27.11,
@@ -839,6 +901,19 @@
      "shareholder": 0.2,
      "snii": 0.2
     }
+   ],
+   [
+    "2026-12-11T12:30+05:30",
+    1.09,
+    {
+     "bnii": 0.33,
+     "employee": 0.53,
+     "nii": 0.29,
+     "qib": 3.23,
+     "retail": 0.22,
+     "shareholder": 0.29,
+     "snii": 0.29
+    }
    ]
   ],
   "integrismedtech": [
@@ -883,6 +958,18 @@
      "retail": 0.74,
      "shareholder": 1.18,
      "snii": 1.22
+    }
+   ],
+   [
+    "2026-12-11T12:30+05:30",
+    0.82,
+    {
+     "bnii": 0.99,
+     "nii": 1.73,
+     "qib": 0.07,
+     "retail": 1.09,
+     "shareholder": 1.73,
+     "snii": 1.71
     }
    ]
   ],
@@ -974,6 +1061,18 @@
      "retail": 0.16,
      "snii": 0.03
     }
+   ],
+   [
+    "2026-12-11T12:30+05:30",
+    0.17,
+    {
+     "bnii": 0.01,
+     "employee": 2.1,
+     "nii": 0.02,
+     "qib": 0.19,
+     "retail": 0.31,
+     "snii": 0.06
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -999,6 +1098,19 @@
      "nii": 0.04,
      "qib": 1.05,
      "retail": 0.05,
+     "shareholder": 0.04,
+     "snii": 0.04
+    }
+   ],
+   [
+    "2026-12-11T12:30+05:30",
+    0.34,
+    {
+     "bnii": 0.04,
+     "employee": 1.06,
+     "nii": 0.04,
+     "qib": 1.05,
+     "retail": 0.06,
      "shareholder": 0.04,
      "snii": 0.04
     }
@@ -1056,6 +1168,18 @@
      "shareholder": 0.17,
      "snii": 0.17
     }
+   ],
+   [
+    "2026-12-11T12:30+05:30",
+    0.96,
+    {
+     "bnii": 0.09,
+     "nii": 0.17,
+     "qib": 1.42,
+     "retail": 0.81,
+     "shareholder": 0.17,
+     "snii": 0.18
+    }
    ]
   ],
   "veritasfinance": [
@@ -1082,8 +1206,20 @@
      "shareholder": 0.06,
      "snii": 0.06
     }
+   ],
+   [
+    "2026-12-11T12:30+05:30",
+    0.49,
+    {
+     "bnii": 0.08,
+     "nii": 0.08,
+     "qib": 1.48,
+     "retail": 0.09,
+     "shareholder": 0.08,
+     "snii": 0.08
+    }
    ]
   ]
  },
- "updatedAt": "2026-12-11T10:47:06+05:30"
+ "updatedAt": "2026-12-11T12:30:18+05:30"
 }

@@ -46,16 +46,16 @@
    "note": "Announced. Dates and price band to be announced.",
    "open": "2026-12-11",
    "size": 1329.57,
-   "sub": 0.12,
+   "sub": 0.73,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 0.18,
-    "employee": 0.23,
-    "nii": 0.43,
+    "bnii": 0.48,
+    "employee": 0.48,
+    "nii": 1.33,
     "qib": 0,
-    "retail": 0.83,
-    "shareholder": 0.43,
-    "snii": 0.47
+    "retail": 2.14,
+    "shareholder": 1.33,
+    "snii": 1.28
    },
    "url": "https://ipowatch.in/atomberg-technologies-ipo-details/"
   },
@@ -88,11 +88,11 @@
    "open": "2026-11-18",
    "size": 455.49,
    "sub": 17.68,
-   "subNote": "From InvestorGain subscription",
+   "subNote": "From Chittorgarh subscription",
    "subs": {
     "bnii": 45.19,
     "employee": 8.67,
-    "nii": 27.11,
+    "nii": 39.16,
     "qib": 15.81,
     "retail": 9.71,
     "shareholder": 27.11,
@@ -158,9 +158,9 @@
   {
    "allot": "2026-12-10",
    "close": "2026-12-09",
-   "gmp": 0,
+   "gmp": 0.5,
    "gmpSources": {
-    "IPO Watch": 0,
+    "IPO Watch": 0.5,
     "Nifty Trader": 5.5
    },
    "high": 152,
@@ -194,10 +194,10 @@
   {
    "allot": "2026-12-14",
    "close": "2026-12-11",
-   "gmp": 1,
+   "gmp": 1.25,
    "gmpSources": {
     "IPO Track": 3,
-    "IPO Watch": 1,
+    "IPO Watch": 1.25,
     "InvestorGain": 2.5,
     "Nifty Trader": 2.5
    },
@@ -211,16 +211,16 @@
    "note": "Fresh issue of ₹750 crore plus an offer for sale of ₹744.05 crore.",
    "open": "2026-12-09",
    "size": 1494.05,
-   "sub": 0.75,
+   "sub": 1.09,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 0.24,
-    "employee": 0.4,
-    "nii": 0.2,
-    "qib": 2.19,
-    "retail": 0.17,
-    "shareholder": 0.2,
-    "snii": 0.2
+    "bnii": 0.33,
+    "employee": 0.53,
+    "nii": 0.29,
+    "qib": 3.23,
+    "retail": 0.22,
+    "shareholder": 0.29,
+    "snii": 0.29
    },
    "url": "https://ipowatch.in/incred-holdings-ipo-details/"
   },
@@ -273,15 +273,15 @@
    "note": "Price band reported by one tracker only. Lot size and issue size not yet published.",
    "open": "2026-12-10",
    "size": 967,
-   "sub": 0.57,
+   "sub": 0.82,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 0.75,
-    "nii": 1.18,
+    "bnii": 0.99,
+    "nii": 1.73,
     "qib": 0.07,
-    "retail": 0.74,
-    "shareholder": 1.18,
-    "snii": 1.22
+    "retail": 1.09,
+    "shareholder": 1.73,
+    "snii": 1.71
    },
    "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/"
   },
@@ -435,10 +435,10 @@
   {
    "allot": "2026-12-16",
    "close": "2026-12-15",
-   "gmp": 0,
+   "gmp": 0.6,
    "gmpSources": {
     "IPO GMP Radar": 0.7,
-    "IPO Watch": 0,
+    "IPO Watch": 0.6,
     "InvestorGain": 1.1,
     "Nifty Trader": 0.2
    },
@@ -452,15 +452,15 @@
    "note": "Lot size and issue size not yet published.",
    "open": "2026-12-11",
    "size": 3350,
-   "sub": 0.05,
+   "sub": 0.17,
    "subNote": "From Chittorgarh subscription",
    "subs": {
-    "bnii": 0,
-    "employee": 0.97,
-    "nii": 0.01,
-    "qib": 0.04,
-    "retail": 0.16,
-    "snii": 0.03
+    "bnii": 0.01,
+    "employee": 2.1,
+    "nii": 0.02,
+    "qib": 0.19,
+    "retail": 0.31,
+    "snii": 0.06
    },
    "url": "https://ipowatch.in/oravel-stays-ipo-details/"
   },
@@ -496,31 +496,36 @@
    "name": "Social Worth Technologies",
    "open": "2026-12-10",
    "size": 1418.81,
-   "sub": 0.33,
+   "sub": 0.34,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 0.02,
-    "employee": 0.96,
+    "bnii": 0.04,
+    "employee": 1.06,
     "nii": 0.04,
     "qib": 1.05,
-    "retail": 0.05,
+    "retail": 0.06,
     "shareholder": 0.04,
     "snii": 0.04
    },
    "url": "https://ipowatch.in/social-worth-technologies-ipo-details/"
   },
   {
+   "allot": "2026-12-21",
    "close": "2026-12-18",
    "gmp": 0,
    "gmpSources": {
-    "IPO Watch": 0
+    "IPO Watch": 0,
+    "Nifty Trader": 0
    },
    "high": 110,
    "id": "svatantramicrofin",
    "lastSeen": "2026-12-11",
+   "list": "2026-12-23",
+   "lot": 136,
    "low": 110,
    "name": "Svatantra Microfin",
    "open": "2026-12-16",
+   "size": 2116.21,
    "url": "https://ipowatch.in/svatantra-microfin-ipo-details/"
   },
   {
@@ -610,7 +615,7 @@
     "qib": 1.42,
     "retail": 0.81,
     "shareholder": 0.17,
-    "snii": 0.17
+    "snii": 0.18
    },
    "url": "https://ipowatch.in/travelstack-tech-ipo-details/"
   },
@@ -634,18 +639,18 @@
    "note": "Lender with working capital loans, home loans and used commercial vehicle loans.",
    "open": "2026-12-09",
    "size": 1183.57,
-   "sub": 0.33,
+   "sub": 0.49,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 0.05,
-    "nii": 0.06,
-    "qib": 1,
-    "retail": 0.07,
-    "shareholder": 0.06,
-    "snii": 0.06
+    "bnii": 0.08,
+    "nii": 0.08,
+    "qib": 1.48,
+    "retail": 0.09,
+    "shareholder": 0.08,
+    "snii": 0.08
    },
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-11T10:47:06+05:30"
+ "updatedAt": "2026-12-11T12:30:18+05:30"
 }

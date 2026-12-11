@@ -1,6 +1,163 @@
 {
+ "anjalilabtech": {
+  "fetchedAt": "2026-12-11T12:30:18+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    109.87,
+    184.64,
+    264.22
+   ],
+   "eps": [
+    null,
+    null,
+    13.4
+   ],
+   "netWorth": [
+    172.33,
+    318.56,
+    518.96
+   ],
+   "pat": [
+    90.06,
+    146.79,
+    200.92
+   ],
+   "revenue": [
+    227.86,
+    478.48,
+    624.39
+   ],
+   "roce": [
+    null,
+    null,
+    46.23
+   ],
+   "roe": [
+    null,
+    null,
+    48.01
+   ],
+   "totalDebt": [
+    18.95,
+    111.94,
+    137.83
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 35.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/anjali-labtech-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 34.6,
+   "eps": 13.4,
+   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "fy": "FY2026",
+   "peers": [
+    {
+     "eps": 15.11,
+     "evEbitda": null,
+     "name": "Goldiam International Limited",
+     "nav": 97.95,
+     "pb": null,
+     "pe": 21.18,
+     "ronw": 18.4
+    }
+   ]
+  }
+ },
+ "applcontainers": {
+  "fetchedAt": "2026-12-11T12:30:18+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    39.88,
+    71.54,
+    22.77
+   ],
+   "eps": [
+    null,
+    null,
+    11.74
+   ],
+   "netWorth": [
+    -27.38,
+    24.53,
+    93.48
+   ],
+   "pat": [
+    26.19,
+    51.92,
+    15.74
+   ],
+   "revenue": [
+    244.77,
+    328.94,
+    121.23
+   ],
+   "roce": [
+    null,
+    null,
+    17.77
+   ],
+   "roe": [
+    null,
+    null,
+    16.84
+   ],
+   "totalDebt": [
+    23.16,
+    23.11,
+    28.54
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 35.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/appl-containers-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 69.74,
+   "eps": 11.74,
+   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "fy": "FY2026",
+   "peers": [
+    {
+     "eps": 23.89,
+     "evEbitda": null,
+     "name": "Kalyani CastTech Ltd",
+     "nav": 113.75,
+     "pb": null,
+     "pe": 40.94,
+     "ronw": 20.91
+    },
+    {
+     "eps": 4.02,
+     "evEbitda": null,
+     "name": "Jupiter Wagons Ltd.",
+     "nav": 70.03,
+     "pb": null,
+     "pe": 48.64,
+     "ronw": 5.74
+    }
+   ]
+  }
+ },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-11T10:47:06+05:30",
+  "fetchedAt": "2026-12-11T12:30:18+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -252,7 +409,7 @@
   }
  },
  "gujaratvictoryforging": {
-  "fetchedAt": "2026-12-11T10:47:06+05:30",
+  "fetchedAt": "2026-12-11T12:30:18+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -326,7 +483,7 @@
   }
  },
  "incredholdings": {
-  "fetchedAt": "2026-12-11T10:47:06+05:30",
+  "fetchedAt": "2026-12-11T12:30:18+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -517,7 +674,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-11T10:47:06+05:30",
+  "fetchedAt": "2026-12-11T12:30:18+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
