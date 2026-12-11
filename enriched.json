@@ -157,7 +157,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-11T17:35:19+05:30",
+  "fetchedAt": "2026-12-11T19:14:22+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -409,7 +409,7 @@
   }
  },
  "gujaratvictoryforging": {
-  "fetchedAt": "2026-12-11T17:35:19+05:30",
+  "fetchedAt": "2026-12-11T19:14:22+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -482,8 +482,127 @@
    ]
   }
  },
+ "hotelpolotowers": {
+  "fetchedAt": "2026-12-11T19:14:22+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    35.06,
+    35.8,
+    55.14
+   ],
+   "eps": [
+    null,
+    null,
+    3.47
+   ],
+   "netWorth": [
+    85.14,
+    101.77,
+    112.14
+   ],
+   "pat": [
+    13.13,
+    12.0,
+    22.09
+   ],
+   "revenue": [
+    87.53,
+    96.77,
+    123.62
+   ],
+   "roce": [
+    null,
+    null,
+    15.9
+   ],
+   "roe": [
+    null,
+    null,
+    19.7
+   ],
+   "totalDebt": [
+    56.31,
+    56.77,
+    48.33
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "offer": {
+   "retailPercent": 35.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 19.38,
+   "eps": 3.47,
+   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "fy": "FY2025",
+   "peers": [
+    {
+     "eps": 3.92,
+     "evEbitda": null,
+     "name": "Apeejay Surrendra Park Hotels Limited",
+     "nav": 60.17,
+     "pb": null,
+     "pe": 40.7,
+     "ronw": 6.51
+    },
+    {
+     "eps": 1.97,
+     "evEbitda": null,
+     "name": "Schloss Bangalore Limited",
+     "nav": 148.88,
+     "pb": null,
+     "pe": 214.85,
+     "ronw": 1.32
+    },
+    {
+     "eps": 2.48,
+     "evEbitda": null,
+     "name": "Lemon Tree Hotels Limited",
+     "nav": 22.6,
+     "pb": null,
+     "pe": 69.41,
+     "ronw": 13.59
+    },
+    {
+     "eps": 11.82,
+     "evEbitda": null,
+     "name": "EIH Limited",
+     "nav": 75.86,
+     "pb": null,
+     "pe": 34.0,
+     "ronw": 16.23
+    },
+    {
+     "eps": 3.05,
+     "evEbitda": null,
+     "name": "ITC Hotels Limited",
+     "nav": 51.55,
+     "pb": null,
+     "pe": 79.16,
+     "ronw": 5.94
+    },
+    {
+     "eps": 13.4,
+     "evEbitda": null,
+     "name": "The Indian Hotels Company Limited",
+     "nav": 87.22,
+     "pb": null,
+     "pe": 58.36,
+     "ronw": 16.42
+    }
+   ]
+  }
+ },
  "incredholdings": {
-  "fetchedAt": "2026-12-11T17:35:19+05:30",
+  "fetchedAt": "2026-12-11T19:14:22+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -674,7 +793,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-11T17:35:19+05:30",
+  "fetchedAt": "2026-12-11T19:14:22+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -876,7 +995,7 @@
   }
  },
  "mehtahitechindustries": {
-  "fetchedAt": "2026-12-11T17:35:19+05:30",
+  "fetchedAt": "2026-12-11T19:14:22+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [

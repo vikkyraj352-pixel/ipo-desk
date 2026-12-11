@@ -463,10 +463,10 @@
   {
    "allot": "2026-12-16",
    "close": "2026-12-15",
-   "gmp": 0.6,
+   "gmp": 0.5,
    "gmpSources": {
     "IPO GMP Radar": 0.7,
-    "IPO Watch": 0.6,
+    "IPO Watch": 0.5,
     "InvestorGain": 1.1,
     "Nifty Trader": 0.2
    },
@@ -680,5 +680,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-11T17:35:19+05:30"
+ "updatedAt": "2026-12-11T19:14:22+05:30"
 }

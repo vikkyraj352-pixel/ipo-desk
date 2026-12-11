@@ -623,6 +623,16 @@
      "InvestorGain": 1.1,
      "Nifty Trader": 0.2
     }
+   ],
+   [
+    "2026-12-11T19:14+05:30",
+    0.5,
+    {
+     "IPO GMP Radar": 0.7,
+     "IPO Watch": 0.5,
+     "InvestorGain": 1.1,
+     "Nifty Trader": 0.2
+    }
    ]
   ],
   "sillvertonindustries": [
@@ -1514,5 +1524,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-11T17:35:19+05:30"
+ "updatedAt": "2026-12-11T19:14:22+05:30"
 }
