@@ -1,5 +1,23 @@
 {
  "gmp": {
+  "anjalilabtech": [
+   [
+    "2026-12-11T10:47+05:30",
+    0,
+    {
+     "IPO Watch": 0
+    }
+   ]
+  ],
+  "applcontainers": [
+   [
+    "2026-12-11T10:47+05:30",
+    0,
+    {
+     "IPO Watch": 0
+    }
+   ]
+  ],
   "atombergtechnologies": [
    [
     "2026-12-09T07:10+05:30",
@@ -534,6 +552,15 @@
     }
    ]
   ],
+  "sillvertonindustries": [
+   [
+    "2026-12-11T10:47+05:30",
+    0,
+    {
+     "IPO Watch": 0
+    }
+   ]
+  ],
   "socialworthtechnologies": [
    [
     "2026-12-08T10:15+05:30",
@@ -577,6 +604,15 @@
      "IPO Watch": 2,
      "InvestorGain": 0,
      "Nifty Trader": 7
+    }
+   ]
+  ],
+  "svatantramicrofin": [
+   [
+    "2026-12-11T10:47+05:30",
+    0,
+    {
+     "IPO Watch": 0
     }
    ]
   ],
@@ -699,6 +735,21 @@
   ]
  },
  "sub": {
+  "atombergtechnologies": [
+   [
+    "2026-12-11T10:47+05:30",
+    0.12,
+    {
+     "bnii": 0.18,
+     "employee": 0.23,
+     "nii": 0.43,
+     "qib": 0,
+     "retail": 0.83,
+     "shareholder": 0.43,
+     "snii": 0.47
+    }
+   ]
+  ],
   "crystalcropprotection": [
    [
     "2026-12-10T23:30+05:30",
@@ -775,6 +826,19 @@
      "shareholder": 0.15,
      "snii": 0.15
     }
+   ],
+   [
+    "2026-12-11T10:47+05:30",
+    0.75,
+    {
+     "bnii": 0.24,
+     "employee": 0.4,
+     "nii": 0.2,
+     "qib": 2.19,
+     "retail": 0.17,
+     "shareholder": 0.2,
+     "snii": 0.2
+    }
    ]
   ],
   "integrismedtech": [
@@ -807,6 +871,18 @@
      "retail": 0.51,
      "shareholder": 0.86,
      "snii": 0.86
+    }
+   ],
+   [
+    "2026-12-11T10:47+05:30",
+    0.57,
+    {
+     "bnii": 0.75,
+     "nii": 1.18,
+     "qib": 0.07,
+     "retail": 0.74,
+     "shareholder": 1.18,
+     "snii": 1.22
     }
    ]
   ],
@@ -886,6 +962,20 @@
     }
    ]
   ],
+  "oravelstays": [
+   [
+    "2026-12-11T10:47+05:30",
+    0.05,
+    {
+     "bnii": 0,
+     "employee": 0.97,
+     "nii": 0.01,
+     "qib": 0.04,
+     "retail": 0.16,
+     "snii": 0.03
+    }
+   ]
+  ],
   "socialworthtechnologies": [
    [
     "2026-12-10T23:30+05:30",
@@ -898,6 +988,19 @@
      "retail": 0.04,
      "shareholder": 0.02,
      "snii": 0.02
+    }
+   ],
+   [
+    "2026-12-11T10:47+05:30",
+    0.33,
+    {
+     "bnii": 0.02,
+     "employee": 0.96,
+     "nii": 0.04,
+     "qib": 1.05,
+     "retail": 0.05,
+     "shareholder": 0.04,
+     "snii": 0.04
     }
    ]
   ],
@@ -967,8 +1070,20 @@
      "shareholder": 0.04,
      "snii": 0.04
     }
+   ],
+   [
+    "2026-12-11T10:47+05:30",
+    0.33,
+    {
+     "bnii": 0.05,
+     "nii": 0.06,
+     "qib": 1,
+     "retail": 0.07,
+     "shareholder": 0.06,
+     "snii": 0.06
+    }
    ]
   ]
  },
- "updatedAt": "2026-12-11T08:51:36+05:30"
+ "updatedAt": "2026-12-11T10:47:06+05:30"
 }
