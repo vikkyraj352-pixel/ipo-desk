@@ -90,6 +90,14 @@
      "IPO Watch": 40,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-11T17:35+05:30",
+    41,
+    {
+     "IPO Watch": 41,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "carlsbergindia": [
@@ -207,6 +215,15 @@
     }
    ]
   ],
+  "hotelpolotowers": [
+   [
+    "2026-12-11T17:35+05:30",
+    0,
+    {
+     "IPO Watch": 0
+    }
+   ]
+  ],
   "incredholdings": [
    [
     "2026-12-08T10:15+05:30",
@@ -243,6 +260,16 @@
     {
      "IPO Track": 3,
      "IPO Watch": 1.25,
+     "InvestorGain": 2.5,
+     "Nifty Trader": 2.5
+    }
+   ],
+   [
+    "2026-12-11T17:35+05:30",
+    2,
+    {
+     "IPO Track": 3,
+     "IPO Watch": 2,
      "InvestorGain": 2.5,
      "Nifty Trader": 2.5
     }
@@ -371,6 +398,15 @@
     83,
     {
      "IPO Watch": 83,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
+   ],
+   [
+    "2026-12-11T17:35+05:30",
+    81,
+    {
+     "IPO Watch": 81,
      "InvestorGain": 0,
      "Nifty Trader": 56
     }
@@ -776,6 +812,16 @@
      "InvestorGain": 5,
      "Nifty Trader": 5
     }
+   ],
+   [
+    "2026-12-11T17:35+05:30",
+    2,
+    {
+     "IPO Track": 7,
+     "IPO Watch": 2,
+     "InvestorGain": 5,
+     "Nifty Trader": 5
+    }
    ]
   ]
  },
@@ -831,6 +877,19 @@
      "retail": 4.38,
      "shareholder": 3.2,
      "snii": 3.2
+    }
+   ],
+   [
+    "2026-12-11T17:35+05:30",
+    2.42,
+    {
+     "bnii": 2.16,
+     "employee": 1.05,
+     "nii": 3.89,
+     "qib": 0.97,
+     "retail": 4.94,
+     "shareholder": 3.89,
+     "snii": 3.89
     }
    ]
   ],
@@ -975,6 +1034,19 @@
      "shareholder": 1.54,
      "snii": 1.54
     }
+   ],
+   [
+    "2026-12-11T17:35+05:30",
+    4.5,
+    {
+     "bnii": 1.89,
+     "employee": 1.04,
+     "nii": 1.69,
+     "qib": 13.05,
+     "retail": 0.91,
+     "shareholder": 1.69,
+     "snii": 1.69
+    }
    ]
   ],
   "integrismedtech": [
@@ -1055,6 +1127,18 @@
      "retail": 1.76,
      "shareholder": 3.07,
      "snii": 3.07
+    }
+   ],
+   [
+    "2026-12-11T17:35+05:30",
+    1.59,
+    {
+     "bnii": 2.38,
+     "nii": 3.71,
+     "qib": 0.07,
+     "retail": 1.97,
+     "shareholder": 3.71,
+     "snii": 3.71
     }
    ]
   ],
@@ -1195,6 +1279,18 @@
      "retail": 0.48,
      "snii": 0.1
     }
+   ],
+   [
+    "2026-12-11T17:35+05:30",
+    0.44,
+    {
+     "bnii": 0.16,
+     "employee": 3.34,
+     "nii": 0.15,
+     "qib": 0.55,
+     "retail": 0.52,
+     "snii": 0.12
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -1256,6 +1352,19 @@
     {
      "bnii": 0.05,
      "employee": 1.11,
+     "nii": 0.05,
+     "qib": 1.2,
+     "retail": 0.07,
+     "shareholder": 0.05,
+     "snii": 0.05
+    }
+   ],
+   [
+    "2026-12-11T17:35+05:30",
+    0.39,
+    {
+     "bnii": 0.06,
+     "employee": 1.14,
      "nii": 0.05,
      "qib": 1.2,
      "retail": 0.07,
@@ -1390,8 +1499,20 @@
      "shareholder": 0.25,
      "snii": 0.25
     }
+   ],
+   [
+    "2026-12-11T17:35+05:30",
+    1.1,
+    {
+     "bnii": 0.69,
+     "nii": 0.27,
+     "qib": 3.13,
+     "retail": 0.17,
+     "shareholder": 0.27,
+     "snii": 0.27
+    }
    ]
   ]
  },
- "updatedAt": "2026-12-11T16:10:28+05:30"
+ "updatedAt": "2026-12-11T17:35:19+05:30"
 }
