@@ -1381,8 +1381,7 @@ function aiContext() {
 }
 function renderChat() {
   const box = document.getElementById('aimsgs'); if (!box) return;
-  box.innerHTML = CHAT.map((m) => `<div class="ai-m ${m.r}">${esc(m.t).replace(/
-/g, '<br>')}${m.s && m.s.length ? `<div class="sub-line">Based on: ${m.s.map(esc).join(' · ')}</div>` : ''}</div>`).join('') || '<div class="sub-line">Ask about the issue you are viewing: what the company does, its financials, risks, valuation, or compare it with another IPO. Answers use only the data on this site.</div>';
+  box.innerHTML = CHAT.map((m) => `<div class="ai-m ${m.r}">${esc(m.t).replace(/\n/g, '<br>')}${m.s && m.s.length ? `<div class="sub-line">Based on: ${m.s.map(esc).join(' · ')}</div>` : ''}</div>`).join('') || '<div class="sub-line">Ask about the issue you are viewing: what the company does, its financials, risks, valuation, or compare it with another IPO. Answers use only the data on this site.</div>';
   box.scrollTop = box.scrollHeight;
 }
 async function askAI(q) {
