@@ -454,7 +454,7 @@ let TODAY = todayIST();
 
 let IPOS = [], META = null, STATUS = null, HIST = { gmp: {}, sub: {} }, LOAD_ERROR = null;
 let ARCH = {}, NEWS = null, DETAILS = {}, ENRICH = {}, MERGED = {}, DETAIL_IDS = [], CONFIG = { assistantUrl: '' }, CMP = [];
-let filter = 'all', query = '', sortBy = 'gmp';
+let filter = 'open', query = '', sortBy = 'gmp';
 let watch = new Set();
 try { watch = new Set(JSON.parse(localStorage.getItem('ipo-desk-watch') || '[]')); } catch (e) {}
 const saveWatch = () => { try { localStorage.setItem('ipo-desk-watch', JSON.stringify([...watch])); } catch (e) {} };
