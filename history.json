@@ -64,6 +64,23 @@
      "IPO Watch": 42,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-11T08:51+05:30",
+    40,
+    {
+     "IPO Watch": 40,
+     "Nifty Trader": 25
+    }
+   ]
+  ],
+  "carlsbergindia": [
+   [
+    "2026-12-11T08:51+05:30",
+    0,
+    {
+     "IPO Watch": 0
+    }
    ]
   ],
   "crystalcropprotection": [
@@ -180,6 +197,16 @@
     {
      "IPO Track": 3,
      "IPO Watch": 2,
+     "InvestorGain": 2.5,
+     "Nifty Trader": 2.5
+    }
+   ],
+   [
+    "2026-12-11T08:51+05:30",
+    1,
+    {
+     "IPO Track": 3,
+     "IPO Watch": 1,
      "InvestorGain": 2.5,
      "Nifty Trader": 2.5
     }
@@ -302,6 +329,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 56
     }
+   ],
+   [
+    "2026-12-11T08:51+05:30",
+    83,
+    {
+     "IPO Watch": 83,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -398,6 +434,16 @@
      "IPO GMP Radar": 28,
      "IPO Track": 29,
      "IPO Watch": 23,
+     "Nifty Trader": 25
+    }
+   ],
+   [
+    "2026-12-11T08:51+05:30",
+    21,
+    {
+     "IPO GMP Radar": 28,
+     "IPO Track": 29,
+     "IPO Watch": 21,
      "Nifty Trader": 25
     }
    ]
@@ -520,6 +566,15 @@
     3,
     {
      "IPO Watch": 3,
+     "InvestorGain": 0,
+     "Nifty Trader": 7
+    }
+   ],
+   [
+    "2026-12-11T08:51+05:30",
+    2,
+    {
+     "IPO Watch": 2,
      "InvestorGain": 0,
      "Nifty Trader": 7
     }
@@ -915,5 +970,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-10T23:30:42+05:30"
+ "updatedAt": "2026-12-11T08:51:36+05:30"
 }
