@@ -819,6 +819,19 @@
      "shareholder": 2.39,
      "snii": 2.35
     }
+   ],
+   [
+    "2026-12-11T16:10+05:30",
+    2.08,
+    {
+     "bnii": 1.5,
+     "employee": 0.96,
+     "nii": 3.2,
+     "qib": 0.97,
+     "retail": 4.38,
+     "shareholder": 3.2,
+     "snii": 3.2
+    }
    ]
   ],
   "crystalcropprotection": [
@@ -949,6 +962,19 @@
      "shareholder": 0.45,
      "snii": 0.44
     }
+   ],
+   [
+    "2026-12-11T16:10+05:30",
+    4.33,
+    {
+     "bnii": 1.88,
+     "employee": 0.95,
+     "nii": 1.54,
+     "qib": 13.05,
+     "retail": 0.59,
+     "shareholder": 1.54,
+     "snii": 1.54
+    }
    ]
   ],
   "integrismedtech": [
@@ -1018,6 +1044,18 @@
      "shareholder": 2.46,
      "snii": 2.43
     }
+   ],
+   [
+    "2026-12-11T16:10+05:30",
+    1.36,
+    {
+     "bnii": 1.82,
+     "nii": 3.07,
+     "qib": 0.07,
+     "retail": 1.76,
+     "shareholder": 3.07,
+     "snii": 3.07
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -1031,6 +1069,19 @@
      "qib": 4.95,
      "retail": 0.48,
      "shareholder": 0.75,
+     "snii": 0.75
+    }
+   ],
+   [
+    "2026-12-11T16:10+05:30",
+    1.52,
+    {
+     "bnii": 0.62,
+     "employee": 0.22,
+     "nii": 0.66,
+     "qib": 4.95,
+     "retail": 0.48,
+     "shareholder": 0.56,
      "snii": 0.75
     }
    ]
@@ -1132,6 +1183,18 @@
      "retail": 0.41,
      "snii": 0.09
     }
+   ],
+   [
+    "2026-12-11T16:10+05:30",
+    0.43,
+    {
+     "bnii": 0.16,
+     "employee": 3.17,
+     "nii": 0.14,
+     "qib": 0.55,
+     "retail": 0.48,
+     "snii": 0.1
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -1183,6 +1246,19 @@
      "nii": 0.05,
      "qib": 1.05,
      "retail": 0.06,
+     "shareholder": 0.05,
+     "snii": 0.05
+    }
+   ],
+   [
+    "2026-12-11T16:10+05:30",
+    0.39,
+    {
+     "bnii": 0.05,
+     "employee": 1.11,
+     "nii": 0.05,
+     "qib": 1.2,
+     "retail": 0.07,
      "shareholder": 0.05,
      "snii": 0.05
     }
@@ -1302,8 +1378,20 @@
      "shareholder": 0.12,
      "snii": 0.12
     }
+   ],
+   [
+    "2026-12-11T16:10+05:30",
+    1.08,
+    {
+     "bnii": 0.69,
+     "nii": 0.25,
+     "qib": 3.13,
+     "retail": 0.14,
+     "shareholder": 0.25,
+     "snii": 0.25
+    }
    ]
   ]
  },
- "updatedAt": "2026-12-11T14:28:01+05:30"
+ "updatedAt": "2026-12-11T16:10:28+05:30"
 }
