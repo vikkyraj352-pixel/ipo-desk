@@ -57,6 +57,69 @@
    "fy": "FY2026"
   }
  },
+ "carlsbergindia": {
+  "fetchedAt": "2026-12-11T09:00:34+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    501.89,
+    682.55,
+    813.25
+   ],
+   "eps": [
+    null,
+    null,
+    9.28
+   ],
+   "netWorth": [
+    1823.45,
+    2261.4,
+    2149.31
+   ],
+   "pat": [
+    321.03,
+    437.94,
+    534.51
+   ],
+   "revenue": [
+    8022.54,
+    9018.15,
+    8814.96
+   ],
+   "roce": [
+    null,
+    null,
+    61.7
+   ],
+   "roe": [
+    null,
+    null,
+    24.87
+   ],
+   "totalDebt": [
+    24.51,
+    33.37,
+    0.96
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 35.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/carlsberg-india-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 37.31,
+   "eps": 9.28,
+   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "fy": "FY2026"
+  }
+ },
  "encubeethicals": {
   "fetchedAt": "2026-12-10T23:30:42+05:30",
   "financials": {
@@ -935,7 +998,7 @@
   }
  },
  "oravelstays": {
-  "fetchedAt": "2026-12-11T00:35:28+05:30",
+  "fetchedAt": "2026-12-11T09:00:34+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1031,7 +1094,7 @@
   }
  },
  "socialworthtechnologies": {
-  "fetchedAt": "2026-12-11T00:35:28+05:30",
+  "fetchedAt": "2026-12-11T09:00:34+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1361,12 +1424,16 @@
   }
  },
  "veritasfinance": {
-  "fetchedAt": "2026-12-10T23:55:04+05:30",
+  "fetchedAt": "2026-12-11T09:00:34+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
     900.31,
     1046.45
+   ],
+   "eps": [
+    null,
+    26.66
    ],
    "netWorth": [
     2783.18,
@@ -1379,6 +1446,10 @@
    "revenue": [
     1557.4,
     1848.6
+   ],
+   "roe": [
+    null,
+    11.25
    ],
    "totalDebt": [
     5629.24,
