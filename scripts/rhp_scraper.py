@@ -1,9 +1,9 @@
 """Automatically discover, download, and extract official RHP data for mainboard IPOs.
 
-Runs as a slow background job (1 IPO per run) so the fast 10-minute GMP/subscription
-scraper is never delayed. Queries SEBI RHP filings and NSE/BSE issue pages to locate
-the official RHP PDF, extracts restated financials (normalized to Rs. crore), valuation
-KPIs, peers, objects of the issue, strengths, and risks, and writes details/<id>.json.
+Runs as a background job so the fast 10-minute GMP/subscription scraper is never delayed.
+Queries SEBI RHP filings and IPO Watch / exchange issue pages to locate the official RHP PDF,
+extracts restated financials (normalized to Rs. crore), valuation KPIs, objects of the issue,
+strengths, and risks, and writes details/<id>.json.
 """
 from __future__ import annotations
 
@@ -28,6 +28,7 @@ INDEX_PATH = DETAILS_DIR / "index.json"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 MAX_PDF_BYTES = 95 * 1024 * 1024  # 95 MB safety cap
+MAX_SAVES_PER_RUN = 5
 
 
 def _ssl_ctx():
@@ -84,7 +85,29 @@ def name_matches(candidate: str, tokens: list[str]) -> bool:
     return hits >= min(2, len(tokens)) and tokens[0] in low
 
 
-def find_rhp_pdf_url(issue: dict, enrich_entry: dict) -> tuple[str | None, str | None]:
+def _fetch_sebi_catalog() -> list[tuple[str, str]]:
+    """Fetch SEBI Red Herring Prospectus listing links once per run."""
+    sebi_urls = [
+        "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=11",
+        "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=10",
+    ]
+    entries: list[tuple[str, str]] = []
+    for list_url in sebi_urls:
+        try:
+            html = http_get_text(list_url, timeout=30)
+            soup = BeautifulSoup(html, "html.parser")
+            for a in soup.find_all("a", href=True):
+                title = a.get_text(" ", strip=True)
+                if len(title) >= 4:
+                    entries.append((title, urllib.parse.urljoin(list_url, a["href"])))
+        except Exception:
+            continue
+    return entries
+
+
+def find_rhp_pdf_url(
+    issue: dict, enrich_entry: dict, sebi_catalog: list[tuple[str, str]]
+) -> tuple[str | None, str | None]:
     """Search IPO Watch page and SEBI RHP filings for the official RHP PDF URL."""
     tokens = clean_company_tokens(issue.get("name", ""))
     if not tokens:
@@ -105,31 +128,21 @@ def find_rhp_pdf_url(issue: dict, enrich_entry: dict) -> tuple[str | None, str |
         except Exception:
             pass
 
-    # 2. Search SEBI Red Herring Prospectus (RHP) listing pages (sid=3, ssid=15, smid=11)
-    sebi_urls = [
-        "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=11",
-        "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=10",
-    ]
-    for list_url in sebi_urls:
+    # 2. Match against pre-fetched SEBI RHP catalog
+    for title, detail_href in sebi_catalog:
+        if not name_matches(title, tokens):
+            continue
+        if detail_href.lower().endswith(".pdf"):
+            return detail_href, "SEBI RHP Filing"
         try:
-            html = http_get_text(list_url, timeout=30)
-            soup = BeautifulSoup(html, "html.parser")
-            for a in soup.find_all("a", href=True):
-                title = a.get_text(" ", strip=True)
-                if not name_matches(title, tokens):
-                    continue
-                detail_href = urllib.parse.urljoin(list_url, a["href"])
-                if detail_href.lower().endswith(".pdf"):
-                    return detail_href, "SEBI RHP Filing"
-                # SEBI detail page embeds the PDF in an iframe or direct .pdf link
-                d_html = http_get_text(detail_href, timeout=30)
-                m = re.search(
-                    r'(https?://www\.sebi\.gov\.in/[^"\'>\s]+\.pdf|/sebi_data/[^"\'>\s]+\.pdf)',
-                    d_html,
-                    re.I,
-                )
-                if m:
-                    return urllib.parse.urljoin("https://www.sebi.gov.in", m.group(1)), "SEBI RHP Filing"
+            d_html = http_get_text(detail_href, timeout=30)
+            m = re.search(
+                r'(https?://www\.sebi\.gov\.in/[^"\'>\s]+\.pdf|/sebi_data/[^"\'>\s]+\.pdf)',
+                d_html,
+                re.I,
+            )
+            if m:
+                return urllib.parse.urljoin("https://www.sebi.gov.in", m.group(1)), "SEBI RHP Filing"
         except Exception:
             continue
 
@@ -371,23 +384,33 @@ def main() -> None:
     today = dt.datetime.now(IST).date().isoformat()
     ipos = data.get("ipos", [])
 
-    candidates = [
-        i
-        for i in ipos
-        if i.get("id")
-        and not (DETAILS_DIR / f"{i['id']}.json").exists()
-        and (not i.get("list") or i["list"] >= today)
-    ]
+    # Sort open issues first, then upcoming issues, so live IPOs get official RHP data immediately
+    candidates = sorted(
+        [
+            i
+            for i in ipos
+            if i.get("id")
+            and not (DETAILS_DIR / f"{i['id']}.json").exists()
+            and (not i.get("list") or i["list"] >= today)
+        ],
+        key=lambda x: (0 if (x.get("open") and x["open"] <= today <= (x.get("close") or today)) else 1, x.get("open") or "9999"),
+    )
 
     if not candidates:
         print("All active issues already have details/<id>.json or no candidates pending.")
         _rebuild_index()
         return
 
-    for issue in candidates[:3]:
+    print(f"Fetching SEBI RHP catalog for {len(candidates)} pending active IPO(s)...")
+    sebi_catalog = _fetch_sebi_catalog()
+
+    saved_count = 0
+    for issue in candidates:
+        if saved_count >= MAX_SAVES_PER_RUN:
+            break
         iid = issue["id"]
         print(f"Checking official RHP for {issue['name']} ({iid})...")
-        pdf_url, source_label = find_rhp_pdf_url(issue, enriched.get(iid))
+        pdf_url, source_label = find_rhp_pdf_url(issue, enriched.get(iid), sebi_catalog)
         if not pdf_url:
             print(f"  No RHP PDF link found yet for {iid}.")
             continue
@@ -414,7 +437,7 @@ def main() -> None:
         out_file = DETAILS_DIR / f"{iid}.json"
         out_file.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"  Saved official RHP data to {out_file.name} ({list(extracted.keys())}).")
-        break
+        saved_count += 1
 
     _rebuild_index()
 
