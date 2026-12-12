@@ -321,6 +321,56 @@ a.g-row { text-decoration: none; color: inherit; }
 .ai-f input { flex: 1; min-width: 0; background: var(--bg); border: 1px solid var(--line2); padding: 7px 10px; color-scheme: dark; }
 .ai-n { font-size: 11px; }
 @media (max-width: 899px) { .mainnav a { padding: 8px 11px; } }
+
+/* ---- Visitor Experience & Visual Polish Upgrade ---- */
+.top {
+  position: sticky; top: 0; z-index: 30;
+  background: rgba(7, 11, 18, 0.9);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 14px; margin-inline: -14px;
+}
+.pulse-grid {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px;
+}
+.p-card {
+  background: linear-gradient(180deg, rgba(16, 25, 40, 0.94), rgba(11, 17, 28, 0.98));
+  border: 1px solid var(--line2); border-radius: 6px; padding: 11px 14px;
+  display: flex; flex-direction: column; gap: 3px;
+  transition: border-color .18s ease, transform .18s ease;
+}
+.p-card:hover { border-color: var(--amber); transform: translateY(-1px); }
+.p-card .pk { font: 600 10.5px var(--f-label); letter-spacing: .15em; text-transform: uppercase; color: var(--muted); }
+.p-card .pv { font: 700 21px/1.15 var(--f-num); color: var(--fg); }
+.p-card .ps { font-size: 11.5px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.panel { border-radius: 6px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28); }
+.spot-box { border-radius: 6px; box-shadow: 0 6px 24px rgba(38, 217, 138, 0.12); transition: transform .18s ease, box-shadow .18s ease; }
+.spot-box:hover { transform: translateY(-1px); box-shadow: 0 10px 30px rgba(38, 217, 138, 0.18); }
+
+.chip { border-radius: 4px; transition: all .15s ease; display: inline-flex; align-items: center; gap: 6px; }
+.chip .cnt {
+  font: 600 10.5px var(--f-num); padding: 1px 5px; border-radius: 3px;
+  background: rgba(255,255,255,.07); color: inherit;
+}
+.chip[aria-pressed="true"] .cnt { background: rgba(26,18,3,.22); color: #1a1203; }
+
+.row { transition: background-color .15s ease; }
+.row-main:hover { background: rgba(255, 178, 36, 0.045); }
+.gmp-bar-mini {
+  width: 100%; max-width: 110px; height: 4px; background: var(--bg2);
+  border-radius: 2px; overflow: hidden; margin-top: 5px;
+}
+.gmp-bar-mini i { display: block; height: 100%; border-radius: 2px; }
+.gmp-bar-mini i.up { background: var(--up); }
+.gmp-bar-mini i.dn { background: var(--down); }
+
+.btn { border-radius: 4px; transition: all .15s ease; }
+.kpi { border-radius: 5px; }
+@media (max-width: 899px) {
+  .pulse-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .top { position: static; margin-inline: 0; padding-inline: 0; border-bottom: 0; background: transparent; backdrop-filter: none; }
+}
 </style>
 </head>
 
@@ -357,6 +407,7 @@ a.g-row { text-decoration: none; color: inherit; }
 
   <main id="home" class="stack">
     <div id="openSpotlight"></div>
+    <div id="marketPulse" class="pulse-grid" aria-label="Market summary"></div>
 
     <section class="panel flush">
       <div class="sect-h">
@@ -617,15 +668,35 @@ function renderMeta() {
 }
 
 /* ---- Home: GMP tracker ---- */
+function renderPulse() {
+  const el = document.getElementById('marketPulse');
+  if (!el) return;
+  const openList = IPOS.filter((i) => statusOf(i) === 'open');
+  const upList = IPOS.filter((i) => ['upcoming', 'pipeline'].includes(statusOf(i)));
+  const withGmp = openList.filter((i) => gmpPct(i) != null);
+  const avgGmp = withGmp.length ? withGmp.reduce((s, i) => s + gmpPct(i), 0) / withGmp.length : null;
+  const topSub = IPOS.filter((i) => i.sub != null && statusOf(i) === 'open').sort((a, b) => b.sub - a.sub)[0];
+  const rhpCount = DETAIL_IDS.length;
+  el.innerHTML = `
+    <div class="p-card"><span class="pk">Open for Bidding</span><span class="pv up">${openList.length}</span><span class="ps">${openList.length ? openList.map((x) => short(x.name)).join(', ') : 'No live issues today'}</span></div>
+    <div class="p-card"><span class="pk">Upcoming Mainboard</span><span class="pv" style="color:var(--amber)">${upList.length}</span><span class="ps">${upList.length ? 'Next: ' + short(upList[0].name) : 'Pipeline updating'}</span></div>
+    <div class="p-card"><span class="pk">Avg Open GMP %</span><span class="pv ${avgGmp == null ? '' : dirCls(avgGmp)}">${avgGmp == null ? '—' : pctS(avgGmp, 1)}</span><span class="ps">${withGmp.length} quoted open issue${withGmp.length === 1 ? '' : 's'}</span></div>
+    <div class="p-card"><span class="pk">${topSub ? 'Highest Demand' : 'Official RHP Verified'}</span><span class="pv" style="color:var(--cyan)">${topSub ? topSub.sub.toFixed(2) + 'x' : rhpCount}</span><span class="ps">${topSub ? short(topSub.name) : 'Prospectus files synced'}</span></div>`;
+}
+
 function renderFilters() {
+  const counts = { all: IPOS.length, watch: watch.size, open: 0, upcoming: 0, closed: 0, listed: 0 };
+  IPOS.forEach((i) => { const g = GROUP[statusOf(i)]; if (g in counts) counts[g]++; });
   document.getElementById('filters').innerHTML = FILTERS.map(([k, t]) =>
-    `<button class="chip" data-filter="${k}" aria-pressed="${filter === k}">${t}</button>`).join('');
+    `<button class="chip" data-filter="${k}" aria-pressed="${filter === k}">${t}<span class="cnt">${counts[k] ?? 0}</span></button>`).join('');
 }
 function gmpCell(i) {
   if (i.gmp == null) return `<span class="hl t-none">No quote</span>`;
   const p = gmpPct(i), h = heat(p);
+  const barW = p == null ? 0 : Math.min(100, Math.max(6, Math.abs(p) * 2));
   return `<div class="g1"><span class="gv ${dirCls(i.gmp)}">${sgn(i.gmp)}₹${trim(Math.abs(i.gmp))}</span>${p == null ? '' : `<span class="gp ${dirCls(p)}">${arrow(p)} ${Math.abs(p).toFixed(2)}%</span>`}</div>
-    <div class="g2">${sigHTML(h)}<span class="hl t-${h.k}">${h.label}</span></div>`;
+    <div class="g2">${sigHTML(h)}<span class="hl t-${h.k}">${h.label}</span></div>
+    ${p != null ? `<div class="gmp-bar-mini" aria-hidden="true"><i class="${dirCls(p)}" style="width:${barW.toFixed(0)}%"></i></div>` : ''}`;
 }
 function estCell(i) {
   const e = estList(i);
@@ -1463,7 +1534,7 @@ function onHash() { route(); window.scrollTo(0, 0); }
 function refresh() {
   TODAY = todayIST();
   const typing = document.activeElement && document.activeElement.closest && document.activeElement.closest('#page') && /INPUT/.test(document.activeElement.tagName);
-  for (const f of [renderMeta, renderSpotlight, renderCal, renderHome, renderNewsHome, initAssistant, route]) { if (typing && f === route) continue; try { f(); } catch (e) { console.error(e); } }
+  for (const f of [renderMeta, renderSpotlight, renderPulse, renderCal, renderHome, renderNewsHome, initAssistant, route]) { if (typing && f === route) continue; try { f(); } catch (e) { console.error(e); } }
 }
 
 async function load() {
