@@ -106,6 +106,14 @@
      "IPO Watch": 50,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-12T16:52+05:30",
+    45,
+    {
+     "IPO Watch": 45,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "carlsbergindia": [
@@ -437,6 +445,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 56
     }
+   ],
+   [
+    "2026-12-12T16:52+05:30",
+    82,
+    {
+     "IPO Watch": 82,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -710,6 +727,16 @@
      "InvestorGain": 1.1,
      "Nifty Trader": 0.2
     }
+   ],
+   [
+    "2026-12-12T16:52+05:30",
+    0.6,
+    {
+     "IPO GMP Radar": 0.7,
+     "IPO Watch": 0.6,
+     "InvestorGain": 1.1,
+     "Nifty Trader": 0.2
+    }
    ]
   ],
   "sillvertonindustries": [
@@ -771,6 +798,15 @@
     4,
     {
      "IPO Watch": 4,
+     "InvestorGain": 0,
+     "Nifty Trader": 7
+    }
+   ],
+   [
+    "2026-12-12T16:52+05:30",
+    3,
+    {
+     "IPO Watch": 3,
      "InvestorGain": 0,
      "Nifty Trader": 7
     }
@@ -1629,5 +1665,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-12T13:44:15+05:30"
+ "updatedAt": "2026-12-12T16:52:36+05:30"
 }
