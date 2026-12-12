@@ -1,0 +1,23 @@
+{
+  "id": "applcontainers",
+  "name": "Appl Containers",
+  "asOf": "2026-12-12",
+  "sources": [
+    {
+      "label": "SEBI RHP Filing",
+      "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+    }
+  ],
+  "valuation": {
+    "eps": null,
+    "bookValuePerShare": 19.0,
+    "epsBasis": "Extracted from official RHP (Basis for Issue Price)"
+  },
+  "prosCons": {
+    "disclosed": {
+      "proceeds": [
+        "Pre and Post-Offer shareholding of our Promoters and additional top 10 Shareholders The aggregate pre-Offer and post-Offer shareholding, of each of our Promoters and additional top 10 Shareholders as on the date of the Red Herring Prospectus is set forth below: S. No. Pre-Offer shareholding as at the date of the Red Herring Prospectus Post-Offer Shareholding(3)"
+      ]
+    }
+  }
+}
