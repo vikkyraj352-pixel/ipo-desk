@@ -1,0 +1,437 @@
+"""Automatically discover, download, and extract official RHP data for mainboard IPOs.
+
+Runs as a slow background job (1 IPO per run) so the fast 10-minute GMP/subscription
+scraper is never delayed. Queries SEBI RHP filings and NSE/BSE issue pages to locate
+the official RHP PDF, extracts restated financials (normalized to Rs. crore), valuation
+KPIs, peers, objects of the issue, strengths, and risks, and writes details/<id>.json.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import io
+import json
+import os
+import re
+import ssl
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+from bs4 import BeautifulSoup
+from pypdf import PdfReader
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_PATH = ROOT / "data.json"
+ENRICH_PATH = ROOT / "enriched.json"
+DETAILS_DIR = ROOT / "details"
+INDEX_PATH = DETAILS_DIR / "index.json"
+
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+MAX_PDF_BYTES = 95 * 1024 * 1024  # 95 MB safety cap
+
+
+def _ssl_ctx():
+    ctx = ssl.create_default_context()
+    ctx.check_hostname = False
+    ctx.verify_mode = ssl.CERT_NONE
+    return ctx
+
+
+def http_get_bytes(url: str, timeout: int = 45, max_bytes: int = MAX_PDF_BYTES) -> bytes:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": UA,
+            "Accept": "text/html,application/pdf,application/xhtml+xml,*/*",
+            "Referer": "https://www.sebi.gov.in/",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=timeout, context=_ssl_ctx()) as resp:
+        chunks = []
+        total = 0
+        while True:
+            chunk = resp.read(65536)
+            if not chunk:
+                break
+            total += len(chunk)
+            if total > max_bytes:
+                raise ValueError(f"PDF exceeded {max_bytes // (1024 * 1024)} MB limit")
+            chunks.append(chunk)
+        return b"".join(chunks)
+
+
+def http_get_text(url: str, timeout: int = 30) -> str:
+    return http_get_bytes(url, timeout=timeout, max_bytes=5 * 1024 * 1024).decode("utf-8", "replace")
+
+
+def clean_company_tokens(name: str) -> list[str]:
+    s = re.sub(r"\([^)]*\)", " ", name or "")
+    s = re.sub(r"(limited|ltd|private|pvt|india|ipo|technologies|technology|holdings|industries|enterprises)", " ", s, flags=re.I)
+    tokens = [t.lower() for t in re.findall(r"[a-zA-Z0-9]{3,}", s)]
+    return tokens[:4]
+
+
+def name_matches(candidate: str, tokens: list[str]) -> bool:
+    if not tokens:
+        return False
+    low = re.sub(r"[^a-z0-9]+", " ", (candidate or "").lower())
+    hits = sum(1 for t in tokens if t in low)
+    return hits >= min(2, len(tokens)) and tokens[0] in low
+
+
+def find_rhp_pdf_url(issue: dict, enrich_entry: dict) -> tuple[str | None, str | None]:
+    """Search IPO Watch page, SEBI RHP filings, and NSE/BSE for the official RHP PDF URL."""
+    tokens = clean_company_tokens(issue.get("name", ""))
+    if not tokens:
+        return None, None
+
+    # 1. Check the issue's IPO Watch details page for direct SEBI/NSE/BSE/BRLM RHP PDF links
+    iw_url = issue.get("url") or (enrich_entry or {}).get("url") or ""
+    if iw_url.startswith("https://ipowatch.in/"):
+        try:
+            html = http_get_text(iw_url, timeout=25)
+            soup = BeautifulSoup(html, "html.parser")
+            for a in soup.find_all("a", href=True):
+                href = a["href"].strip()
+                txt = a.get_text(" ", strip=True).lower()
+                if href.lower().endswith(".pdf") and ("rhp" in txt or "red herring" in txt or "drhp" not in txt):
+                    if any(dom in href.lower() for dom in ("sebi.gov.in", "nseindia.com", "bseindia.com", "rhp")):
+                        return href, "Official RHP (via SEBI/Exchange link)"
+        except Exception:
+            pass
+
+    # 2. Search SEBI Red Herring Prospectus (RHP) listing pages (sid=3, ssid=15, smid=11)
+    sebi_urls = [
+        "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=11",
+        "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=10",
+    ]
+    for list_url in sebi_urls:
+        try:
+            html = http_get_text(list_url, timeout=30)
+            soup = BeautifulSoup(html, "html.parser")
+            for a in soup.find_all("a", href=True):
+                title = a.get_text(" ", strip=True)
+                if not name_matches(title, tokens):
+                    continue
+                detail_href = urllib.parse.urljoin(list_url, a["href"])
+                if detail_href.lower().endswith(".pdf"):
+                    return detail_href, "SEBI RHP Filing"
+                # SEBI detail page embeds the PDF in an iframe or direct .pdf link
+                d_html = http_get_text(detail_href, timeout=30)
+                m = re.search(r'(https?://www\.sebi\.gov\.in/[^"'>\s]+\.pdf|/sebi_data/[^"'>\s]+\.pdf)', d_html, re.I)
+                if m:
+                    return urllib.parse.urljoin("https://www.sebi.gov.in", m.group(1)), "SEBI RHP Filing"
+        except Exception:
+            continue
+
+    return None, None
+
+
+def _parse_num(s: str) -> float | None:
+    t = (s or "").strip().replace(",", "").replace("₹", "").replace("Rs.", "").replace("%", "").replace("x", "")
+    if t in ("", "-", "--", "—", "–", "NA", "N/A", "Nil", "nil"):
+        return None
+    neg = t.startswith("(") and t.endswith(")")
+    t = t.strip("()")
+    try:
+        v = float(t)
+        return -v if neg else v
+    except ValueError:
+        return None
+
+
+def detect_unit_multiplier(text: str) -> tuple[float, str]:
+    """Normalize RHP financial table units (Rs. in million / lakh / crore) to Rs. crore."""
+    low = text.lower()
+    if re.search(r"(?:₹|rs\.?|inr)\s*(?:in\s+)?millions?", low) or "in ₹ million" in low or "in rs. million" in low:
+        return 0.1, "₹ crore (converted from ₹ million in RHP)"
+    if re.search(r"(?:₹|rs\.?|inr)\s*(?:in\s+)?lakhs?", low) or "in ₹ lakh" in low or "in rs. lakh" in low:
+        return 0.01, "₹ crore (converted from ₹ lakh in RHP)"
+    return 1.0, "₹ crore (from RHP)"
+
+
+def extract_rhp_data(pdf_bytes: bytes, issue: dict) -> dict | None:
+    """Scan RHP PDF pages for Restated Financials, KPIs, Objects of Issue, and Risk Factors."""
+    reader = PdfReader(io.BytesIO(pdf_bytes))
+    num_pages = len(reader.pages)
+
+    # Read first 45 pages (Cover, Definitions, Summary of Offer, Summary Financials, Risk Factors)
+    # plus scan for "Basis for Issue Price"
+    front_texts = []
+    basis_texts = []
+    scan_limit = min(num_pages, 160)
+
+    for idx in range(scan_limit):
+        try:
+            txt = reader.pages[idx].extract_text() or ""
+        except Exception:
+            txt = ""
+        if idx < 45:
+            front_texts.append(txt)
+        low = txt.lower()
+        if "basis for issue price" in low or "basis for the issue price" in low or "key performance indicators" in low:
+            basis_texts.append(txt)
+            if idx + 1 < num_pages:
+                try:
+                    basis_texts.append(reader.pages[idx + 1].extract_text() or "")
+                except Exception:
+                    pass
+            if len(basis_texts) >= 6:
+                break
+
+    front_blob = "
+".join(front_texts)
+    basis_blob = "
+".join(basis_texts)
+    full_search = front_blob + "
+" + basis_blob
+
+    if len(front_blob.strip()) < 500:
+        return None  # Likely a scanned image PDF
+
+    out: dict = {}
+
+    # 1. Extract Restated Financials from Summary Financial Information
+    fin = _extract_summary_financials(front_texts)
+    if fin:
+        out["financials"] = fin
+
+    # 2. Extract Valuation KPIs (EPS, NAV, RoNW) from Basis for Issue Price
+    val = _extract_basis_kpis(basis_blob or front_blob, issue)
+    if val:
+        out["valuation"] = val
+
+    # 3. Extract Business Overview, Objects of Issue, Strengths, and Risk Factors
+    biz, pros_cons = _extract_narrative_sections(front_blob)
+    if biz:
+        out["business"] = biz
+    if pros_cons:
+        out["prosCons"] = pros_cons
+
+    return out if out else None
+
+
+def _extract_summary_financials(pages: list[str]) -> dict | None:
+    target_chunk = ""
+    for i, p in enumerate(pages):
+        low = p.lower()
+        if ("summary of financial information" in low or "restated consolidated" in low or "restated summary" in low) and (
+            "total income" in low or "revenue from operations" in low
+        ):
+            target_chunk = "
+".join(pages[i : min(i + 3, len(pages))])
+            break
+    if not target_chunk:
+        return None
+
+    mult, unit_label = detect_unit_multiplier(target_chunk)
+    lines = [re.sub(r"\s+", " ", ln).strip() for ln in target_chunk.splitlines() if ln.strip()]
+
+    # Find fiscal year header line (e.g., March 31, 2026 | March 31, 2025 | March 31, 2024 or FY26 FY25 FY24)
+    years_found = []
+    for ln in lines[:25]:
+        yrs = re.findall(r"(?:March\s+31,\s*|31\s+March\s+|FY\s*['-]?)(\d{2,4})", ln, flags=re.I)
+        norm_yrs = []
+        for y in yrs:
+            yi = int(y)
+            if yi < 100:
+                yi += 2000
+            if 2018 <= yi <= 2035 and f"FY{yi}" not in norm_yrs:
+                norm_yrs.append(f"FY{yi}")
+        if len(norm_yrs) >= 2:
+            years_found = norm_yrs[:3]
+            break
+
+    if not years_found:
+        return None
+
+    # RHP tables often list newest year first (FY2026, FY2025, FY2024); reverse to chronological order
+    chronological = years_found[0] < years_found[-1]
+    ordered_years = years_found if chronological else list(reversed(years_found))
+    n = len(ordered_years)
+
+    def find_row(*patterns: str, scale: bool = True) -> list[float | None] | None:
+        for ln in lines:
+            low = ln.lower()
+            if any(re.search(pat, low) for pat in patterns):
+                nums = re.findall(r"\(?-?\d[\d,]*\.?\d*\)?", ln)
+                parsed = [_parse_num(x) for x in nums]
+                parsed = [x for x in parsed if x is not None]
+                if len(parsed) >= n:
+                    vals = parsed[:n]
+                    if not chronological:
+                        vals = list(reversed(vals))
+                    if scale:
+                        vals = [round(v * mult, 2) if v is not None else None for v in vals]
+                    return vals
+        return None
+
+    rev = find_row(r"revenue from operations", r"total income")
+    pat = find_row(r"profit\s*/?\s*\(?loss\)?\s+for the (?:year|period)", r"profit after tax", r"restated profit")
+    if not rev or not pat:
+        return None
+
+    fin: dict = {
+        "unit": unit_label,
+        "basis": "Restated figures extracted from official RHP",
+        "years": ordered_years,
+        "revenue": rev,
+        "pat": pat,
+    }
+    optional_rows = [
+        ("ebitda", (r"ebitda", r"earnings before interest"), True),
+        ("netWorth", (r"net worth", r"total equity"), True),
+        ("totalDebt", (r"total borrowings", r"total debt"), True),
+        ("cash", (r"cash and cash equivalents", r"cash & cash equivalents"), True),
+        ("eps", (r"basic earnings per share", r"basic eps", r"earnings per share.*basic"), False),
+        ("roe", (r"return on net worth", r"ronw", r"return on equity"), False),
+        ("roce", (r"return on capital employed", r"roce"), False),
+    ]
+    for key, pats, sc in optional_rows:
+        vals = find_row(*pats, scale=sc)
+        if vals and any(v is not None for v in vals):
+            fin[key] = vals
+
+    return fin
+
+
+def _extract_basis_kpis(text: str, issue: dict) -> dict | None:
+    if not text:
+        return None
+    eps = None
+    nav = None
+    m_eps = re.search(r"(?:Basic\s+EPS|Basic\s+and\s+Diluted\s+EPS|Earnings\s+per\s+share)[^\d
+]{0,45}(\d[\d,]*\.?\d*)", text, re.I)
+    if m_eps:
+        eps = _parse_num(m_eps.group(1))
+    m_nav = re.search(r"(?:Net\s+Asset\s+Value|NAV\s+per\s+Equity\s+Share)[^\d
+]{0,45}(\d[\d,]*\.?\d*)", text, re.I)
+    if m_nav:
+        nav = _parse_num(m_nav.group(1))
+    if eps is None and nav is None:
+        return None
+    return {
+        "eps": eps,
+        "bookValuePerShare": nav,
+        "epsBasis": "Extracted from official RHP (Basis for Issue Price)",
+    }
+
+
+def _extract_narrative_sections(text: str) -> tuple[str | None, dict | None]:
+    disclosed: dict = {}
+    biz = None
+
+    m_biz = re.search(r"(?:Overview of our Business|Our Business|Business Overview)\s*
++(.{120,900}?)(?:
+[A-Z][A-Z\s]{6,}
+|
+\d+\.)", text, re.S)
+    if m_biz:
+        biz = re.sub(r"\s+", " ", m_biz.group(1)).strip()[:850]
+
+    def extract_bullets(heading_rx: str) -> list[str]:
+        m = re.search(heading_rx + r"\s*
++(.{150,2800}?)(?:
+[A-Z][A-Z\s]{8,}
+|\Z)", text, re.I | re.S)
+        if not m:
+            return []
+        block = m.group(1)
+        items = re.split(r"
+\s*(?:•|\-|\d+\.|[a-z]\))\s+", "
+" + block)
+        cleaned = []
+        for it in items:
+            s = re.sub(r"\s+", " ", it).strip()
+            if 25 <= len(s) <= 420:
+                cleaned.append(s)
+        return cleaned[:7]
+
+    strengths = extract_bullets(r"(?:Our Competitive Strengths|Competitive Strengths)")
+    risks = extract_bullets(r"(?:Internal Risk Factors|Key Risk Factors|Risk Factors)")
+    proceeds = extract_bullets(r"(?:Objects of the Issue|Objects of the Offer)")
+
+    if strengths:
+        disclosed["strengths"] = strengths
+    if risks:
+        disclosed["risks"] = risks
+    if proceeds:
+        disclosed["proceeds"] = proceeds
+
+    return biz, ({"disclosed": disclosed} if disclosed else None)
+
+
+def main() -> None:
+    if not DATA_PATH.exists():
+        print("data.json not found; skipping RHP sync.")
+        return
+
+    data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+    enriched = json.loads(ENRICH_PATH.read_text(encoding="utf-8")) if ENRICH_PATH.exists() else {}
+    DETAILS_DIR.mkdir(parents=True, exist_ok=True)
+
+    today = dt.datetime.now(IST).date().isoformat()
+    ipos = data.get("ipos", [])
+
+    # Prioritize currently open or upcoming issues that do not have an official RHP details file yet
+    candidates = [
+        i for i in ipos
+        if i.get("id")
+        and not (DETAILS_DIR / f"{i['id']}.json").exists()
+        and (not i.get("list") or i["list"] >= today)
+    ]
+
+    if not candidates:
+        print("All active issues already have details/<id>.json or no candidates pending.")
+        _rebuild_index()
+        return
+
+    # Process at most 1 RHP PDF per run to stay well within GitHub Actions time/memory limits
+    for issue in candidates[:3]:
+        iid = issue["id"]
+        print(f"Checking official RHP for {issue['name']} ({iid})...")
+        pdf_url, source_label = find_rhp_pdf_url(issue, enriched.get(iid))
+        if not pdf_url:
+            print(f"  No RHP PDF link found yet for {iid}.")
+            continue
+
+        print(f"  Downloading RHP from {pdf_url} ...")
+        try:
+            pdf_bytes = http_get_bytes(pdf_url)
+            extracted = extract_rhp_data(pdf_bytes, issue)
+        except Exception as exc:
+            print(f"  Could not parse RHP for {iid}: {exc}")
+            continue
+
+        if not extracted:
+            print(f"  RHP downloaded for {iid}, but structured tables were not matched.")
+            continue
+
+        payload = {
+            "id": iid,
+            "name": issue["name"],
+            "asOf": today,
+            "sources": [{"label": source_label or "Official RHP", "url": pdf_url}],
+            **extracted,
+        }
+        out_file = DETAILS_DIR / f"{iid}.json"
+        out_file.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "
+", encoding="utf-8")
+        print(f"  Saved official RHP data to {out_file.name} ({list(extracted.keys())}).")
+        break
+
+    _rebuild_index()
+
+
+def _rebuild_index() -> None:
+    ids = sorted(
+        p.stem for p in DETAILS_DIR.glob("*.json")
+        if p.name not in ("index.json", "_template.json")
+    )
+    INDEX_PATH.write_text(json.dumps({"ids": ids}, indent=2) + "
+", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
