@@ -988,16 +988,57 @@ function D(id) {
   const h = DETAILS[id] || null, e = ENRICH[id] || null;
   if (!h && !e) return (MERGED[id] = null);
   const out = { ...(h || {}) }, origin = {};
-  if (hasFin(h && h.financials)) origin.financials = 'rhp'; else if (e && e.financials) { out.financials = e.financials; origin.financials = 'third'; }
-  if (hasVal(h && h.valuation)) origin.valuation = 'rhp'; else if (e && e.valuation) { out.valuation = e.valuation; origin.valuation = 'third'; }
-  const hDis = h && h.prosCons && h.prosCons.disclosed;
-  const hasManualPc = !!(hDis && ['strengths', 'advantages', 'risks', 'litigation', 'proceeds'].some((k) => Array.isArray(hDis[k]) && hDis[k].length)) || !!(h && h.business);
-  if (hasManualPc) origin.prosCons = 'rhp';
-  else if (e && (e.prosCons || e.business)) {
+
+  // Field-level merge for Financials: official RHP wins per metric; third-party fills any n/a gaps
+  if (hasFin(h && h.financials)) {
+    const hf = h.financials, ef = (e && e.financials) || {};
+    const mergedFin = { ...ef, ...hf };
+    if (Array.isArray(hf.years) && Array.isArray(ef.years) && hf.years.join(',') === ef.years.join(',')) {
+      for (const k of ['revenue', 'ebitda', 'pat', 'netWorth', 'totalDebt', 'cash', 'eps', 'roe', 'roce', 'debtEquity']) {
+        if (Array.isArray(ef[k])) {
+          const base = Array.isArray(hf[k]) ? hf[k] : hf.years.map(() => null);
+          mergedFin[k] = hf.years.map((_, idx) => (num(base[idx]) != null ? base[idx] : ef[k][idx]));
+        }
+      }
+    }
+    out.financials = mergedFin;
+    origin.financials = 'rhp';
+  } else if (e && e.financials) {
+    out.financials = e.financials;
+    origin.financials = 'third';
+  }
+
+  // Field-level merge for Valuation: RHP EPS/NAV/peers win; third-party fills missing fields
+  if (hasVal(h && h.valuation)) {
+    const hv = h.valuation, ev = (e && e.valuation) || {};
+    out.valuation = {
+      ...ev,
+      ...Object.fromEntries(Object.entries(hv).filter(([, v]) => v != null && (!Array.isArray(v) || v.length))),
+    };
+    origin.valuation = 'rhp';
+  } else if (e && e.valuation) {
+    out.valuation = e.valuation;
+    origin.valuation = 'third';
+  }
+
+  // Field-level merge for Business & Pros/Cons: RHP sections win; third-party fills missing subsections
+  const hDis = (h && h.prosCons && h.prosCons.disclosed) || {};
+  const eDis = (e && e.prosCons && e.prosCons.disclosed) || {};
+  const mergedDis = { ...eDis };
+  for (const [k, v] of Object.entries(hDis)) {
+    if ((Array.isArray(v) && v.length) || (typeof v === 'string' && v.trim())) mergedDis[k] = v;
+  }
+  const hasRhpPc = Object.keys(hDis).some((k) => (Array.isArray(hDis[k]) && hDis[k].length) || (typeof hDis[k] === 'string' && hDis[k].trim())) || !!(h && h.business);
+  if (hasRhpPc) {
+    out.business = (h && h.business) || (e && e.business) || undefined;
+    out.prosCons = { ...(e && e.prosCons ? e.prosCons : {}), ...(h && h.prosCons ? h.prosCons : {}), disclosed: mergedDis };
+    origin.prosCons = 'rhp';
+  } else if (e && (e.prosCons || e.business)) {
     if (e.business) out.business = e.business;
     if (e.prosCons) out.prosCons = e.prosCons;
     origin.prosCons = 'third';
   }
+
   if (e && e.offer) out.offer = { ...e.offer, ...((h && h.offer && Object.fromEntries(Object.entries(h.offer).filter(([, v]) => v != null))) || {}) };
   out._origin = origin;
   out._third = e ? { label: e.source || 'IPO Watch', url: e.url, at: e.fetchedAt, leadManagers: e.leadManagers } : null;
