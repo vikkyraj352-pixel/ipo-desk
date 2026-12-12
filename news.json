@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-12T15:15:00+05:30",
+ "fetchedAt": "2026-12-12T16:18:25+05:30",
  "items": [
   {
    "date": "2026-12-12T15:06+05:30",
@@ -41,6 +41,17 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xeUV2MS10R0IyOHRIa0NIdGwtLWhrZE1GWnhwUFd6czU5dHM4MHNjYUpFOUVUVkVDaUw3ZUMtSUY0ZndNNTlkanZnSVJVdHUxM1Q2cGRxOEs?oc=5"
   },
   {
+   "date": "2026-12-12T14:15+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Govindah Nutrition IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00dktZM1RZdVJNODk0NkNXRDZPZ2xvWEhNTHNUbXBnem9IaXVLVU1CZ0xCTnZyNnd5bmUwN1FyTlM1V2QxRFY2cVVFSlJZaE5DbmpWaDV4eE1XUmc?oc=5"
+  },
+  {
    "date": "2026-12-12T14:05+05:30",
    "ids": [
     "atombergtechnologies"
@@ -52,6 +63,19 @@
    ],
    "title": "Atomberg Technologies IPO Date, Price Band, Issue Size",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5"
+  },
+  {
+   "date": "2026-12-12T13:43+05:30",
+   "ids": [
+    "oravelstays"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Oravel Stays (Oyo) IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CYkFKYmNILW4teTYyM3k1d25EWG5mUlJmX2Nfcm42dW9KWG5TVXZwdHRBamV4NU45X1RKTkhEWUxIZ3NBUGNjdFJkNy12TlpCeHJF?oc=5"
   },
   {
    "date": "2026-12-12T13:38+05:30",
@@ -275,19 +299,6 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWWZ4VkdsZ0ItZVMyUjlBcFFKMmFLRVlYcWJGZkdhRXV4Ql9HR1pOcFNBNzJnbmNPMGpHdVNXTmt1a3AtM3BVUXR5RWExQm1PcTY2Z242Q0xNX1BBd3FSdEhVU1hBR0VQYVJYVk5BRFJ4bnQzWkxMYUN3bWN5YUhHMUFtaV9YajltRlhUcXVzLWpkaXZkR2c5ajhGVFNMVE5vbDZBX0Z0OHJuNVV5Tzk0?oc=5"
   },
   {
-   "date": "2026-12-12T11:13+05:30",
-   "ids": [
-    "encubeethicals"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Encube Ethicals IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Tc1lMd1EzeV9lTWZiTm54Z192cnNuN2pIS3BGSVlXZ2hoMW42NmlpTE5DM1pLNlFTN0tJTjBNeFdaZE1zdm5qZnRDdmR4WjFaR05ya3JWUQ?oc=5"
-  },
-  {
    "date": "2026-12-12T10:54+05:30",
    "ids": [
     "svatantramicrofin"
@@ -389,17 +400,6 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUoxT3hvdF8xejlCUlhXVWpYTzhySUVLWWdfdGJpYXlVbXBQT0puc01yWFppNlVkWlZpbWwzZnFhaDl4Y2dGM0M3SGhpSlpjZ3RZR3FHOTk2OGZITWsxTDF2ZnY0YWg5LVRSbzdtYlNYdlRjYktlck1ETzFnX2g5UzFqRHN1RV8tSmFUMS1BSTNSY3ZhSXUyOU10eUZYeGlwbmJ0SWRWTnFWZTdpb2tJeE9fR3V6T0VRWWROaUhR?oc=5"
   },
   {
-   "date": "2026-12-12T01:19+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Govindah Nutrition IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00dktZM1RZdVJNODk0NkNXRDZPZ2xvWEhNTHNUbXBnem9IaXVLVU1CZ0xCTnZyNnd5bmUwN1FyTlM1V2QxRFY2cVVFSlJZaE5DbmpWaDV4eE1XUmc?oc=5"
-  },
-  {
    "date": "2026-12-12T00:18+05:30",
    "ids": [
     "lalbabaengineering"
@@ -442,6 +442,17 @@
    "tags": [],
    "title": "Mehul Shah becomes billionaire as Encube Ethicals shares surge 56% in IPO",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDAwaGlvcmNmMFc0YVZHTHBkQVU3endHcUpoWTRDNU4xZE5EcTJHcjUtandlNHZhUnp1dlgwbGJTQkdtbmFOYzZpNTBFdklPbWhENVFiZGY1YmJzTDV3clF1QXVGSG5IeXd5N0cySlA2NEswUEl3WmFoNDdnbG5XRjhOTjhnYkZyX3hYZkNsaUJCUG9DRTNZYWxOZw?oc=5"
+  },
+  {
+   "date": "2026-12-11T21:51+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Atomberg IPO subscribed twice on day one, retail investors lead demand",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMU5tbUhvRTZheHd3X2toS0RkR1lJWlRaMlZweTZ5LWlGcVN2LTJaYkY0b2EtV3hpalU1LXRORTBsV3VTQ3M0dVJSUlM4cW14MVdVWkFhdFF1NFlRY0t3RjFaRUZlV0hXMjNYR2JvYVBFdjloN3RjdE81SU5CV1V3UE5RbVNBc0l0bHRIQ0RWY3g3cUR2WHNSb2htbmc4TUNyd2JVSkV1bXBPVTFDa1F4SDVKdkptWDY1YjVoVFN6SFNzYUxhaWZNdUdLeHE2Z1JsUkFr0gHYAUFVX3lxTE81Mms1RkNLUld5MG8wWU4wV0FiNkNDd3k3eHllb01od2NlS2lQQTZha0lTU0xEYjNCbWRPSnpIV002V2lNOE1sRTB0X0lpbVE5UzhiNXVOeEw3ajZfaWtMY2NxT2NzN2VnUDZLb0ZlODhSVk0yLTJoLXphYWRpVV8yMFhFenA4RTdpNHdOX3VZdmJMMkkxd2xiM0dnMHYtZXFEMjRyY1czTlljX01HdGN4UnFwSDdKYnYyeE1jRmtIVDVBZWlvNzRfY0xsOG9lUEhHNzZxR21zeA?oc=5"
   },
   {
    "date": "2026-12-11T21:08+05:30",
@@ -561,17 +572,13 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zNjgxTkZ1Wm9kOWIzOVhJcnp4QWcxS3FyN19EckJmcDgzVkRvbjdsUjdsci1XLTFBMHppeTBjNGNpSjVDeFpwUjlYcXB6YWtUVy1UeUNkUUt4SEZSNmljUmItelZqcExEYUZv?oc=5"
   },
   {
-   "date": "2026-12-11T19:35+05:30",
-   "ids": [
-    "oravelstays"
-   ],
+   "date": "2026-12-11T19:26+05:30",
+   "ids": [],
    "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Oravel Stays (Oyo) IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CYkFKYmNILW4teTYyM3k1d25EWG5mUlJmX2Nfcm42dW9KWG5TVXZwdHRBamV4NU45X1RKTkhEWUxIZ3NBUGNjdFJkNy12TlpCeHJF?oc=5"
+   "source": "The Economic Times",
+   "tags": [],
+   "title": "Navi’s files IPO papers; Oyo, Atomberg IPOs open",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0t2SWFjdnNHNExOR0hUcm5lemFzcENBVHRLVjg4dGFqR0ZwcGxJZUE3UG93TzBydkZ0M0ZsZkU5NEZkN0t4SEJvd1hOWWpENkdRYTdGVUJ5TzVIdjFCRGlVNGc1MFA0Z20tWTNWMVpiYXNqcHhpdTlTdURyTGFEVTdFQ2tTRWpDb2dCUGFmaVFSUkNSZkRIY0hpV1BLYWVoNkZxbnVVanFRWTVSc3FmTTJtSnRsT2lNWF9DcGlZSXVzOGhXYnfSAcsBQVVfeXFMT29FeTdETE04ZFFjNC1SV0FkWVZqZ3MyeVpna1lTZWhhSGQxam4xMnlWYll1b0Fsai05WE1lWmpJTTZzcE5MQ250cnZiRDg4cnA3cDBVVU5yRHY4Z0xqZjM3bVAxMzEyM093Qm9xeGlLNEpGdFh3M3BhUlo2NjNOOGtiODVHSVpVQkhwRTRaLWF0ZGhLN3RWWFg3d2M4THNBUkVWLXFYanU4NDM4M0Z0N1BTcXhRcGJiSDdkZ1U5T2JNWlpLS3h0WnRhMDA?oc=5"
   },
   {
    "date": "2026-12-11T19:03+05:30",
@@ -679,19 +686,6 @@
   {
    "date": "2026-12-11T17:23+05:30",
    "ids": [
-    "lalbabaengineering"
-   ],
-   "kind": "news",
-   "source": "HDFC Sky",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Lalbaba Engineering IPO Subscription Status Day 2: Issue Subscribed 1.59 Times",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IMzhNVC14NzRaRWw2T01BWkxCTmM0QXBrSEt6T2pjWHlQdmlubU9mLWZ6X0VrdWxZUy1WeHgzSTlFWmN5RERHT2RtLXpBY1ZPUDM5N2toMnF5WlVEa2NxdjQzeWxrNmhLSXF6VlFJOEdfUEE1a2lHSnNMdzZpd3M?oc=5"
-  },
-  {
-   "date": "2026-12-11T17:23+05:30",
-   "ids": [
     "incredholdings",
     "socialworthtechnologies",
     "veritasfinance"
@@ -704,6 +698,19 @@
    ],
    "title": "InCred Holdings, Veritas Finance, Social Worth Technologies IPO: Check subscription status, price band and",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQczZUbEVlRzJrMGYwVW5LOThhVnRwTmlrVWl1UGZwci1sN3lJOXk3VGtvbzVBWDZORXdHN012YVRnbk8zRUhUd0pVSG5LeFZpaHJ2NlRRTGhMTGhzZzhuWXRINHByQ2drWlRXVWtuMUxHYTVzc3poaUx5eWctRVlGWXg5Ukc2NkVxaFlyTmlhelVVaDNWTk9lYTVjRjdvcndUOXdGZzRHUlU0TVcyYllYYkFPZzVDcWRReEZ6S0xvOEE0dzZva1B4OGQwZzdheTFJLWRHY3phbjV1MTFTSDA4Z3I5RFhudDc5Y3N6T0ZJd0FoRlBIdzRCWXRuVV80SWdZRXhjYWY1WVppajBxZy1NRmE5SWcxSUt0elHSAZ8CQVVfeXFMTWNubDU0RHRmZVp4UGFlOTRaYWxGeTMtek50bVVkUk44RVBnS1BUR3RaSGF4V1ZqMmNpYnZweXM3aWQ0a1dzVlJIS2JqT0dsSkx1SFl1VVA0QjVoSmdWVnFuRlVMRjNfM01QRFFhOHlIcWtmRlZZZHZOUXVRR1pmdDhDemFpVnBtZGxtOWdZc1FtblkyN0tSbE9WLWFRWHhJUjJ4RU5NVFplT2ZHRkR0NENSZjFzVmlfYmxZV2VDdGpjcDBvUXlxNnhHbVdxbFkybXlhcE15YlBVSE1Od0E5MWFGektMZXQzV0NQc0RKRHJIbUtjTDE3SGM1UVgwSlpqb2tfT2s4SUIycXJiNFdGdmZKMEJhUjhaZkpYNzN3Zms?oc=5"
+  },
+  {
+   "date": "2026-12-11T17:23+05:30",
+   "ids": [
+    "lalbabaengineering"
+   ],
+   "kind": "news",
+   "source": "HDFC Sky",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Lalbaba Engineering IPO Subscription Status Day 2: Issue Subscribed 1.59 Times",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IMzhNVC14NzRaRWw2T01BWkxCTmM0QXBrSEt6T2pjWHlQdmlubU9mLWZ6X0VrdWxZUy1WeHgzSTlFWmN5RERHT2RtLXpBY1ZPUDM5N2toMnF5WlVEa2NxdjQzeWxrNmhLSXF6VlFJOEdfUEE1a2lHSnNMdzZpd3M?oc=5"
   },
   {
    "date": "2026-12-11T17:20+05:30",
@@ -1705,21 +1712,6 @@
    "tags": [],
    "title": "Sachin Bansal’s Navi Gears Up For ₹3,000 Crore IPO, Fintech Giant Bets Big On Digital Lending Growth",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcDY0REVKak5PSU5fc0xpLXMzSnBGWlktVjlRNnJqMWR6aERLM2tzbGxaazVwUDVaMEF0RGpYV29LVUxEN21IQXFfV25zZEFlMDA3R0R1RW12QzFmSVdWaHNxRmJGUUV4UVNmU2ZqLTNXNi1nS1htT3pteWhyTF9YczY4QVBPOTFOcWk0MlNqNFJvVFBiNmk3RHBaLWNFTHBaZ3JrQXNrS0lzTmluWFQtbU56MmdXQjdlaUwxNWdZOHgxNHotVUVnazlSdHIzamE3ZW000gHYAUFVX3lxTE9yV0kyYmZ4cDlQMkljTXB1dDJTSXVVZlhXcjhZUnUzVGFIczJ6dXhUU09ENU5FM2RoUmlkTlRQalJIYTYyeDdJSjdORzVncmJMUFgzZG1TVGlLNGpQUUMxaHFlbmNCQ0JZckFsQ2d3VjgzTUswM1VSQkY1VHpNM1FVWVNZdEtGc0UwazBHLTcxcHZpNURPYUNyREVDNkhuU1RONUZvX2NzeW85b3ZiUktjYmRTMzkwNkRqWTNva3JSOE4wbEVtZXlIb2FodTJNajFRQVRpTDczaA?oc=5"
-  },
-  {
-   "date": "2026-12-11T12:10+05:30",
-   "ids": [
-    "integrismedtech",
-    "tmctransformers",
-    "travelstacktech"
-   ],
-   "kind": "news",
-   "source": "Livemint",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "IPO Listings Today: TMC Transformers vs Integris Medtech vs Travelstack Tech - Check gains, discount vs share price band",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUndDeXF1b2xfaGVMUTRkZlFkNjA0elMzbTU2bktiMEFTV1Jma3NkbERTVzNyck13V0xlTkh3RDljLVpzdXRSM2pWb2xjTVdyR2Q5ZDFWU1FtZlBCT2J1dHY3dVdMYUtDVTJwYnpIT1JWTE5LbmJORXluU1VsMWVJbWdmSldwR3hydWxLeWdCWnZsajZpcHBTWkljOWtZRDJJblAyTTF0aDdVN1pjWkIwNnloODV6YnFrM1AzMlVNbk5vLVBxMGtiVWpwdldDcmpLbWEyUkptVTBHUWpCOEtZMTZRTHNCYVVmUXo2Z3pVSTJPeFYweWFibTR2U0dab055Qy1UWk83UlJFZmYzZWZzQ3VNWF_SAZoCQVVfeXFMTzk4UnpVcmVKWVBkYjVjYk1NTEJiMFpBdzdLazdtamdnYy1ZdDR0NGpFR2ZUUlRELVFkNEVkZVFiVFNxSVNjaG9JV1VOSDVJeXZUTGI1clNpRFJTaWlOOHJ5TmpibmZ1MDRFdXZ4TkFMQzRaXzFBdDk5WW5ZTm4yc2UzbUk5SXFwRWZveGQxS1hGM2pCSm1scVdtaTNVRjNWOUZYVWs0RThaSWw1V05NYUl0WXBJdExsUkg2TmRzLWFGTnZEVy1jSmZPRm9PaVNOcThxQmtFd1Zxb2Rxb1JmVDE1OHhqUm04QjN6aW9aVzZUYnNEWnRLNzV3R09VYlV6UnBmZzdQYXhGNGJtRDJRTUh0RWZKSGctRml3?oc=5"
   }
  ]
 }
