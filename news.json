@@ -1,6 +1,19 @@
 {
- "fetchedAt": "2026-12-12T22:12:49+05:30",
+ "fetchedAt": "2026-12-12T23:17:00+05:30",
  "items": [
+  {
+   "date": "2026-12-12T22:44+05:30",
+   "ids": [
+    "svatantramicrofin"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Svatantra Microfin IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oVk40TXQzbmpsVGsyOU5qZ2U5WGR2bUhucTViMjNydTBneW1VeVhueFpYUXByVWJKQ3F2MHlZUklDdUtiUXlzQ3ZUYW9iUGJsMndxNlZ6S3JndE0?oc=5"
+  },
   {
    "date": "2026-12-12T21:58+05:30",
    "ids": [
@@ -13,6 +26,19 @@
    ],
    "title": "Svatantra Microfin IPO Date, Price Band, Issue Size",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00RjNYeTVVU3Q2SkZYZzRhZjh2QVJwRjZkYVJKNV91b29yZXl1Zm10UWEyUDd2WFU5MXNDaHdqZUgxckVUS2RVcjZOU2Nrdl9FMk9wZ1RQdEtUb0FaMklRVQ?oc=5"
+  },
+  {
+   "date": "2026-12-12T21:22+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Integris Medtech IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lOVdYT21VNW42b0tpRkxscWNwdTNRRFhOM3dEX09vclVoMHlINFc0akNlUVp6WTJNc2xtbEZCOW4tVHhTOXR2VmxaYUloT3JfMmdlS1J6aTQ?oc=5"
   },
   {
    "date": "2026-12-12T20:49+05:30",
@@ -54,17 +80,17 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5"
   },
   {
-   "date": "2026-12-12T19:43+05:30",
+   "date": "2026-12-12T19:15+05:30",
    "ids": [
-    "svatantramicrofin"
+    "anjalilabtech"
    ],
    "kind": "news",
    "source": "IPO Watch",
    "tags": [
-    "GMP"
+    "Announcement"
    ],
-   "title": "Svatantra Microfin IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oVk40TXQzbmpsVGsyOU5qZ2U5WGR2bUhucTViMjNydTBneW1VeVhueFpYUXByVWJKQ3F2MHlZUklDdUtiUXlzQ3ZUYW9iUGJsMndxNlZ6S3JndE0?oc=5"
+   "title": "Anjali Labtech IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5"
   },
   {
    "date": "2026-12-12T19:02+05:30",
@@ -135,19 +161,6 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CYkFKYmNILW4teTYyM3k1d25EWG5mUlJmX2Nfcm42dW9KWG5TVXZwdHRBamV4NU45X1RKTkhEWUxIZ3NBUGNjdFJkNy12TlpCeHJF?oc=5"
   },
   {
-   "date": "2026-12-12T13:12+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Anjali Labtech IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5"
-  },
-  {
    "date": "2026-12-12T11:54+05:30",
    "ids": [
     "hotelpolotowers"
@@ -179,19 +192,6 @@
    "tags": [],
    "title": "Hotel Polo Towers earmarks ₹41.40 crore for debt repayment",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeFFfeEFwenktSk5IQ3czRjVjZnltdDVLS093bkRpaWt0dndMT1I1YWJEYmJqYVpVemtqVmdySTR2QVN1TTFsLUtXN2hLU1czcmVpc3hVY1p4OGZabEE1S3VHM3hHakRaeG42cXU5Q3pqZ0k2cndQMzItcjI0UFdGeVJsZE1PZlFGbmlQZ29CeHoyeGhJOVA3a19vUTZjYS1wMlUwM0F0UlI1SVJVeHV6RVFXdw?oc=5"
-  },
-  {
-   "date": "2026-12-12T11:52+05:30",
-   "ids": [
-    "integrismedtech"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Integris Medtech IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lOVdYT21VNW42b0tpRkxscWNwdTNRRFhOM3dEX09vclVoMHlINFc0akNlUVp6WTJNc2xtbEZCOW4tVHhTOXR2VmxaYUloT3JfMmdlS1J6aTQ?oc=5"
   },
   {
    "date": "2026-12-12T11:51+05:30",
@@ -298,6 +298,15 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaWkta0xETDRMbkZ2RHh6YV9ZZnI3SzhxQlA5a3ZSNU1EcnBTZU1yVDNkZHJPb3JYUWpma0ZBMUN4cXFXbHRrakJmcVFkblQxTEVRS3JVM1BLbEp3UmZqZERwalp4TWhUdzRsam10VmpHWnF3VVdTZ2lPWjVvbFg2V09QN3F1RVliNXZITGZQQ21wbERhNGp1aUF2Z2tEaXFZQVphbzlMMC1Gbkli?oc=5"
   },
   {
+   "date": "2026-12-12T11:40+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Northeast India chain-affiliated rooms projected at 8,185 by FY31",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2hITVBBNDVYLVR1azZUTW14NFNUTVlQUnlDa3g0U0NITjZraG9PSU9OR2hraU1LTlFzM1Z4SHR5LVRRS2lMQkNxYkpoZnFKcEhnTVNEMkppRWZ4MDhLbnJxNnBkcXVpRzF3djZyMy1VMG9COTBPRHVBZ255Z2NTblFrTThCZDZkZmw2ZGFsUDlZNGVQVlVnZ3hrUVR2cjlDa2QxQjVTM2huUDB2QUNyd0Fwbw?oc=5"
+  },
+  {
    "date": "2026-12-12T11:38+05:30",
    "ids": [],
    "kind": "news",
@@ -347,6 +356,17 @@
    "tags": [],
    "title": "Hotel Polo Towers faces Rose Valley-linked account restrictions",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ29pSjBjRngzUXlSMGxMQTRpWkd6azBPNGczZmYtTTVBNy02OVRQelpMcWw5NTREMG9oWFI1WUNjWWVRMGZYazJ3U0hYbjlKRUw3c3NBenFGbWc3U0lvVDEwbkc0OFZ3aEhoR0h2RmtwOGRHb185U2QzUEFCeTBpQ3B3TjFCZ3QxbUJqZXk4YnltZVdPemhRZzJidkJIbExYazRsTVV0MVYtZUdNNm9kWW5pd2FmbXN0M1NJSA?oc=5"
+  },
+  {
+   "date": "2026-12-12T11:32+05:30",
+   "ids": [
+    "hotelpolotowers"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Hotel Polo Towers owns no underlying hotel land parcels",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeTFiS0hPa0hPdTRvY3RxS2wxMlUyd1dOLVN1cWNmZHd5RVA0cF9NdzZMVnJmU2ItUlNGYkQtakNFN214cjdyaVFNeExsdUZiRXJLb1ZhNDlxUXBVNDU5S1ZscXNGUmpPU25pSFgwODRZMlpPb2JXRi1BZldlTUdub3QtZjZZNXQzUU9YNlBvRUp0cGlueDJxV1ZFbEtvNkJFRUtWeThjNDgzVDFpRFU4?oc=5"
   },
   {
    "date": "2026-12-12T11:31+05:30",
@@ -749,19 +769,6 @@
   {
    "date": "2026-12-11T17:23+05:30",
    "ids": [
-    "lalbabaengineering"
-   ],
-   "kind": "news",
-   "source": "HDFC Sky",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Lalbaba Engineering IPO Subscription Status Day 2: Issue Subscribed 1.59 Times",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IMzhNVC14NzRaRWw2T01BWkxCTmM0QXBrSEt6T2pjWHlQdmlubU9mLWZ6X0VrdWxZUy1WeHgzSTlFWmN5RERHT2RtLXpBY1ZPUDM5N2toMnF5WlVEa2NxdjQzeWxrNmhLSXF6VlFJOEdfUEE1a2lHSnNMdzZpd3M?oc=5"
-  },
-  {
-   "date": "2026-12-11T17:23+05:30",
-   "ids": [
     "incredholdings",
     "socialworthtechnologies",
     "veritasfinance"
@@ -774,6 +781,19 @@
    ],
    "title": "InCred Holdings, Veritas Finance, Social Worth Technologies IPO: Check subscription status, price band and",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQczZUbEVlRzJrMGYwVW5LOThhVnRwTmlrVWl1UGZwci1sN3lJOXk3VGtvbzVBWDZORXdHN012YVRnbk8zRUhUd0pVSG5LeFZpaHJ2NlRRTGhMTGhzZzhuWXRINHByQ2drWlRXVWtuMUxHYTVzc3poaUx5eWctRVlGWXg5Ukc2NkVxaFlyTmlhelVVaDNWTk9lYTVjRjdvcndUOXdGZzRHUlU0TVcyYllYYkFPZzVDcWRReEZ6S0xvOEE0dzZva1B4OGQwZzdheTFJLWRHY3phbjV1MTFTSDA4Z3I5RFhudDc5Y3N6T0ZJd0FoRlBIdzRCWXRuVV80SWdZRXhjYWY1WVppajBxZy1NRmE5SWcxSUt0elHSAZ8CQVVfeXFMTWNubDU0RHRmZVp4UGFlOTRaYWxGeTMtek50bVVkUk44RVBnS1BUR3RaSGF4V1ZqMmNpYnZweXM3aWQ0a1dzVlJIS2JqT0dsSkx1SFl1VVA0QjVoSmdWVnFuRlVMRjNfM01QRFFhOHlIcWtmRlZZZHZOUXVRR1pmdDhDemFpVnBtZGxtOWdZc1FtblkyN0tSbE9WLWFRWHhJUjJ4RU5NVFplT2ZHRkR0NENSZjFzVmlfYmxZV2VDdGpjcDBvUXlxNnhHbVdxbFkybXlhcE15YlBVSE1Od0E5MWFGektMZXQzV0NQc0RKRHJIbUtjTDE3SGM1UVgwSlpqb2tfT2s4SUIycXJiNFdGdmZKMEJhUjhaZkpYNzN3Zms?oc=5"
+  },
+  {
+   "date": "2026-12-11T17:23+05:30",
+   "ids": [
+    "lalbabaengineering"
+   ],
+   "kind": "news",
+   "source": "HDFC Sky",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Lalbaba Engineering IPO Subscription Status Day 2: Issue Subscribed 1.59 Times",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IMzhNVC14NzRaRWw2T01BWkxCTmM0QXBrSEt6T2pjWHlQdmlubU9mLWZ6X0VrdWxZUy1WeHgzSTlFWmN5RERHT2RtLXpBY1ZPUDM5N2toMnF5WlVEa2NxdjQzeWxrNmhLSXF6VlFJOEdfUEE1a2lHSnNMdzZpd3M?oc=5"
   },
   {
    "date": "2026-12-11T17:20+05:30",
@@ -1240,6 +1260,15 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVDlhNmtNYXI0NFl5TVN1RXRXeGR4eVBvT1NGRVBQX3ZmdExCb21vSUIydFM3eXUwMDZqajV1Tk9IVzVnbEVZcmhhWE5BclpnRGU1MU9aUURFcmpBZEdySDVkTTRCdTJPV3dKRVYxT1hURXFhMEZweEpTMzEtc3llQVRRamVlSW9sZzhGU1FsU2xETmZocVlhWExHaFBvbTFBbG1KeVRFbUtXQVJfRjlSVG5qNlBDdmpQNmxV?oc=5"
   },
   {
+   "date": "2026-12-11T14:42+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Polished LGDs: US tariffs reset to 10%-16.4% in 2026",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU0RlVkE3elhldkpMd19TS0tlNE9wVHFUQjBaMG0tS2NVbnBfenk5R0VUNVo3ekY1NzU3R29wTS15LVV0TkhLaUstOHlBR1dWdkJKYkthcUlKNEVNbTR6VEVTR0xDajdUaXlpTTI4T3hYWVpyWDZISVBsTTcyQWhJc3lrdXlNRXB0UzFaS2pfV0JnMGNBbTdlM25kQnIzWFMtcVJsbWRxaDdQWTVWb2tpUXEzeUs?oc=5"
+  },
+  {
    "date": "2026-12-11T14:41+05:30",
    "ids": [],
    "kind": "news",
@@ -1679,37 +1708,6 @@
    "tags": [],
    "title": "APPL Containers records Rs 63.04 crore capital reserve deficit",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdERSN0NWMkhLNkdsY3dVWUNxVjZ5alRZU1lmQkFQeldPSU9uLTB6YldyYUxnT2JYaXhlSU8xbDZWcXlLeGVCcUczZHRCQmIyUzJ3V0hBZWdtTUhPa21MWmZwek1aNkRyZnpOYWxMN19CczZ0cFhhMFJKNEFDS2FVUmF3R1RzVmlVTXRXMi1aZUo4M0Z4aDdHdkVGY25sV0t2NFdENURJYTNYd2hCd1ptdzJqaU8wMzhFM3c5NQ?oc=5"
-  },
-  {
-   "date": "2026-12-11T12:40+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [],
-   "title": "APPL Containers bought ₹63.05 crore Viradiya shares in FY26",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObmpYbkItUTFUM1pPVWNSR1lIT0I3WC05RHFHN1RDazUyMjlsUjhPQlVXUnUtdGZpYzU4OU1kZ1ZDU2I1X3lNQTR5TndrRmlVMjgwVWY5QVAxLWhpOUFrSHI2ZGN0a3o1UHpzbndQanp4dUtWOTQ0Um11eUFUYk5zWjJGY0tjRl9fRHBUV2phNU9rcE5TajU1LUt3S0RxeGxNd00xVHZCV1FORmtrdl9tX3JJUm1fLVpmT0hZQnRR?oc=5"
-  },
-  {
-   "date": "2026-12-11T12:38+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [],
-   "title": "APPL Containers FY26 revenue fell 64%, profit declined 70%",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTjdhWV9JVGFpcGp1QUlGTG01UFdUYW43Zml0enlUUXJaampBSWVJSUtSWElwN0lXVDdSYUIwUGJzdlFua3lYYjBicXNEU2ZMM0tRdm1nMXlfVm1vUFBsOF9hUC11QW9lWkVzQjBGTDVKcDNwOXR2b1hpT2pwY3hrd290YzZ0c0NYd0Ztc0VSY2JoQVZDSUgwNHNZa1pic19ob2FGdzlRWDh5MlpHeWdLWUdVMXVEWk50?oc=5"
-  },
-  {
-   "date": "2026-12-11T12:37+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [],
-   "title": "APPL revenue fell 64% in FY2026; margin exceeded peer figures",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1AwdmVsS1lRU20tYjlFZW16eUxDOG5EN1JPV1ZfRjNrWXJmX2RrNHVMbjhia2hhaWYxbDdfaHJ0SV9OcnJTdmtESU5tbUlsUFJKRDVkcVlaY3lka2gyTmpVSEpHeFdNWFd3a3gyRHFMd2xLbl8taWhaQ2pUcGk1U1AtWDNyRmktb0dHNmZocm9xYms3RDBXRERIc1MwNDAtdmo1cGVJd2oxWTQyZGpxaXZtbw?oc=5"
   }
  ]
 }
