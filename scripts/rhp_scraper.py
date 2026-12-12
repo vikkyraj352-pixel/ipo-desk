@@ -1,9 +1,10 @@
 """Automatically discover, download, and extract official RHP data for mainboard IPOs.
 
 Runs as a background job so the fast 10-minute GMP/subscription scraper is never delayed.
-Queries SEBI RHP filings and IPO Watch / exchange issue pages to locate the official RHP PDF,
-extracts restated financials (normalized to Rs. crore), valuation KPIs, objects of the issue,
-strengths, and risks, and writes details/<id>.json.
+Queries SEBI RHP filings and IPO Watch / exchange issue pages to locate the official RHP PDF
+(explicitly skipping Anchor Intimation / Price Band / Notice PDFs), extracts restated financials
+(normalized to Rs. crore), valuation KPIs, objects of the issue, strengths, and risks, and
+writes details/<id>.json.
 """
 from __future__ import annotations
 
@@ -28,7 +29,23 @@ INDEX_PATH = DETAILS_DIR / "index.json"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 MAX_PDF_BYTES = 95 * 1024 * 1024  # 95 MB safety cap
-MAX_SAVES_PER_RUN = 5
+MAX_SAVES_PER_RUN = 6
+
+NON_RHP_KEYWORDS = (
+    "anchor",
+    "intimation",
+    "corrigendum",
+    "addendum",
+    "price band",
+    "price-band",
+    "priceband",
+    "notice",
+    "basis of allotment",
+    "boa",
+    "gid",
+    "general information document",
+    "abridged",
+)
 
 
 def _ssl_ctx():
@@ -85,6 +102,11 @@ def name_matches(candidate: str, tokens: list[str]) -> bool:
     return hits >= min(2, len(tokens)) and tokens[0] in low
 
 
+def _is_non_rhp_doc(url: str, label: str = "") -> bool:
+    combined = urllib.parse.unquote(f"{url} {label}").lower()
+    return any(kw in combined for kw in NON_RHP_KEYWORDS)
+
+
 def _fetch_sebi_catalog() -> list[tuple[str, str]]:
     """Fetch SEBI Red Herring Prospectus listing links once per run."""
     sebi_urls = [
@@ -98,7 +120,7 @@ def _fetch_sebi_catalog() -> list[tuple[str, str]]:
             soup = BeautifulSoup(html, "html.parser")
             for a in soup.find_all("a", href=True):
                 title = a.get_text(" ", strip=True)
-                if len(title) >= 4:
+                if len(title) >= 4 and not _is_non_rhp_doc("", title):
                     entries.append((title, urllib.parse.urljoin(list_url, a["href"])))
         except Exception:
             continue
@@ -113,7 +135,7 @@ def find_rhp_pdf_url(
     if not tokens:
         return None, None
 
-    # 1. Check the issue's IPO Watch details page for direct SEBI/NSE/BSE/BRLM RHP PDF links
+    # 1. Check the issue's IPO Watch details page for direct RHP PDF links (skipping Anchor/Notice PDFs)
     iw_url = issue.get("url") or (enrich_entry or {}).get("url") or ""
     if iw_url.startswith("https://ipowatch.in/"):
         try:
@@ -121,9 +143,15 @@ def find_rhp_pdf_url(
             soup = BeautifulSoup(html, "html.parser")
             for a in soup.find_all("a", href=True):
                 href = a["href"].strip()
-                txt = a.get_text(" ", strip=True).lower()
-                if href.lower().endswith(".pdf") and ("rhp" in txt or "red herring" in txt or "drhp" not in txt):
-                    if any(dom in href.lower() for dom in ("sebi.gov.in", "nseindia.com", "bseindia.com", "rhp")):
+                txt = a.get_text(" ", strip=True)
+                if not href.lower().endswith(".pdf"):
+                    continue
+                if _is_non_rhp_doc(href, txt):
+                    continue
+                low_txt = txt.lower()
+                low_href = href.lower()
+                if ("rhp" in low_txt or "red herring" in low_txt or "rhp" in low_href) and "drhp" not in low_txt:
+                    if any(dom in low_href for dom in ("sebi.gov.in", "nseindia.com", "bseindia.com", "rhp")):
                         return href, "Official RHP (via SEBI/Exchange link)"
         except Exception:
             pass
@@ -132,17 +160,18 @@ def find_rhp_pdf_url(
     for title, detail_href in sebi_catalog:
         if not name_matches(title, tokens):
             continue
-        if detail_href.lower().endswith(".pdf"):
+        if detail_href.lower().endswith(".pdf") and not _is_non_rhp_doc(detail_href, title):
             return detail_href, "SEBI RHP Filing"
         try:
             d_html = http_get_text(detail_href, timeout=30)
-            m = re.search(
+            for m in re.finditer(
                 r'(https?://www\.sebi\.gov\.in/[^"\'>\s]+\.pdf|/sebi_data/[^"\'>\s]+\.pdf)',
                 d_html,
                 re.I,
-            )
-            if m:
-                return urllib.parse.urljoin("https://www.sebi.gov.in", m.group(1)), "SEBI RHP Filing"
+            ):
+                candidate_pdf = urllib.parse.urljoin("https://www.sebi.gov.in", m.group(1))
+                if not _is_non_rhp_doc(candidate_pdf, title):
+                    return candidate_pdf, "SEBI RHP Filing"
         except Exception:
             continue
 
@@ -177,16 +206,19 @@ def extract_rhp_data(pdf_bytes: bytes, issue: dict) -> dict | None:
     reader = PdfReader(io.BytesIO(pdf_bytes))
     num_pages = len(reader.pages)
 
+    if num_pages < 15:
+        return None  # Skip short 2-10 page notices/intimations
+
     front_texts = []
     basis_texts = []
-    scan_limit = min(num_pages, 160)
+    scan_limit = min(num_pages, 180)
 
     for idx in range(scan_limit):
         try:
             txt = reader.pages[idx].extract_text() or ""
         except Exception:
             txt = ""
-        if idx < 45:
+        if idx < 95:
             front_texts.append(txt)
         low = txt.lower()
         if "basis for issue price" in low or "basis for the issue price" in low or "key performance indicators" in low:
@@ -228,10 +260,14 @@ def _extract_summary_financials(pages: list[str]) -> dict | None:
     target_chunk = ""
     for i, p in enumerate(pages):
         low = p.lower()
-        if ("summary of financial information" in low or "restated consolidated" in low or "restated summary" in low) and (
-            "total income" in low or "revenue from operations" in low
-        ):
-            target_chunk = "\n".join(pages[i : min(i + 3, len(pages))])
+        if (
+            "summary of financial information" in low
+            or "summary financial information" in low
+            or "restated consolidated" in low
+            or "restated financial information" in low
+            or "restated summary" in low
+        ) and ("total income" in low or "revenue from operations" in low):
+            target_chunk = "\n".join(pages[i : min(i + 4, len(pages))])
             break
     if not target_chunk:
         return None
@@ -240,7 +276,7 @@ def _extract_summary_financials(pages: list[str]) -> dict | None:
     lines = [re.sub(r"\s+", " ", ln).strip() for ln in target_chunk.splitlines() if ln.strip()]
 
     years_found = []
-    for ln in lines[:25]:
+    for ln in lines[:30]:
         yrs = re.findall(r"(?:March\s+31,\s*|31\s+March\s+|FY\s*['-]?)(\d{2,4})", ln, flags=re.I)
         norm_yrs = []
         for y in yrs:
@@ -338,7 +374,7 @@ def _extract_narrative_sections(text: str) -> tuple[str | None, dict | None]:
     biz = None
 
     m_biz = re.search(
-        r"(?:Overview of our Business|Our Business|Business Overview)\s*\n+(.{120,900}?)(?:\n[A-Z][A-Z\s]{6,}\n|\n\d+\.)",
+        r"(?:Overview of our Business|Our Business|Business Overview|Summary of Business)\s*\n+(.{120,950}?)(?:\n[A-Z][A-Z\s]{6,}\n|\n\d+\.)",
         text,
         re.S,
     )
@@ -346,7 +382,7 @@ def _extract_narrative_sections(text: str) -> tuple[str | None, dict | None]:
         biz = re.sub(r"\s+", " ", m_biz.group(1)).strip()[:850]
 
     def extract_bullets(heading_rx: str) -> list[str]:
-        m = re.search(heading_rx + r"\s*\n+(.{150,2800}?)(?:\n[A-Z][A-Z\s]{8,}\n|\Z)", text, re.I | re.S)
+        m = re.search(heading_rx + r"\s*\n+(.{150,3200}?)(?:\n[A-Z][A-Z\s]{8,}\n|\Z)", text, re.I | re.S)
         if not m:
             return []
         block = m.group(1)
@@ -358,7 +394,7 @@ def _extract_narrative_sections(text: str) -> tuple[str | None, dict | None]:
                 cleaned.append(s)
         return cleaned[:7]
 
-    strengths = extract_bullets(r"(?:Our Competitive Strengths|Competitive Strengths)")
+    strengths = extract_bullets(r"(?:Our Competitive Strengths|Competitive Strengths|Key Strengths)")
     risks = extract_bullets(r"(?:Internal Risk Factors|Key Risk Factors|Risk Factors)")
     proceeds = extract_bullets(r"(?:Objects of the Issue|Objects of the Offer)")
 
