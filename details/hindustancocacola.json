@@ -1,0 +1,19 @@
+{
+  "id": "hindustancocacola",
+  "name": "Hindustan Coca Cola",
+  "asOf": "2026-12-12",
+  "sources": [
+    {
+      "label": "SEBI RHP Filing",
+      "url": "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Hindustan%20Coca-Cola%20Holdings%20Limited_DA_p.pdf"
+    }
+  ],
+  "prosCons": {
+    "disclosed": {
+      "risks": [
+        "The following are the top 10 internal risk factors as disclosed in the Draft Red Herring Prospectus",
+        "We are dependent on TCCC and its affiliates for the supply of Concentrate used in the TCCC Beverages,"
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "svatantramicrofin",
+  "name": "Svatantra Microfin",
+  "asOf": "2026-12-12",
+  "sources": [
+    {
+      "label": "SEBI RHP Filing",
+      "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Svatantra%20Microfin%20Limited%20-%20Abridged%20Prospectus_p.pdf"
+    }
+  ],
+  "financials": {
+    "unit": "₹ crore (converted from ₹ million in RHP)",
+    "basis": "Restated figures extracted from official RHP",
+    "years": [
+      "FY2024",
+      "FY2025",
+      "FY2026"
+    ],
+    "revenue": [
+      4120.91,
+      1794.21,
+      2774.91
+    ],
+    "pat": [
+      649.4,
+      158.6,
+      695.31
+    ],
+    "ebitda": [
+      800.51,
+      1698.28,
+      -0.2
+    ],
+    "netWorth": [
+      3729.55,
+      5458.62,
+      -0.1
+    ],
+    "totalDebt": [
+      18613.26,
+      12935.54,
+      19122.32
+    ],
+    "eps": [
+      2.24,
+      8.66,
+      -3.0
+    ],
+    "roe": [
+      4.35,
+      13.64,
+      -5.0
+    ]
+  },
+  "valuation": {
+    "eps": 43.0,
+    "bookValuePerShare": null,
+    "epsBasis": "Extracted from official RHP (Basis for Issue Price)"
+  }
+}
