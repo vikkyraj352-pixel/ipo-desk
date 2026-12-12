@@ -1,9 +1,8 @@
 """Automatically discover, download, and extract official RHP / DRHP data for mainboard IPOs.
 
 Discovers official prospectus PDFs (prioritizing RHP, falling back to DRHP/UDRHP) via:
-  1. IPO Watch details & GMP pages (extracts RHP / DRHP button links)
+  1. IPO Watch details & GMP pages (extracts RHP / DRHP button links matching the issue)
   2. SEBI Public Issues server-side search for RHP (smid=11) and DRHP (smid=10)
-  3. SEBI RSS feed
 Extracts restated financials (normalized to Rs. crore), valuation KPIs, objects of the issue,
 strengths, and risks, and writes details/<id>.json.
 """
@@ -16,7 +15,6 @@ import re
 import ssl
 import urllib.parse
 import urllib.request
-import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from bs4 import BeautifulSoup
@@ -33,7 +31,6 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 MAX_PDF_BYTES = 115 * 1024 * 1024  # 115 MB safety cap
 MAX_SAVES_PER_RUN = 10
 
-# Skip short non-prospectus notices/intimations while ALLOWING RHP, DRHP, and UDRHP
 NON_PROSPECTUS_KEYWORDS = (
     "anchor",
     "intimation",
@@ -58,11 +55,21 @@ def _ssl_ctx():
     return ctx
 
 
+def sanitize_url(url: str) -> str:
+    """Percent-encode spaces and control characters so urllib never raises InvalidURL."""
+    u = re.sub(r"[\x00-\x1f\x7f]+", "", (url or "").strip())
+    parts = urllib.parse.urlsplit(u)
+    safe_path = urllib.parse.quote(urllib.parse.unquote(parts.path), safe="/:@!$&'()*+,;=-._~")
+    safe_query = urllib.parse.quote(urllib.parse.unquote(parts.query), safe="=&?:@!$'()*+,;/-._~")
+    return urllib.parse.urlunsplit((parts.scheme, parts.netloc, safe_path, safe_query, ""))
+
+
 def http_get_bytes(
     url: str, timeout: int = 50, max_bytes: int = MAX_PDF_BYTES, referer: str = "https://www.sebi.gov.in/"
 ) -> bytes:
+    clean = sanitize_url(url)
     req = urllib.request.Request(
-        url,
+        clean,
         headers={
             "User-Agent": UA,
             "Accept": "text/html,application/pdf,application/xhtml+xml,application/xml,*/*",
@@ -90,7 +97,7 @@ def http_get_text(url: str, timeout: int = 30, referer: str = "https://ipowatch.
 def http_post_text(url: str, form_data: dict[str, str], timeout: int = 30) -> str:
     encoded = urllib.parse.urlencode(form_data).encode("utf-8")
     req = urllib.request.Request(
-        url,
+        sanitize_url(url),
         data=encoded,
         headers={
             "User-Agent": UA,
@@ -117,7 +124,7 @@ def clean_company_tokens(name: str) -> list[str]:
 def name_matches(candidate: str, tokens: list[str]) -> bool:
     if not tokens:
         return False
-    low = re.sub(r"[^a-z0-9]+", " ", (candidate or "").lower())
+    low = re.sub(r"[^a-z0-9]+", " ", urllib.parse.unquote(candidate or "").lower())
     hits = sum(1 for t in tokens if t in low)
     return hits >= min(2, len(tokens)) and tokens[0] in low
 
@@ -134,7 +141,7 @@ def _doc_kind_label(url: str, hint: str = "") -> str:
     return "Official RHP"
 
 
-def _extract_pdf_from_sebi_page(sebi_page_url: str) -> str | None:
+def _extract_pdf_from_sebi_page(sebi_page_url: str, tokens: list[str]) -> str | None:
     """Extract the primary RHP/DRHP PDF URL from a SEBI filing detail page."""
     try:
         html = http_get_text(sebi_page_url, timeout=30, referer="https://www.sebi.gov.in/")
@@ -148,10 +155,14 @@ def _extract_pdf_from_sebi_page(sebi_page_url: str) -> str | None:
         re.I,
     ):
         raw = urllib.parse.unquote(m.group(1).strip())
-        full_pdf = urllib.parse.urljoin("https://www.sebi.gov.in", raw)
+        full_pdf = sanitize_url(urllib.parse.urljoin("https://www.sebi.gov.in", raw))
         if full_pdf not in candidates and not _is_non_prospectus(full_pdf):
             candidates.append(full_pdf)
 
+    # Prefer a PDF whose filename matches the company tokens
+    for c in candidates:
+        if name_matches(c, tokens):
+            return c
     return candidates[0] if candidates else None
 
 
@@ -193,30 +204,33 @@ def _search_sebi_for_company(tokens: list[str]) -> tuple[str | None, str | None]
                 continue
             if _is_non_prospectus(href, title):
                 continue
-            full_url = urllib.parse.urljoin(list_url, href)
+            full_url = sanitize_url(urllib.parse.urljoin(list_url, href))
             if full_url.lower().endswith(".pdf"):
                 return full_url, label
             if "sebi.gov.in" in full_url and ("filings" in full_url or "HomeAction" in full_url):
-                pdf_link = _extract_pdf_from_sebi_page(full_url)
+                pdf_link = _extract_pdf_from_sebi_page(full_url, tokens)
                 if pdf_link:
                     return pdf_link, label
 
     return None, None
 
 
-def _extract_prospectus_from_ipowatch(iw_url: str) -> tuple[str | None, str | None]:
-    """Parse IPO Watch details/GMP page for RHP first, then DRHP link."""
+def _extract_prospectus_from_ipowatch(iw_url: str, tokens: list[str]) -> tuple[str | None, str | None]:
+    """Parse IPO Watch details/GMP page for RHP/DRHP link belonging to this specific IPO."""
     try:
         html = http_get_text(iw_url, timeout=25, referer="https://ipowatch.in/")
     except Exception:
         return None, None
 
     soup = BeautifulSoup(html, "html.parser")
+    # Scope to main article content so sidebar/trending IPO widgets are never picked up!
+    article = soup.find("article") or soup.find("div", class_=re.compile(r"entry-content|post-content|td-post-content")) or soup
+
     rhp_links: list[str] = []
     drhp_links: list[str] = []
 
-    for a in soup.find_all("a", href=True):
-        href = a["href"].strip()
+    for a in article.find_all("a", href=True):
+        href = sanitize_url(a["href"].strip())
         txt = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
         low_txt = txt.lower()
         low_href = href.lower()
@@ -239,16 +253,18 @@ def _extract_prospectus_from_ipowatch(iw_url: str) -> tuple[str | None, str | No
         elif low_href.endswith(".pdf") and any(
             dom in low_href for dom in ("sebi.gov.in", "nseindia.com", "bseindia.com")
         ):
-            if "drhp" in low_href or "draft" in low_href:
-                drhp_links.append(href)
-            else:
-                rhp_links.append(href)
+            # Only accept direct PDFs if the URL itself matches the company tokens
+            if name_matches(low_href, tokens):
+                if "drhp" in low_href or "draft" in low_href:
+                    drhp_links.append(href)
+                else:
+                    rhp_links.append(href)
 
     for candidate, kind in [(u, "Official RHP") for u in rhp_links] + [(u, "Official DRHP") for u in drhp_links]:
         if candidate.lower().endswith(".pdf"):
             return candidate, kind
         if "sebi.gov.in" in candidate.lower():
-            resolved = _extract_pdf_from_sebi_page(candidate)
+            resolved = _extract_pdf_from_sebi_page(candidate, tokens)
             if resolved:
                 return resolved, kind
 
@@ -286,9 +302,9 @@ def find_prospectus_pdf_url(issue: dict, enrich_entry: dict) -> tuple[str | None
     if not tokens:
         return None, None
 
-    # 1. Check IPO Watch details & GMP pages (has direct RHP and DRHP buttons)
+    # 1. Check IPO Watch article body (ignoring sidebar widgets)
     for iw_url in _build_ipowatch_slugs(issue, enrich_entry):
-        pdf_link, label = _extract_prospectus_from_ipowatch(iw_url)
+        pdf_link, label = _extract_prospectus_from_ipowatch(iw_url, tokens)
         if pdf_link:
             return pdf_link, label
 
