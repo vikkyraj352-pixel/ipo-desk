@@ -1,6 +1,54 @@
 {
- "fetchedAt": "2026-12-12T08:50:13+05:30",
+ "fetchedAt": "2026-12-12T10:25:22+05:30",
  "items": [
+  {
+   "date": "2026-12-12T10:17+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "BWDisrupt",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "InCred IPO Subscribed 4.41X, QIB Portion Sees 13.05X Demand",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWVNmU29NU29FQXRJS1AxVHdPNU9DUWdSSkJpY3hCbXNpdUZ4RU45ekVkU0ZPbWVNY2Nfd2VuZHlESFhtM2ZVLVYzQlNOQ3VNeWhHa3haUzFmOUVzeDdzR1FWTkpMN3c4d2lXaU9Td3FqZVZZS0RxbExndDVyTjA2bml4WmFQekxFMjFWaDJhejJ0Z1kwNDNJclV6YVZabVA0?oc=5"
+  },
+  {
+   "date": "2026-12-12T09:50+05:30",
+   "ids": [
+    "svatantramicrofin"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Svatantra Microfin IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00RjNYeTVVU3Q2SkZYZzRhZjh2QVJwRjZkYVJKNV91b29yZXl1Zm10UWEyUDd2WFU5MXNDaHdqZUgxckVUS2RVcjZOU2Nrdl9FMk9wZ1RQdEtUb0FaMklRVQ?oc=5"
+  },
+  {
+   "date": "2026-12-12T09:42+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "TradingView",
+   "tags": [
+    "DRHP/RHP"
+   ],
+   "title": "Sachin Bansal's Navi Files DRHP for 3k-cr IPO",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFFBNmw4ZnMzVlpFdTVkVFRlUzdDZ1ktem1jbi1aV0l3THhLWUVUOEh0aVFPeWg1dU1tU3VfZ2pDTjZLdmNiYW9lR05YcE1SVXdiWVNxbDZ2YXVwOEtnOGUxY3FpRkhJc3dud2gxT05wMWdTbEM1MF9SVC12ZVVIMnkyUWJiNUMzcmxES1BvN1RBS3JSWDNVQlA1LVZ1Y0JEZGNwdg?oc=5"
+  },
+  {
+   "date": "2026-12-12T09:04+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Atomberg Technologies IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44SmtERXhfUnBWeFo3WElSRUFsaGNDWjBRa20xQU9BTjNMQVBQTFd5d21rYkFTYmMwcXpCX1UzZkZVWHZ6V1NvQlkxV3JtWWFETWNUbndvd2w2MHp3M0xJ?oc=5"
+  },
   {
    "date": "2026-12-12T08:24+05:30",
    "ids": [
@@ -48,19 +96,6 @@
    "tags": [],
    "title": "The economics of delimitation, Atomberg IPO, and more…",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNk1OOGVJRUpkX2FYTlZQTUFNcU5XNnBLNVh1cjltcGptRGpwTnNuMmFIMFNvY0hwUHBCMkR4UHVxcXlwOVFISWxyYkpOZ1NFMGxvRW5NdXFKLWdhcmtMbkd2TEpGVDVWMVp1b1A4Zm16Wmt2bklES0k3RC10N1pKeEdR?oc=5"
-  },
-  {
-   "date": "2026-12-12T06:05+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Atomberg Technologies IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44SmtERXhfUnBWeFo3WElSRUFsaGNDWjBRa20xQU9BTjNMQVBQTFd5d21rYkFTYmMwcXpCX1UzZkZVWHZ6V1NvQlkxV3JtWWFETWNUbndvd2w2MHp3M0xJ?oc=5"
   },
   {
    "date": "2026-12-12T04:16+05:30",
@@ -201,7 +236,7 @@
    "kind": "news",
    "source": "Diya TV",
    "tags": [],
-   "title": "Mehul Shah Becomes Billionaire as Encube Ethicals Shares Surge 56% in IPO",
+   "title": "Mehul Shah becomes billionaire as Encube Ethicals shares surge 56% in IPO",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDAwaGlvcmNmMFc0YVZHTHBkQVU3endHcUpoWTRDNU4xZE5EcTJHcjUtandlNHZhUnp1dlgwbGJTQkdtbmFOYzZpNTBFdklPbWhENVFiZGY1YmJzTDV3clF1QXVGSG5IeXd5N0cySlA2NEswUEl3WmFoNDdnbG5XRjhOTjhnYkZyX3hYZkNsaUJCUG9DRTNZYWxOZw?oc=5"
   },
   {
@@ -1700,41 +1735,6 @@
    "tags": [],
    "title": "Carlsberg prepares India IPO with parent set to sell shares",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jTmdWN0p4enRBWnJZWjl0SUlYc3JZd1p2emZmRGVHMFpMLUc5TUI0eDlyNmZJVkpxSVdkc01CQ05WYlFIN2tONVNDeWx3ZXVvdDRpaUJqQkpjZEZfLVA5LTFHTWQzRUw2Zjg5djA4dGRQT2d3V2NrbGdwV3g?oc=5"
-  },
-  {
-   "date": "2026-12-11T11:29+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "FlipItMoney",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "APPL Containers' ₹307-crore IPO opens Dec 17 with price band of ₹774-819",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQODhLQ0RsNjhicFMtblNjUVF4ZW5nMmdYWWp5WUhSUUwycDVVUGhpamw4dEZraDBhVTRicnR3eDJzUHYtaXcwaGR4Q1FIdjR6UUVkVm95NkZzMnI4MFhCZTVZRFI2MzJGT0tmaEl2NkVRRGUtQmRSclVMWjI0ZGFDdEVHQlBMWjhyZTJFMlNYOGkwdXBmT1RQNEh0TURQWUtRR1E?oc=5"
-  },
-  {
-   "date": "2026-12-11T11:27+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "CNBC TV18",
-   "tags": [],
-   "title": "Atomberg IPO: BLDC fan maker targets growth as it expands into kitchen appliances and B2B",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRFh1NjFEZHBpZ3Y0bDNRV09ITlhacDRvU21nNUZ5THpOa3lIVENTOEJiSXJ5c3ZtRHZzWkUzNjBTX1NOQ2V1OUlEcmMybkY1ZjRGLUZGTFFMMzVFNGJvUVpkbjd4ZEp5Ukwwc2o5eWxiQVJpMUQyVHZkd2o4TkhidWhCMkp3NXp4VlFLZktwNXJIMFZMSHlPT1E0TGVadU1KV3hleTRDMnpMU0JTVF9jTXppYTlwY2l2RDNMdTF3WEE0TTVOLWfSAcsBQVVfeXFMTUdmTmNRc09tcVEyOXliY3RmT2dzblNtdlJkTXB4TjM3Vzg2aVYzX0NCTXhBN2Y4VXF2RFE1eW4zSDRCdXdOSHRXc3VMOFNDMFdmdl9POTVOVHpCOFFOdkVNTGxHdHFVT1ZCU2I1VUFJYzJUTU5kSVVROF8tbDRRaFdWOHVvVE9jQ3VsR2V3V3daRHduZDNxcm1OYnlWYS1KTV9jdm5xbVZwbG9uV1ZFSkhwN0xiSUx5N1RXZmFJRjlIa1QxTk8yTmd1d0k?oc=5"
-  },
-  {
-   "date": "2026-12-11T11:26+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Atomberg Technologies IPO Subscription Status",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YZTVRV0FJSThEdEI4UjViMTBtQl82MDBURTgzYVNuUE1aQWo3UTlEcTNDSEtNZG8zVVBhYkJOcnFwQU5sRmF2ZVo1UEdPLWVvVVU3MVczSmFpVHVaUVd6SWVmTk8zc3N6VDZ1NnloaVgwV1Jl?oc=5"
   }
  ]
 }
