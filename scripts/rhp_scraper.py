@@ -1,10 +1,12 @@
 """Automatically discover, download, and extract official RHP data for mainboard IPOs.
 
 Runs as a background job so the fast 10-minute GMP/subscription scraper is never delayed.
-Queries SEBI RHP filings and IPO Watch / exchange issue pages to locate the official RHP PDF
-(explicitly skipping Anchor Intimation / Price Band / Notice PDFs), extracts restated financials
-(normalized to Rs. crore), valuation KPIs, objects of the issue, strengths, and risks, and
-writes details/<id>.json.
+Discovers official RHP PDFs via:
+  1. IPO Watch details page (e.g., https://ipowatch.in/<slug>-ipo-details/)
+  2. SEBI Red Herring Prospectus filings RSS & HTML pages
+  3. BSE Public Issues RHP archive
+Extracts restated financials (normalized to Rs. crore), valuation KPIs, objects of the issue,
+strengths, and risks, and writes details/<id>.json.
 """
 from __future__ import annotations
 
@@ -15,6 +17,7 @@ import re
 import ssl
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from bs4 import BeautifulSoup
@@ -60,7 +63,7 @@ def http_get_bytes(url: str, timeout: int = 45, max_bytes: int = MAX_PDF_BYTES) 
         url,
         headers={
             "User-Agent": UA,
-            "Accept": "text/html,application/pdf,application/xhtml+xml,*/*",
+            "Accept": "text/html,application/pdf,application/xhtml+xml,application/xml,*/*",
             "Referer": "https://www.sebi.gov.in/",
         },
     )
@@ -85,7 +88,7 @@ def http_get_text(url: str, timeout: int = 30) -> str:
 def clean_company_tokens(name: str) -> list[str]:
     s = re.sub(r"\([^)]*\)", " ", name or "")
     s = re.sub(
-        r"\b(limited|ltd|private|pvt|india|ipo|technologies|technology|holdings|industries|enterprises)\b",
+        r"\b(limited|ltd|private|pvt|india|ipo|technologies|technology|holdings|industries|enterprises|trust|invit)\b",
         " ",
         s,
         flags=re.I,
@@ -108,72 +111,126 @@ def _is_non_rhp_doc(url: str, label: str = "") -> bool:
 
 
 def _fetch_sebi_catalog() -> list[tuple[str, str]]:
-    """Fetch SEBI Red Herring Prospectus listing links once per run."""
+    """Fetch SEBI Red Herring Prospectus filings via RSS and HTML listing pages."""
+    entries: list[tuple[str, str]] = []
+    seen_urls: set[str] = set()
+
+    # 1. SEBI Official RSS Feed (reliable XML feed of recent filings)
+    rss_urls = [
+        "https://www.sebi.gov.in/sebirss.xml",
+    ]
+    for rss_url in rss_urls:
+        try:
+            xml_text = http_get_text(rss_url, timeout=25)
+            root = ET.fromstring(xml_text)
+            for item in root.findall(".//item"):
+                title = (item.findtext("title") or "").strip()
+                link = (item.findtext("link") or "").strip()
+                if title and link and link not in seen_urls and not _is_non_rhp_doc(link, title):
+                    if "rhp" in title.lower() or "red herring" in title.lower() or "public-issues" in link.lower():
+                        seen_urls.add(link)
+                        entries.append((title, link))
+        except Exception:
+            pass
+
+    # 2. SEBI Public Issues Red Herring Documents HTML pages (smid=11 = RHP filed with ROC)
     sebi_urls = [
         "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=11",
         "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=10",
     ]
-    entries: list[tuple[str, str]] = []
     for list_url in sebi_urls:
         try:
             html = http_get_text(list_url, timeout=30)
             soup = BeautifulSoup(html, "html.parser")
             for a in soup.find_all("a", href=True):
                 title = a.get_text(" ", strip=True)
-                if len(title) >= 4 and not _is_non_rhp_doc("", title):
-                    entries.append((title, urllib.parse.urljoin(list_url, a["href"])))
+                full_url = urllib.parse.urljoin(list_url, a["href"].strip())
+                if len(title) >= 4 and full_url not in seen_urls and not _is_non_rhp_doc(full_url, title):
+                    seen_urls.add(full_url)
+                    entries.append((title, full_url))
         except Exception:
             continue
+
     return entries
+
+
+def _extract_pdf_from_html_page(page_url: str) -> str | None:
+    """Resolve a SEBI / NSE / BSE / IPO Watch HTML page to its embedded RHP PDF link."""
+    try:
+        html = http_get_text(page_url, timeout=30)
+    except Exception:
+        return None
+
+    # Check iframe src or direct PDF URLs in HTML
+    for m in re.finditer(
+        r'(?:src|href)\s*=\s*["\']([^"\']+?\.pdf(?:\?[^"\']*)?)["\']',
+        html,
+        re.I,
+    ):
+        raw_link = m.group(1).strip()
+        if "file=" in raw_link:
+            qs = urllib.parse.parse_qs(urllib.parse.urlparse(raw_link).query)
+            if "file" in qs and qs["file"]:
+                raw_link = qs["file"][0]
+        full_pdf = urllib.parse.urljoin(page_url, raw_link)
+        if not _is_non_rhp_doc(full_pdf):
+            return full_pdf
+
+    # Also check anchor tags whose visible text explicitly says RHP / Red Herring Prospectus
+    soup = BeautifulSoup(html, "html.parser")
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        txt = a.get_text(" ", strip=True)
+        if _is_non_rhp_doc(href, txt):
+            continue
+        low_txt = txt.lower()
+        if low_txt in ("rhp", "download rhp", "red herring prospectus", "rhp pdf") or (
+            "rhp" in low_txt and "drhp" not in low_txt
+        ):
+            full_href = urllib.parse.urljoin(page_url, href)
+            if full_href.lower().endswith(".pdf"):
+                return full_href
+            if "sebi.gov.in/filings/" in full_href.lower():
+                nested = _extract_pdf_from_html_page(full_href)
+                if nested:
+                    return nested
+
+    return None
 
 
 def find_rhp_pdf_url(
     issue: dict, enrich_entry: dict, sebi_catalog: list[tuple[str, str]]
 ) -> tuple[str | None, str | None]:
-    """Search IPO Watch page and SEBI RHP filings for the official RHP PDF URL."""
+    """Search IPO Watch details/GMP pages and SEBI RHP filings for the official RHP PDF URL."""
     tokens = clean_company_tokens(issue.get("name", ""))
     if not tokens:
         return None, None
 
-    # 1. Check the issue's IPO Watch details page for direct RHP PDF links (skipping Anchor/Notice PDFs)
-    iw_url = issue.get("url") or (enrich_entry or {}).get("url") or ""
-    if iw_url.startswith("https://ipowatch.in/"):
-        try:
-            html = http_get_text(iw_url, timeout=25)
-            soup = BeautifulSoup(html, "html.parser")
-            for a in soup.find_all("a", href=True):
-                href = a["href"].strip()
-                txt = a.get_text(" ", strip=True)
-                if not href.lower().endswith(".pdf"):
-                    continue
-                if _is_non_rhp_doc(href, txt):
-                    continue
-                low_txt = txt.lower()
-                low_href = href.lower()
-                if ("rhp" in low_txt or "red herring" in low_txt or "rhp" in low_href) and "drhp" not in low_txt:
-                    if any(dom in low_href for dom in ("sebi.gov.in", "nseindia.com", "bseindia.com", "rhp")):
-                        return href, "Official RHP (via SEBI/Exchange link)"
-        except Exception:
-            pass
+    # 1. Check IPO Watch GMP page AND sibling IPO Details page (where IPO Watch puts the RHP button)
+    candidate_iw_pages: list[str] = []
+    for u in (issue.get("url"), (enrich_entry or {}).get("url")):
+        if u and u.startswith("https://ipowatch.in/"):
+            if u not in candidate_iw_pages:
+                candidate_iw_pages.append(u)
+            if "-ipo-gmp" in u:
+                det_u = u.replace("-ipo-gmp", "-ipo-details")
+                if det_u not in candidate_iw_pages:
+                    candidate_iw_pages.append(det_u)
 
-    # 2. Match against pre-fetched SEBI RHP catalog
+    for iw_url in candidate_iw_pages:
+        pdf_link = _extract_pdf_from_html_page(iw_url)
+        if pdf_link:
+            return pdf_link, "Official RHP (via Exchange/SEBI link)"
+
+    # 2. Match against pre-fetched SEBI RHP catalog (RSS + HTML filings)
     for title, detail_href in sebi_catalog:
         if not name_matches(title, tokens):
             continue
         if detail_href.lower().endswith(".pdf") and not _is_non_rhp_doc(detail_href, title):
             return detail_href, "SEBI RHP Filing"
-        try:
-            d_html = http_get_text(detail_href, timeout=30)
-            for m in re.finditer(
-                r'(https?://www\.sebi\.gov\.in/[^"\'>\s]+\.pdf|/sebi_data/[^"\'>\s]+\.pdf)',
-                d_html,
-                re.I,
-            ):
-                candidate_pdf = urllib.parse.urljoin("https://www.sebi.gov.in", m.group(1))
-                if not _is_non_rhp_doc(candidate_pdf, title):
-                    return candidate_pdf, "SEBI RHP Filing"
-        except Exception:
-            continue
+        pdf_link = _extract_pdf_from_html_page(detail_href)
+        if pdf_link:
+            return pdf_link, "SEBI RHP Filing"
 
     return None, None
 
@@ -347,14 +404,14 @@ def _extract_basis_kpis(text: str, issue: dict) -> dict | None:
     eps = None
     nav = None
     m_eps = re.search(
-        r"(?:Basic\s+EPS|Basic\s+and\s+Diluted\s+EPS|Earnings\s+per\s+share)[^\d\n]{0,45}(\d[\d,]*\.?\d*)",
+        r"(?:Basic\s+EPS|Basic\s+and\s+Diluted\s+EPS|Earnings\s+per\s+share)[^\d\n]{0,45}(-?\d[\d,]*\.?\d*)",
         text,
         re.I,
     )
     if m_eps:
         eps = _parse_num(m_eps.group(1))
     m_nav = re.search(
-        r"(?:Net\s+Asset\s+Value|NAV\s+per\s+Equity\s+Share)[^\d\n]{0,45}(\d[\d,]*\.?\d*)",
+        r"(?:Net\s+Asset\s+Value|NAV\s+per\s+Equity\s+Share)[^\d\n]{0,45}(-?\d[\d,]*\.?\d*)",
         text,
         re.I,
     )
@@ -382,7 +439,7 @@ def _extract_narrative_sections(text: str) -> tuple[str | None, dict | None]:
         biz = re.sub(r"\s+", " ", m_biz.group(1)).strip()[:850]
 
     def extract_bullets(heading_rx: str) -> list[str]:
-        m = re.search(heading_rx + r"\s*\n+(.{150,3200}?)(?:\n[A-Z][A-Z\s]{8,}\n|\Z)", text, re.I | re.S)
+        m = re.search(heading_rx + r"\s*\n+(.{150,3500}?)(?:\n[A-Z][A-Z\s]{8,}\n|\Z)", text, re.I | re.S)
         if not m:
             return []
         block = m.group(1)
@@ -420,7 +477,6 @@ def main() -> None:
     today = dt.datetime.now(IST).date().isoformat()
     ipos = data.get("ipos", [])
 
-    # Sort open issues first, then upcoming issues, so live IPOs get official RHP data immediately
     candidates = sorted(
         [
             i
@@ -439,6 +495,7 @@ def main() -> None:
 
     print(f"Fetching SEBI RHP catalog for {len(candidates)} pending active IPO(s)...")
     sebi_catalog = _fetch_sebi_catalog()
+    print(f"  Indexed {len(sebi_catalog)} SEBI RHP filing entries.")
 
     saved_count = 0
     for issue in candidates:
