@@ -1,0 +1,16 @@
+{
+  "id": "veritasfinance",
+  "name": "Veritas Finance",
+  "asOf": "2026-12-12",
+  "sources": [
+    {
+      "label": "SEBI RHP Filing",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796963161800.pdf"
+    }
+  ],
+  "valuation": {
+    "eps": null,
+    "bookValuePerShare": 31.0,
+    "epsBasis": "Extracted from official RHP (Basis for Issue Price)"
+  }
+}
