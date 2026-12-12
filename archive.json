@@ -32,7 +32,7 @@
    "Nifty Trader": 16.5
   },
   "id": "crystalcropprotection",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-12",
   "list": "2026-11-26",
   "lot": 55,
   "name": "Crystal Crop Protection",
@@ -62,7 +62,7 @@
   },
   "high": 657,
   "id": "encubeethicals",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-12",
   "list": "2026-12-10",
   "lot": 22,
   "low": 625,
@@ -91,7 +91,7 @@
    "Nifty Trader": 1
   },
   "id": "foodlinkfbholdings",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-12",
   "list": "2026-12-03",
   "lot": 78,
   "name": "Foodlink F&B Holdings (India)",
@@ -108,6 +108,37 @@
    "snii": 3.32
   }
  },
+ "integrismedtech": {
+  "allot": "2026-12-09",
+  "close": "2026-12-08",
+  "gmp": 13,
+  "gmpPreList": 13,
+  "gmpSources": {
+   "IPO Track": 15,
+   "IPO Watch": 13,
+   "Nifty Trader": 4
+  },
+  "high": 473,
+  "id": "integrismedtech",
+  "lastSeen": "2026-12-12",
+  "list": "2026-12-11",
+  "lot": 31,
+  "low": 450,
+  "name": "Integris Medtech",
+  "open": "2026-12-04",
+  "size": 1112.6,
+  "sub": 1.97,
+  "subNote": "From InvestorGain subscription",
+  "subs": {
+   "bnii": 2.72,
+   "nii": 3.12,
+   "qib": 1.52,
+   "retail": 2,
+   "shareholder": 3.12,
+   "snii": 3.12
+  },
+  "url": "https://ipowatch.in/integris-medtech-ipo-details/"
+ },
  "mahanadicoalfields": {
   "allot": "2026-11-25",
   "close": "2026-11-23",
@@ -117,7 +148,7 @@
    "Nifty Trader": 0.4
   },
   "id": "mahanadicoalfields",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-12",
   "list": "2026-11-27",
   "lot": 110,
   "name": "Mahanadi Coalfields",
@@ -146,7 +177,7 @@
   },
   "high": 172,
   "id": "matangirubber",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-12",
   "list": "2026-12-08",
   "lot": 87,
   "low": 163,
@@ -177,7 +208,7 @@
   },
   "high": 65,
   "id": "monomarkengineering",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-12",
   "list": "2026-12-09",
   "lot": 225,
   "low": 60,
@@ -207,7 +238,7 @@
   },
   "high": 111,
   "id": "swarababyproducts",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-12",
   "list": "2026-12-09",
   "lot": 135,
   "low": 105,
@@ -226,5 +257,68 @@
    "snii": 0.39
   },
   "url": "https://ipowatch.in/swara-baby-products-ipo-details/"
+ },
+ "tmctransformers": {
+  "allot": "2026-12-09",
+  "close": "2026-12-08",
+  "gmp": 13,
+  "gmpPreList": 13,
+  "gmpSources": {
+   "IPO Track": 35,
+   "IPO Watch": 13,
+   "Nifty Trader": 4.5
+  },
+  "high": 642,
+  "id": "tmctransformers",
+  "lastSeen": "2026-12-12",
+  "list": "2026-12-11",
+  "lot": 23,
+  "low": 611,
+  "name": "TMC Transformers (India)",
+  "open": "2026-12-04",
+  "size": 550,
+  "sub": 3.5,
+  "subNote": "From InvestorGain subscription",
+  "subs": {
+   "bnii": 5.56,
+   "employee": 2.5,
+   "nii": 4.87,
+   "qib": 1.98,
+   "retail": 5.35,
+   "shareholder": 4.87,
+   "snii": 4.87
+  },
+  "url": "https://ipowatch.in/tmc-transformers-ipo-details/"
+ },
+ "travelstacktech": {
+  "allot": "2026-12-09",
+  "close": "2026-12-08",
+  "gmp": 0,
+  "gmpPreList": 0,
+  "gmpSources": {
+   "IPO Track": 2,
+   "IPO Watch": 0,
+   "Nifty Trader": 0
+  },
+  "high": 175,
+  "id": "travelstacktech",
+  "lastSeen": "2026-12-12",
+  "list": "2026-12-11",
+  "lot": 85,
+  "low": 166,
+  "name": "Travelstack Tech",
+  "open": "2026-12-04",
+  "size": 662.65,
+  "sub": 0.96,
+  "subNote": "From InvestorGain subscription",
+  "subs": {
+   "bnii": 0.09,
+   "nii": 0.17,
+   "qib": 1.42,
+   "retail": 0.81,
+   "shareholder": 0.17,
+   "snii": 0.18
+  },
+  "url": "https://ipowatch.in/travelstack-tech-ipo-details/"
  }
 }

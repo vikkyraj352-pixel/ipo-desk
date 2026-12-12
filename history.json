@@ -98,6 +98,14 @@
      "IPO Watch": 41,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-12T08:50+05:30",
+    50,
+    {
+     "IPO Watch": 50,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "carlsbergindia": [
@@ -273,6 +281,16 @@
      "InvestorGain": 2.5,
      "Nifty Trader": 2.5
     }
+   ],
+   [
+    "2026-12-12T08:50+05:30",
+    0.85,
+    {
+     "IPO Track": 3,
+     "IPO Watch": 0.85,
+     "InvestorGain": 2.5,
+     "Nifty Trader": 2.5
+    }
    ]
   ],
   "integrismedtech": [
@@ -410,6 +428,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 56
     }
+   ],
+   [
+    "2026-12-12T08:50+05:30",
+    80,
+    {
+     "IPO Watch": 80,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -518,6 +545,16 @@
      "IPO Watch": 21,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-12T08:50+05:30",
+    24,
+    {
+     "IPO GMP Radar": 28,
+     "IPO Track": 29,
+     "IPO Watch": 24,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "milestonegears": [
@@ -547,6 +584,16 @@
      "IPO GMP Radar": 4.5,
      "IPO Track": 15,
      "IPO Watch": 1,
+     "Nifty Trader": 5
+    }
+   ],
+   [
+    "2026-12-12T08:50+05:30",
+    0.5,
+    {
+     "IPO GMP Radar": 4.5,
+     "IPO Track": 15,
+     "IPO Watch": 0.5,
      "Nifty Trader": 5
     }
    ]
@@ -633,6 +680,16 @@
      "InvestorGain": 1.1,
      "Nifty Trader": 0.2
     }
+   ],
+   [
+    "2026-12-12T08:50+05:30",
+    0.45,
+    {
+     "IPO GMP Radar": 0.7,
+     "IPO Watch": 0.45,
+     "InvestorGain": 1.1,
+     "Nifty Trader": 0.2
+    }
    ]
   ],
   "sillvertonindustries": [
@@ -685,6 +742,15 @@
     2,
     {
      "IPO Watch": 2,
+     "InvestorGain": 0,
+     "Nifty Trader": 7
+    }
+   ],
+   [
+    "2026-12-12T08:50+05:30",
+    4,
+    {
+     "IPO Watch": 4,
      "InvestorGain": 0,
      "Nifty Trader": 7
     }
@@ -829,6 +895,16 @@
     {
      "IPO Track": 7,
      "IPO Watch": 2,
+     "InvestorGain": 5,
+     "Nifty Trader": 5
+    }
+   ],
+   [
+    "2026-12-12T08:50+05:30",
+    0,
+    {
+     "IPO Track": 7,
+     "IPO Watch": 0,
      "InvestorGain": 5,
      "Nifty Trader": 5
     }
@@ -1524,5 +1600,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-11T19:14:22+05:30"
+ "updatedAt": "2026-12-12T08:50:13+05:30"
 }

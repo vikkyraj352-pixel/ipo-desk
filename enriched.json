@@ -157,7 +157,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-11T22:25:58+05:30",
+  "fetchedAt": "2026-12-12T08:50:13+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -278,13 +278,18 @@
   }
  },
  "encubeethicals": {
-  "fetchedAt": "2026-12-10T23:30:42+05:30",
+  "fetchedAt": "2026-12-12T08:50:13+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
     297.6,
     452.1,
     663.3
+   ],
+   "eps": [
+    null,
+    null,
+    14.32
    ],
    "netWorth": [
     1258.4,
@@ -300,6 +305,16 @@
     1098.2,
     1369.0,
     1911.8
+   ],
+   "roce": [
+    null,
+    null,
+    32.3
+   ],
+   "roe": [
+    null,
+    null,
+    25.21
    ],
    "totalDebt": [
     228.1,
@@ -409,7 +424,7 @@
   }
  },
  "gujaratvictoryforging": {
-  "fetchedAt": "2026-12-11T22:25:58+05:30",
+  "fetchedAt": "2026-12-12T08:50:13+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -602,7 +617,7 @@
   }
  },
  "incredholdings": {
-  "fetchedAt": "2026-12-11T22:25:58+05:30",
+  "fetchedAt": "2026-12-12T08:50:13+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -725,13 +740,18 @@
   }
  },
  "integrismedtech": {
-  "fetchedAt": "2026-12-10T23:30:42+05:30",
+  "fetchedAt": "2026-12-12T08:50:13+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
     190.45,
     309.4,
     412.38
+   ],
+   "eps": [
+    null,
+    null,
+    26.92
    ],
    "netWorth": [
     2681.02,
@@ -747,6 +767,16 @@
     1582.26,
     1959.58,
     2656.76
+   ],
+   "roce": [
+    null,
+    null,
+    19.94
+   ],
+   "roe": [
+    null,
+    null,
+    7.47
    ],
    "totalDebt": [
     813.1,
@@ -793,7 +823,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-11T22:25:58+05:30",
+  "fetchedAt": "2026-12-12T08:50:13+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
