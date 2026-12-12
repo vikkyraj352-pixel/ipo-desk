@@ -1,6 +1,95 @@
 {
- "fetchedAt": "2026-12-12T10:25:22+05:30",
+ "fetchedAt": "2026-12-12T11:52:53+05:30",
  "items": [
+  {
+   "date": "2026-12-12T11:46+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Carlsberg India IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xM0I5aGxROTh5d21hYVNSaDlxajZ4S0E3M1lQbllnX2poWUUwYmQ0Umx2X09PMjlkclFLamlrRERESnBJcnJOLXAxblJVX2htQTdRWlI1dw?oc=5"
+  },
+  {
+   "date": "2026-12-12T11:26+05:30",
+   "ids": [
+    "oravelstays"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Oravel Stays (Oyo) IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xeUV2MS10R0IyOHRIa0NIdGwtLWhrZE1GWnhwUFd6czU5dHM4MHNjYUpFOUVUVkVDaUw3ZUMtSUY0ZndNNTlkanZnSVJVdHUxM1Q2cGRxOEs?oc=5"
+  },
+  {
+   "date": "2026-12-12T11:24+05:30",
+   "ids": [
+    "svatantramicrofin"
+   ],
+   "kind": "news",
+   "source": "Zee Business",
+   "tags": [],
+   "title": "IPOs Next Week: Svatantra Microfin, Sillverton among 4 mainboard issues to open; check key details",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLWxocGRtOWczYnB5YjFJVV9yMDFvaGJmXzJCT182UnJwUjZEWEEzZW5WS2FPdU9QNHFtZTI4TFBWckVqNGV3eDNqelhTTjdEeVNhcjBKR1RWY1dpZ1RWOHJicEJCdDBEMXlDRlE3M0tfbjRrUWp1WkZabExHWExRM2FzN0RiZmo4dlozOUhIZFkzcTVReWJEbzVHRlBzcV9hSjgtOUQ4Tk5ZdmtCZHBnem9JOXk4Z3Y2XzVteVF6eDBKRGZPZ0dOS1VvZDhVQXBNbkhOTkh0XzMya0puQTdfRQ?oc=5"
+  },
+  {
+   "date": "2026-12-12T11:04+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Atomberg Technologies IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5"
+  },
+  {
+   "date": "2026-12-12T10:38+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Carlsberg India IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5"
+  },
+  {
+   "date": "2026-12-12T10:38+05:30",
+   "ids": [
+    "svatantramicrofin"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Svatantra Microfin IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oVk40TXQzbmpsVGsyOU5qZ2U5WGR2bUhucTViMjNydTBneW1VeVhueFpYUXByVWJKQ3F2MHlZUklDdUtiUXlzQ3ZUYW9iUGJsMndxNlZ6S3JndE0?oc=5"
+  },
+  {
+   "date": "2026-12-12T10:18+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Atomberg Technologies IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44SmtERXhfUnBWeFo3WElSRUFsaGNDWjBRa20xQU9BTjNMQVBQTFd5d21rYkFTYmMwcXpCX1UzZkZVWHZ6V1NvQlkxV3JtWWFETWNUbndvd2w2MHp3M0xJ?oc=5"
+  },
   {
    "date": "2026-12-12T10:17+05:30",
    "ids": [],
@@ -35,58 +124,6 @@
    ],
    "title": "Sachin Bansal's Navi Files DRHP for 3k-cr IPO",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFFBNmw4ZnMzVlpFdTVkVFRlUzdDZ1ktem1jbi1aV0l3THhLWUVUOEh0aVFPeWg1dU1tU3VfZ2pDTjZLdmNiYW9lR05YcE1SVXdiWVNxbDZ2YXVwOEtnOGUxY3FpRkhJc3dud2gxT05wMWdTbEM1MF9SVC12ZVVIMnkyUWJiNUMzcmxES1BvN1RBS3JSWDNVQlA1LVZ1Y0JEZGNwdg?oc=5"
-  },
-  {
-   "date": "2026-12-12T09:04+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Atomberg Technologies IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44SmtERXhfUnBWeFo3WElSRUFsaGNDWjBRa20xQU9BTjNMQVBQTFd5d21rYkFTYmMwcXpCX1UzZkZVWHZ6V1NvQlkxV3JtWWFETWNUbndvd2w2MHp3M0xJ?oc=5"
-  },
-  {
-   "date": "2026-12-12T08:24+05:30",
-   "ids": [
-    "oravelstays"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Oravel Stays (Oyo) IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xeUV2MS10R0IyOHRIa0NIdGwtLWhrZE1GWnhwUFd6czU5dHM4MHNjYUpFOUVUVkVDaUw3ZUMtSUY0ZndNNTlkanZnSVJVdHUxM1Q2cGRxOEs?oc=5"
-  },
-  {
-   "date": "2026-12-12T08:12+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Carlsberg India IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5"
-  },
-  {
-   "date": "2026-12-12T08:04+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Atomberg Technologies IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5"
   },
   {
    "date": "2026-12-12T07:02+05:30",
@@ -181,19 +218,6 @@
    ],
    "title": "Encube Ethicals IPO GMP Today with Trend",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Tc1lMd1EzeV9lTWZiTm54Z192cnNuN2pIS3BGSVlXZ2hoMW42NmlpTE5DM1pLNlFTN0tJTjBNeFdaZE1zdm5qZnRDdmR4WjFaR05ya3JWUQ?oc=5"
-  },
-  {
-   "date": "2026-12-12T01:00+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Carlsberg India IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xM0I5aGxROTh5d21hYVNSaDlxajZ4S0E3M1lQbllnX2poWUUwYmQ0Umx2X09PMjlkclFLamlrRERESnBJcnJOLXAxblJVX2htQTdRWlI1dw?oc=5"
   },
   {
    "date": "2026-12-12T00:18+05:30",
@@ -1711,30 +1735,6 @@
    ],
    "title": "Anjali Labtech IPO Date, Price Band, Issue Size",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5"
-  },
-  {
-   "date": "2026-12-11T11:36+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "ET Now",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Atomberg Technologies IPO opens today: Price, subscription status, other key details | Should you subscribe?",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQXzdaNkk4T0hKei1QclN1SjN0bnpvMEd0dWE0ZWR3ZW1UMm9JaWlPdGN2SjAxWUJDMG8yZTJIMC04OWx4U1YzNXdWNGNJTmlCSEJDY3poNFNKZllpS2xoak9PSXNrTHNya01MUU9GQW54d0hCUTN0Y2pVLUktSVBDZTFZdUNMMDNDYjVxSEUtdmVtOHR5cWhjdkN0MEpoTXUxSnlxSUdWTUozTWs3cDd3TWFVXzNCSUV6SEFBOHdDZFpwSzluVEU3WjUtVUJFRGxZNzdCZXNldXpWRV9NT0RLOFRPM3hjWW9CM3fSAe8BQVVfeXFMUEY3YU1FS2RMVnU0bkx1ZFNuWEZObFdSRHRaMTkwamVkRzJGdHB4Y2RZUjlPUUlOd19IdGNMSDNPdU9YbXVhMHhPSE9FZXZ0Y185T19lQnFTaFUxdmZEbmxGcjR4MWxoQm5XUlkwaElOLWM0NXVvWnB4WWFJd2tKSXhTQk5aci1FTDk0bWlWZUthb1YyVldpRFpVQjlrWHlaRVdHUTN6Wm1RNWo2T0JCOG1BRWQtOVh5UHdJSnNsNFFnSHRMWU1OOEtFTjBWZWM2bG9ZQU8xOFlTTmNSSzJ0ZDFfcmI3NGktV0cwNEZuM0U?oc=5"
-  },
-  {
-   "date": "2026-12-11T11:35+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "PRESS Insider",
-   "tags": [],
-   "title": "Carlsberg prepares India IPO with parent set to sell shares",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jTmdWN0p4enRBWnJZWjl0SUlYc3JZd1p2emZmRGVHMFpMLUc5TUI0eDlyNmZJVkpxSVdkc01CQ05WYlFIN2tONVNDeWx3ZXVvdDRpaUJqQkpjZEZfLVA5LTFHTWQzRUw2Zjg5djA4dGRQT2d3V2NrbGdwV3g?oc=5"
   }
  ]
 }
