@@ -1,6 +1,58 @@
 {
- "fetchedAt": "2026-12-12T13:44:15+05:30",
+ "fetchedAt": "2026-12-12T15:15:00+05:30",
  "items": [
+  {
+   "date": "2026-12-12T15:06+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Atomberg Technologies IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44SmtERXhfUnBWeFo3WElSRUFsaGNDWjBRa20xQU9BTjNMQVBQTFd5d21rYkFTYmMwcXpCX1UzZkZVWHZ6V1NvQlkxV3JtWWFETWNUbndvd2w2MHp3M0xJ?oc=5"
+  },
+  {
+   "date": "2026-12-12T14:48+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Carlsberg India IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xM0I5aGxROTh5d21hYVNSaDlxajZ4S0E3M1lQbllnX2poWUUwYmQ0Umx2X09PMjlkclFLamlrRERESnBJcnJOLXAxblJVX2htQTdRWlI1dw?oc=5"
+  },
+  {
+   "date": "2026-12-12T14:25+05:30",
+   "ids": [
+    "oravelstays"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Oravel Stays (Oyo) IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xeUV2MS10R0IyOHRIa0NIdGwtLWhrZE1GWnhwUFd6czU5dHM4MHNjYUpFOUVUVkVDaUw3ZUMtSUY0ZndNNTlkanZnSVJVdHUxM1Q2cGRxOEs?oc=5"
+  },
+  {
+   "date": "2026-12-12T14:05+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Atomberg Technologies IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5"
+  },
   {
    "date": "2026-12-12T13:38+05:30",
    "ids": [
@@ -54,17 +106,37 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00RjNYeTVVU3Q2SkZYZzRhZjh2QVJwRjZkYVJKNV91b29yZXl1Zm10UWEyUDd2WFU5MXNDaHdqZUgxckVUS2RVcjZOU2Nrdl9FMk9wZ1RQdEtUb0FaMklRVQ?oc=5"
   },
   {
-   "date": "2026-12-12T12:04+05:30",
+   "date": "2026-12-12T11:54+05:30",
    "ids": [
-    "atombergtechnologies"
+    "hotelpolotowers"
    ],
    "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Hotel Polo Towers Limited revenue rose 46%, FY26 profit fell",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOME0yUFNNNkRFRDBUNWhxZ0VScFFqQmNkWmRtWWNjWnNlTjJOcDE5QnFGOTRGRHBfSFpGX1Z5c0g4MEVvc3EyUC1ERU5LN2JhN1hra0NIOWRDWW1RdUFpTHV2dWo2WHVzUnhpWW02Z3V1QmtvX25iY211c0IzTk4yUmhvTGtzSU9ra1dMSHk4dXFaY1NxTkJIMkVzakFQSGNCMUtUN0owbHFSNUtmZVlfUGZB?oc=5"
+  },
+  {
+   "date": "2026-12-12T11:53+05:30",
+   "ids": [
+    "hotelpolotowers"
    ],
-   "title": "Atomberg Technologies IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44SmtERXhfUnBWeFo3WElSRUFsaGNDWjBRa20xQU9BTjNMQVBQTFd5d21rYkFTYmMwcXpCX1UzZkZVWHZ6V1NvQlkxV3JtWWFETWNUbndvd2w2MHp3M0xJ?oc=5"
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Hotel Polo Towers leases top borrowings by Rs 1.95 crore",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVmNKMEFORjh3ajJ1Z3IzVzRRZkVPS25BMHl6RlNWZmMzRVhIYm1fTUtpbXZIREhCbFJKbFhVeEdiQ3JjWEJnVHRsVzc4aFQybThYLUh0MExDM1FjWktKRXhxOHhVSE4wa2ZhaGNwUF8yV3gtcFJnMkNKX1VXQ2ZrU3A5ZnBJLXV0RjhCRGdsTFEyMHFHcW9OWE8xNU9jc3V4cS1BQUlKeDZ1aXJ0RHZ6OVVNTnEyS3M?oc=5"
+  },
+  {
+   "date": "2026-12-12T11:52+05:30",
+   "ids": [
+    "hotelpolotowers"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Hotel Polo Towers earmarks ₹41.40 crore for debt repayment",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeFFfeEFwenktSk5IQ3czRjVjZnltdDVLS093bkRpaWt0dndMT1I1YWJEYmJqYVpVemtqVmdySTR2QVN1TTFsLUtXN2hLU1czcmVpc3hVY1p4OGZabEE1S3VHM3hHakRaeG42cXU5Q3pqZ0k2cndQMzItcjI0UFdGeVJsZE1PZlFGbmlQZ29CeHoyeGhJOVA3a19vUTZjYS1wMlUwM0F0UlI1SVJVeHV6RVFXdw?oc=5"
   },
   {
    "date": "2026-12-12T11:52+05:30",
@@ -91,6 +163,15 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHNlcnpZLW1nN192dWZUQm0yOWR3VDR5ck9MbWVMZ1NGT2g0dG5pSWFiSzRPTjFueHBrVXVtQmNsYlRUM2dYZ3QwampscjN1ODJLaWFTazY0WGdISXBNTnZSbkdfR3Y2TzBxcVF5eWM4UF9wTldNcTNLY01jVm54d2l3SWtxWE1IVHVYSFdHWnA5TVJSU01UTVNIVmpmQVgxclNpazNGeGx0SEE4MFdVZC1YLUUyMmRN?oc=5"
   },
   {
+   "date": "2026-12-12T11:48+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Private developers and investors own 77% of chain hotel rooms",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR05BNU9FSXZ4bkVYNGx5bGhsT3RGVTY3SGVoY1NUczhGOVAyWFNwY3I1UjlXbDhnTXlpMjZDY25Fa1VnVXFoV3lMQWZmdkYtSUpvSWtoUGU1cnUxSGNyaWR1em1hQWJ1dGpuVTBBRXJVcTZLTTl3VFJrZ19mMkozcnNjcWtGTzNlNmNlbWpEVzEzTGh1QUxnbF9jUmN4RDJtTy1iR1pxdTBXbHZmVDFYZFRiM0NiQ1pq?oc=5"
+  },
+  {
    "date": "2026-12-12T11:47+05:30",
    "ids": [
     "hotelpolotowers"
@@ -104,15 +185,24 @@
   {
    "date": "2026-12-12T11:46+05:30",
    "ids": [
-    "carlsbergindia"
+    "hotelpolotowers"
    ],
    "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Hotel Polo Towers: Northeast India supplied 80% of revenue",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMml4ZFFoS3dNWGdQZ3c2RGF0VXN0bVhIdmpiVlp3Wm9LT2hXQmgxZWdrTnBRZ2hJM01uUXh1ZF9TT2xHNGg1cXFpdFpQemRERU9vdm1VbUswTWx1TFh2OU8tQmF4amxpMzE1dlo1OVdUV2xzNWJJRkJlVlQweDhvY0NxUmdFdkt0bG05V1FUQWhSbTZ5S1d3Qy1yN0N2SE1GZm9GVWFHNDlUSlZBQkxNdHp4Y1BzdUE?oc=5"
+  },
+  {
+   "date": "2026-12-12T11:45+05:30",
+   "ids": [
+    "hotelpolotowers"
    ],
-   "title": "Carlsberg India IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xM0I5aGxROTh5d21hYVNSaDlxajZ4S0E3M1lQbllnX2poWUUwYmQ0Umx2X09PMjlkclFLamlrRERESnBJcnJOLXAxblJVX2htQTdRWlI1dw?oc=5"
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Hotel Polo Towers' F&B made 39.81% of FY26 operating revenue",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjNYTHU4WmVrd25DNXdlR3VEYTdrQkVMdGR6aURkelBfSU1oaEpzSjc2eDByb0dOUG4xRHlfZFFQM0hHbzd6SHdYUnkwTjNWUkIzd1hTVnhMNWJjZ2VBaW5MMGZjOE9TU1BhY3M4Szk5WTc5WWtpYVZ1TEJIZVp6R1VvY0NLSFZrQzRFNGlaTTJTT2VfLUR6dklmMzNoeU8yREh1WDVFeHNldzQyZDh3?oc=5"
   },
   {
    "date": "2026-12-12T11:44+05:30",
@@ -150,28 +240,39 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYUdfTTkwM3dfXzMxSjQ0bFdLaktZRFlfZUZTVzZJbUNzNlV4aHg5MTlQVzJFcGNZX3dSLVFZODM5dTk3UnladmQ1ZXZXZ3I5a1VyZkNVeGJZWmVOZlE2bTg0WERCT0pxcTVxQjAzM2U1dEItYTVvdlpwMlROQ2lvTF94OGhkNWh3OGRTazdFNUVNNnZJT1BXRHUzNGM4aXNQWkd5VGJ1OEREWXY1S1JCRw?oc=5"
   },
   {
-   "date": "2026-12-12T11:26+05:30",
+   "date": "2026-12-12T11:41+05:30",
    "ids": [
-    "oravelstays"
+    "hotelpolotowers"
    ],
    "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Oravel Stays (Oyo) IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xeUV2MS10R0IyOHRIa0NIdGwtLWhrZE1GWnhwUFd6czU5dHM4MHNjYUpFOUVUVkVDaUw3ZUMtSUY0ZndNNTlkanZnSVJVdHUxM1Q2cGRxOEs?oc=5"
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Hotel Polo Towers Plans More Than 1,200 Keys by 2030",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaWkta0xETDRMbkZ2RHh6YV9ZZnI3SzhxQlA5a3ZSNU1EcnBTZU1yVDNkZHJPb3JYUWpma0ZBMUN4cXFXbHRrakJmcVFkblQxTEVRS3JVM1BLbEp3UmZqZERwalp4TWhUdzRsam10VmpHWnF3VVdTZ2lPWjVvbFg2V09QN3F1RVliNXZITGZQQ21wbERhNGp1aUF2Z2tEaXFZQVphbzlMMC1Gbkli?oc=5"
   },
   {
-   "date": "2026-12-12T11:24+05:30",
+   "date": "2026-12-12T11:37+05:30",
    "ids": [
-    "svatantramicrofin"
+    "hotelpolotowers"
    ],
    "kind": "news",
-   "source": "Zee Business",
+   "source": "Multibagg AI",
    "tags": [],
-   "title": "IPOs Next Week: Svatantra Microfin, Sillverton among 4 mainboard issues to open; check key details",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLWxocGRtOWczYnB5YjFJVV9yMDFvaGJmXzJCT182UnJwUjZEWEEzZW5WS2FPdU9QNHFtZTI4TFBWckVqNGV3eDNqelhTTjdEeVNhcjBKR1RWY1dpZ1RWOHJicEJCdDBEMXlDRlE3M0tfbjRrUWp1WkZabExHWExRM2FzN0RiZmo4dlozOUhIZFkzcTVReWJEbzVHRlBzcV9hSjgtOUQ4Tk5ZdmtCZHBnem9JOXk4Z3Y2XzVteVF6eDBKRGZPZ0dOS1VvZDhVQXBNbkhOTkh0XzMya0puQTdfRQ?oc=5"
+   "title": "Hotel Polo Towers covenants can restrict expansion and dividends",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSl9tZ25IaUh5T000LUNrZlRtVWgxT0swV3g0MzdSWUdqUzJ0RU5MdFdVSjNqWVZ4MEhNMnpqSUh4aHdmS0lIdlIyb256VlFld1NOSzQ1Z0VLbVhxcHNucEU4aTlXTnNvSkNZU2g2RWE5NHN1WDkxdEdYUUNGTERCOWxwTUVIdDY1bjlDN1JFVDd0R05pYU1TUmFoa0l1Sl9URndGczJMU2lBOENPSExVeENPVUZ1RkNq?oc=5"
+  },
+  {
+   "date": "2026-12-12T11:31+05:30",
+   "ids": [
+    "hotelpolotowers"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [
+    "DRHP/RHP"
+   ],
+   "title": "Hotel Polo Towers IPO RHP Analysis: Rs 250 Crore Fresh Issue",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWWZ4VkdsZ0ItZVMyUjlBcFFKMmFLRVlYcWJGZkdhRXV4Ql9HR1pOcFNBNzJnbmNPMGpHdVNXTmt1a3AtM3BVUXR5RWExQm1PcTY2Z242Q0xNX1BBd3FSdEhVU1hBR0VQYVJYVk5BRFJ4bnQzWkxMYUN3bWN5YUhHMUFtaV9YajltRlhUcXVzLWpkaXZkR2c5ajhGVFNMVE5vbDZBX0Z0OHJuNVV5Tzk0?oc=5"
   },
   {
    "date": "2026-12-12T11:13+05:30",
@@ -187,17 +288,15 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Tc1lMd1EzeV9lTWZiTm54Z192cnNuN2pIS3BGSVlXZ2hoMW42NmlpTE5DM1pLNlFTN0tJTjBNeFdaZE1zdm5qZnRDdmR4WjFaR05ya3JWUQ?oc=5"
   },
   {
-   "date": "2026-12-12T11:04+05:30",
+   "date": "2026-12-12T10:54+05:30",
    "ids": [
-    "atombergtechnologies"
+    "svatantramicrofin"
    ],
    "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Atomberg Technologies IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5"
+   "source": "Zee Business",
+   "tags": [],
+   "title": "IPOs Next Week: Svatantra Microfin, Sillverton among 4 mainboard issues to open; check key details",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX2k3MjJsVTNKR3A5VUc0TXJrU2FwYS1kaFFNOVQtTzJXa1ByRjhHWnA1Q0EtcUc5MlRIQlliMnhOMEFjcEpGbVY5c05ZcHIxbTdqV0JUNnBLaFJBUzQ3a0ZSb0c0bF9SMGZRbEdMZWlNQmpjUmpsVDFDR0RxMzR0d3F2T2NFaF9rWkVhV25BQWVYS3pvNEl6VHJZdE9OMExxdzRYa0g0VVZna3R1dE1DcE5fWk1ldUltamZicFdMX2toMkJ5dEg0ZGlZOWZNM1dMWWNWc3YzWFoxUVRuS1cwLW5iczc4Zw?oc=5"
   },
   {
    "date": "2026-12-12T10:30+05:30",
@@ -1080,6 +1179,17 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2ZOT2F4eVJDcTQ2VmxuQ19oYzhvMXBuMUktem9XZkpjYlFnMkJ6MUwxVmRwVlFqV29BdVVmc3dFTFRaUnRybTdFUzlhZ0Q4MXNXeGoyNUQ5blZUOEZ3RkNiQloxaU1uS3N4dWdzMjFuOHk5Y3hjQThCQkFpZjIxU1JXWmRzSTdPNklaWWhBd0FVc0RPbXozbFk3a21WdmFKdzNuNUtnMTByZDQ3VUY2b01LODdmSU0?oc=5"
   },
   {
+   "date": "2026-12-11T14:43+05:30",
+   "ids": [
+    "anjalilabtech"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Anjali LabTech Limited Gets Perpetual Robot Co-Ownership Rights",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVDlhNmtNYXI0NFl5TVN1RXRXeGR4eVBvT1NGRVBQX3ZmdExCb21vSUIydFM3eXUwMDZqajV1Tk9IVzVnbEVZcmhhWE5BclpnRGU1MU9aUURFcmpBZEdySDVkTTRCdTJPV3dKRVYxT1hURXFhMEZweEpTMzEtc3llQVRRamVlSW9sZzhGU1FsU2xETmZocVlhWExHaFBvbTFBbG1KeVRFbUtXQVJfRjlSVG5qNlBDdmpQNmxV?oc=5"
+  },
+  {
    "date": "2026-12-11T14:41+05:30",
    "ids": [],
    "kind": "news",
@@ -1524,6 +1634,15 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdFkzaVNqQktYdExLbHdOWXBZX1VsWF8yM1ZpZDl4eDFrRjVkSUhIblBzOGtMczR6UVRnTW9qQVA0R3BsODFZMi1BZ3NhVG1BMWxEYlNybEhxN2w1MTR0LWVON1JpaEotZWZfaXBFelJ3cTR3MEplTEJ0b2JKZmpfQXhFNFVIamJzMnNoZnFhUTZ0UlJTLWV4RW5wY1V0c1dEa2I4c1drRVBVbU9iT194bllFbHEwZjZmS0E?oc=5"
   },
   {
+   "date": "2026-12-11T12:33+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "APPL utilisation falls to 21% after 50% capacity rise",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTTBueVhyLTJMUHAwUmlYdEtTRktJTGdEQUZJTlBfdFhuVmFjM1dmaUxDQndRdGtaQkVSOUVnMG5sZng3VEV3eS1RV2Y4YVZHTkdLdFRNRGRNa3g5M3lqOVNqbjNyRENSWlZFd3FKWVlJLVhtZm9wMHJYU0ZPRFlHY2htYVZFUVdCQXhwQWJCVnp5V0lUOUptOXNzWkxQR00xeEhfUUlNUDRub0dJYmlKaWNudURBX3c?oc=5"
+  },
+  {
    "date": "2026-12-11T12:31+05:30",
    "ids": [
     "applcontainers"
@@ -1601,135 +1720,6 @@
    ],
    "title": "IPO Listings Today: TMC Transformers vs Integris Medtech vs Travelstack Tech - Check gains, discount vs share price band",
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUndDeXF1b2xfaGVMUTRkZlFkNjA0elMzbTU2bktiMEFTV1Jma3NkbERTVzNyck13V0xlTkh3RDljLVpzdXRSM2pWb2xjTVdyR2Q5ZDFWU1FtZlBCT2J1dHY3dVdMYUtDVTJwYnpIT1JWTE5LbmJORXluU1VsMWVJbWdmSldwR3hydWxLeWdCWnZsajZpcHBTWkljOWtZRDJJblAyTTF0aDdVN1pjWkIwNnloODV6YnFrM1AzMlVNbk5vLVBxMGtiVWpwdldDcmpLbWEyUkptVTBHUWpCOEtZMTZRTHNCYVVmUXo2Z3pVSTJPeFYweWFibTR2U0dab055Qy1UWk83UlJFZmYzZWZzQ3VNWF_SAZoCQVVfeXFMTzk4UnpVcmVKWVBkYjVjYk1NTEJiMFpBdzdLazdtamdnYy1ZdDR0NGpFR2ZUUlRELVFkNEVkZVFiVFNxSVNjaG9JV1VOSDVJeXZUTGI1clNpRFJTaWlOOHJ5TmpibmZ1MDRFdXZ4TkFMQzRaXzFBdDk5WW5ZTm4yc2UzbUk5SXFwRWZveGQxS1hGM2pCSm1scVdtaTNVRjNWOUZYVWs0RThaSWw1V05NYUl0WXBJdExsUkg2TmRzLWFGTnZEVy1jSmZPRm9PaVNOcThxQmtFd1Zxb2Rxb1JmVDE1OHhqUm04QjN6aW9aVzZUYnNEWnRLNzV3R09VYlV6UnBmZzdQYXhGNGJtRDJRTUh0RWZKSGctRml3?oc=5"
-  },
-  {
-   "date": "2026-12-11T12:09+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "YourStory.com",
-   "tags": [
-    "DRHP/RHP"
-   ],
-   "title": "Sachin Bansal's Navi files DRHP for Rs 3,000 Cr IPO",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVB3TWdrN1ExX0I0TG42eWJ5OGotenI5dzd0QXpJZ0NVc0dpRWQ1dlZyZFhaTk0zLXZVUjREZktZczBiT1ZhU3BfWGd1cDI4cmQzN2pfUTZvRXJyV1NQejI3eVNuZEUtQmFCSnlKUzdpSmR3cmVjSUxEMXZJbl9KSkJMZlNHQQ?oc=5"
-  },
-  {
-   "date": "2026-12-11T12:06+05:30",
-   "ids": [
-    "integrismedtech"
-   ],
-   "kind": "news",
-   "source": "HDFC Sky",
-   "tags": [],
-   "title": "Integris Medtech Shares Rise 0.42% On BSE Debut",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVGpNbWY3OGRiSVVTajFIbDM5UVdnTWo2TGxwVndlUVRXckpqY1FldUYtRmlpWUlneXdsRTN4ZzZ1cTZVNjlzNS1XYlNMTm9fYnlsWXppYmVoNTBiOXYxSUk4azB2WTY4dGlTNlJiLWZnNXFLRklXUUk3clRBYk1GWE16dmRuUQ?oc=5"
-  },
-  {
-   "date": "2026-12-11T12:05+05:30",
-   "ids": [
-    "lalbabaengineering"
-   ],
-   "kind": "news",
-   "source": "FlipItMoney",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Lalbaba Engineering IPO subscribed 63% on Day 2, driven by NIIs' interest",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYTgtX0FNa0F2bzV5RjJlM2dsZEI1a3V3ME1wVldjTUZmRm5kQnpWWG9RNWZ4VWNfUGphS1hWdWsyalhULWRnSi1LOHlEOXdBOEtSVUxDZ1B4NjFJYi04dGMxYmFJOXNqMzQ2Z0hxaGpiX0VtM3E0VlE5QUN5bUdUUVJPTjRJTU5iRXVyd1E4YVdSdEUyRmRmYkFaQ0g2dw?oc=5"
-  },
-  {
-   "date": "2026-12-11T12:02+05:30",
-   "ids": [
-    "incredholdings"
-   ],
-   "kind": "news",
-   "source": "TradingView",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "India's Incred Holdings $160.7 Million IPO Fully Subscribed On Final Day Of Bidding - Exchange Data",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSmtBT2ZBbEgwc3Y4Ynk3bi0wT0lnSkpFWWxxUGU0OUMzMXdoTFAtclA4S0xZaE5id3BWMVc4OTZnVlhkVjBSclQ0QUlzNVd0Z0RfVlJoWVZFak1aa1RyMFloYS1Ga2VPaDd3eWpXdGJ2MU1kQnVEODVxZHNwQW1FS2lNMGd1dmFQV2lxbEp0TmgyWkswdzd6N1cySmN0dmZ4SnFBMVl6dnIwUm5LczF4aEpYSUkyZmh3MHdUMDRkVHNaeGkxWlgxQXdBalV1NTZzc1JMRnhISG4tZlRWX3MzUFplZ3FjUy02eEVTeXIyUGZGTy1mQkxFYnBB?oc=5"
-  },
-  {
-   "date": "2026-12-11T12:00+05:30",
-   "ids": [
-    "integrismedtech"
-   ],
-   "kind": "news",
-   "source": "CNBC TV18",
-   "tags": [],
-   "title": "Integris Medtech aims to expand beyond cardiovascular devices with acquisitions and partnerships",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUVVoblZDVUVoY1gxckRvTWxsdkpjT09DWUR4UmxIb19uMjFpUHh6cXc2aWYxazdEQ2hJVE53LUU1OUhUTXo0ZU5HRnQwWmpiT2NyeHJWaXZRUFQ4NXdXYXY4c0FiVWVwdTZxVW13elNBQW1OSHhqMnNiLXpOVkRKRDJaNHJ6dHFkcGctc0tsY0lGM3loelFNdU9PRmNOWVVybWQ5Z1RESl92MjNKNkhpRUk2bEVpQXBwdkJ5dzB5cnNzY3dQTmMwY092RdIB0AFBVV95cUxOS3NjQlF0R1ExLXJacTVyTWFNTHpMSGx4b28xWml3eEFTYXRsbW1wVVVpZUFhS0J0b0lqb09JcndhQnotOGFqRUZqTkF2dlA5SWVoWWxzcWlTYjBUb3ZrMEJqaVpXTHE0cmFBenlReDFBQl9xeE1lejZqYTQ1QnJKSzlhZXVOVWV4Q2tsVGp0Rzl0TGE0MzZYSW9mcnFpTGh6Zk93cjhERURhN3V3MElCNGY0T3ppaU0tWXY1MjlETjBNa1Zid1JpYk04cUd4ZEFs?oc=5"
-  },
-  {
-   "date": "2026-12-11T11:58+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Atomberg Tech IPO fully subscribed at 2x on Day 1, retail demand surges to nearly 5x",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU2hiNWVoR0FSem90Qzc2S0tnV1NXRnB4MnV1dUFOb1RyQWJJcnBtWlhvd1JkN3FMLWZjdWhBakZLRVM5ZXUtVnRyNktuemVZaUJCRXdCYWlvekg4YXBIbVRZUzNKQ3RzMmJLLWJZN2RBem9Iam1PQWwzQlB5OHFubUFvWXo1bmdIZGdMcmJabkl6QUtPRlliYVBzUmdwTXQxUWJGbUpSOV9qT1lRUWlKN3dmTHdlVWhPVFVqNEtBUWtRR2pjT1hyVGs1c180NWQyaHc0UWN3VjNZZTBpaFNqbVN0al9Wd2taUDdaX0hkdm5fNENseDRN0gH8AUFVX3lxTE9RV2VwSFVlY29DZWxKRTAyT2xjX2pLc0twQ2R0aUg0VmxlWjJBNHB2VjJCODAxMFlZQ05hQ0N6amd1MW55VGFFWUF5VkNuWXRpQ1E2YTdHMWwwY3Y4NFhRSDdfcmJEeUtCZTlnQUEzTEk5eDFHLTVURlg0WVc1LThuYzRwWWtzdW5PMTU3RTlqeG5SR01FNDV3bXZfWWU2LXE5YWl5SVlMNmRnMXI4ZUJDMENINnhJcVlTSG5kZ2NEcEQ2cVA1dUsxOWlGa3VYY3dDYXNhT0F0alhkWTVnd1MyeURTOFppOXBOWjZsMnFYNldWMVVuTlhOd2twVQ?oc=5"
-  },
-  {
-   "date": "2026-12-11T11:58+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Atomberg Tech IPO fully subscribed on Day 1 as retail demand surges to over 2x",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU2hiNWVoR0FSem90Qzc2S0tnV1NXRnB4MnV1dUFOb1RyQWJJcnBtWlhvd1JkN3FMLWZjdWhBakZLRVM5ZXUtVnRyNktuemVZaUJCRXdCYWlvekg4YXBIbVRZUzNKQ3RzMmJLLWJZN2RBem9Iam1PQWwzQlB5OHFubUFvWXo1bmdIZGdMcmJabkl6QUtPRlliYVBzUmdwTXQxUWJGbUpSOV9qT1lRUWlKN3dmTHdlVWhPVFVqNEtBUWtRR2pjT1hyVGs1c180NWQyaHc0UWN3VjNZZTBpaFNqbVN0al9Wd2taUDdaX0hkdm5fNENseDRN0gH8AUFVX3lxTE9RV2VwSFVlY29DZWxKRTAyT2xjX2pLc0twQ2R0aUg0VmxlWjJBNHB2VjJCODAxMFlZQ05hQ0N6amd1MW55VGFFWUF5VkNuWXRpQ1E2YTdHMWwwY3Y4NFhRSDdfcmJEeUtCZTlnQUEzTEk5eDFHLTVURlg0WVc1LThuYzRwWWtzdW5PMTU3RTlqeG5SR01FNDV3bXZfWWU2LXE5YWl5SVlMNmRnMXI4ZUJDMENINnhJcVlTSG5kZ2NEcEQ2cVA1dUsxOWlGa3VYY3dDYXNhT0F0alhkWTVnd1MyeURTOFppOXBOWjZsMnFYNldWMVVuTlhOd2twVQ?oc=5"
-  },
-  {
-   "date": "2026-12-11T11:58+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Atomberg Tech IPO sees robust demand on Day 1 as retail portion fully booked; issue subscribed 50% so far",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU2hiNWVoR0FSem90Qzc2S0tnV1NXRnB4MnV1dUFOb1RyQWJJcnBtWlhvd1JkN3FMLWZjdWhBakZLRVM5ZXUtVnRyNktuemVZaUJCRXdCYWlvekg4YXBIbVRZUzNKQ3RzMmJLLWJZN2RBem9Iam1PQWwzQlB5OHFubUFvWXo1bmdIZGdMcmJabkl6QUtPRlliYVBzUmdwTXQxUWJGbUpSOV9qT1lRUWlKN3dmTHdlVWhPVFVqNEtBUWtRR2pjT1hyVGs1c180NWQyaHc0UWN3VjNZZTBpaFNqbVN0al9Wd2taUDdaX0hkdm5fNENseDRN0gH8AUFVX3lxTE9RV2VwSFVlY29DZWxKRTAyT2xjX2pLc0twQ2R0aUg0VmxlWjJBNHB2VjJCODAxMFlZQ05hQ0N6amd1MW55VGFFWUF5VkNuWXRpQ1E2YTdHMWwwY3Y4NFhRSDdfcmJEeUtCZTlnQUEzTEk5eDFHLTVURlg0WVc1LThuYzRwWWtzdW5PMTU3RTlqeG5SR01FNDV3bXZfWWU2LXE5YWl5SVlMNmRnMXI4ZUJDMENINnhJcVlTSG5kZ2NEcEQ2cVA1dUsxOWlGa3VYY3dDYXNhT0F0alhkWTVnd1MyeURTOFppOXBOWjZsMnFYNldWMVVuTlhOd2twVQ?oc=5"
-  },
-  {
-   "date": "2026-12-11T11:52+05:30",
-   "ids": [
-    "travelstacktech"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Travelstack Tech IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KcXRFSDNjWjh4eFo0UnQyUWZSbXE5ZFJjUXFadlJVWFEyQ2tFLVkyZjFLR0JwdkN2V1lCQVpSYktJRklwcGNWcF9QTDloWEZRcF8yYUV4eko?oc=5"
-  },
-  {
-   "date": "2026-12-11T11:50+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "BusinessLine",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Atomberg Technologies IPO subscribed 45% within two hours of opening, should you subscribe?",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOazhWZUZOOWZ2RmVVUVVyRk5pbWh4NFZqZjNVUFYtOXlURHpwQXYyM3lUb3puWG5HTFdHRnlweTNCWjB1dzZHNXBWamVKdHpmQ09WSUlOOGt3VzVhTVYwUEVNaGgtMS1TTXRFdnlIeUxYZzQzblZlaEFJTEFTcEVKOGRfZEVkTkRhU3kxTGlDRUtmTFlkNEk5LXdtMk1qRDgyeGNqazZpcnhheXNhSTBXaVVPQnlNZmdhWWZJRWp0WGdvalBSUGNNeWtHYTNWd1Q3LTBxUS1sdWJUMk5nZDU5SDRzMmxqalpU0gHvAUFVX3lxTE53eGNWbHhVQ29vZ1YtN3pjN3BvaHc1TVBNNnhGSmVCLVhuUEJZSW5wXzQzZVBwU0ZRTWpIMVhsM3RoOEFEUlZfQ0NZQ0s3YjByaHRSb3J4STkxTXQzZllsMHJoNGVEeEpGRGlVZ2NBLU9sR2RZOXFDMEpLQ3l1RmRHSVI2N2hnSTFfQU05STZEQzdMRzhNMUNlalotOV80TUkyOUZaYzVKQURZMkVkWHNqcWpRbTVNd2dhdGVfbm5NVXdtb0FBNDgyX0p2ZTk5WjltcEFTc3kyX1UzVmFvbGJ4SXRtS1dyR1ZuRno5SGJz?oc=5"
-  },
-  {
-   "date": "2026-12-11T11:49+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "MediaNama",
-   "tags": [
-    "SEBI"
-   ],
-   "title": "Navi files draft papers with SEBI for Rs 3,000 cr IPO",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRVM3cTViSGQ5SkFpTFluNWpSMHZqTHcyRHQ2YzEyR2RYWHFybU5ZRUFIWlV5WUN6d2xpTGx5SDF1OWUtcmR0cm43bjdSaGVaT1VOcVBlemtYMUprbFIySFVOc2NJYWVoZHQ2TmFXY25kZ1JDOXBObWhweXRjemJOY3Jn?oc=5"
   }
  ]
 }
