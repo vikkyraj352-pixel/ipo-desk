@@ -272,9 +272,6 @@ a.g-row { text-decoration: none; color: inherit; }
 .reg span { color: var(--muted); font-size: 12px; }
 .reg.mine { border-color: var(--amber); }
 
-footer { color: var(--muted); font-size: 12.5px; display: flex; flex-direction: column; gap: 8px; }
-footer p { margin: 0; max-width: 80ch; }
-
 @media (max-width: 1120px) {
   .head { display: none; }
   .row-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; }
@@ -400,18 +397,6 @@ footer p { margin: 0; max-width: 80ch; }
   </main>
 
   <main id="page" hidden></main>
-
-  <footer>
-    <p><b>Grey market premium is unofficial and speculative.</b> It comes from off-exchange dealing with no regulator, no price discovery and no dispute process. IPO Watch notes that SEBI advised investors on 23 Nov 2026 not to treat it as a guide to listing price. Read the red herring prospectus and use a SEBI-registered intermediary before you apply. This site is not investment advice and does not recommend any issue.</p>
-    <p>Figures are read automatically from public tracker pages and can lag or contain errors. GMP shown is IPO Watch's latest quote where available, otherwise Nifty Trader's. Category-wise subscription multiples are aggregated from IPO Watch, Chittorgarh, and InvestorGain. Statuses recalculate from dates every time the page opens. Only mainboard issues are tracked.</p>
-    <p id="srcs"></p>
-    <p>Sources:
-      <a href="https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/" target="_blank" rel="noopener">IPO Watch</a>,
-      <a href="https://www.niftytrader.in/ipo/gmp/mainboard" target="_blank" rel="noopener">Nifty Trader</a>,
-      <a href="https://www.chittorgarh.com/report/ipo-subscription-status-live-bidding-data-bse-nse/21/" target="_blank" rel="noopener">Chittorgarh</a>,
-      <a href="https://www.investorgain.com/report/ipo-subscription-live/333/all/" target="_blank" rel="noopener">InvestorGain</a>.
-    </p>
-  </footer>
 </div>
 
 <div id="ai" hidden>
@@ -605,7 +590,7 @@ function renderCal() {
 }
 
 function renderMeta() {
-  const notice = document.getElementById('notice'), srcs = document.getElementById('srcs'), fresh = document.getElementById('fresh');
+  const notice = document.getElementById('notice'), fresh = document.getElementById('fresh');
   const hn = document.getElementById('histNote');
   if (hn) {
     const firsts = Object.values(HIST.gmp || {}).map((p) => p && p[0] && p[0][0]).filter(Boolean).sort();
@@ -615,7 +600,6 @@ function renderMeta() {
     fresh.innerHTML = '<i class="led bad"></i>No data';
     notice.className = 'notice';
     notice.innerHTML = `<b>Could not load data.json (${esc(LOAD_ERROR)}).</b> If you opened this file directly from disk, serve the folder instead: run <span class="num">python -m http.server</span> in it and open <span class="num">localhost:8000</span>.`;
-    srcs.textContent = '';
     return;
   }
   const checked = (STATUS && STATUS.checkedAt) || META.updatedAt;
@@ -630,8 +614,6 @@ function renderMeta() {
   html += 'Confirm on the tracker links before acting.';
   notice.className = state === 'ok' ? 'notice ok' : 'notice';
   notice.innerHTML = html;
-  const ext = (STATUS && STATUS.sources || []).filter((x) => /^(Google News|Reddit|Prices|IPO Watch details):/.test(x.name)), core = (STATUS && STATUS.sources || []).filter((x) => !ext.includes(x));
-  srcs.innerHTML = STATUS && STATUS.sources ? 'This run: ' + core.map((s) => `${esc(s.name)} ${s.ok ? '✓' : (s.optional ? '(no data)' : '✗')}`).join(', ') + (ext.length ? `, news and price feeds ${ext.filter((x) => x.ok).length}/${ext.length} read` : '') + '.' : '';
 }
 
 /* ---- Home: GMP tracker ---- */
