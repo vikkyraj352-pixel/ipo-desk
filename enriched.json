@@ -157,7 +157,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-12T18:30:19+05:30",
+  "fetchedAt": "2026-12-12T19:58:38+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -424,7 +424,7 @@
   }
  },
  "gujaratvictoryforging": {
-  "fetchedAt": "2026-12-12T18:30:19+05:30",
+  "fetchedAt": "2026-12-12T19:58:38+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -498,54 +498,54 @@
   }
  },
  "hotelpolotowers": {
-  "fetchedAt": "2026-12-11T19:14:22+05:30",
+  "fetchedAt": "2026-12-12T19:58:38+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
-    35.06,
     35.8,
-    55.14
+    55.14,
+    57.75
    ],
    "eps": [
     null,
     null,
-    3.47
+    3.4
    ],
    "netWorth": [
-    85.14,
     101.77,
-    112.14
+    112.14,
+    130.51
    ],
    "pat": [
-    13.13,
     12.0,
-    22.09
+    22.09,
+    21.67
    ],
    "revenue": [
-    87.53,
     96.77,
-    123.62
+    123.62,
+    137.14
    ],
    "roce": [
     null,
     null,
-    15.9
+    15.0
    ],
    "roe": [
     null,
     null,
-    19.7
+    16.61
    ],
    "totalDebt": [
-    56.31,
     56.77,
-    48.33
+    48.33,
+    71.15
    ],
    "unit": "₹ crore (as shown by IPO Watch)",
    "years": [
-    "FY2023",
     "FY2024",
-    "FY2025"
+    "FY2025",
+    "FY2026"
    ]
   },
   "offer": {
@@ -554,10 +554,10 @@
   "source": "IPO Watch",
   "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
   "valuation": {
-   "bookValuePerShare": 19.38,
-   "eps": 3.47,
+   "bookValuePerShare": 22.55,
+   "eps": 3.4,
    "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2025",
+   "fy": "FY2026",
    "peers": [
     {
      "eps": 3.92,
@@ -617,7 +617,7 @@
   }
  },
  "incredholdings": {
-  "fetchedAt": "2026-12-12T18:30:19+05:30",
+  "fetchedAt": "2026-12-12T19:58:38+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -823,7 +823,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-12T18:30:19+05:30",
+  "fetchedAt": "2026-12-12T19:58:38+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1025,7 +1025,7 @@
   }
  },
  "mehtahitechindustries": {
-  "fetchedAt": "2026-12-12T18:30:19+05:30",
+  "fetchedAt": "2026-12-12T19:58:38+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
