@@ -1,6 +1,62 @@
 {
- "fetchedAt": "2026-12-13T14:54:40+05:30",
+ "fetchedAt": "2026-12-13T16:24:02+05:30",
  "items": [
+  {
+   "date": "2026-12-13T15:27+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "BusinessLine",
+   "tags": [],
+   "title": "8 IPOs to hit primary market next week; Carlsberg India, SvatantraMicrofin among key issues",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT0RTWVROVlFFRWcxTjcxRDZUclh5T0ktOHJEbXl0ZHc1WlFId3l5ZGFNdE9MTU40dXAwUmk0bnB1UnR1ZFNGaDlpSmxGbkJQOE1NaTlaTVhyVGJWTWpPRDlhTExlZm95X2ZGMDBUVUhIZFVaUHJvbDNSMThVSFJmVDVDSGZwbURPVURJQzFGTExYUmg4T2YzVW9ZQ2FaQ2FWc0hCQXgzb0ZSdllTNks0N2JWQTViUl9TcHBnQnkzVS1VMEZaa0NrQ0FxUFJESTBtOTlkRHJQREE2ZlJtbVJSZTVYc21XS0pVWEHSAfABQVVfeXFMTTBxUXNoNWVkS2xxWTNaQ09qTDk1SENydGVKY1JQbHJJU0NOY2hJMmc2b2FNRjluY0w2M0dsaXJRYl9Bdy1oalR6cVhreWFYc0U0d29EQ3VDbzNBZzFQSEJkQTl0QTNYSDJLeWdrVnB4cTRUMWJsa0VzSWZIWDhIOVBCcDVQQ0ttSGhHOGx2QU1ueDl3clVZODM1VkVNQkNkNGJCVXlaN19ibFVHXzRYTXA5Ry1WZXkyWExQSVFEblRlZFhCcEliY0c2T0tsTVhPblR3R19KU3hKUGdZNzNBSENGRFM0NVVVY1pvQ0ttaUxy?oc=5"
+  },
+  {
+   "date": "2026-12-13T15:21+05:30",
+   "ids": [
+    "carlsbergindia",
+    "svatantramicrofin"
+   ],
+   "kind": "news",
+   "source": "Business Standard",
+   "tags": [],
+   "title": "Eight IPOs, including Carlsberg, Svatantra Microfin, to open next week",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQUdWZkRETnZlbEsyMllHMTBfWEt3SzZGSVI4MDQ1NThxRDVoVU1PM2NNd2R0OGtBdzBJQVRNbXcxMURUZGNNSm5OdFk3djFETmo0N1hyQkxLdFc2ZTBoOWxpVGxRQzNTbHl0NjRLalI4UU9LNVBhRFlNQ2lRTWpjeWY0WVk1Sk43b3BMQ2NuODBleWRyZ1kzMV9PejYtY2QyblhCaVdVOUNFMnRmRjlHWHZFUnFqaUpjdGNtdmljdlk4NEtCNXhvbmFqWGY4QdIB0wFBVV95cUxQdkNjcXNrR2UtQ3lteWNEUGdKbUxlRm5FOHZwZU1uemd0N1BYRGxVWFVJMmh0MFY1NGVfN0hhSWlJLVdneTh5dDVDS21TY3pjUF9Rdjh6Z0hDUnIwN2pDYjJKUWNMUHM3SmZQb2FEdmJvZ09jVmY4bWZOLW4zRC1jTWpldVVXdkFqZWdwOVhyY3FIcUtxcDliS1RiRmRvdEZkY0FMX3JGX1lwcmlZM2RVQVo0R2JQc3Uzd2FqUEhYM3ZLTVBzWlgxbWxoQ0FUVGlzUVBv?oc=5"
+  },
+  {
+   "date": "2026-12-13T15:15+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "NewsBytes",
+   "tags": [],
+   "title": "These IPOs will raise over ₹5,000cr together next week",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX19ISnIzUzBCQTJVamxuSGFEbVBKWDJ4VXNjOGJWeExvX0xJY1pfS0JNbEo2Ymg5aV9fbGNDVmE0d2psczNPUzZ0bXl4bnppVDdBUVdDTjJYdWJlTThSX1haeTh4UVp5SG9JdmhoNTFlaFF5dm0xZlhHX3hnUFo3cmFSd1Z1NlhLTU9DQURVX1BDc0ZzRDZFSzdtWU5CSnkzbVl6SWVR?oc=5"
+  },
+  {
+   "date": "2026-12-13T15:08+05:30",
+   "ids": [
+    "carlsbergindia",
+    "svatantramicrofin"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [],
+   "title": "Carlsberg India, Svatantra Microfin among eight companies launching IPOs next week",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZHpWTXJLZ1VvMXowZVIyUmtCZGhESnNzam5mUjBVQ0ROaFk2Nk9zaG5vQ2tLUWlyck5jbEF0bW5YdHZSR3ZGUXJUdU53aXRTb0JIVnZuczJzblNRWF9LRHRWeEdic0FrTzU2eEpFbE96Ni1md2JkSHhDOUJxTTluUkhWdGZ0dUdlcG5xeC0xOVowSWNOYkdPVHpucmVUVDU4cGloOHViWXhWNS1HdVVERm9XUzJKMXEwX1NxRWhyb054Z3c0ci1nLXNkRGpXLXRv0gHWAUFVX3lxTE01NXNGaUdKTjZvX053bnI3S3daSXNQR3hjYmU3QUtfM2pHRzJCZFFfX0JPMEN2YUY3QnY5cW94RVZvVGJLVFdBa2JMcERoVS1nVERUOXl6NXl5c0FEaEZpY042NkVmTW9jWjNmeFRXN3RRc3BIVmxNd29naW9Wa1VxUnA2QnJaTUl1WU1HOVVqWUxYcFVidlplYmRRczZlakJNcDRaSlhDb09qS1RqeDFxT1JXRC1PR2dJVms2bTdyRDNDODRQcm45eXVtZ3pUa19hcXVHVGc?oc=5"
+  },
+  {
+   "date": "2026-12-13T15:07+05:30",
+   "ids": [
+    "carlsbergindia",
+    "svatantramicrofin"
+   ],
+   "kind": "news",
+   "source": "Free Press Journal",
+   "tags": [],
+   "title": "Eight IPOs Set To Hit Primary Market Next Week, Carlsberg India & Svatantra Microfin Lead The Rush",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNEpVRlhIcEFqb0hjY3dGckJUQ21MNGF6QktJWFc5TEtMWTZQRF9YWGtHa2stWl9TbzEzcjlmT3lDLWhKXzUtNjVtNlcwdUo1TjdxWkszWVR3eEF4LXB4UDNlTVZMRXpiSGZBajVrdlBydGpPa3BfMTVucTNYRzN2OTdhTElFQ0NoVkhnRWQ2dE15NFBvT2tjZC16cXF4ZmRPT1ZGa0ZwcW5rVVUxc1VTUTBqaV9zZm96WUFYelR3U1o0MHp0SmQtMy1uVnk5aWwzZGfSAdcBQVVfeXFMUFhOd29jYkRsbURrcWhsRUsxVGhETS11R25uMGRlb0I0Q2NuR2UtbkY2TVR2WVZXMGV0aTdna2pueW14TWVidTRXT1ZWbVhQeWIyWGZnUVFLTEpqZUlMNms4dVdRTHd4R2JqSkRJZTdyMXhEUXVHdlZNTEhMai1rOXRRQ3QtZk1vQkhkMjltTjE5bnoySW5RV1UzR0FvVm9zZWlHM1VkdnVaVDE0eS1tN0dacEhGWE1MY280eUk4S2VPY2ZJU2JtbGoxLW03TXd0bWdIXzh1T1k?oc=5"
+  },
   {
    "date": "2026-12-13T14:48+05:30",
    "ids": [
@@ -89,6 +145,32 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY2VPV18zVDhScG54NngxcXl6WGV5SF9GVkVnSkNJbUV5c0VhUzlkWVY5N3pkWlRTTlRvZWxSeGR5eElMVExSNjdqZjZSLXVURVdwQ2FvY3haZHlwc1ZrRi0zZUVOQlNkWjRKOXdiWm9vWmYwSFZMcGowMllwWjZKRmxidU9jSjhsVkxzdUVrdmpxMXR1aXgtR21ZRUplcUNwdDdNZXViRG45TVlXTktSTkJMMjdOaDFHSEc4Q1BHUFc1NXRHcV9J?oc=5"
   },
   {
+   "date": "2026-12-13T12:19+05:30",
+   "ids": [
+    "integrismedtech"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Integris Medtech IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lOVdYT21VNW42b0tpRkxscWNwdTNRRFhOM3dEX09vclVoMHlINFc0akNlUVp6WTJNc2xtbEZCOW4tVHhTOXR2VmxaYUloT3JfMmdlS1J6aTQ?oc=5"
+  },
+  {
+   "date": "2026-12-13T12:14+05:30",
+   "ids": [
+    "tmctransformers"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Tmc Transformers IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Nc2VibzRsSDlxNVkwTlNvVEROMWQzblBvVzFjWkdmREtQSmQzQTV5aHBEakNjcDBPbDVqZkJBRThWQWtOdDIycXpnUUtFRXJRcFVYaFZIdTY?oc=5"
+  },
+  {
    "date": "2026-12-13T11:51+05:30",
    "ids": [
     "carlsbergindia",
@@ -99,6 +181,17 @@
    "tags": [],
    "title": "IPO Calendar: Carlsberg, Svatantra Microfin to lead Rs 5,000 crore-plus fundraising week",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUHJKdVAxanFOdnRtbHN1Mk5RdkJpbE5RblJlLVhFcEhieTVaTFp4d2t2LWYzdjFBSmNjcUtnS1RoZmROeFlQaG9rTnNoLXl3eXU1NUxmemVzZG11UDJNVmdqcTV4OHRMMTR3ZlNweEJNMmw1VVFPRElWMUZyZjY4bWI4OGczMGtkNUZxRFhaMFdmSkhnUlpvZXNFTUNGdjZ1YzVCRkF3TkVmbHpXZFY3dFE5a0JOTEhPNk5zQVpJTjBhOHVvb3kwd09KanlmUXQxM1hUM3pneVV6Mzk2Ykw3M3NpZ1RuM253a1N3ZnRn0gHzAUFVX3lxTE9RdnF6TWZGU2J4S25HWUJqVXMtejR0TzV3NDFCX05FUHkyNXhJeDZQWHFaVEx6ZXJ4WHltdk9Na0oxWDB3UU5EdktBUUx3b2ppOGNUSG1CaTZIVFR1bGx5Ni1kTWp2WTdBZEM0dDdORS1vMnhyNGRTcGRRbnViMHphbnJrRmg4N3RWSHB4SDlDcld4UzZQQXp4MXl5bGE5OUdBNmxGQzNhM0tvcDc4N1pEU2Rsams3QXFuM045OUtuRlpweEVFZW91SllGLS1mLWVtbHg0dlBPenVkQ1A2RFQ0eExUWW9XYmdRdU1TZnF2aHBPYw?oc=5"
+  },
+  {
+   "date": "2026-12-13T11:27+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Livemint",
+   "tags": [],
+   "title": "Carlsberg India IPO timeline: Tuborg maker gears up for D-Street debut next week - Check key dates, OFS, valuation",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZy1jdVR6bllEdnI2dHVvcEw2OUFVd2locVVnSjc5SWpPdC1lOFNPU2hlYWtJY0pTUHdDTjZ1b3ZTYUJwUHhTYW4xZG5lZUswdjVLV19uY0RiajM1TW5laEpJLTJzTFRQT1haMHV1VFZJWEs0T192UkozNk9pbnlsN29wdE5wVFNYUHZkcS1pelpLNHU4UWJmNE9EbUthdFdnYjFsS2QyN2hFU0tGdXJCRV9NMDBpM2daanhXT3kxX0FHMTNjRy0wT0xIaGJsOUN3V3NobUNDaUh5X1dWV3BpSFZ3ck82a2RQMzhmUFFDN3NKTGh5bUJBYTlUNzVpYXBZUXfSAYcCQVVfeXFMUDBvaHZoMmJvN2Q4WlN5ZjdoQzlXNTJLQUozSU95T3M1d2M4Y3FDRGZORVA2dlRXTUZXSUg3WlFtQlRVRldWUVJoakxyZ283QzBvTVhvUzJCZW53cVFpQXZ5aFUxa2d6T0t0NWVqOC05WGprQzRqaDI0N0V5djMtNU1yWmxtNnlBaHI2bnNpWkwyZ3NlQXIwWlZWaFBvQ19kQl9pdnRaNEl4aEdVdjRGVHJGek1WSHlCTDhXSXhjWW82SnY3OWdhQi1JMlZHRnhSR0dUZklOVEVndjV5Z2FqUWJjXzFFRGQzZnkzajR2d3dNWHlrVDZ5dUJpSlpTd1U4bzNGYW1vN1U?oc=5"
   },
   {
    "date": "2026-12-13T11:27+05:30",
@@ -136,6 +229,17 @@
    ],
    "title": "Carlsberg India IPO to open on December 17. Check key details",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNkdqRnhiU0NPSHhrcUxWSkR0MVFIMEk1WWQ5dGpJVG5MVElobHdBa2dmdUNpaFdYcFJuMjFVUkkyMmtyS3NIc0diZnY1cWFlR0Rtc2wxcmwyR3habnJHd1U3aDRnVlNUblJQaUZtY3VzQXRpMnFOZDM1ODB1Z3VKVVZGOU5wV2lDWXRvVmlFYkxHdzIwUmxnX0xUU3hRdG5wVXhjb3dIZVNOWXkzN3dOUVdQcFg4N1NkQ3g3WG9RMjlOWjRSeGxEbXgwOU3SAdIBQVVfeXFMTVlTQTF0ZmU4UTNSUnJEOGZaYlROVlkxMzU0TjJfY2N1b3hVNE1XTEViRm1Bc3B4bFZCclFwLW5OZERmbWhESDF3S29IZDlSVVR1dnFGaVhtRWdvWm1PNzJ6bDFKR21RcVhtM002clVwSkNDVkZoeXpiLTBtaEkwYk04QmhJOUM0TENxSlFOTjFDTTNCclhTOFloNVd5YlJGVzFOOWRCaVkwMXF4cHl1aVpiM29PbkFPaVNYS0NUZGxRSTBVeHMySmZCTzFJQ1ZsUWtB?oc=5"
+  },
+  {
+   "date": "2026-12-13T10:08+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Bharat Fast",
+   "tags": [],
+   "title": "Carlsberg India IPO Opens December 17, Parent Sells 15% At Rs 24,500 Crore Valuation",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONW52UUYwTGFqV3hrMjJEczFXTkZ1OENuSDFGaWZmeWk5enBJWDFTX29TZEZGc2xJbnlIS2RvMU1hM1VVOURKam0weUY5VnJmdDZtLVNoSjhmRzNnTEEyNGVlLTFXNEFMeHRJSWNfREZPMFkzZGptQlZhM1BNdjZXN2J3OXRDdw?oc=5"
   },
   {
    "date": "2026-12-13T10:08+05:30",
@@ -195,32 +299,6 @@
    "tags": [],
    "title": "Hotel Polo Towers to launch IPO on December 17, cuts fresh issue and OFS sizes",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdmVYMjVxdVhramgzalVsN0pETjQ2cFQ2VkNkMTlYN0xJSkFPdzNHdmdxanZma3dSNG5LSG92cmlOQmF5UkYwSVlfR2N6dVFZX0tEUndBSkJNaHljWWg5ZkhzMEtoa1NrUzh6OVR4VVNBVXhlYmdYTnczUXotNnF3UldwWEkzVEw4QmRSbFVYVUxydUlxam00ODJuUFZCWTcyVVp6WUZmOGlFYzlieGF4VmNFRHpCZ3hhd0RNbzhCUU1XcHd3dzJiZmVndVRsZ1M1aW1SbtIB2gFBVV95cUxOZ0lWZjF5M2tzdW9XNWdPUzUtdFhKNG1Da1dwcThWT3IwbjdoLTRIMjlkYlhwRS1BOVRpTVJxN1QyUFVOcUdacTNFdGUtVW54YjQ1S0JxdWJlbm9UQ1FwTGg3alZDQThqYnBkZVpUTW1xVjRRSkQxN0E0dXUwT0NSTlBzRjEtUjNPSllYcEJ0aFpBSlFfT3hXVmU0YlJMYmFfdFZGWWNmRjdYYmtPX0FGWW1keDk1NU5mZmJmTC1VNFFQN0FQVG9nUWhBSk9RYS15U1FyaGo4dkNCQQ?oc=5"
-  },
-  {
-   "date": "2026-12-13T04:06+05:30",
-   "ids": [
-    "integrismedtech"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Integris Medtech IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lOVdYT21VNW42b0tpRkxscWNwdTNRRFhOM3dEX09vclVoMHlINFc0akNlUVp6WTJNc2xtbEZCOW4tVHhTOXR2VmxaYUloT3JfMmdlS1J6aTQ?oc=5"
-  },
-  {
-   "date": "2026-12-13T03:01+05:30",
-   "ids": [
-    "tmctransformers"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Tmc Transformers IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Nc2VibzRsSDlxNVkwTlNvVEROMWQzblBvVzFjWkdmREtQSmQzQTV5aHBEakNjcDBPbDVqZkJBRThWQWtOdDIycXpnUUtFRXJRcFVYaFZIdTY?oc=5"
   },
   {
    "date": "2026-12-12T23:43+05:30",
@@ -316,6 +394,17 @@
    "tags": [],
    "title": "CAM Represents Encube Ethicals Limited On INR 28,300 million IPO",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmZWYjZ1TnQwX24zY3l4Q2lpYXZHenRYME54OEJjeE5oOTlNUWZ0cFJQYVBNYjc0QzlFR2FlWk8yWE1EblRCckdwc3lERkp2ZEg4R2MzZEtRNDgwX1FOS1FsNDZ3NmdnN216UVVYeXZfNFhYaHN6VU5Nd1J0dHMySHZOY0tqVVVyeXZHdEtzNzhqVG1WbU1OSTZHTVEzSHNOYVHSAacBQVVfeXFMTkctd1NidDQ5SHRXaXFIVXE5WHJ1SmxmckFSYndzVlRyV0dNeGZ5MXBZRzNWem9XY3dPaUREOUdnQ3dEZDhLRzZMZWw2WGFXcGs5S0o3eG1sQ2pqQnBoSG50WkF1VkRVdEVfQWNhYUY0el9iQUlEelJ1bVYtamFOUXVBLTlKNDFIS3RsYnlOeXd6ZmRDSTRQRHNSWHdBX3ExblgzdjBoMTg?oc=5"
+  },
+  {
+   "date": "2026-12-12T14:07+05:30",
+   "ids": [
+    "matangirubber"
+   ],
+   "kind": "news",
+   "source": "scanx.trade",
+   "tags": [],
+   "title": "Matangi Rubber appoints MD, CFO, and CS as KMPs for materiality checks",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcmRhN1BCZXA3TmlYT1FzdTBmZnpMNHhSbmZES3hBTU5UcVdwbTctclJDRlJXdU91Q0ZvUXZaLWFiVTdIRmd1WDVQaThOOU54VkZfNS10RzVRVjhIdEM5NnRaYWk5Y0pxWU9CUjlJLU5zU1hDQlRUMWtxTTZKUVlkd0k2RHlBZ1dIZWJzWE51TXFZSWRzV01fT3ZhOVF1a25FbXdrVGxOSUVQenlRZThfazgxbDk?oc=5"
   },
   {
    "date": "2026-12-12T13:43+05:30",
@@ -1120,7 +1209,7 @@
    "source": "Voice of Healthcare",
    "tags": [],
    "title": "Quadria Capital Sells 5% Stake in Encube Ethicals IPO",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNWJ3Mm9qRGEzTzVNX1BGWWlueTVBZkJsTGtHREllR0hXUVRORDV0NVppX2NCUXBXLU44eXlGeHFGS1c4bng5bHF3UW5pOVlveDBnZ0tSNXpGcXFKMTU1a1F5bEkweGlHSFpvVHRnWU1SYjJZaklGVHFvc1BqT3lDOUJsZDItc1FvTlU1eQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZEVNaUU5c2hKSVFyVG5fNmQtRTRwNFVndGdzMjNISWpuVW1wSkxFWWMtTGVpODIwTUlJRkNZeGs5NTRQaGFvTkVrcm1nWG4zdTZ1MHVLOGZoeG9aYXBKR01MVkN0WHJvb1hMdUtWeHhqVTVzM1dlcUpWbk9OUlVDMWVVLTJWNmEtNHVESUtDMG5Bb2FlUEI1Wnc0cjFER1RMYkhKQmRsRm9Rdw?oc=5"
   },
   {
    "date": "2026-12-11T15:25+05:30",
@@ -1626,105 +1715,6 @@
    ],
    "title": "India's Atomberg Technologies IPO fully subscribed on first day of bidding, led by retail investors",
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONmg1QzFURXNzRWJHUG5sMU5MbzZ4ZzJxaGFQLVd0RTZQNmlRNnU5SW80YTJNMWQxSXZTRFFxSFNHNW5RZmVwRE9lSVJNazFLOGFnWl9TSndiQ0Nvd0pvLWtrMUdHWkdSbTZ1NjF4WlpMdkRxVFhENnZhY05tM3BWbXM5YmVKR1VLX09ZSDJIdmsyZTV5clFreGd6OWdlZS1HVmNIM3JiamI0OFJwaEhZUGhKdEFvQXhJR2NWZmpZekVyaU9DRExBcDh1QUdVWTN1VjBiOHphZVo5NDVLY21lRks3bjJhRlF6V3oxeGlQSExobFRzWkZNWGVsQzI?oc=5"
-  },
-  {
-   "date": "2026-12-11T13:49+05:30",
-   "ids": [
-    "encubeethicals"
-   ],
-   "kind": "news",
-   "source": "LawChakra",
-   "tags": [],
-   "title": "Cyril Amarchand Mangaldas, Trilegal, A&O Shearman Advise On Encube Ethicals' Rs.2,830 Crore IPO",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVRwOHFsaGU1d3FtQnlpbnRzQm9aTVhhZk5rNVJyM2pkNXNWZUJENWgxVzR1aUdraUtta2UwUU1qWnlqSEpObloxbnVGYnNJQkY5dDFaRkVmejAwb1R2SUpxMThlaUNmTEhwd19ONHA0cnFmdVZ2RURaand5UkYzd2Z4TTRzSVZDanRsRUZLR2JQZ2Y4RWUw?oc=5"
-  },
-  {
-   "date": "2026-12-11T13:43+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [],
-   "title": "Atomberg Technologies IPO Day 1: Issue fully booked within hours of opening; retail investors lead demand",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc0M3SnNST2VPQXlySy0xem9HakxMVmJROHdVMV81UF9sdFdjY1pUaXdTeUR6VUxicDJrUWN2X1BnbHdlTTNFWTZSN2xlWHVzMWRuSGVhcm5BcUVHQUpCcGZDTUx3MTF5dXUtanptOHVDTHgzcUpqSzhkRWtKOEpxNzVNZU1CTXNobFJpSktpYTBySGpSSFhudDlMWGlseFRLeXhaV2Y1NTA2aE1MSlVBQnllUjVwSk04T0ZqZEJuczZxdmFuLWxmczhOUlhZbEVlLVIycE9vdVpJcVBLdEwxNl9NV0FDNUhUaHhzNVo4cFc3Z29uVjliS1d4aURTR1dVR3AtUzJB0gGLAkFVX3lxTE42WTdTcTVwQ3dhbHpNSXYzVU9EWnB5Z0FiUThsZ1l3Tlg2Wm5MaENadkhSUGU3bXhjUWZ2bkdTRk8zOWhGUzI5d0RwS2EtTGhxaXdvcUhMQmRkNGFLRnFQTi1WN3ZVZDR0aWpjbTlaclZDQmlMWkpod1B5S1FOdVEwdDZXXzN4VmdnSjZFRmo1RGhoTWhnR3ZpQVJqNmFkZlU1ZVQyekltQ1g5T1FWRWEtZU1mUV9NTDR6TGtVSUk3QkM1SUF2cWpTRFphRkJWQmVoQXgtMmJWZDlKXzZINUxRZjJpUFo1NVFhNWs1NzI4MzRTbXdGLUZYaTZXdUJFcF9NNlVyRzlPeDBXUQ?oc=5"
-  },
-  {
-   "date": "2026-12-11T13:34+05:30",
-   "ids": [
-    "incredholdings"
-   ],
-   "kind": "news",
-   "source": "Goodreturns",
-   "tags": [
-    "Subscription",
-    "GMP"
-   ],
-   "title": "InCred Holdings IPO Closes Today: GMP Drops To Zero, Retail Demand Weak; Should You Subscribe?",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONUJmczlFWS13RXFja0hjWS1JRzg1VkoxMEdDVHpUQUpXb050VWRza1U5Ukp3RTRZa1VBaThqbUstTjN1Mm5NZVMwSTZRcHVNTDMyOVk4RFJoTlJiOWROTEFicXJHN3VSbWhsNl9sc1l1VWduVFdqY3lSeHRYTkp1WkFVTGZhVDZSWW9QU0VreDdsOUI5cTlGOE5TU0RtRi0tLTQ5dFhkTGdvRHpqUVRSQzNSa25GakJndk83Yko0LXF0M2l1Q3FxSUpkZVFVZndV?oc=5"
-  },
-  {
-   "date": "2026-12-11T13:30+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Atomberg Technologies IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44SmtERXhfUnBWeFo3WElSRUFsaGNDWjBRa20xQU9BTjNMQVBQTFd5d21rYkFTYmMwcXpCX1UzZkZVWHZ6V1NvQlkxV3JtWWFETWNUbndvd2w2MHp3M0xJ?oc=5"
-  },
-  {
-   "date": "2026-12-11T13:30+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Atomberg Technologies IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5"
-  },
-  {
-   "date": "2026-12-11T13:30+05:30",
-   "ids": [
-    "oravelstays"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Oravel Stays (Oyo) IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xeUV2MS10R0IyOHRIa0NIdGwtLWhrZE1GWnhwUFd6czU5dHM4MHNjYUpFOUVUVkVDaUw3ZUMtSUY0ZndNNTlkanZnSVJVdHUxM1Q2cGRxOEs?oc=5"
-  },
-  {
-   "date": "2026-12-11T13:30+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "HDFC Sky",
-   "tags": [],
-   "title": "Atomberg Technologies IPO: Check IPO date, lot size and Price",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtQkJuSzZXazhMdUd4QzVSQXZMZEpSMmNyUWs4UmIwUnBIYkM0WGF4VUR0bTlrRDBtSHBTWHpqaXdHcHdxM3ltT0pOSmNfOW1Cb2VlRXZoWloyQnBESGc?oc=5"
-  },
-  {
-   "date": "2026-12-11T13:30+05:30",
-   "ids": [
-    "incredholdings"
-   ],
-   "kind": "news",
-   "source": "FlipItMoney",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "InCred Holdings IPO 88% subscribed on Day 3, QIBs bid nearly 3 times",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSmFpaC1SdkF5LWdSUjBMQ3JJaFcyVjU5MkdGNHN0Qy1MbE9LRkVpQktBVW9MUm1JazVZTWQxYi15YVVncF9DRWNOSXdXN29kUEtESUlnV3p4a2RsWTM4VUJscWZGaGJiVFA0NWtWSzIyVWNxazhNTFhadEphX2E0WUZLT1Z6R2FPLW84MDZOd1V6YVpyc0N1QQ?oc=5"
   }
  ]
 }
