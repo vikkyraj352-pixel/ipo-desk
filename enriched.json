@@ -157,7 +157,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-13T09:07:17+05:30",
+  "fetchedAt": "2026-12-13T11:16:21+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -215,7 +215,7 @@
   }
  },
  "carlsbergindia": {
-  "fetchedAt": "2026-12-12T10:25:22+05:30",
+  "fetchedAt": "2026-12-13T11:16:21+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -274,7 +274,45 @@
    "bookValuePerShare": 37.31,
    "eps": 9.28,
    "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2026"
+   "fy": "FY2026",
+   "peers": [
+    {
+     "eps": 8.16,
+     "evEbitda": null,
+     "name": "Allied Blenders and Distillers Limited",
+     "nav": 59.41,
+     "pb": null,
+     "pe": 101.66,
+     "ronw": 13.25
+    },
+    {
+     "eps": 45.16,
+     "evEbitda": null,
+     "name": "Radico Khaitan Limited",
+     "nav": 247.63,
+     "pb": null,
+     "pe": 103.72,
+     "ronw": 18.23
+    },
+    {
+     "eps": 24.07,
+     "evEbitda": null,
+     "name": "United Spirits Limited",
+     "nav": 116.3,
+     "pb": null,
+     "pe": 59.83,
+     "ronw": 21.73
+    },
+    {
+     "eps": 15.63,
+     "evEbitda": null,
+     "name": "United Breweries Limited",
+     "nav": 171.03,
+     "pb": null,
+     "pe": 83.31,
+     "ronw": 9.14
+    }
+   ]
   }
  },
  "encubeethicals": {
@@ -424,7 +462,7 @@
   }
  },
  "gujaratvictoryforging": {
-  "fetchedAt": "2026-12-13T09:07:17+05:30",
+  "fetchedAt": "2026-12-13T11:16:21+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -617,7 +655,7 @@
   }
  },
  "incredholdings": {
-  "fetchedAt": "2026-12-13T09:07:17+05:30",
+  "fetchedAt": "2026-12-13T11:16:21+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -823,7 +861,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-13T09:07:17+05:30",
+  "fetchedAt": "2026-12-13T11:16:21+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1025,7 +1063,7 @@
   }
  },
  "mehtahitechindustries": {
-  "fetchedAt": "2026-12-13T09:07:17+05:30",
+  "fetchedAt": "2026-12-13T11:16:21+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
