@@ -44,9 +44,13 @@ jobs:
         continue-on-error: true
         run: python scripts/update.py
 
+      - name: Sync listed IPO symbols and market prices
+        continue-on-error: true
+        run: python scripts/listing_sync.py
+
       - name: Commit data if it changed
         run: |
-          FILES="data.json history.json archive.json news.json enriched.json details/index.json"
+          FILES="data.json history.json archive.json news.json enriched.json overrides.json details/index.json"
           if [ -n "$(git status --porcelain -- $FILES)" ]; then
             git config user.name "ipo-desk-bot"
             git config user.email "ipo-desk-bot@users.noreply.github.com"
@@ -86,5 +90,3 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
-        - name: Sync listed IPO symbols and market prices
-     run: python scripts/listing_sync.py
