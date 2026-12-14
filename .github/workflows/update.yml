@@ -86,3 +86,5 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+        - name: Sync listed IPO symbols and market prices
+     run: python scripts/listing_sync.py
