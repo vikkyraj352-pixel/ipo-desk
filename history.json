@@ -815,6 +815,14 @@
     {
      "IPO Watch": 8
     }
+   ],
+   [
+    "2026-12-14T13:00+05:30",
+    8,
+    {
+     "IPO Watch": 8,
+     "Nifty Trader": 7
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -912,6 +920,14 @@
     {
      "IPO Watch": 7,
      "Nifty Trader": 0
+    }
+   ],
+   [
+    "2026-12-14T13:00+05:30",
+    7,
+    {
+     "IPO Watch": 7,
+     "Nifty Trader": 9
     }
    ]
   ],
@@ -1127,6 +1143,19 @@
      "retail": 4.94,
      "shareholder": 3.89,
      "snii": 3.89
+    }
+   ],
+   [
+    "2026-12-14T13:00+05:30",
+    11.02,
+    {
+     "bnii": 20.14,
+     "employee": 4.96,
+     "nii": 21.17,
+     "qib": 0.99,
+     "retail": 19,
+     "shareholder": 21.17,
+     "snii": 22.21
     }
    ]
   ],
@@ -1389,6 +1418,18 @@
      "shareholder": 3.71,
      "snii": 3.71
     }
+   ],
+   [
+    "2026-12-14T13:00+05:30",
+    10.24,
+    {
+     "bnii": 28.45,
+     "nii": 24.04,
+     "qib": 2.34,
+     "retail": 8.06,
+     "shareholder": 24.04,
+     "snii": 25.25
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -1540,6 +1581,18 @@
      "retail": 0.52,
      "snii": 0.12
     }
+   ],
+   [
+    "2026-12-14T13:00+05:30",
+    0.63,
+    {
+     "bnii": 0.24,
+     "employee": 6.72,
+     "nii": 0.28,
+     "qib": 0.64,
+     "retail": 1.11,
+     "snii": 0.36
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -1619,6 +1672,19 @@
      "retail": 0.07,
      "shareholder": 0.05,
      "snii": 0.05
+    }
+   ],
+   [
+    "2026-12-14T13:00+05:30",
+    0.61,
+    {
+     "bnii": 0.66,
+     "employee": 1.55,
+     "nii": 0.42,
+     "qib": 1.42,
+     "retail": 0.17,
+     "shareholder": 0.42,
+     "snii": 0.45
     }
    ]
   ],
@@ -1763,5 +1829,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-14T10:55:22+05:30"
+ "updatedAt": "2026-12-14T13:00:58+05:30"
 }

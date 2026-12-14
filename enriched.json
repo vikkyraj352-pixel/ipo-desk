@@ -157,7 +157,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-14T10:55:22+05:30",
+  "fetchedAt": "2026-12-14T13:00:58+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -203,7 +203,7 @@
    ]
   },
   "offer": {
-   "retailPercent": 10.0
+   "retailPercent": 11.06
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/atomberg-technologies-ipo-details/",
@@ -215,7 +215,7 @@
   }
  },
  "carlsbergindia": {
-  "fetchedAt": "2026-12-13T11:16:21+05:30",
+  "fetchedAt": "2026-12-14T13:00:58+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -655,7 +655,7 @@
   }
  },
  "incredholdings": {
-  "fetchedAt": "2026-12-14T10:55:22+05:30",
+  "fetchedAt": "2026-12-14T13:00:58+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -861,7 +861,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-14T10:55:22+05:30",
+  "fetchedAt": "2026-12-14T13:00:58+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -877,7 +877,7 @@
    "netWorth": [
     140.85,
     181.63,
-    293.73
+    241.15
    ],
    "pat": [
     26.61,
@@ -902,7 +902,7 @@
    "totalDebt": [
     197.02,
     264.72,
-    13.64
+    369.22
    ],
    "unit": "₹ crore (as shown by IPO Watch)",
    "years": [
@@ -1063,7 +1063,7 @@
   }
  },
  "mehtahitechindustries": {
-  "fetchedAt": "2026-12-14T10:55:22+05:30",
+  "fetchedAt": "2026-12-14T13:00:58+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1146,7 +1146,7 @@
   }
  },
  "milestonegears": {
-  "fetchedAt": "2026-12-14T10:55:22+05:30",
+  "fetchedAt": "2026-12-14T13:00:58+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [

@@ -46,16 +46,16 @@
    "note": "Announced. Dates and price band to be announced.",
    "open": "2026-12-11",
    "size": 1329.57,
-   "sub": 2.42,
+   "sub": 11.02,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 2.16,
-    "employee": 1.05,
-    "nii": 3.89,
-    "qib": 0.97,
-    "retail": 4.94,
-    "shareholder": 3.89,
-    "snii": 3.89
+    "bnii": 20.14,
+    "employee": 4.96,
+    "nii": 21.17,
+    "qib": 0.99,
+    "retail": 19,
+    "shareholder": 21.17,
+    "snii": 22.21
    },
    "url": "https://ipowatch.in/atomberg-technologies-ipo-details/"
   },
@@ -65,10 +65,10 @@
    "gmpSources": {
     "IPO Watch": 115
    },
-   "high": 0,
+   "high": 425,
    "id": "carlsbergindia",
    "lastSeen": "2026-12-14",
-   "low": 0,
+   "low": 425,
    "name": "Carlsberg India",
    "open": "2026-12-17",
    "url": "https://ipowatch.in/carlsberg-india-ipo-details/"
@@ -197,10 +197,10 @@
    "gmpSources": {
     "IPO Watch": 0
    },
-   "high": 0,
+   "high": 268,
    "id": "hotelpolotowers",
    "lastSeen": "2026-12-14",
-   "low": 0,
+   "low": 268,
    "name": "Hotel Polo Towers",
    "open": "2026-12-17",
    "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/"
@@ -287,15 +287,15 @@
    "note": "Price band reported by one tracker only. Lot size and issue size not yet published.",
    "open": "2026-12-10",
    "size": 967,
-   "sub": 1.59,
+   "sub": 10.24,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 2.38,
-    "nii": 3.71,
-    "qib": 0.07,
-    "retail": 1.97,
-    "shareholder": 3.71,
-    "snii": 3.71
+    "bnii": 28.45,
+    "nii": 24.04,
+    "qib": 2.34,
+    "retail": 8.06,
+    "shareholder": 24.04,
+    "snii": 25.25
    },
    "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/"
   },
@@ -480,30 +480,35 @@
    "note": "Lot size and issue size not yet published.",
    "open": "2026-12-11",
    "size": 3350,
-   "sub": 0.44,
+   "sub": 0.63,
    "subNote": "From Chittorgarh subscription",
    "subs": {
-    "bnii": 0.16,
-    "employee": 3.34,
-    "nii": 0.15,
-    "qib": 0.55,
-    "retail": 0.52,
-    "snii": 0.12
+    "bnii": 0.24,
+    "employee": 6.72,
+    "nii": 0.28,
+    "qib": 0.64,
+    "retail": 1.11,
+    "snii": 0.36
    },
    "url": "https://ipowatch.in/oravel-stays-ipo-details/"
   },
   {
+   "allot": "2026-12-21",
    "close": "2026-12-18",
    "gmp": 8,
    "gmpSources": {
-    "IPO Watch": 8
+    "IPO Watch": 8,
+    "Nifty Trader": 7
    },
    "high": 72,
    "id": "sillvertonindustries",
    "lastSeen": "2026-12-14",
+   "list": "2026-12-23",
+   "lot": 208,
    "low": 72,
    "name": "Sillverton Industries",
    "open": "2026-12-16",
+   "size": 425,
    "url": "https://ipowatch.in/sillverton-industries-ipo-details/"
   },
   {
@@ -524,16 +529,16 @@
    "name": "Social Worth Technologies",
    "open": "2026-12-10",
    "size": 1418.81,
-   "sub": 0.39,
+   "sub": 0.61,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 0.06,
-    "employee": 1.14,
-    "nii": 0.05,
-    "qib": 1.2,
-    "retail": 0.07,
-    "shareholder": 0.05,
-    "snii": 0.05
+    "bnii": 0.66,
+    "employee": 1.55,
+    "nii": 0.42,
+    "qib": 1.42,
+    "retail": 0.17,
+    "shareholder": 0.42,
+    "snii": 0.45
    },
    "url": "https://ipowatch.in/social-worth-technologies-ipo-details/"
   },
@@ -543,7 +548,7 @@
    "gmp": 7,
    "gmpSources": {
     "IPO Watch": 7,
-    "Nifty Trader": 0
+    "Nifty Trader": 9
    },
    "high": 110,
    "id": "svatantramicrofin",
@@ -653,10 +658,10 @@
    "gmpSources": {
     "IPO Watch": 0
    },
-   "high": 0,
+   "high": 153,
    "id": "ujinpharma",
    "lastSeen": "2026-12-14",
-   "low": 0,
+   "low": 153,
    "name": "Ujin Pharma",
    "open": "2026-12-17",
    "url": "https://ipowatch.in/ujin-pharma-ipo-details/"
@@ -694,5 +699,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-14T10:55:22+05:30"
+ "updatedAt": "2026-12-14T13:00:58+05:30"
 }
