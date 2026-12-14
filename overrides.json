@@ -1,1 +1,35 @@
-{}
+{
+  "crystalcropprotection": {
+    "symbol": "CRYSTALCP.BO"
+  },
+  "encubeethicals": {
+    "symbol": "ENCUBE.NS"
+  },
+  "foodlinkfbholdings": {
+    "symbol": "FOODLINK.NS"
+  },
+  "gujaratvictoryforging": {
+    "symbol": "GUJVICTORY.NS"
+  },
+  "integrismedtech": {
+    "symbol": "INTEGRIS.NS"
+  },
+  "mahanadicoalfields": {
+    "symbol": "MAHACOAL.BO"
+  },
+  "matangirubber": {
+    "symbol": "MATANGI.NS"
+  },
+  "monomarkengineering": {
+    "symbol": "MONOMARK.NS"
+  },
+  "swarababyproducts": {
+    "symbol": "SWARA.NS"
+  },
+  "tmctransformers": {
+    "symbol": "TMCINDIA.NS"
+  },
+  "travelstacktech": {
+    "symbol": "TRAVELPLUS.NS"
+  }
+}
