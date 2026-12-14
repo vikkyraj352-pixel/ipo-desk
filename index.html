@@ -235,27 +235,6 @@ h1 span { color: var(--accent); }
   font: 700 12.5px var(--f-body);
 }
 
-/* ---- Market Pulse 4-Card Summary ---- */
-.pulse-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
-}
-.p-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 14px 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  transition: border-color 0.18s ease, transform 0.18s ease;
-}
-.p-card:hover { border-color: var(--border-hi); transform: translateY(-1px); }
-.p-card .pk { font: 600 11.5px var(--f-body); color: var(--muted); }
-.p-card .pv { font: 700 22px/1.15 var(--f-num); color: var(--fg); }
-.p-card .ps { font-size: 12px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
 /* ---- Panels & Cards ---- */
 .panel {
   background: var(--surface);
@@ -696,7 +675,6 @@ h1 span { color: var(--accent); }
 }
 @media (max-width: 899px) {
   .cols { grid-template-columns: minmax(0, 1fr); }
-  .pulse-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .buzz-grid { grid-template-columns: minmax(0, 1fr); }
   .topbar-wrap { position: static; margin-inline: 0; padding-inline: 0; background: transparent; backdrop-filter: none; border-bottom: 0; }
   .tools { margin-left: 0; width: 100%; }
@@ -745,7 +723,6 @@ h1 span { color: var(--accent); }
 
   <main id="home" class="stack">
     <div id="openSpotlight"></div>
-    <div id="marketPulse" class="pulse-grid" aria-label="Market summary"></div>
 
     <section class="panel flush">
       <div class="sect-h">
@@ -775,7 +752,7 @@ h1 span { color: var(--accent); }
     <section class="panel">
       <div class="sect-h">
         <h2 class="lab">Social &amp; Forum Buzz · Reddit, X, Instagram, Facebook &amp; Quora</h2>
-        <span class="sub">Summarized internet sentiment meter + direct community discussion links for each active IPO</span>
+        <span class="sub" id="buzzSub">Showing summarized sentiment &amp; community discussions for open IPOs</span>
       </div>
       <div id="socialBuzz"></div>
     </section>
@@ -972,22 +949,6 @@ function renderMeta() {
 }
 
 /* ---- Home: GMP tracker ---- */
-function renderPulse() {
-  const el = document.getElementById('marketPulse');
-  if (!el) return;
-  const openList = IPOS.filter((i) => statusOf(i) === 'open');
-  const upList = IPOS.filter((i) => ['upcoming', 'pipeline'].includes(statusOf(i)));
-  const withGmp = openList.filter((i) => gmpPct(i) != null);
-  const avgGmp = withGmp.length ? withGmp.reduce((s, i) => s + gmpPct(i), 0) / withGmp.length : null;
-  const topSub = IPOS.filter((i) => i.sub != null && statusOf(i) === 'open').sort((a, b) => b.sub - a.sub)[0];
-  const rhpCount = DETAIL_IDS.length;
-  el.innerHTML = `
-    <div class="p-card"><span class="pk">Open for Bidding</span><span class="pv up">${openList.length}</span><span class="ps">${openList.length ? openList.map((x) => short(x.name)).join(', ') : 'No live issues today'}</span></div>
-    <div class="p-card"><span class="pk">Upcoming Mainboard</span><span class="pv" style="color:var(--amber)">${upList.length}</span><span class="ps">${upList.length ? 'Next: ' + short(upList[0].name) : 'Pipeline updating'}</span></div>
-    <div class="p-card"><span class="pk">Avg Open GMP %</span><span class="pv ${avgGmp == null ? '' : dirCls(avgGmp)}">${avgGmp == null ? '—' : pctS(avgGmp, 1)}</span><span class="ps">${withGmp.length} quoted open issue${withGmp.length === 1 ? '' : 's'}</span></div>
-    <div class="p-card"><span class="pk">${topSub ? 'Highest Demand' : 'Official RHP Verified'}</span><span class="pv" style="color:var(--cyan)">${topSub ? topSub.sub.toFixed(2) + 'x' : rhpCount}</span><span class="ps">${topSub ? short(topSub.name) : 'Prospectus files synced'}</span></div>`;
-}
-
 function renderFilters() {
   const counts = { all: IPOS.length, watch: watch.size, open: 0, upcoming: 0, closed: 0, listed: 0 };
   IPOS.forEach((i) => { const g = GROUP[statusOf(i)]; if (g in counts) counts[g]++; });
@@ -1646,13 +1607,25 @@ function tabNews(i) {
 }
 function renderSocialBuzz() {
   const el = document.getElementById('socialBuzz');
+  const subEl = document.getElementById('buzzSub');
   if (!el) return;
-  const active = IPOS.filter((i) => ['open', 'upcoming', 'pipeline', 'awaiting'].includes(statusOf(i)))
-    .sort((a, b) => (gmpPct(b) ?? -999) - (gmpPct(a) ?? -999))
-    .slice(0, 8);
+
+  const filterLabels = {
+    open: 'open',
+    upcoming: 'upcoming',
+    closed: 'closed',
+    listed: 'recently listed',
+    watch: 'watchlisted',
+    all: 'tracked'
+  };
+  if (subEl) {
+    subEl.textContent = `Showing summarized sentiment & community discussions for ${filterLabels[filter] || 'selected'} IPOs`;
+  }
+
+  const active = visible().slice(0, 12);
 
   if (!active.length) {
-    el.innerHTML = '<div class="empty-s">No active or upcoming mainboard IPOs to track social buzz right now.</div>';
+    el.innerHTML = `<div class="empty-s">No ${filterLabels[filter] || 'matching'} mainboard IPOs to show social buzz for right now.</div>`;
     return;
   }
 
@@ -1666,7 +1639,6 @@ function renderSocialBuzz() {
     const redditDiscussions = allItems.filter((n) => (n.ids || []).includes(i.id) && (n.kind === 'discussion' || /reddit\.com/i.test(n.url || '')));
     const relatedAll = allItems.filter((n) => (n.ids || []).includes(i.id));
 
-    // Compute summarized positivity vs negativity % from GMP, subscription, RHP pros/cons & forum headlines
     let posPts = 50, negPts = 50;
     const gp = gmpPct(i);
     if (gp != null) {
@@ -1914,12 +1886,23 @@ async function route() {
     else renderNewsPage();
   } catch (e) { console.error(e); page.innerHTML = '<a class="crumb" href="#/">← All IPOs</a><div class="empty">Could not draw this page.</div>'; }
 }
-function onHash() { route(); window.scrollTo(0, 0); }
+let prevRouteBase = '';
+function onHash() {
+  const parts = (location.hash || '#/').replace(/^#\/?/, '').split('/').filter(Boolean);
+  const base = parts[0] === 'ipo' && parts[1] ? 'ipo/' + parts[1] : (parts[0] || 'home');
+  const switchedPage = base !== prevRouteBase;
+  prevRouteBase = base;
+  route().then(() => {
+    if (switchedPage) {
+      window.scrollTo(0, 0);
+    }
+  });
+}
 
 function refresh() {
   TODAY = todayIST();
   const typing = document.activeElement && document.activeElement.closest && document.activeElement.closest('#page') && /INPUT/.test(document.activeElement.tagName);
-  for (const f of [renderMeta, renderSpotlight, renderPulse, renderHome, renderSocialBuzz, initAssistant, route]) { if (typing && f === route) continue; try { f(); } catch (e) { console.error(e); } }
+  for (const f of [renderMeta, renderSpotlight, renderHome, renderSocialBuzz, initAssistant, route]) { if (typing && f === route) continue; try { f(); } catch (e) { console.error(e); } }
 }
 
 async function load() {
@@ -1969,12 +1952,12 @@ document.addEventListener('click', (e) => {
   if (e.target.closest('#aiclose')) { document.getElementById('aipanel').hidden = true; document.getElementById('aiopen').hidden = false; return; }
   const aq = e.target.closest('[data-aiq]'); if (aq) { askAI(aq.dataset.aiq); return; }
   const f = e.target.closest('[data-filter]');
-  if (f) { filter = f.dataset.filter; renderHome(); return; }
+  if (f) { filter = f.dataset.filter; renderHome(); renderSocialBuzz(); return; }
   const s = e.target.closest('[data-star]');
   if (s) { const id = s.dataset.star; watch.has(id) ? watch.delete(id) : watch.add(id); saveWatch(); renderHome(); route(); }
 });
 document.addEventListener('input', (e) => {
-  if (e.target.id === 'q') { query = e.target.value.trim().toLowerCase(); renderHome(); }
+  if (e.target.id === 'q') { query = e.target.value.trim().toLowerCase(); renderHome(); renderSocialBuzz(); }
   else if (e.target.id === 'nq') { newsQ = e.target.value.trim(); renderNewsResults(); }
   else if (e.target.id === 'hq') { HF.q = e.target.value.trim(); renderHistoryResults(); }
   else if (e.target.closest && e.target.closest('[data-calc]')) calcUpdate(e.target.closest('[data-calc]'));
@@ -1982,7 +1965,7 @@ document.addEventListener('input', (e) => {
 document.addEventListener('change', (e) => { const k = e.target.dataset && e.target.dataset.hf; if (k) { HF[k] = e.target.value; renderHistoryResults(); } });
 document.addEventListener('submit', (e) => { if (e.target.id === 'aiform') { e.preventDefault(); const q = document.getElementById('aiq'); askAI(q.value); q.value = ''; } });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const p = document.getElementById('aipanel'); if (p && !p.hidden) { p.hidden = true; document.getElementById('aiopen').hidden = false; } } });
-document.getElementById('sort').addEventListener('change', (e) => { sortBy = e.target.value; renderHome(); });
+document.getElementById('sort').addEventListener('change', (e) => { sortBy = e.target.value; renderHome(); renderSocialBuzz(); });
 
 /* ---- Install as an app ---- */
 let deferredInstall = null;
