@@ -7,6 +7,13 @@
     {
      "IPO Watch": 0
     }
+   ],
+   [
+    "2026-12-14T18:15+05:30",
+    200,
+    {
+     "IPO Watch": 200
+    }
    ]
   ],
   "applcontainers": [
@@ -343,6 +350,16 @@
     {
      "IPO Track": 3,
      "IPO Watch": 0.6,
+     "InvestorGain": 2.5,
+     "Nifty Trader": 2.5
+    }
+   ],
+   [
+    "2026-12-14T18:15+05:30",
+    0.5,
+    {
+     "IPO Track": 3,
+     "IPO Watch": 0.5,
      "InvestorGain": 2.5,
      "Nifty Trader": 2.5
     }
@@ -1220,6 +1237,19 @@
      "shareholder": 38.91,
      "snii": 38.9
     }
+   ],
+   [
+    "2026-12-14T18:15+05:30",
+    15.74,
+    {
+     "bnii": 39.63,
+     "employee": 7.42,
+     "nii": 38.99,
+     "qib": 1.08,
+     "retail": 30.67,
+     "shareholder": 38.99,
+     "snii": 38.99
+    }
    ]
   ],
   "crystalcropprotection": [
@@ -1728,6 +1758,18 @@
      "retail": 1.45,
      "snii": 0.62
     }
+   ],
+   [
+    "2026-12-14T18:15+05:30",
+    0.87,
+    {
+     "bnii": 0.35,
+     "employee": 8.33,
+     "nii": 0.44,
+     "qib": 0.89,
+     "retail": 1.46,
+     "snii": 0.63
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -2003,5 +2045,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-14T17:29:43+05:30"
+ "updatedAt": "2026-12-14T18:15:09+05:30"
 }
