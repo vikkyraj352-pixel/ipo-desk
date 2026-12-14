@@ -1,10 +1,11 @@
 """Automatically discover, download, and extract official RHP / DRHP data for mainboard IPOs.
 
 Discovers official prospectus PDFs (prioritizing RHP, falling back to DRHP/UDRHP) via:
-  1. IPO Watch details & GMP pages (extracts RHP / DRHP button links matching the issue)
+  1. IPO Watch details & GMP pages (strictly matching company tokens on link/context/PDF)
   2. SEBI Public Issues server-side search for RHP (smid=11) and DRHP (smid=10)
-Extracts restated financials (normalized to Rs. crore), valuation KPIs, objects of the issue,
-strengths, and risks, and writes details/<id>.json.
+Verifies the downloaded PDF's cover pages actually belong to the target company before
+extracting restated financials (normalized to Rs. crore), valuation KPIs, objects of the
+issue, strengths, and risks into details/<id>.json.
 """
 from __future__ import annotations
 
@@ -159,7 +160,6 @@ def _extract_pdf_from_sebi_page(sebi_page_url: str, tokens: list[str]) -> str | 
         if full_pdf not in candidates and not _is_non_prospectus(full_pdf):
             candidates.append(full_pdf)
 
-    # Prefer a PDF whose filename matches the company tokens
     for c in candidates:
         if name_matches(c, tokens):
             return c
@@ -216,15 +216,23 @@ def _search_sebi_for_company(tokens: list[str]) -> tuple[str | None, str | None]
 
 
 def _extract_prospectus_from_ipowatch(iw_url: str, tokens: list[str]) -> tuple[str | None, str | None]:
-    """Parse IPO Watch details/GMP page for RHP/DRHP link belonging to this specific IPO."""
+    """Parse IPO Watch details/GMP page for RHP/DRHP link strictly matching this company."""
     try:
         html = http_get_text(iw_url, timeout=25, referer="https://ipowatch.in/")
     except Exception:
         return None, None
 
     soup = BeautifulSoup(html, "html.parser")
-    # Scope to main article content so sidebar/trending IPO widgets are never picked up!
-    article = soup.find("article") or soup.find("div", class_=re.compile(r"entry-content|post-content|td-post-content")) or soup
+    # Verify the page title itself matches the target company
+    h1 = soup.find("h1")
+    if h1 and not name_matches(h1.get_text(" ", strip=True), tokens):
+        return None, None
+
+    article = (
+        soup.find("div", class_=re.compile(r"entry-content|post-content|td-post-content"))
+        or soup.find("article")
+        or soup
+    )
 
     rhp_links: list[str] = []
     drhp_links: list[str] = []
@@ -239,12 +247,24 @@ def _extract_prospectus_from_ipowatch(iw_url: str, tokens: list[str]) -> tuple[s
         if _is_non_prospectus(href, txt):
             continue
 
+        # Check surrounding table row / paragraph text so we never grab a "Related IPOs" table row
+        parent = a.find_parent(["tr", "p", "li", "div"])
+        parent_txt = parent.get_text(" ", strip=True) if parent else ""
+        # If the parent container names a different IPO without naming ours, skip it
+        if len(parent_txt) < 260 and "ipo" in parent_txt.lower() and not name_matches(parent_txt, tokens):
+            continue
+
         is_rhp_btn = low_txt in ("rhp", "download rhp", "red herring prospectus", "rhp pdf") or (
             re.search(r"\brhp\b", low_txt) and "drhp" not in low_txt
         )
         is_drhp_btn = low_txt in ("drhp", "download drhp", "draft red herring prospectus", "drhp pdf", "udrhp") or bool(
             re.search(r"\bu?drhp\b", low_txt)
         )
+
+        # If the URL is a direct .pdf, require its filename to match the company tokens unless it's a numeric SEBI attachdoc
+        if low_href.endswith(".pdf") and not re.search(r"/\d{10,}\.pdf$", low_href):
+            if not name_matches(low_href, tokens):
+                continue
 
         if is_rhp_btn:
             rhp_links.append(href)
@@ -253,7 +273,6 @@ def _extract_prospectus_from_ipowatch(iw_url: str, tokens: list[str]) -> tuple[s
         elif low_href.endswith(".pdf") and any(
             dom in low_href for dom in ("sebi.gov.in", "nseindia.com", "bseindia.com")
         ):
-            # Only accept direct PDFs if the URL itself matches the company tokens
             if name_matches(low_href, tokens):
                 if "drhp" in low_href or "draft" in low_href:
                     drhp_links.append(href)
@@ -302,13 +321,11 @@ def find_prospectus_pdf_url(issue: dict, enrich_entry: dict) -> tuple[str | None
     if not tokens:
         return None, None
 
-    # 1. Check IPO Watch article body (ignoring sidebar widgets)
     for iw_url in _build_ipowatch_slugs(issue, enrich_entry):
         pdf_link, label = _extract_prospectus_from_ipowatch(iw_url, tokens)
         if pdf_link:
             return pdf_link, label
 
-    # 2. Query SEBI server-side search directly for RHP (smid=11) then DRHP (smid=10)
     pdf_link, label = _search_sebi_for_company(tokens)
     if pdf_link:
         return pdf_link, label
@@ -340,23 +357,35 @@ def detect_unit_multiplier(text: str) -> tuple[float, str]:
 
 
 def extract_prospectus_data(pdf_bytes: bytes, issue: dict, doc_label: str) -> dict | None:
-    """Scan RHP/DRHP PDF pages for Restated Financials, KPIs, Objects of Issue, and Risk Factors."""
+    """Verify PDF belongs to the target company, then scan for Financials, KPIs, and Pros/Cons."""
     reader = PdfReader(io.BytesIO(pdf_bytes))
     num_pages = len(reader.pages)
 
     if num_pages < 15:
         return None
 
-    front_texts = []
-    basis_texts = []
-    scan_limit = min(num_pages, 200)
+    tokens = clean_company_tokens(issue.get("name", ""))
+    cover_texts = []
+    for idx in range(min(num_pages, 5)):
+        try:
+            cover_texts.append(reader.pages[idx].extract_text() or "")
+        except Exception:
+            pass
+    cover_blob = "\n".join(cover_texts)
+    if len(cover_blob.strip()) >= 200 and tokens and not name_matches(cover_blob, tokens):
+        print(f"  Skipping PDF: cover page does not match '{issue['name']}'.")
+        return None
 
-    for idx in range(scan_limit):
+    front_texts = list(cover_texts)
+    basis_texts = []
+    scan_limit = min(num_pages, 240)
+
+    for idx in range(len(cover_texts), scan_limit):
         try:
             txt = reader.pages[idx].extract_text() or ""
         except Exception:
             txt = ""
-        if idx < 110:
+        if idx < 130:
             front_texts.append(txt)
         low = txt.lower()
         if "basis for issue price" in low or "basis for the issue price" in low or "key performance indicators" in low:
@@ -402,6 +431,7 @@ def _extract_summary_financials(pages: list[str], doc_label: str) -> dict | None
             "summary of financial information" in low
             or "summary financial information" in low
             or "restated consolidated" in low
+            or "restated standalone" in low
             or "restated financial information" in low
             or "restated summary" in low
         ) and ("total income" in low or "revenue from operations" in low):
@@ -414,7 +444,7 @@ def _extract_summary_financials(pages: list[str], doc_label: str) -> dict | None
     lines = [re.sub(r"\s+", " ", ln).strip() for ln in target_chunk.splitlines() if ln.strip()]
 
     years_found = []
-    for ln in lines[:35]:
+    for ln in lines[:40]:
         yrs = re.findall(r"(?:March\s+31,\s*|31\s+March\s+|FY\s*['-]?)(\d{2,4})", ln, flags=re.I)
         norm_yrs = []
         for y in yrs:
@@ -451,7 +481,12 @@ def _extract_summary_financials(pages: list[str], doc_label: str) -> dict | None
         return None
 
     rev = find_row(r"revenue from operations", r"total income")
-    pat = find_row(r"profit\s*/?\s*\(?loss\)?\s+for the (?:year|period)", r"profit after tax", r"restated profit")
+    pat = find_row(
+        r"profit\s*/?\s*\(?loss\)?\s+for the (?:year|period)",
+        r"profit after tax",
+        r"restated profit",
+        r"profit/\s*\(loss\)\s+after tax",
+    )
     if not rev or not pat:
         return None
 
@@ -507,20 +542,62 @@ def _extract_basis_kpis(text: str, doc_label: str) -> dict | None:
     }
 
 
+def _condense_business_summary(raw: str) -> str | None:
+    """Condense extracted RHP/DRHP business text into a crisp 2-4 sentence summary (1-8 lines)."""
+    if not raw:
+        return None
+    txt = re.sub(r"\bPage\s+\d+\s+of\s+\d+\b", " ", raw, flags=re.I)
+    txt = re.sub(r"\s+", " ", txt).strip()
+    txt = re.sub(
+        r"^(?:Overview of our Business|Our Business|Business Overview|Summary of Business|Summary of our Business|Primary Business|Overview)\s*[:\-–]?\s*",
+        "",
+        txt,
+        flags=re.I,
+    )
+
+    sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", txt)
+    picked: list[str] = []
+    total_len = 0
+    for s in sentences:
+        s = s.strip()
+        if len(s) < 35:
+            continue
+        if "..." in s or re.search(r"\b\d{2,3}\s*$", s):
+            continue
+        if total_len + len(s) > 540 and picked:
+            break
+        picked.append(s)
+        total_len += len(s) + 1
+        if len(picked) >= 4:
+            break
+
+    summary = " ".join(picked).strip()
+    if len(summary) < 60:
+        summary = txt[:520].rsplit(" ", 1)[0].strip()
+        if summary and not summary.endswith("."):
+            summary += "."
+    return summary if len(summary) >= 50 else None
+
+
 def _extract_narrative_sections(text: str) -> tuple[str | None, dict | None]:
     disclosed: dict = {}
     biz = None
 
-    m_biz = re.search(
-        r"(?:Overview of our Business|Our Business|Business Overview|Summary of Business)\s*\n+(.{120,950}?)(?:\n[A-Z][A-Z\s]{6,}\n|\n\d+\.)",
-        text,
-        re.S,
-    )
-    if m_biz:
-        biz = re.sub(r"\s+", " ", m_biz.group(1)).strip()[:850]
+    biz_patterns = [
+        r"(?:Overview of our Business|Our Business|Business Overview|Summary of Business|Summary of our Business)\s*\n+(.{140,1800}?)(?:\n[A-Z][A-Z\s]{6,}\n|\n\d+\.)",
+        r"(?:SECTION\s+II\s*[-–:]?\s*SUMMARY\s+OF\s+OFFER\s+DOCUMENT|SUMMARY\s+OF\s+OFFER\s+DOCUMENT)[\s\S]{0,650}?(?:Primary\s+Business|Overview\s+of\s+Business|Business\s+Overview)\s*\n+(.{140,1800}?)(?:\n[A-Z][A-Z\s]{6,}\n)",
+        r"(?:We are|Our Company is|The Company is)\s+(?:one of|a leading|an Indian|engaged in|incorporated|the Indian subsidiary)[^\n]{60,1200}",
+    ]
+    for pat in biz_patterns:
+        m_biz = re.search(pat, text, re.S)
+        if m_biz:
+            raw_candidate = m_biz.group(1) if m_biz.lastindex else m_biz.group(0)
+            biz = _condense_business_summary(raw_candidate)
+            if biz:
+                break
 
     def extract_bullets(heading_rx: str) -> list[str]:
-        m = re.search(heading_rx + r"\s*\n+(.{150,3500}?)(?:\n[A-Z][A-Z\s]{8,}\n|\Z)", text, re.I | re.S)
+        m = re.search(heading_rx + r"\s*\n+(.{150,4000}?)(?:\n[A-Z][A-Z\s]{8,}\n|\Z)", text, re.I | re.S)
         if not m:
             return []
         block = m.group(1)
@@ -558,12 +635,22 @@ def main() -> None:
     today = dt.datetime.now(IST).date().isoformat()
     ipos = data.get("ipos", [])
 
+    def _needs_extract(iid: str) -> bool:
+        p = DETAILS_DIR / f"{iid}.json"
+        if not p.exists():
+            return True
+        try:
+            existing = json.loads(p.read_text(encoding="utf-8"))
+            return not bool((existing.get("business") or "").strip())
+        except Exception:
+            return True
+
     candidates = sorted(
         [
             i
             for i in ipos
             if i.get("id")
-            and not (DETAILS_DIR / f"{i['id']}.json").exists()
+            and _needs_extract(i["id"])
             and (not i.get("list") or i["list"] >= today)
         ],
         key=lambda x: (0 if (x.get("open") and x["open"] <= today <= (x.get("close") or today)) else 1, x.get("open") or "9999"),
@@ -608,6 +695,12 @@ def main() -> None:
             **extracted,
         }
         out_file = DETAILS_DIR / f"{iid}.json"
+        if out_file.exists():
+            try:
+                prev = json.loads(out_file.read_text(encoding="utf-8"))
+                payload = {**prev, **{k: v for k, v in payload.items() if v}}
+            except Exception:
+                pass
         out_file.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"  Saved {doc_label} data to {out_file.name} ({list(extracted.keys())}).")
         saved_count += 1
