@@ -1194,6 +1194,19 @@
      "shareholder": 28.67,
      "snii": 29.06
     }
+   ],
+   [
+    "2026-12-14T15:32+05:30",
+    17.61,
+    {
+     "bnii": 33.95,
+     "employee": 6.65,
+     "nii": 33.99,
+     "qib": 1.35,
+     "retail": 27.1,
+     "shareholder": 33.99,
+     "snii": 34.55
+    }
    ]
   ],
   "crystalcropprotection": [
@@ -1479,6 +1492,18 @@
      "shareholder": 35.83,
      "snii": 36.79
     }
+   ],
+   [
+    "2026-12-14T15:32+05:30",
+    35.31,
+    {
+     "bnii": 74.68,
+     "nii": 49.46,
+     "qib": 52.71,
+     "retail": 13.51,
+     "shareholder": 49.46,
+     "snii": 53
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -1654,6 +1679,18 @@
      "retail": 1.23,
      "snii": 0.44
     }
+   ],
+   [
+    "2026-12-14T15:32+05:30",
+    0.76,
+    {
+     "bnii": 0.29,
+     "employee": 7.78,
+     "nii": 0.36,
+     "qib": 0.77,
+     "retail": 1.33,
+     "snii": 0.51
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -1759,6 +1796,19 @@
      "retail": 0.21,
      "shareholder": 0.6,
      "snii": 0.62
+    }
+   ],
+   [
+    "2026-12-14T15:32+05:30",
+    2.19,
+    {
+     "bnii": 2.49,
+     "employee": 1.85,
+     "nii": 0.95,
+     "qib": 5.83,
+     "retail": 0.31,
+     "shareholder": 0.95,
+     "snii": 1.07
     }
    ]
   ],
@@ -1903,5 +1953,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-14T14:23:18+05:30"
+ "updatedAt": "2026-12-14T15:32:37+05:30"
 }

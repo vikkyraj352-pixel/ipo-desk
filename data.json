@@ -46,16 +46,16 @@
    "note": "Announced. Dates and price band to be announced.",
    "open": "2026-12-11",
    "size": 1329.57,
-   "sub": 14.89,
+   "sub": 17.61,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 27.63,
-    "employee": 5.87,
-    "nii": 28.67,
-    "qib": 1.25,
-    "retail": 23.79,
-    "shareholder": 28.67,
-    "snii": 29.06
+    "bnii": 33.95,
+    "employee": 6.65,
+    "nii": 33.99,
+    "qib": 1.35,
+    "retail": 27.1,
+    "shareholder": 33.99,
+    "snii": 34.55
    },
    "url": "https://ipowatch.in/atomberg-technologies-ipo-details/"
   },
@@ -287,15 +287,15 @@
    "note": "Price band reported by one tracker only. Lot size and issue size not yet published.",
    "open": "2026-12-10",
    "size": 967,
-   "sub": 17.7,
+   "sub": 35.31,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 46.14,
-    "nii": 35.83,
-    "qib": 11.69,
-    "retail": 10.81,
-    "shareholder": 35.83,
-    "snii": 36.79
+    "bnii": 74.68,
+    "nii": 49.46,
+    "qib": 52.71,
+    "retail": 13.51,
+    "shareholder": 49.46,
+    "snii": 53
    },
    "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/"
   },
@@ -480,15 +480,15 @@
    "note": "Lot size and issue size not yet published.",
    "open": "2026-12-11",
    "size": 3350,
-   "sub": 0.7,
+   "sub": 0.76,
    "subNote": "From Chittorgarh subscription",
    "subs": {
-    "bnii": 0.26,
-    "employee": 7.29,
-    "nii": 0.32,
-    "qib": 0.71,
-    "retail": 1.23,
-    "snii": 0.44
+    "bnii": 0.29,
+    "employee": 7.78,
+    "nii": 0.36,
+    "qib": 0.77,
+    "retail": 1.33,
+    "snii": 0.51
    },
    "url": "https://ipowatch.in/oravel-stays-ipo-details/"
   },
@@ -529,16 +529,16 @@
    "name": "Social Worth Technologies",
    "open": "2026-12-10",
    "size": 1418.81,
-   "sub": 1.49,
+   "sub": 2.19,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 1.24,
-    "employee": 1.65,
-    "nii": 0.6,
-    "qib": 4.07,
-    "retail": 0.21,
-    "shareholder": 0.6,
-    "snii": 0.62
+    "bnii": 2.49,
+    "employee": 1.85,
+    "nii": 0.95,
+    "qib": 5.83,
+    "retail": 0.31,
+    "shareholder": 0.95,
+    "snii": 1.07
    },
    "url": "https://ipowatch.in/social-worth-technologies-ipo-details/"
   },
@@ -699,5 +699,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-14T14:23:18+05:30"
+ "updatedAt": "2026-12-14T15:32:37+05:30"
 }
