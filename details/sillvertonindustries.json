@@ -1,17 +1,17 @@
 {
   "id": "sillvertonindustries",
   "name": "Sillverton Industries",
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-14",
   "sources": [
     {
-      "label": "SEBI RHP Filing",
+      "label": "Official RHP",
       "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sillverton%20Industries%20Limited-p_p.pdf"
     }
   ],
   "valuation": {
     "eps": 6.0,
     "bookValuePerShare": null,
-    "epsBasis": "Extracted from official RHP (Basis for Issue Price)"
+    "epsBasis": "Extracted from Official RHP (Basis for Issue Price)"
   },
   "prosCons": {
     "disclosed": {
@@ -25,5 +25,46 @@
         "The Offer comprises of a Fresh Issue of [●] Equity Shares, aggregating up to ₹ 2,558.00 million by our Company and an Offer for Sale of up to 23,500,000 Equity Shares, aggregating to ₹ [●] million by the Selling Shareholders. See “The Offer” on page 69 of the Red Herring Prospectus. Our Company proposes to utilise the Net Proceeds of the Fresh Issue towards funding the following objects: Sr. No. Particulars"
       ]
     }
-  }
+  },
+  "financials": {
+    "unit": "₹ crore (from prospectus)",
+    "basis": "Restated figures extracted from Official RHP",
+    "years": [
+      "FY2024",
+      "FY2026"
+    ],
+    "revenue": [
+      -1.0,
+      6395.3
+    ],
+    "pat": [
+      -4.0,
+      755.41
+    ],
+    "ebitda": [
+      -2.0,
+      1305.84
+    ],
+    "netWorth": [
+      -8.0,
+      6126.04
+    ],
+    "totalDebt": [
+      -7.0,
+      4375.47
+    ],
+    "eps": [
+      -6.0,
+      3.08
+    ],
+    "roe": [
+      -9.0,
+      12.33
+    ],
+    "roce": [
+      -10.0,
+      11.44
+    ]
+  },
+  "business": "Our Company is engaged in manufacturing and marketing of eco-friendly specialty paper and our comprehensive range of"
 }

@@ -1,17 +1,17 @@
 {
   "id": "applcontainers",
   "name": "Appl Containers",
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-14",
   "sources": [
     {
-      "label": "SEBI RHP Filing",
+      "label": "Official RHP",
       "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
     }
   ],
   "valuation": {
     "eps": null,
     "bookValuePerShare": 19.0,
-    "epsBasis": "Extracted from official RHP (Basis for Issue Price)"
+    "epsBasis": "Extracted from Official RHP (Basis for Issue Price)"
   },
   "prosCons": {
     "disclosed": {
