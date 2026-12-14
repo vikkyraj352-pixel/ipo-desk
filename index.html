@@ -571,6 +571,38 @@ h1 span { color: var(--accent); }
 .tl .now .dot { background: var(--amber); border-color: var(--amber); }
 .tl .when { font: 500 13px var(--f-num); }
 
+.biz-brief {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 11px;
+  padding: 13px 16px;
+  margin-bottom: 18px;
+}
+.biz-brief-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.biz-src {
+  font: 600 10.5px var(--f-body);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.biz-brief-txt {
+  margin: 0;
+  color: var(--fg);
+  font-size: 13.5px;
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-line-clamp: 8;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; margin: 0; }
 .facts div { min-width: 0; overflow-wrap: anywhere; background: var(--bg2); padding: 9px 12px; border-radius: 9px; border: 1px solid var(--border); }
 .facts dt { color: var(--muted); font: 600 11px var(--f-body); }
@@ -1110,7 +1142,17 @@ const TABS = [['overview', 'Overview'], ['gmp', 'GMP'], ['subscription', 'Subscr
 
 function tabOverview(i) {
   const m = minInvest(i), lad = ladder(i), subBox = overviewSubBlock(i);
-  return `<div class="cols">
+  const d = D(i.id);
+  const rawBiz = (d && d.business ? String(d.business).trim() : '') || (i.note ? String(i.note).trim() : '');
+  const isRhpBiz = !!(d && d.business && !(d._origin && d._origin.prosCons === 'third'));
+  const bizCard = rawBiz ? `<div class="biz-brief">
+    <div class="biz-brief-head">
+      <span class="lab2" style="margin:0">About ${esc(short(i.name))}</span>
+      <span class="biz-src">${isRhpBiz ? 'From Official RHP' : 'Company Summary'}</span>
+    </div>
+    <p class="biz-brief-txt">${esc(rawBiz)}</p>
+  </div>` : '';
+  return `${bizCard}<div class="cols">
     <div class="col">
       <div><h3 class="lab2">Timeline</h3>${timeline(i)}</div>
       <dl class="facts">
