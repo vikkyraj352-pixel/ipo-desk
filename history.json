@@ -129,6 +129,14 @@
      "IPO Watch": 55,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-14T14:23+05:30",
+    62,
+    {
+     "IPO Watch": 62,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "carlsbergindia": [
@@ -144,6 +152,13 @@
     115,
     {
      "IPO Watch": 115
+    }
+   ],
+   [
+    "2026-12-14T14:23+05:30",
+    120,
+    {
+     "IPO Watch": 120
     }
    ]
   ],
@@ -896,6 +911,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 7
     }
+   ],
+   [
+    "2026-12-14T14:23+05:30",
+    5,
+    {
+     "IPO Watch": 5,
+     "InvestorGain": 0,
+     "Nifty Trader": 7
+    }
    ]
   ],
   "svatantramicrofin": [
@@ -1156,6 +1180,19 @@
      "retail": 19,
      "shareholder": 21.17,
      "snii": 22.21
+    }
+   ],
+   [
+    "2026-12-14T14:23+05:30",
+    14.89,
+    {
+     "bnii": 27.63,
+     "employee": 5.87,
+     "nii": 28.67,
+     "qib": 1.25,
+     "retail": 23.79,
+     "shareholder": 28.67,
+     "snii": 29.06
     }
    ]
   ],
@@ -1430,6 +1467,18 @@
      "shareholder": 24.04,
      "snii": 25.25
     }
+   ],
+   [
+    "2026-12-14T14:23+05:30",
+    17.7,
+    {
+     "bnii": 46.14,
+     "nii": 35.83,
+     "qib": 11.69,
+     "retail": 10.81,
+     "shareholder": 35.83,
+     "snii": 36.79
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -1593,6 +1642,18 @@
      "retail": 1.11,
      "snii": 0.36
     }
+   ],
+   [
+    "2026-12-14T14:23+05:30",
+    0.7,
+    {
+     "bnii": 0.26,
+     "employee": 7.29,
+     "nii": 0.32,
+     "qib": 0.71,
+     "retail": 1.23,
+     "snii": 0.44
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -1685,6 +1746,19 @@
      "retail": 0.17,
      "shareholder": 0.42,
      "snii": 0.45
+    }
+   ],
+   [
+    "2026-12-14T14:23+05:30",
+    1.49,
+    {
+     "bnii": 1.24,
+     "employee": 1.65,
+     "nii": 0.6,
+     "qib": 4.07,
+     "retail": 0.21,
+     "shareholder": 0.6,
+     "snii": 0.62
     }
    ]
   ],
@@ -1829,5 +1903,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-14T13:00:58+05:30"
+ "updatedAt": "2026-12-14T14:23:18+05:30"
 }
