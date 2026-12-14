@@ -1,6 +1,104 @@
 {
- "fetchedAt": "2026-12-14T20:13:09+05:30",
+ "fetchedAt": "2026-12-14T21:54:00+05:30",
  "items": [
+  {
+   "date": "2026-12-14T21:53+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Appl Containers IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94QkdnQzhBa2d6S3lCcGhLdm9rZDdsU25YYkpYSjVOVC0wV1ZLU0lITEM0Y2VxajNDZlJxTUU0XzhJSHZWOGZkRGczaFQ1YlNmOUNxeml5Yw?oc=5"
+  },
+  {
+   "date": "2026-12-14T21:36+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "The Times of India",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Carlsberg India’s Rs 3,673-cr IPO to help parent pare debt",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOElySkc0cGtzYm5UWThnTTRUM1VGOUN5ZXRHam5YcE5wcURhc3FKUlliclhIcTA3ZkFLVmU5X0VlZTZwTVpYM2NsVGNNM045c3doT1J0SFY4TjFxODE3Y2dkbGNoeFlUSG9FZzJWTDh4Yjhqd19LX2RaSWQ0MHI2MFhJWlgya1F2MVVuWVljZXN4R2JLeUtic19yV0Y5WGdUX2hoVE5neUpwZF9aR21qai1IcGl3QzA1YXVuZ3JxZy0tcGRXNGpDd25rWVR4cXRYbjMtSTZzM2Q4d9IB3wFBVV95cUxNdXRyajJ3eXNXTXFUajBzZG1FY0NpWV80VVF6UjdyOENlaWFVZ182M0lLRFBaNmVnaFE4ZERKcjhtOEZfNWFpeEdJT3FXdUsxQTdLSllSYy1TSnE3YnBEd2RSNkU5T2tBR0xKc2J5V2dsM0N3bVhDLTRHSV9WOGgzTEk2clU4bjZyajZnZ2g3bTFkdW9GZzA5RFREZEhVN0ROX1QxcnJKOUdNVGg5V2NaSjRmckZXV19Xek5fV1lfakF3Q2s1VnQ3QVVvdlNJZENPdUFxVkJFWUlmdkhEQzVZ?oc=5"
+  },
+  {
+   "date": "2026-12-14T21:35+05:30",
+   "ids": [
+    "sillvertonindustries"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Sillverton Industries IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14TFVNZXFrQTluc3hXZmZPNUwycEFxcHZOVVNsRVpFRVF3aUtkY3NZTWQ2SVRwelRXQlZNWElqalRMTTFaYUFIQXBwZUV3ZFpxZm5OS181dXFXY01ZeXpV?oc=5"
+  },
+  {
+   "date": "2026-12-14T21:21+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Appl Containers IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5"
+  },
+  {
+   "date": "2026-12-14T20:41+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Global Drinks Intel",
+   "tags": [],
+   "title": "Carlsberg commences India IPO in time for Christmas",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbFp2RzA5dkg1VmhCZklyTjlsMThaNFZ3SEF4S1lfUnY3cl9jdU9vcktwczFTMUFuZnVJMTFua3NkLW9oSnlHLXVoYTdQcDlzWm96YUl1NHVOak1JUkFKa1pNWmxoRmw5XzdoU1RGNVAxSHlfSm5BdnNaS010RjR0V2ZwOFZUcjVOQ0E?oc=5"
+  },
+  {
+   "date": "2026-12-14T20:28+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "FlipItMoney",
+   "tags": [],
+   "title": "Carlsberg India targets youth and premium market ahead of ₹3,673 crore IPO",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb01YOGlpMVloZ1lkMXV3TTRkZFZxeTV5dmJTWUZDWDV5b3BlQWlIemhPcW5yTHF3VW9uMW1fX2sxcVlmYzZCS3ltOHZlTzJnMHU5dk52OS1idkpJLWs3YmpjTkhXNldrS3FGcmhQR2R2dC0xb2t0amgzRXhaV3VSRHlTRk5uNV96MVFCUVlGTVFOTHFRTDNhRjVXYmpKbHFtVU5j?oc=5"
+  },
+  {
+   "date": "2026-12-14T20:17+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "FlipItMoney",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "How to check InCred Holdings IPO allotment status online on BSE, NSE, and Intime",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeEExcGhXb1pYTGliWXQ0R20yTmxDTjhOSWlzLXhIWnl0cHIybjEtQm8xUGdnWlRkSW5qTEhXeElHb3BVcXpjQWVMTFRkSHNxTzBVQV9Cb2hvWFNIdG9uSE9YdzhFaTJwYVctV2kzN0lLRXhWUFVpYjc5WXowTGxqQk91NjQ3UEEyY3dPU2dWMHQ2ODRuVC1VVE9zSGVEU2txZDBQT0cwT3ZfZlk?oc=5"
+  },
+  {
+   "date": "2026-12-14T20:09+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Business Standard",
+   "tags": [],
+   "title": "Carlsberg India bets on youth, premiumisation ahead of ₹3,673 crore IPO",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbUFGSmUtN0kwUWg5ajBXcHVtQUtBY01nUVVIM2lUQi1VNTlqR3VxVlN6eGZUQWxfNGpCdHFSMzVIVjJCYVNBcGJiNXRzekxHejBUT1BpOVBwdmt5SnpqeWYxN0tsVHpkS0doSHNtWGVzRHZpUDBmN2FvaHVuOU9Wa3RuSWJUZ2ttYmVPUl9zdTFGVzRYQ0JBYTQ4MGh0MHZsNmFmY1A4bzdqSEdJQ0FQWHFwaHh0amJwSFpLSGU1MTBVNWM3V05aYTFVbFgzT1k50gHWAUFVX3lxTE9ZTWMxNWF0N1FmbW9SNlB1N3VpZ0xoQkMxQndrMUtPMFNCOG40ZTBlXzQwUjNqdnlRNHNVY3UtSWpQWmExMWFKV2NOSlFaTFZyQjV1bVd1V1J5dTBxekphMFNvOGxQNHBkVE5tT0J0YXc1dDFHeFU0WVAwNjNrMjFYa1dvbHZLWmpDbEV6Y1NiNXFyemtCbHNQT1lVbGlFaVNYRFNJNzVsSlBSWUNSRTlOdzd3czAya1lSLUx3S1VBb2FRUDZlVm5NOF92OGlmclJVVUdxaGc?oc=5"
+  },
   {
    "date": "2026-12-14T19:57+05:30",
    "ids": [
@@ -124,17 +222,15 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUpkR2hzUEJLNWp1amRHcklpTFByTUw2U2ZCSXh6TFF4RHdoR3FqT29odHRYZ21yelZaRGI4WUJpbjVtRHFCSTBibnVpbDRjM2RIclRXT2NBR2pJYmtfZG51NkR3ZkV3dl84OVpHVHE2aW5xOFk3SjNxVTliclNDX3Z5Y01RSHNPVXJnNWZvczdQREVINWlpdlhGanlLY2wwUEVJS1hCbEV6OG9XRjRPRQ?oc=5"
   },
   {
-   "date": "2026-12-14T18:35+05:30",
+   "date": "2026-12-14T18:33+05:30",
    "ids": [
-    "sillvertonindustries"
+    "carlsbergindia"
    ],
    "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Sillverton Industries IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14TFVNZXFrQTluc3hXZmZPNUwycEFxcHZOVVNsRVpFRVF3aUtkY3NZTWQ2SVRwelRXQlZNWElqalRMTTFaYUFIQXBwZUV3ZFpxZm5OS181dXFXY01ZeXpV?oc=5"
+   "source": "YourStory.com",
+   "tags": [],
+   "title": "Carlsberg India IPO priced at 404-425 per share; aim to raise Rs 3,673 cr",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMWtQTTczb1ZqVkp2OVpvcm1wZjFXeTRHaHJObUpwelUxbVE3UlM2djVnd3BaRWNub0EzXzZPMU5wTGd1a05mekFVb3dvVVdwMmhRZW40OUc0eHAwNC1rZzNKNU5sY292M18yM29ldzlPbzlMSjB1S3VoTlBhWVlKaVpKT2RJQlI2ZXNhaXVrdHZzQ0IyWmpuMlFxSGpiSUFfQWxJ?oc=5"
   },
   {
    "date": "2026-12-14T18:29+05:30",
@@ -161,19 +257,6 @@
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS1lCMVFkTXJKYXg4WS1sRmd0REZocHVzcFFfeUxxaEltMUxUUVF1QzdENU1OVno3RmlVUF9hMHJ3VzFrc2xQdjE0b2VWWXpGMWpoVk55NXh1ZHE4YXIzTHBydTVvSnFfcnU3MHB0Q1h3dmVybTJSbmlQOWNzelZrWEJiV3JBMkdRNDJUZFBiZ0ZuVHBZN2R2U2JQWGVhMlJtaGc1a3BZQjFNMXA2MkFTN045cy14Q25jZEJfbHFyVjYxTFdYTWhmWWVWbURoRy1LN25JRHN6UUNGUQ?oc=5"
   },
   {
-   "date": "2026-12-14T18:19+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Appl Containers IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5"
-  },
-  {
    "date": "2026-12-14T17:45+05:30",
    "ids": [
     "carlsbergindia"
@@ -183,17 +266,6 @@
    "tags": [],
    "title": "Carlsberg India Eyes Capacity Expansion, Premiumisation; Plans To Launch Beer Brand Holsten In Economy Segment",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU0lYNzVGcmlfMDdTUVhYS1Z2cEp5UmJtMFFpNkRaQVE1R3ZrUW9TTHlZQUZZTjAyMElHRVhXWTd1RE40STY4YlRfSmJVRHJ2VjRIQVJ4cERReExfaWVJNzltcGZCam9BVlNXT29VZUtBaTV3aUJOMjBzd0k3dzluSDFVMjloc2gtM2txWjNOUmVxVlEyaHJQSW5UN2FsajE2Y1dtYkFkZW9FcHhyaTZKZzI2QnlnYXNrWS1GY1dwSWQ0UGZ5bnQ1OEl1amZwSi1MeDljQTR2RU1hLTlJWm5XWHN4R3hZNUtQ0gHwAUFVX3lxTE1zQjRMN3dYSlRNZWxQYTRUQ21fUUN0MHVoMkNrYktQOUpmRGt2RlNvdEtMdzRjMjZuQnJwSDlTYnVXNC1Lc2J4Q2tsZEhSXzhGdFJLdjBhaEN0WVB0ME1yTkJFaDI5RVpyRURheFpQc3IwNnB3MHRkMi0tajVrVXJnSk05aFhPbDlRU21Cak9YWGduc2VUNEhxU0JzcUFueVNmWEJtd3Jqdzl0UkI3ZV8tTUIzVWVrZkF6TlZYNFgyLXRyOEtCejd4LWtLRWZCbVRTM2NBWkg1a3EyeXB5Uk4xZWVsYXA4QzNSS1BDX0xSRw?oc=5"
-  },
-  {
-   "date": "2026-12-14T17:28+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Atomberg Tech IPO subscribed nearly 17x on Day 2; retail demand surges over 30 times",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZzFEMXJpQ1cwSjQtdUJFTUlCOFhxMlU4VXppY0M2bmVNa0JSNUU1MGxaVHJRZVcxX0Z5VmhUZUxEUm1GZEpLOXBXblVNeEJnV01oU2ctNFNOT1RWR2tXT0pvZ3lIYUpITG5zWmxxTW1PbzFCWDFVdE9hMUg0amJKbXhTNGxFaUd1MGFNeTh4T1lybl9TQTJYMFpmOHozYXRvR19hZlViTFdGY0dRUDUta091UGV0RDZRX0cxSmhsQ0UyeUFsOGNjaXpKZ0haNnRCVlJLYk5MdHTSAd4BQVVfeXFMTzFLTTZQRGlidlhNSlJIakFMWV9rMFBXMVZXWlA4ZzZNaEdETXhaZ3ZodEMyVGVQd0hjRjA1a2xlNWJTek16TTd1RmIwSGEyNkZxNmhheTRHa0w3Z2p5NWhVSUxzci01cF85T1RSZy05Q3JBX2w2SjJvZDJyR1p1V1lCT0NLcFBjZWtRVDVybTNqMDVOcjFVVkp5Nkp5RTRDbGNmOXFhcVl6MnJSdmllc012RnNTVThWRW82bWdGWjZKMEJxME0wd3ZEMXA0SHgzY25Ha2ZKZGs5R3NwUHhn?oc=5"
   },
   {
    "date": "2026-12-14T17:26+05:30",
@@ -270,6 +342,17 @@
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOX1M3Z3pfSVZIb1JFYWJJZzZpbzVyQVJQRWhNaHpjdTRFMXZNOWF3Q3NjYU5vWkw5cTVKc1hXOVdTVUFCVHlYU2R2V3lfYU8wNTVTSnlsTkpyWFpEVzU0bHdoR1NpRWZEYWJwSHhaVkRmQ25wZVBiWmhjSmNKcGlNdkFIN1pQVUhLMUNhTzUxUXRreTZtdExFc0RrWk03bC1Da0hKN0xVWnFJeGRYOFpJMU43M3oyUEw5YkE2bFJJNDk1cmtOUEttNWwyWmhtXzR1aFRhQ0dBWGdPNmppX3NETVdJZHEtNUc3WVZ6dFlEMkI2clp2OWk3alhyMWhlZ01CLVY5UnJxRTMzWE9TX3BMR2xzRTdwa2lzSFBDRlR3N2vSAaYCQVVfeXFMUHJGSmJiWWVWcDltVVdGcXZVTHBFT3FjMmdUYTJqZl9qN2oxclQtWGhHMVNiV041R2hONDBQV2xrOXZ4d1hGUk5FUG5OX2V4Vk50Z3cwTTRUcG1WTExYNkJzbU9kRWhQaXJwNXA5cWR3T0d4NlQtbDdpa3FfM0pSdEk1M3VkV3A5VjZCRmJJRS1BTld5U1NsX3BDVjJINVlCSVdVMzJCU2VJREE5OHlFMVkxQzktRjcxRzh3UDA5NktjTWNobzFHTHd3QVdmZmZmX0tSSDVpdjZkd3h5QkRHdWVsU1VodGtVdmhWeFItcEpyUGFCZVl5dkg0MWEyY2dORThlUHZqWXJnYV96aV9udXhaZl9DZFVPX3hmRkl4ZDJFZ0M0QmhB?oc=5"
   },
   {
+   "date": "2026-12-14T16:54+05:30",
+   "ids": [
+    "matangirubber"
+   ],
+   "kind": "news",
+   "source": "Sahi",
+   "tags": [],
+   "title": "Matangi Rubber Supplies Butyl Tyre Tubes To Birla Tyres For Commercial Vehicles",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZE42LXR1TzFZZEdiV0lxNEQyeHNMdGFHOW9uXzM1azJQandFaVF1eUVWZU92cjBjUzl1bW5XTmx1aW91N2xxVXF0LXVXWTVGakYwRjdhcms1bnhDSURRMGlISjhRLWdRMjNsY2VZUTlkelloQ3daTjdMYW85XzA5OU44c01QcWk3OW1NQlprQXRxRnhUT080bjdKTjFfNm5sRHBRY0tvdjE?oc=5"
+  },
+  {
    "date": "2026-12-14T16:42+05:30",
    "ids": [
     "carlsbergindia"
@@ -294,6 +377,17 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdkhrYWp5QUc0ZnBSSGZKejF5NTdsZVRESmlmR2N2bWlIWk1yd0hackp3a2pmOVlyc05YUDBqZ0QzZ05WWFkwYUU2Zlc4SlM5RzVPNlJlVmlfU2RmaDlpS1hWTUZwNGVQYnVDSXlRcEpaMG1WVGY5UjNmOTRTemNiRms1N3pSTmxIMnBIOVdtcXFCUlY5OEJZa1JoYVI2a3hLYmdyUjZTYnQydjdWVEkxY09XTmRWaEItMHhsZkF4TmhjVDdUbGfSAcYBQVVfeXFMUHZIa2FqeUFHNGZwUkhmSnoxeTU3bGVUREppZkdjdm1pSFpNcndIWnJKd2tqZjlZcnNOWFAwamdEM2dOVlhZMGFFNmZXOEpTOUc1TzZSZVZpX1NkZmg5aUtYVk1GcDRlUGJ1Q0l5UXBKWjBtVlRmOVIzZjk0U3pjYkZrNTd6Uk5sSDJwSDlXbXFxQlJWOThCWWtSaGFSNmt4S2JnclI2U2J0MnY3VlRJMWNPV05kVmhCLTB4bGZBeE5oY1Q3VGxn?oc=5"
   },
   {
+   "date": "2026-12-14T16:05+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Finimize",
+   "tags": [],
+   "title": "Carlsberg’s India Unit Sets Up An IPO Test For Beer Demand",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdXZ1OEdxVTR6cl9sbEdhaDJmc3d5TURFakQ5RllLY0pJOVVBSE5QaldPYWMxX2JDcTZrS1lBam5PbkY2Q2FxVFNhb0hUSVZ0d1U5enBtMS1OdEVCUk9YUERrTFlFTmFfeFhueTdFZkdoR3RyQTJPT0s5bXJ0dndvUWRiODF1dk5lYVRqcUhISExVWWdlMkE?oc=5"
+  },
+  {
    "date": "2026-12-14T16:02+05:30",
    "ids": [
     "carlsbergindia"
@@ -314,6 +408,15 @@
    "tags": [],
    "title": "Carlsberg seeks $2.65 billion valuation in India's fast-growing beer market",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlViYzB4RmMyUHZOaDhKcnVWMmJ1M24tM2RoUEFSMjhRUnF2NXVHTm5Fa3ZMYWtJakkxT0R0bGhEWkpjRmg0UVpHQTNjakhuQlRtVGFWeG1JbGJQT29TQU5XaTBwLU41MUh4VGRQMVJ0UHoxOE1wdkhQSGJ3QXhCbHNfaC1ZckRXWDVMVkIxT3psNXZWTTFSaU1sRXBnRVoxRUFLM3cxU1hqWlkx?oc=5"
+  },
+  {
+   "date": "2026-12-14T15:50+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Outlook Money",
+   "tags": [],
+   "title": "Battery Smart IPO: India's Largest Battery-Swapping Network For Electric 2- And 3-Wheelers Plans Rs 1,300-1,500 Cr Public Offering",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSWRlUTNybXloMFBodjdOcE90M3lEWGN3cDJrUG9pWE5lNmtnZG1QYjU5SHRXUEdIR1JqcE01TElIRnRSVW95Q3h4WHd1UEZqZWhfM3VaTHJQU0poNzUwQ1ZpQnh5dTBWdzFEZENtRXFNNFlIWXdaZl9oNUNmTUxCQUVSRUt6UHl4VnI0MktpY09MeEoyOXRBa1NoMnJKRFRMWHVvWXlZT0NyS0Z2UE04SDhud0h1NmY4aHl4MU1DSFdFNEJzUnE1bHF3eGU3RFVCVGpFVG9GQ09CYnlhRWdTVzUzRdIB4wFBVV95cUxQSWRlUTNybXloMFBodjdOcE90M3lEWGN3cDJrUG9pWE5lNmtnZG1QYjU5SHRXUEdIR1JqcE01TElIRnRSVW95Q3h4WHd1UEZqZWhfM3VaTHJQU0poNzUwQ1ZpQnh5dTBWdzFEZENtRXFNNFlIWXdaZl9oNUNmTUxCQUVSRUt6UHl4VnI0MktpY09MeEoyOXRBa1NoMnJKRFRMWHVvWXlZT0NyS0Z2UE04SDhud0h1NmY4aHl4MU1DSFdFNEJzUnE1bHF3eGU3RFVCVGpFVG9GQ09CYnlhRWdTVzUzRQ?oc=5"
   },
   {
    "date": "2026-12-14T15:22+05:30",
@@ -349,15 +452,6 @@
    "tags": [],
    "title": "Carlsberg India defends Rs 628 crore pre-IPO dividend, says cash reserves exceed business needs",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSEc4VnJJYVE0SmJWOXlCS1RoOE1JRzlxWURPOElfOFN0QnRHMGM3WkpGeE1BRTJwdV9wbnByX0NYVy00RnNDcjRvbmhEYTM4S2NWeFZVOVdwNFlLaWlCVk1JWkFzSEFSeUdYTzlUQ3NFcVJRT0JjMzVXYTllM2cyUVhUUHVTNlpzeUtoLU1FUXJGUFl0OExIbmlnMXg3bldPYUFxcW9JeUVZUllHMGJUVlZ2XzVXTnA3d1FtZ1hEVUMzUzVNSjR6RnpsZ0ZuTnRKeXczQk9OLXltUE51NU1fbXVDWlk2ZnJsdDBmbDVPMHpZQ3ptOWfSAfYBQVVfeXFMT0hHOFZySWFRNEpiVjl5QktUaDhNSUc5cVlETzhJXzhTdEJ0RzBjN1pKRnhNQUUycHVfcG5wcl9DWFctNEZzQ3I0b25oRGEzOEtjVnhWVTlXcDRZS2lpQlZNSVpBc0hBUnlHWE85VENzRXFSUU9CYzM1V2E5ZTNnMlFYVFB1UzZac3lLaC1NRVFyRlBZdDhMSG5pZzF4N25XT2FBcXFvSXlFWVJZRzBiVFZWdl81V05wN3dRbWdYRFVDM1M1TUo0ekZ6bGdGbk50Snl3M0JPTi15bVBOdTVNX211Q1pZNmZybHQwZmw1TzB6WUN6bTln?oc=5"
-  },
-  {
-   "date": "2026-12-14T14:27+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "Inc42",
-   "tags": [],
-   "title": "Indian Startup IPO Tracker 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnS183TEQzMHI1QjlKSDhLSmhWSWhMLTBYanJITEFPYU9wSEJDYTZTMXhMUDAtV1hQYnZETzBCLWJGYTV4aVhUcDUyQ2xDbU5BMnBfWVNSN0YxNVhmakQ1U0tNLXgzOUxhbkJN?oc=5"
   },
   {
    "date": "2026-12-14T14:13+05:30",
@@ -834,6 +928,15 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pbDYtcGs1MFVwM2MwcUQtNlhySV9sYnRWSWdzcmVzWWdZdVUzX18wQ24yeDRESW44NUUtRUROYkh5YnRxRXN0U2J0NFF4QnVVd3JWWWoweTYwRU9acHBTb1lVeVZyQlMweVRDcW14WnFPQmQzSGU3cmJrSlNXakU?oc=5"
   },
   {
+   "date": "2026-12-14T12:28+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Hindusthan Samachar English",
+   "tags": [],
+   "title": "IndiGo Cancels 12% of Scheduled Flights Amid Microsoft Azure Disruption; Services Gradually Returning to Normal",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb3JEV0IzM3BwMkQzX3czd2JEZTBIeWJlZkZwOGhTa3J4Vkhka0R3OWdsaVkxMUJTLUJKQ0xoUG1mZUhpS1pHbjJyOWhkelpUUVIySFdkQmxObTVtS1VMd00xc2ZBRVByRVViRGk2TDZlck1HVENnTzM5VElWRXFBXzdMR0tfUV9hNzQtQURiWHZtM3M?oc=5"
+  },
+  {
    "date": "2026-12-14T12:27+05:30",
    "ids": [
     "atombergtechnologies"
@@ -858,19 +961,6 @@
    "tags": [],
    "title": "IPO market heats up: Carlsberg, Svatantra Microfin lead busy week as 16 companies prepare to list",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUUhxTDBrR1hqbkZaeDkzcVFsLXc2RGlOWHhQbHZuZXAtWUVidmVHeDFkREQycXJERGtQRmFrTDEwZEJsVnVYMUJHc2t4WWJKZEFJMGNYN0N2Vklwb1lrUlhDR3Z0a2tlUUhDdVZvRTA2d0FScE56VXhiNVc1RVZ6bEJ1RVVrYjAwdzdBZDRVYmJxWlNWNTVFRkJhRkp3Zm5feldLTkFlU09fZlR2UEFHd21IdkZNZFkyc29qdkpYeVowWWZYcmJxb3hiOHdVNUV2R2hN0gHXAUFVX3lxTE5IUjRFTFdnT3NtUm9LdWQ3Z1hoc01BU19waDJxcVBBckZCaG1sVEIySHNxenBZbTBQc2xIcmk2VWt6Ty1yRmRGcjdHYVJlLVNYWjFwaE1VSjRiQ3ZBUHZwYTJBWnprWlZmQXhGRUdiaEtfa0Nmbi1lbHg5Q184UTdJUzY0SExuckVyY3ExNHlLNVRhLXU2Q3JaUWp2WXd1SkVVZF9tUzlHNGVBVEpEcVVXNmVLWWdWa1ZjOWdlVVFnOGJrYnV0RkNCMGJMeTM1UHEwWmlWMFFB?oc=5"
-  },
-  {
-   "date": "2026-12-14T12:13+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Appl Containers IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94QkdnQzhBa2d6S3lCcGhLdm9rZDdsU25YYkpYSjVOVC0wV1ZLU0lITEM0Y2VxajNDZlJxTUU0XzhJSHZWOGZkRGczaFQ1YlNmOUNxeml5Yw?oc=5"
   },
   {
    "date": "2026-12-14T12:07+05:30",
@@ -1271,6 +1361,17 @@
    "tags": [
     "Subscription"
    ],
+   "title": "Atomberg Tech IPO subscribed nearly 17x on Day 2; retail demand surges over 30 times",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZzFEMXJpQ1cwSjQtdUJFTUlCOFhxMlU4VXppY0M2bmVNa0JSNUU1MGxaVHJRZVcxX0Z5VmhUZUxEUm1GZEpLOXBXblVNeEJnV01oU2ctNFNOT1RWR2tXT0pvZ3lIYUpITG5zWmxxTW1PbzFCWDFVdE9hMUg0amJKbXhTNGxFaUd1MGFNeTh4T1lybl9TQTJYMFpmOHozYXRvR19hZlViTFdGY0dRUDUta091UGV0RDZRX0cxSmhsQ0UyeUFsOGNjaXpKZ0haNnRCVlJLYk5MdHTSAd4BQVVfeXFMTzFLTTZQRGlidlhNSlJIakFMWV9rMFBXMVZXWlA4ZzZNaEdETXhaZ3ZodEMyVGVQd0hjRjA1a2xlNWJTek16TTd1RmIwSGEyNkZxNmhheTRHa0w3Z2p5NWhVSUxzci01cF85T1RSZy05Q3JBX2w2SjJvZDJyR1p1V1lCT0NLcFBjZWtRVDVybTNqMDVOcjFVVkp5Nkp5RTRDbGNmOXFhcVl6MnJSdmllc012RnNTVThWRW82bWdGWjZKMEJxME0wd3ZEMXA0SHgzY25Ha2ZKZGs5R3NwUHhn?oc=5"
+  },
+  {
+   "date": "2026-12-14T10:51+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Subscription"
+   ],
    "title": "Atomberg Tech IPO draws 6 times booking on Day 2 so far; retail demand surges 12x - Should you subscribe?",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZzFEMXJpQ1cwSjQtdUJFTUlCOFhxMlU4VXppY0M2bmVNa0JSNUU1MGxaVHJRZVcxX0Z5VmhUZUxEUm1GZEpLOXBXblVNeEJnV01oU2ctNFNOT1RWR2tXT0pvZ3lIYUpITG5zWmxxTW1PbzFCWDFVdE9hMUg0amJKbXhTNGxFaUd1MGFNeTh4T1lybl9TQTJYMFpmOHozYXRvR19hZlViTFdGY0dRUDUta091UGV0RDZRX0cxSmhsQ0UyeUFsOGNjaXpKZ0haNnRCVlJLYk5MdHTSAd4BQVVfeXFMTzFLTTZQRGlidlhNSlJIakFMWV9rMFBXMVZXWlA4ZzZNaEdETXhaZ3ZodEMyVGVQd0hjRjA1a2xlNWJTek16TTd1RmIwSGEyNkZxNmhheTRHa0w3Z2p5NWhVSUxzci01cF85T1RSZy05Q3JBX2w2SjJvZDJyR1p1V1lCT0NLcFBjZWtRVDVybTNqMDVOcjFVVkp5Nkp5RTRDbGNmOXFhcVl6MnJSdmllc012RnNTVThWRW82bWdGWjZKMEJxME0wd3ZEMXA0SHgzY25Ha2ZKZGs5R3NwUHhn?oc=5"
   },
@@ -1345,6 +1446,19 @@
    "tags": [],
    "title": "Mega Week For IPOs: Carlsberg India, Svatantra Microfin And 6 Others Line Up Public Issues; Key Dates And Details",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaVI2T29HYm50RkZ5M3ltTXpvMWNGQ3M0Z3dCWEQxZ2N0ZWs5eHZYN2NvRGNIektidjRKZ3ZwczhUNVVHd3BvbmVSbHRRZ1M1WUVLUkxHMmJMam00M2EzUEV6bkZSeml3Q2pxNy1wYWU1YkJuVG9QOHQwcldxQkVMeG1mNUQ0TGJ2SWRfb1VPOEZLT2x0Q0F0bFo4SmVaemxzZ1JjZ0w2eHVLVWphMjZCZFlqeHZ3bktpcjNVa3dKbXk3T3hZMlFyVkxJZzBkUlR4M0RKZVJIRkY2LVhHOUdZazNwaDhPNUU5Q0tNNUFLV04wUk51NlVN0gH-AUFVX3lxTE92Mk95X19pbVZ0OWxVZjVIRmt3X2tYTWlqcWxkTG9GcGVsaTJvb2w1YlBURFlSUlNDVldaOEF4SjRKOUJuVWJfWGt4dU1OYmVMeHhJcHMwMjR5eGZuZnN4dGxIQ1U0d2RrcWQ2emdGTEY3LU5BLVh0VG5LbG8xYzIwNXlFb2pyaTRsdkEwQ1RvU2FjUkZxVTRpekFVOHk5N0tRdjJ2Um5Kc3EwRWFHVkdVOElZOHhrYU54R1o0U1ZzSG94VmJQT3NYdHFmU0hpcjNNellzejRvWEM4NTFUdDd5X29lVG1Pck02ZHVXN1dDMUNhR2xuWEZYRGxsc2Vn?oc=5"
+  },
+  {
+   "date": "2026-12-14T10:42+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "FlipItMoney",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "InCred Holdings IPO allotment today; check status on BSE, NSE, registrar sites",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2JtcTVhUHJxVzdBenZ6YnJ5SjFmZHV6OFRRbnFsNXVack90WENaNmY4MVp3V2dYOTNRQzVOSkxJZ1RsU2l5bzAwdXEwRm9CQ09NXzdvMk00UnFMV2JsMjI1c25GZFFVOUY3cGVZSXczeDlPQ3gxZ05Xa2I2dG12R2FPYVFhb0lFUWtVdUVwRDZDV21adFNObElDZF9PNG9PbFNsSw?oc=5"
   },
   {
    "date": "2026-12-14T10:37+05:30",
@@ -1637,6 +1751,15 @@
   },
   {
    "date": "2026-12-14T08:04+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "TradingView",
+   "tags": [],
+   "title": "News by CNBC TV18 on TradingView, 2026-12-14 — cnbctv:dfa8c3918094b:0",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1STzRKNGQ5TlJvZDBScjd6R014cVI4TnJmM2tIcHROanpHZ2JGdHNoLVEtaDRSUEFPM3B6Q0dZMXFPWXBUUGtYNGhhbXZ4OUFJSjBZTDJibmV2cVVHbVNRMXJHUk5Ramc?oc=5"
+  },
+  {
+   "date": "2026-12-14T08:04+05:30",
    "ids": [
     "hotelpolotowers"
    ],
@@ -1647,15 +1770,6 @@
    ],
    "title": "Hotel Polo Towers fixes IPO price band at ₹255-268; check issue size, dates, lot size",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeHk3bUI0ZE51LVhXV24wM1NmLXZIQnU1N2ZFSTctU2xBdlBRcks2UDRJenJQTG8xaVBzWEprMlFNNDQxMXVVZ0pqWHRDNXNMQXlGZlAwMlBRRWhzWDRILU53c0pnTGkwcmZyWEZWaDF5eVBaMldBTDNQVXUzdXM5bnNZYklFeTJWUmdaN2FSazFPQjJ2eElhaWVuc1lhLUI3Y2hLb1RGV0tXdTFvTzNmVjRNdHItLUQxYWdyajdUWTFJaFViZHJF0gHMAUFVX3lxTE1JOHpfSExiYm1lbkpBdl8tNy13eFh3cF9pUFZPcmw5bTRuMWJCY2cwLThNLUxtZHZLWHZMdl85ZzhPTkItLXhzT19mYktNUEUzWURYcU53ckFuS2lKZFc0VkJ3V0hBMDlrNmltQnhHaG1kN25yN0FwbUprcm40UURldkxLVHpnX21uRVJSZGFPdzNrWVFLWEs1ODI2Vzd6Ql9XQXBZeU5aVlZQckxSSUQzb0MwOU1YbHF0UkMtMm12eUNNaEZPTFNrd0c4RQ?oc=5"
-  },
-  {
-   "date": "2026-12-14T08:04+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "TradingView",
-   "tags": [],
-   "title": "News by CNBC TV18 on TradingView, 2026-12-14 — cnbctv:dfa8c3918094b:0",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1STzRKNGQ5TlJvZDBScjd6R014cVI4TnJmM2tIcHROanpHZ2JGdHNoLVEtaDRSUEFPM3B6Q0dZMXFPWXBUUGtYNGhhbXZ4OUFJSjBZTDJibmV2cVVHbVNRMXJHUk5Ramc?oc=5"
   },
   {
    "date": "2026-12-14T08:00+05:30",
@@ -1682,131 +1796,6 @@
    ],
    "title": "Carlsberg India sets price band at Rs 404-425 per share; Rs 3,673-crore IPO to open on Dec 17",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUlNybG82WTVtdW8xWEdJZEx6X2Q1bzNKVWZfdzN5QVJnMEFPSDgxV2dXRVRTUTg3UXBEZDR5YlkwZlNFTFAyTFJCOGRoVU01X3dlTmVkVWlNSE1SYXlDQ0t4YW82QWsyQWxOTTkwb3pILVBnLXFzbjJHNVk0UGw5TDIxN1poSWdCTGR2LXgtaW5NWkNMbk16T1VfVk5pTnpYenVOaExWcU5HdHBLZng3d1pzcmgtVmY1bXFLbXE1ZDJudHAyUnFYWUpPc0N5eFdXa0pfT2N3RkpCV05CdGVjMWloRDFwVERk0gHuAUFVX3lxTE9EbW1NcTE0TVdVLUMteGhVQUxIQXRYQUE5dWlFVXNoWVFWREJtMlJLRWp2dGFIN3F1aDhDY19VTi1IN1QySDgxYTZrcWtELU91VGFIb1FKbjladmlIVUNtalJ3ZVRTeUNMVHNvTXVSYlhxYTRvclpOWXV6ZTQtcEZXd2xBY3ducWRzbklWY2VIN1V0Ym1NOU5LRGlaZkxSbkNCbUtXS2pNcXBzSzBzNXFQc1JyaXBHM0NSbFZnQnpCbTNyY2RLQ3RlaFlLNHk2c2NxZ1oxUUo0Uk9seGRjUG5Gc3hYak5CNmZYUUZkdkE?oc=5"
-  },
-  {
-   "date": "2026-12-14T07:54+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Carlsberg India fixes IPO price band for Rs 3,673 crore IPO. Check key dates, financials, other details",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMFgtTnFfZkd6UlJHX3VoWGRzYnZjVFpRN3A4bkJKOFZPTzQ2a0J5N0lJZEtYbHA1VHRubU9IdllrSTFZYURwZHowRVdMWF9QU192bkJFNE9KOFZjUlhUQzFTX1I3Z2lXcDA4RVVuWVd0dlpQYXhDa1NYYUtKQXFmSjZaOWFzM3BqbmdneTN1N1BwM3N3OExSN1o1bFBXVWo5VkVybF9BNDlITTBuVE9XeC1kX3l1eHBJRUFxbEs4ZkdIVHc2Ml9mdUJVS3dUejNJMTl2cWtJWWszdEp1ZW43WlhtdEtURVBMcHpGNmJJTHlzVUtZWXlOakNMOEpSTFU2Tkx1UllR0gGGAkFVX3lxTE8wWC1OcV9mR3pSUkdfdWhYZHNidmNUWlE3cDhuQko4Vk9PNDZrQnk3SUlkS1hscDVUdG5tT0h2WWtJMVlhRHBkejBFV0xYX1BTX3ZuQkU0T0o4VmNSWFRDMVNfUjdnaVdwMDhFVW5ZV3R2WlBheENrU1hhS0pBcWZKNlo5YXMzcGpuZ2d5M3U3UHAzc3c4TFI3WjVsUFdVajlWRXJsX0E0OUhNMG5UT1d4LWRfeXV4cElFQXFsSzhmR0hUdzYyX2Z1QlVLd1R6M0kxOXZxa0lZazN0SnVlbjdaWG10S1RFUExwekY2YklMeXNVS1lZeU5qQ0w4SlJMVTZOTHVSWVE?oc=5"
-  },
-  {
-   "date": "2026-12-14T07:53+05:30",
-   "ids": [
-    "gujaratvictoryforging"
-   ],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Gujarat Victory Forging IPO: Shares to list today after 2.98 times subscription",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa09Tbm5Yb0JQZVJwZkZVZC1weXpWck50VWZjcU0xSzhLRkNYUGU0Zk9lSmFlTmRuQTViU09lVlUyaFVQR2xiNU9pUVJ3N0J1RmNKRFczcFI5UjBOUzRpdUFqQ3JNakpXMmd1bFJnTHpCaDlPRjd3MXNGcXdOajBXcnhVYy1jeTBQc2pQU2hOLVJfeVBXRTI2VGRYeV85bWQxbXFjRXJvMElpeERHcG1SWWdVSXNSZldzS1FHdnd5c3VwcXFFeV9yemJhQmo4LVAtak84aDNvSTZtV0wtNWFxcURVOGlRMkFFdTZBMFVxNUnSAeoBQVVfeXFMUGFmWkVvY1BvZTMtSVVUZWxWVG1mZ0w4Y090MHV6RE1TbDVqYTMtdTBVRFhFZG4taTdvNEdybXhXcTI4M0l5Zm1Od3cyVnpMM0d4NTBnMDBKSEVRcXg2UGFEUU14WDBQQWVWZGUzQVEtYktVNEFaTUIxLVh2Y3MxN3lpUk1FUUVpdVBvTFd0RTBjOEJUQVNoMFRoY1FuY3RUX0V0R18wQzJBdjBqNnpHalcwQ3Y1SHVJRzBFeHdwby1tVWN6TEJYenlXbmFJaUJmR2xmX0ZHLXliYVhaWEpQZXpQMmxEckhGdmhn?oc=5"
-  },
-  {
-   "date": "2026-12-14T07:43+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Business Today",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Carlsberg India IPO opens on December 17; check price band, issue size, valuation & key details",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWElHMWM3SmFNVFU2bVJYRzk3Nm1DX05sMzdJUjdWc2hzZnFnTEh1YnBJSjYzb0JkekdQaHIxamUwUXZGMVhxLWU0eEFJY0NxNTAzZFFobG1CZ3BWTjM1anJOeTBlbjd6RWhFU055Vy1mYzIxRFd2enJ5OXBsOEFWMEctVFdxd054bWI5TGRVeTFTOUw4QWtNaGxDSlVnYy1mV3BIeWNCbFgwa245VjlKVHpEYzN4QVlRbkkyMWd1Qk5HZXNobEpwVm4zMlREazFncWJ3MGd4Um96VnM5X2ZGTnlyUFh6czR4QjQ5UdIB8gFBVV95cUxNS0lEaVlFejNZUU5wTldtTVpkbXdEWDBJbEFZS1l1U18ya0xXdTlHdWd6TEU4S0U3T3M1ZVlrZE00WDJMd3dRTHdZc3d3N2g1NlBLcURXb2FuMy10NTFNUkMyck8zaEFUaU5yTmJMMUVfZE5HTDg5NDZpcy1tOTlVWFplcW9oMGc0UHYzd19nTVVSLUpKbDFMZjIzV0ZhY1EwUjdKMzFKdjA3a1l0UVpIVlNmSkdPakVKekdKV2ZOMEhhVFNGcjJ6LUNIdE1hWE1JeE9heUFwdlBVZG90c3dWek51MG9SOG53bVM3YXRWT0c3Zw?oc=5"
-  },
-  {
-   "date": "2026-12-14T07:39+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "www.marketscreener.com",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Atomberg Technologies' India IPO Fully Subscribed on First Day of Bidding",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaWtsQ2NwUU9Fc0hqVGJpUWlTRjNGNTFOVU1WTi1DV2xJclB0VDB1ZlRmRHlSNGplZ3lhbXMzczhuWVRKYTJVcERVWXZDMHA2NzVBWk5pMU43TDZlTl9YOFBDYlpzWV9la3RnUkdXVHhJTktWcklQQUF1Yld2STlxN0ktbC11cGN6RTltUnZqS1BPSjg2bDNYS2UzM0pKQVVSb2wweGJNVE1jcDNQQTY3V2ZCYTVnaFVOdHROMjNySWN3dEk?oc=5"
-  },
-  {
-   "date": "2026-12-14T07:39+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "www.marketscreener.com",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Carlsberg India sets IPO price band of 404-425 rupees per share",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVU02dmxvaHRBN09rZFBLUkxUVXlIRy1PZWJOcmV1elBLcUh6V1hPR1Byanltbm40ZGVmQ1hxQ3BZT0V6aVBkZ1doZnNlb2ZpOVMzVUVvV1B0MGdyTzNRZ3RkbXQybGVFVmxMWkxxaXF0Q3VYOHNsUVhsSFRIZU5RbEtnSnRYb09SU21abDE4UHRPM0dXaXlFcXZ4eUpqT1RMaW9OS09rY004QktSa0VRaEcwQ19UNG8?oc=5"
-  },
-  {
-   "date": "2026-12-14T07:27+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "TradingView",
-   "tags": [
-    "Subscription",
-    "Announcement"
-   ],
-   "title": "Carlsberg India IPO To Open For Subscription On Dec 17, Close On Dec 21",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONmdNRmN2Qnc2aGZqc1RUVURHYXlfU3JLdU03TzJSQVVpeTZQeERFZnU3X05kczlUaHZMX1UwdHRaWEZtUzFXZHRSNWU2enBxb1lvZzFlbmhOUTVubWZrQUJGRmtDZ1plczFrUk5rYWV2OGxTbmtFV3Z2TnVocTdDUUZ1X193eDJmb09fbWU0NUVtWWxBRmtWSWQ1WHBXblBjbHFjcERxVVBRUXRtZkdoWl9IUERPUWZKRlBJUW1oYjluM2lWWDFYYXRFU3NVVTVDMlJZLTVXbw?oc=5"
-  },
-  {
-   "date": "2026-12-14T06:52+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "CNBC TV18",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Carlsberg India IPO: Price band set at ₹404-425; issue to open on December 17",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVJrN3VzZHpZOFMzbENTbWRwZHBIWjExWVJCcnE5LW5qYjhjb01SUk1BeEJLcHBJM3ZHRXpEbHNkQ2ZQM1NTSjl6a243ZG1obzlFRHJleVFaNzVpYTQ3bzhaNTdHS1d3RTNlYjIyWUJwcldOc19tcXNWbUFjMzR3Z1B4UVByS2F0TWtFR0dJdTdUS2prYWkzYjlTOXc3dmttOUo0NFJfU3R1cHd2X05sYnRYS3JkQdIBuwFBVV95cUxQRGJkNWxnbENjRmdHdXRNRGt0YjdVM1FJTGhYRWxfNHhBQlBZSlRjcS1XMktaUHo5RHlRNlVXUmxLLXN1ZVJqQ2VrYllMOXpvZks2dUR0Ymc2ZnduRGpRb3hmWG1VcTY4emdyeEFqQU1KTlBSbFdrLW41YzltV3hhbHVFMFRMbEhtX2FzZW12UE9tN3RWOU9iam1qR0dQVDhGOEhLdTlUbWFoUzdIRVBRTlI1dnRtdEtpOFNF?oc=5"
-  },
-  {
-   "date": "2026-12-14T06:30+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [],
-   "title": "IPO rush continues: 11 issues to raise Rs 8,500 crore this week",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYzQ4WFdicG94bnJXNXgxb2VXVl9WLVlmMmwzYmhzR1hWR3hVY0J3ekZ3bHVNeWdKWVlOR3QwLXM4SjR2SmRUTElGelpPNFNCNmt2V1oxMm5GTFE2cEhEek1HZmt1MFBOZ2s0cjBiVEhacE1pQjJkNUh0d3c0SWEzWjctVVFQUG53aHo0ZElZM3VxQlJxdGJsR19oQnN2NE5kZnVPMUpTWVBmUGhjbjd4SmJIaS03UTF4dFhoUDhILVZuczVEVEE1dWowcmREZ9IB0wFBVV95cUxQQzZ3Vk9KYVRDd2kxQzdFVk54VjNwZmlvMlVuVVVZbHhRLU5oendmZEJZQnNtektJcmlZVE0wQkRuWnlmaXJTSTBFSnhvS1dweTNBbHF1MWNnb3VkZm9OREtEYnpYSkNVQWYtaVBQSlBfSllKcVdVOW5Id002Ylp4eG1vd1BnZklGaDduSXZ5RV9zNUlYaTRvbGtud2tnWUozekhrZEZyMGdlNFp1Tk9SWDFPb2d2ZElyUThOa0NUYk9yVlI0cVRtaEdzZmR0V3AyNDF3?oc=5"
-  },
-  {
-   "date": "2026-12-14T06:19+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "News9live",
-   "tags": [],
-   "title": "IPOs this week: Eight issues including Carlsberg India to open bids; will you apply?",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeFcyLVdsa1hzOXZuRTVwNnBQUktuaDNFUHVnWF9ydVRsUHY1OS1zM3dTa3NQWU1fTVVEa3pVUWw0VlhMY0ZPSncwWmljb2x4aGdjdVRhVEhKWTNrSUE2amgyQlNSeEtjVFlIQUZLNlNpUk51UTdKMnNUN1pTVmxORmc0Ym5yeXNzamI5Qmt3ZmJXeUZMTVVMbDhjdi1fUzhHMUJkSG1acElXTnRUTjdTOTZwTER4N1BPZ0RtWE5NZUktV25ZSG8yNFhvTE3SAdIBQVVfeXFMTzd5YjhIaXNMak5HZllPbFp3VmVQOGVvTXF0V0dySVlyU1pnTmxwaXlkYjNGUVBSaXdqc0tMaW1YeUVKbkx3UEVXRER2N201cV8tLVhtVUJYSVZZM05pVXNKVWR2Uk5ROFV3amtqU1c1TUZ5Y2JlN3lhSFFoMlJqQTNmNXJ5WW5vV2IwUkpMXzZka2lvNmpZZlhsNy1VUmQ5OHp5SVlOcWJCa3oyZzNvaGtxMkRzMGZFMDZqNVNfVmpzSnkyYU1BMkI1S1VSMlk5RXNB?oc=5"
-  },
-  {
-   "date": "2026-12-14T06:00+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "NDTV Profit",
-   "tags": [
-    "Listing"
-   ],
-   "title": "IPOs This Week: Carlsberg India Among Eight New Mainboard Issues To Open; OYO, Atomberg To Get Listed",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPT0JfX1hIYWU0b2VTaFptbDl4V1MwdkdUNUs2RDBOdmlIT0hPTVRFM0hZSHZwNS1EelpFRHhRTHlsclh3eWtCejhHQ3NOWFJwVmNxakJfZVB3alJmdXlVZkRsNkk0WlI5Z082X214a08xZG5TWE5nQWJ1Y1dwTTRQazd1VUl3OGF5dTNHQ3lZclRyM3Y1VjJXYWtZTWJaTDF2RmF3UFV6ODlNRkxTb09yVndwQm9WQ2JQQkd4VF9jTVViYUp3SS1CUThXUFNPUFhJRzFpSjhyVWlpTjZWVFhKb0NRSllsOWNod3l4UnNRRHFtWGM50gH8AUFVX3lxTFBsQVhkbnViXy1HX1lKUjZoMEhudVhMc0ZQX3pMYVUzYWVwWFo4Qi1qWjNZdFdXXzlseXljSHlPVl84dkZRa19GTHh1d19zRWE0X2JGUWpKQVN3RGI2eUllX3hIallOTDVCQnBUYkN5ZndTOFBQakdTUGxOMDhEU0t5UUlxNi16R25YVEk2XzhCR0dLbkVFYWtfQmFOZWdMNThzSG4wTHFrS3lGbm0xUjlIVFAwN2w2eXU3QWZoSkZPYlZKRUU4Wm1zMllFZjJVNzhMOGVkQzBST2ZHampma2xGU1BYWmR5YVJNUjFMQWdYTzJEcXdYYXZtX2pqVQ?oc=5"
   }
  ]
 }
