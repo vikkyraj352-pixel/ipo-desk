@@ -845,13 +845,42 @@ const GMP_PRIORITY = ['IPO Watch', 'Nifty Trader'];
 function normalize(r) {
   const src = r.gmpSources && typeof r.gmpSources === 'object' ? r.gmpSources : {};
   const q = Object.values(src).filter((v) => typeof v === 'number');
-  return { ...r, gmpSources: src, gmp: typeof r.gmp === 'number' ? r.gmp : null, sub: typeof r.sub === 'number' ? r.sub : null,
-    gmpLo: q.length ? Math.min(...q) : null, gmpHi: q.length ? Math.max(...q) : null };
+  const e = (ENRICH && ENRICH[r.id]) || {};
+  const off = (e && e.offer) || {};
+  return {
+    ...r,
+    low: r.low ?? off.low ?? e.low ?? null,
+    high: r.high ?? off.high ?? e.high ?? null,
+    lot: r.lot ?? off.lot ?? e.lot ?? null,
+    size: r.size ?? off.size ?? e.size ?? null,
+    registrar: r.registrar || off.registrar || e.registrar || null,
+    open: r.open || off.open || e.open || null,
+    close: r.close || off.close || e.close || null,
+    allot: r.allot || off.allot || e.allot || null,
+    list: r.list || off.list || e.list || null,
+    gmpSources: src,
+    gmp: typeof r.gmp === 'number' ? r.gmp : null,
+    sub: typeof r.sub === 'number' ? r.sub : null,
+    gmpLo: q.length ? Math.min(...q) : null,
+    gmpHi: q.length ? Math.max(...q) : null,
+  };
+}
+function nowMinsIST() {
+  const parts = {};
+  clockFmt.formatToParts(new Date()).forEach((x) => { parts[x.type] = x.value; });
+  return Number(parts.hour || 0) * 60 + Number(parts.minute || 0);
+}
+function isClosedAt5PM(closeDate) {
+  if (!closeDate) return false;
+  if (TODAY > closeDate) return true;
+  if (TODAY === closeDate && nowMinsIST() >= 17 * 60) return true;
+  return false;
 }
 function statusOf(i) {
   if (!i.open) return 'pipeline';
   if (TODAY < i.open) return 'upcoming';
-  if (TODAY <= i.close) return 'open';
+  if (i.close && !isClosedAt5PM(i.close)) return 'open';
+  if (!i.close && TODAY === i.open && nowMinsIST() < 17 * 60) return 'open';
   if (!i.list || TODAY < i.list) return 'awaiting';
   if (TODAY === i.list) return 'listing';
   return 'listed';
@@ -865,7 +894,7 @@ const minInvest = (i) => (i.lot && i.high) ? i.lot * i.high : null;
 const gmpSource = (i) => GMP_PRIORITY.find((n) => n in (i.gmpSources || {})) || Object.keys(i.gmpSources || {})[0] || null;
 function statusLabel(i, s) {
   if (s === 'upcoming') return 'Opens ' + fmtDate(i.open);
-  if (s === 'open' && i.close === TODAY) return 'Closes today';
+  if (s === 'open' && i.close === TODAY) return 'Closes today · 5 PM';
   return STATUS_TEXT[s];
 }
 function ago(iso) {
@@ -950,6 +979,9 @@ function tick() {
   s.className = 'sess' + (on ? ' on' : '');
   s.title = 'Regular hours Mon to Fri, 9:15 to 15:30 IST. Exchange holidays are not tracked.';
   s.innerHTML = `<i class="led"></i>${on ? 'Cash session open' : 'Cash session closed'}`;
+  if (mins === 17 * 60 && Number(p.second) === 0 && IPOS.length) {
+    renderSpotlight(); renderHome(); renderSocialBuzz();
+  }
 }
 
 
@@ -1967,6 +1999,7 @@ async function load() {
   const opt = async (url) => { try { const r = await fetch(url, { cache: 'no-store' }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
   const [arch, news, dix, cfg, enr] = await Promise.all([opt('archive.json'), opt('news.json'), opt('details/index.json'), opt('config.json'), opt('enriched.json')]);
   ENRICH = enr && typeof enr === 'object' && !Array.isArray(enr) ? enr : {};
+  if (IPOS.length) IPOS = IPOS.map(normalize);
   Object.keys(MERGED).forEach((k) => delete MERGED[k]);
   ARCH = arch && typeof arch === 'object' && !Array.isArray(arch) ? Object.fromEntries(Object.entries(arch).filter(([k, v]) => v && v.name)) : {};
   NEWS = news && Array.isArray(news.items) ? news : null;
