@@ -157,7 +157,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-15T15:57:22+05:30",
+  "fetchedAt": "2026-12-15T17:31:11+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -655,7 +655,7 @@
   }
  },
  "incredholdings": {
-  "fetchedAt": "2026-12-15T15:57:22+05:30",
+  "fetchedAt": "2026-12-15T17:31:11+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -861,7 +861,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-15T15:57:22+05:30",
+  "fetchedAt": "2026-12-15T17:31:11+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1396,7 +1396,7 @@
   }
  },
  "oravelstays": {
-  "fetchedAt": "2026-12-15T15:57:22+05:30",
+  "fetchedAt": "2026-12-15T17:31:11+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1602,7 +1602,7 @@
   }
  },
  "socialworthtechnologies": {
-  "fetchedAt": "2026-12-15T14:19:43+05:30",
+  "fetchedAt": "2026-12-15T17:31:11+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1973,6 +1973,98 @@
      "pb": null,
      "pe": 29.31,
      "ronw": 17.76
+    }
+   ]
+  }
+ },
+ "translinetechnologies": {
+  "fetchedAt": "2026-12-15T17:31:11+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    30.05,
+    52.27,
+    79.37
+   ],
+   "eps": [
+    null,
+    null,
+    5.44
+   ],
+   "netWorth": [
+    30.05,
+    83.7,
+    178.56
+   ],
+   "pat": [
+    9.88,
+    35.47,
+    48.33
+   ],
+   "revenue": [
+    115.49,
+    226.34,
+    371.91
+   ],
+   "roce": [
+    null,
+    null,
+    53.37
+   ],
+   "roe": [
+    null,
+    null,
+    36.86
+   ],
+   "totalDebt": [
+    6.9,
+    41.43,
+    86.08
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "offer": {
+   "retailPercent": 35.0
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/transline-technologies-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 19.91,
+   "eps": 5.44,
+   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "fy": "FY2025",
+   "peers": [
+    {
+     "eps": 4.98,
+     "evEbitda": null,
+     "name": "Allied Digital Services Ltd",
+     "nav": 106.7,
+     "pb": null,
+     "pe": 31.27,
+     "ronw": 5.44
+    },
+    {
+     "eps": 12.85,
+     "evEbitda": null,
+     "name": "Orient Technologies Ltd",
+     "nav": 79.17,
+     "pb": null,
+     "pe": 24.86,
+     "ronw": 19.98
+    },
+    {
+     "eps": 4.18,
+     "evEbitda": null,
+     "name": "Nelco Limited",
+     "nav": 56.05,
+     "pb": null,
+     "pe": 212.5,
+     "ronw": 7.58
     }
    ]
   }

@@ -1,18 +1,105 @@
 {
- "fetchedAt": "2026-12-15T15:57:22+05:30",
+ "fetchedAt": "2026-12-15T17:31:11+05:30",
  "items": [
   {
-   "date": "2026-12-15T15:50+05:30",
+   "date": "2026-12-15T17:16+05:30",
    "ids": [
     "svatantramicrofin"
    ],
    "kind": "news",
    "source": "IPO Watch",
    "tags": [
+    "Announcement"
+   ],
+   "title": "Svatantra Microfin IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00RjNYeTVVU3Q2SkZYZzRhZjh2QVJwRjZkYVJKNV91b29yZXl1Zm10UWEyUDd2WFU5MXNDaHdqZUgxckVUS2RVcjZOU2Nrdl9FMk9wZ1RQdEtUb0FaMklRVQ?oc=5"
+  },
+  {
+   "date": "2026-12-15T16:50+05:30",
+   "ids": [
+    "anjalilabtech"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Anjali Labtech IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5"
+  },
+  {
+   "date": "2026-12-15T16:48+05:30",
+   "ids": [
+    "anjalilabtech"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
     "GMP"
    ],
-   "title": "Svatantra Microfin IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oVk40TXQzbmpsVGsyOU5qZ2U5WGR2bUhucTViMjNydTBneW1VeVhueFpYUXByVWJKQ3F2MHlZUklDdUtiUXlzQ3ZUYW9iUGJsMndxNlZ6S3JndE0?oc=5"
+   "title": "Anjali Labtech IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NNzNsdDhfUEF2MDFUU0hkQVI2WTdmeGxJd0htZzBpaFdoVlNRS1FOV1NCVDU1UnRTOVZmT0hCOGFmdTZxZ2ppZ2JabktWdV9EeUVGM1JB?oc=5"
+  },
+  {
+   "date": "2026-12-15T16:46+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Appl Containers IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94QkdnQzhBa2d6S3lCcGhLdm9rZDdsU25YYkpYSjVOVC0wV1ZLU0lITEM0Y2VxajNDZlJxTUU0XzhJSHZWOGZkRGczaFQ1YlNmOUNxeml5Yw?oc=5"
+  },
+  {
+   "date": "2026-12-15T16:36+05:30",
+   "ids": [
+    "ujinpharma"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Ujin Pharma IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wS3lFaEFHSm14ci1WTklGWG9kd1BONlAxTk0wdHNpeTlORTk4MDZZeFI2VXZsdEJtY28tQWF0OVhPcU11ZTVWel9qZVdja3kxbmc?oc=5"
+  },
+  {
+   "date": "2026-12-15T16:20+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Alps Digital Devices IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JVWhFdFlWZ3JLTTRNZnRvc2lLT0gycXlKU0NoOWM1OGlrVlRwa25wamFVRGNGbHJ1RDdxS2xhcjAzcXd6dF9CNWxDMExvRnEyUW9lYjVaOWhOMWwxWEE?oc=5"
+  },
+  {
+   "date": "2026-12-15T16:10+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Carlsberg India IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5"
+  },
+  {
+   "date": "2026-12-15T16:04+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Paptech Corp IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCWHFhUEEzQ1FyMURkWHRaelMtRktOcTFZYmM3TjJrUnhPMWtQSWZHUm1tMmdST0pUV0xnSm04bC1tU2tyTS1sRWlNdUtPT05nM213?oc=5"
   },
   {
    "date": "2026-12-15T15:44+05:30",
@@ -26,17 +113,6 @@
    ],
    "title": "Sillverton Industries IPO GMP Today with Trend",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14TFVNZXFrQTluc3hXZmZPNUwycEFxcHZOVVNsRVpFRVF3aUtkY3NZTWQ2SVRwelRXQlZNWElqalRMTTFaYUFIQXBwZUV3ZFpxZm5OS181dXFXY01ZeXpV?oc=5"
-  },
-  {
-   "date": "2026-12-15T15:38+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Meta Tech Ventures IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kZ21MbVcwOHRucm11WjZsRHhFVEdqZkJIR3E1YnNGc1ZtcThPUTZkVmF1MWpTeDdIazNPUmpvazdmOEYtVFR4ZERybWpNSUZUbUhiQTd5SExpTUE?oc=5"
   },
   {
    "date": "2026-12-15T15:33+05:30",
@@ -61,17 +137,6 @@
    ],
    "title": "Anjali Labtech Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYmgyQVhEeHc1UWZnbjJ3VmxKQ19fN3J4SDdoZWQtSGl4Sjk2Wkp5bnFpTE8tTEdsRGZ4SXV5VVF5YXZlMTM3b0hkRllldlRmcE5Gd192b1Axc2c4Qi1rRHZOX3BzWTZqRlMyVGtSZk9aM1RkRl9PMFlMV1JNSHBMQkJYd1AzUzh0T3VxX0w5dXl1WDBTRVpDVE5Yb2hMci1WMkxvMA?oc=5"
-  },
-  {
-   "date": "2026-12-15T15:08+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Alps Digital Devices IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JVWhFdFlWZ3JLTTRNZnRvc2lLT0gycXlKU0NoOWM1OGlrVlRwa25wamFVRGNGbHJ1RDdxS2xhcjAzcXd6dF9CNWxDMExvRnEyUW9lYjVaOWhOMWwxWEE?oc=5"
   },
   {
    "date": "2026-12-15T15:04+05:30",
@@ -161,17 +226,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTURjRWNOUWdvMjh0TnFsd3g5Q1dqOThDLUt1dzR6VEFaVDFlM3VyWGlVeTA3OHJWdExBd2RaRzZTY0ZDVXJIQm1RQUhiWURnZk9QVG0yWUhjRmpEbDZfLWJ1R0QteUkyOV8wengxSFpRRXdXS05ZZDNDZjl5S0pXaTBmV09YX2YxY1NRR3MtMnV6Q2ZkLW1wLXNDbl90YWpQemd4a3BCaVlDUFVtT1VIWlAyZl9tVVlwV1BDSERYazN5ZDhtY1JjX05OdVJnWjZjblVZ?oc=5"
   },
   {
-   "date": "2026-12-15T14:39+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Paptech Corp IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCWHFhUEEzQ1FyMURkWHRaelMtRktOcTFZYmM3TjJrUnhPMWtQSWZHUm1tMmdST0pUV0xnSm04bC1tU2tyTS1sRWlNdUtPT05nM213?oc=5"
-  },
-  {
    "date": "2026-12-15T14:30+05:30",
    "ids": [
     "atombergtechnologies"
@@ -196,58 +250,6 @@
    "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNc1ZzcjhKTW5COXdqNG41ZEdxQURyaEU0YVJXeHFNckxTZjdjUWRVU0VmQl9mWkh1WF9menVIYXRMM0Z3eS1xUkVHQlp6X1d1WHFFbW5IM1VtVmNOQzZsbngxZHVpZUR4V1NQUVltb0Z3b3l5OC1rYndaZ1pTb0lkRzg3aGtMb1FpYWJyNTU3TmlNWGNpbzZwdFUtRDFWTmtLQy10aVhrMXhBY2xrSE91akRROXZDbWNpRk5GYUdZWUtEYUMxYktKeWRtTlNSV2Z0ajR6Y09rRnVGUERoNERGOWxLdW5weEpJNXRrQUJFanVnLUp0ajJCMnZuVnUwZjJFX1dqSFNJY0xNbUtNVVpnZ3BZWHVlOUw2amtTQ1J5LWJzczZING04cG5OUUJpSHB2cVlIM1J1S1NPMXlFQ0R5MXhsZVnSAeABQVVfeXFMT3EwOWU0ZGlza0YwblF5dDc3Yzlnelh5QTJrVE8xSHFYX1htbVpma21Gc0J5azhWVGliVV9aREt1Q3F4Z29qWDNiMUQwTWZmVENIc2JWUGRfZW9kNUQ4UjBzcVhpSHM5eEJPV2pHWVFnZEl3NlNfd3g5Z2c3MUUtMHoyNXhKQ2gta19BcjZMY0RkUXhvUWptemMzY3lEVmplblFfRE52aUtGYjdkRGxhRDY3ZFJpWjhaTHRBMUJHTDB4eHNBUnlPcmRUaWJFSmQ4WXZ2SXlENDNubTZ2VWZlUXQ?oc=5"
   },
   {
-   "date": "2026-12-15T14:11+05:30",
-   "ids": [
-    "svatantramicrofin"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Svatantra Microfin IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00RjNYeTVVU3Q2SkZYZzRhZjh2QVJwRjZkYVJKNV91b29yZXl1Zm10UWEyUDd2WFU5MXNDaHdqZUgxckVUS2RVcjZOU2Nrdl9FMk9wZ1RQdEtUb0FaMklRVQ?oc=5"
-  },
-  {
-   "date": "2026-12-15T13:49+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Anjali Labtech IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5"
-  },
-  {
-   "date": "2026-12-15T13:45+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Appl Containers IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94QkdnQzhBa2d6S3lCcGhLdm9rZDdsU25YYkpYSjVOVC0wV1ZLU0lITEM0Y2VxajNDZlJxTUU0XzhJSHZWOGZkRGczaFQ1YlNmOUNxeml5Yw?oc=5"
-  },
-  {
-   "date": "2026-12-15T13:45+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Anjali Labtech IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NNzNsdDhfUEF2MDFUU0hkQVI2WTdmeGxJd0htZzBpaFdoVlNRS1FOV1NCVDU1UnRTOVZmT0hCOGFmdTZxZ2ppZ2JabktWdV9EeUVGM1JB?oc=5"
-  },
-  {
    "date": "2026-12-15T13:45+05:30",
    "ids": [
     "atombergtechnologies"
@@ -262,19 +264,6 @@
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQ2NFTnpwLTZlcGFudVlNcVFodlQwb1VGR19fT2VVU0Z1YTVKNmc3a1YxQlZkdXVSSnlHVTYwekZDVWNic2Q3VnNET0N6WVBRMklKTzk0Sm1lMUhsN3RETmVhak9jWkYwU2N3X2J2aWRmUFg2eHVxWFhLMV9UdVZXVTR0QXl4X2JtOF9KUkJDT3FLRlV0VlllUDZydzlHYzJrWWg1YU1iQmRWQ25sUWlCejZWWUcwTFRKdERpeWVISmh1dzNxSVZLSzF6aTVoN2V3bUtESmFmQU5sTXJtX3dBUVhBdTJ0QQ?oc=5"
   },
   {
-   "date": "2026-12-15T13:35+05:30",
-   "ids": [
-    "ujinpharma"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Ujin Pharma IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wS3lFaEFHSm14ci1WTklGWG9kd1BONlAxTk0wdHNpeTlORTk4MDZZeFI2VXZsdEJtY28tQWF0OVhPcU11ZTVWel9qZVdja3kxbmc?oc=5"
-  },
-  {
    "date": "2026-12-15T13:20+05:30",
    "ids": [
     "atombergtechnologies"
@@ -284,6 +273,17 @@
    "tags": [],
    "title": "Premium fan-maker Atomberg Technologies IPO booked nearly 33 times by Day 3, NIIs lead demand",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdlhON0ZyNHhRalJZZVRwNmpnMkVJSGR6endkbDk4c3VWd3hTcDNWS0MzVG5ycTN0emtnOGpCTUo5Q2tVc1JHXzdtNlZQb0lmbmhfMTRPVEVGbktWN3YxQl9UaWhsTWVQVGRjOHNJYzNYS1RnXzFIeHcxNDJsa3NJSUU3WWJNZ1d5dV9oSEVjVDV2NUZEeVhBeUZvQ2dsNlNkZTFjNkpRTTNKQk5IYkdXYzBhSWtLNXB0cmJHZllvTkNzTXp4OTNRYU45N1RKNjd5UUR1TTB0bGU1cldmMG5NbXE3ZnNfc3RsanZ1TkJkbVFZVWZkZlFV0gH8AUFVX3lxTFB6RXRVV05VWC1aNW4zYVFSVmdXYzdlX3JIbWxLNkdGbWR1UTZXZk5oMUpxNFhlYlZSeGtWOFlGZmxHNU4zY2V1NUFNamd3WmV5WDF4dmJFLVc0eTBuT0hGOWNQY3JJUm42V3ItZE5VOU80NVgyQ0JwT3NiLXJUaGwwY2ZiZ0M3WmVaZXBMS2d3TUVHTmxycjZVUS0wanptaW1pWG5FNUUxMTZyRmQ4RFVjWXJRN2JGc2lLQ3NMNUJCWC1uRW5JcjV2VldSeWl4TDlmQ0xyR2NSVjZnQkxHaXE1QmlJUDBsZXhqRURzcmhIYkVvdnpXYWVsc1ZpMw?oc=5"
+  },
+  {
+   "date": "2026-12-15T13:03+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Atomberg IPO sees bumper demand on final day of bidding; subscribed over 37 times so far",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMk1YY05iOWRyR1J4UjNzeHpuRmpGZFdha3dhQ0ZMQXI2eXNzcDJYQjI0alVfQUpBdElzeWVsOXNoNlMycjlKOFp1anJrWExiSHUwbV9kaDk3WFRLOTc1d0RNbGY2UW9SWFpOelZDZ2xpUWYtbHFYVlNTT3NQZDctdzZQd3k2bXhtclVTaHhNcjlSaVFfdjdLam5RZmFDYl94NUlwRTRFNnAwU2F1WUZOZ0gybDhCNlhrMldWYjJwRUV1bDZwWS1KckUtVzY5Y0tkcFBDMGJ3RlAyaFpPNE82MjBn0gHnAUFVX3lxTE4yZldJOHVWMkdRSXNyNHBBd2R4dFUwS3ZiRVh5NENDX3pXZXFfTHJUWDZpNENhdEQ5bmlHeXRkSl9Kbkc5dElIc1MyaDhJZ1pZb2s4WHdzTmFzS3Y2VHZ2YVk3dWk0UjdCNE9WWTRvcTZiQnFvTG1rOGxuT1FncDZpeFhRY3p2aWRYX0ZsQVo1MDVUVWltcE1hMVE1Y2RoWWFGRkxTTnhzcVoySXpKWmdDcDJyMERHcjdWX2d3bHJfMUNTNjZqbVdzd2xwUTJadVpYMlVCb1VKMktGcG9nZUk5bXhZUmU0OA?oc=5"
   },
   {
    "date": "2026-12-15T13:03+05:30",
@@ -311,6 +311,30 @@
    ],
    "title": "Lalbaba Engineering IPO allotment: How to check status online on MUFG Intime India, NSE, BSE; listing date, time revealed",
    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPeUJQYnlubDFQQXhOWDlaUTBDV212TE1qQktMc25fbWNmeDU4ZjRmT2hQMGVMNXpWU3hXM0V4NDlfejhMemhiN3I3b2dhM21QXzllSnlwdFh2cEUwTTJaMWk5Zm1YZkxnSVBfQnFZX05oWEtvVWxpekVnTEhKaE1IUmdkZVdQMlUyQVQtZEhTeElHaGg2UEpHWHZzM3lFSkd3eGo5MkE3dm9raUJsSkhVdzJaclRmQ2hTQXFucmRvWV9WZnVody0xYjd3dHhQRmx4b3F0VWNGd1hSVTdmNWN2Rm0xTmp1cUFfX3VZOEIwaWR5cEF0Z0JpMTdDcF9jSXNXU1RGX1BHTlRDZ3RYSkZOTnM3ODF0OHpMOGlIVmRnWGZSdGs?oc=5"
+  },
+  {
+   "date": "2026-12-15T12:51+05:30",
+   "ids": [
+    "svatantramicrofin"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Svatantra Microfin IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oVk40TXQzbmpsVGsyOU5qZ2U5WGR2bUhucTViMjNydTBneW1VeVhueFpYUXByVWJKQ3F2MHlZUklDdUtiUXlzQ3ZUYW9iUGJsMndxNlZ6S3JndE0?oc=5"
+  },
+  {
+   "date": "2026-12-15T12:35+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Meta Tech Ventures IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kZ21MbVcwOHRucm11WjZsRHhFVEdqZkJIR3E1YnNGc1ZtcThPUTZkVmF1MWpTeDdIazNPUmpvazdmOEYtVFR4ZERybWpNSUZUbUhiQTd5SExpTUE?oc=5"
   },
   {
    "date": "2026-12-15T12:22+05:30",
@@ -470,6 +494,19 @@
    "tags": [],
    "title": "Anjali Labtech to launch ₹1,100 cr IPO on Dec 18, valuation at ₹9,000 cr",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYmh4YXduOHZ6eDhqQmRpRTNyQmQ1aTcyVk9LVWwyTWMyd3dOQnl3Yk5IdlZnZ2JQV2RXZkxKNWlaT3Qtb1B1cU11MENDUGNIOTBYamZtV0JERFZBMDBQbjZVMWJfUVpHaW0xeXZ3ektUZ3A1c19xYU9rc0t5N09XQV9WTmdyRGRjZFZWYXdCd28zdVd2WFVMdDV4b0JYLWVwMDdPNEpvckJRR1RSZF95SkNLYktLb2hBMk1HUk1vaGtZRmR1LUp6UFNPSlBidzBM0gHWAUFVX3lxTFB6OG10LXNmRk0wcVYtM0tYRTJER083enByeHVzd2RoQngyUGVEQi1QVEthdVVnM3R1QVZ0T3NTZ1pMXzVKMndXdlJMZUFDVEkwMUJ2b1F6cEw0b3o1UzZoQmFTcWttdkRndktnSWJ6dkRmVmxvNmVia1VfUlc3X2pqRzZqWTZELXRTWnMyRkxjOXlYM0UwTk1KZll0MFZhYk8yRVVwMTNJRG5xMmZTTVhzMExKaXFtRFowUkZRRzdKX2tEdEdUeVVKZVNnNUJ2ckRYc2R5alE?oc=5"
+  },
+  {
+   "date": "2026-12-15T10:32+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "Groww",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Atomberg Technologies IPO Day 3: Subscription Status, Timeline & Key Issue Details",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcTM5MHBtcC1PU1lrSjlhaDhsNkl0RjZXVU1nUFZDUndBU3p2LVE3RjVhWVEzdEdGcEVGT1ZSQWVzLWZ6cGlIYkV6YlJoV2I2UGJFWi1KM2xtWmxkY0N5LWhkRkN1bU43SzgwMy1pek42YXNBNmhwZHE0R1NVazljVmJXWVE3QVZLWDV3bnNMNWFhR3FmN0ptUTNuUDNKY001UlJhdURnOA?oc=5"
   },
   {
    "date": "2026-12-15T10:28+05:30",
@@ -1576,17 +1613,6 @@
   },
   {
    "date": "2026-12-14T13:07+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Tiger Global-backed Battery Smart to soon file papers for up to Rs 1,500-crore IPO",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU0l1WTFyT2RZVkU2V05pZ2V3Mk5DZTNLR3lDSExQSjdMbWZyTVYtOHd4ZVNsRDNINzRJM3dnMGhlV3V0WDNRZFhVMVlSQW9TVjBPWW9hZE9QRDNHd2lReTRCcWZUSnI2U3U5OXpfU2RFdk9NQVotYVY3YUlReElDMEE5cnY1V1lQWDM1VjFUX1NLNnplTGNwRVFqU1RkWWI2Y190S0EyU1BRV3RycnloYmVHRnUxSlNpWUZyWkJ0a2pnVHkzMU56QmctOWFLQ2NZa3hlbWMzNk0xU254WTAzadIB4AFBVV95cUxQU0l1WTFyT2RZVkU2V05pZ2V3Mk5DZTNLR3lDSExQSjdMbWZyTVYtOHd4ZVNsRDNINzRJM3dnMGhlV3V0WDNRZFhVMVlSQW9TVjBPWW9hZE9QRDNHd2lReTRCcWZUSnI2U3U5OXpfU2RFdk9NQVotYVY3YUlReElDMEE5cnY1V1lQWDM1VjFUX1NLNnplTGNwRVFqU1RkWWI2Y190S0EyU1BRV3RycnloYmVHRnUxSlNpWUZyWkJ0a2pnVHkzMU56QmctOWFLQ2NZa3hlbWMzNk0xU254WTAzaQ?oc=5"
-  },
-  {
-   "date": "2026-12-14T13:07+05:30",
    "ids": [
     "carlsbergindia"
    ],
@@ -1595,6 +1621,17 @@
    "tags": [],
    "title": "Carlsberg India gains mainstream share but trails premium leader",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeDlRV1g1ZWd6X3FDWVUwYWVBRG1CNUpoQVlSd25GcG1GMWtPNHlaMkJiYmxpcGQ4eTc3RXh5OXJRcG5XdERPYzA2MzVtOFJQNF9lY2c1b3lQdXFLUnRRdENSZ0ZpVy1aQWpJVDBodm9pZWxFN2QzMHpqdkhERzRNbm1PMEl1Wk92cC0xTVctdmV0ZFUzTW5iQkpjRQ?oc=5"
+  },
+  {
+   "date": "2026-12-14T13:07+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Tiger Global-backed Battery Smart to soon file papers for up to Rs 1,500-crore IPO",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU0l1WTFyT2RZVkU2V05pZ2V3Mk5DZTNLR3lDSExQSjdMbWZyTVYtOHd4ZVNsRDNINzRJM3dnMGhlV3V0WDNRZFhVMVlSQW9TVjBPWW9hZE9QRDNHd2lReTRCcWZUSnI2U3U5OXpfU2RFdk9NQVotYVY3YUlReElDMEE5cnY1V1lQWDM1VjFUX1NLNnplTGNwRVFqU1RkWWI2Y190S0EyU1BRV3RycnloYmVHRnUxSlNpWUZyWkJ0a2pnVHkzMU56QmctOWFLQ2NZa3hlbWMzNk0xU254WTAzadIB4AFBVV95cUxQU0l1WTFyT2RZVkU2V05pZ2V3Mk5DZTNLR3lDSExQSjdMbWZyTVYtOHd4ZVNsRDNINzRJM3dnMGhlV3V0WDNRZFhVMVlSQW9TVjBPWW9hZE9QRDNHd2lReTRCcWZUSnI2U3U5OXpfU2RFdk9NQVotYVY3YUlReElDMEE5cnY1V1lQWDM1VjFUX1NLNnplTGNwRVFqU1RkWWI2Y190S0EyU1BRV3RycnloYmVHRnUxSlNpWUZyWkJ0a2pnVHkzMU56QmctOWFLQ2NZa3hlbWMzNk0xU254WTAzaQ?oc=5"
   },
   {
    "date": "2026-12-14T13:06+05:30",
@@ -1764,41 +1801,6 @@
    "tags": [],
    "title": "Carlsberg India records CMU beer sales gross and holds inventory",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3p6TVFWVlhwRWkzZHduNXJSNHdTX3ZIdmEwWWFnemNpLUNPbVhmX1U3ZEx2WlgwR18zVG5qZy11bGRUTWpXZTNCbTQ4Sm5acXpJRFdBbEZEUjhCSjlPVDhuUlZLMHBpZzgtOEtwc2VybldmWXBaZDNGQm9MRlhDb2xHbzUxckp2VjFwV0p3QkhEWElLNkE?oc=5"
-  },
-  {
-   "date": "2026-12-14T12:52+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [
-    "DRHP/RHP"
-   ],
-   "title": "Carlsberg India IPO RHP Analysis: Offer Has No Fresh Issue",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcHV5VExyQ0tJQ0E5STV0YUR3VVlzby1mQjVqRkpmTVNjeExPQXNHd19MODJUalhFbEd6TndNcUNnSE5BdHA2VDlhMmtKVV9JS1FVQ1FSd09ydHRCejZsX1FTXzRjRjM1R2VtY0VGajhCbEpOTkhpU01NanMwNFl2bzdFX2x0NEN4bUE?oc=5"
-  },
-  {
-   "date": "2026-12-14T12:45+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "Analytics Insight",
-   "tags": [],
-   "title": "IPO Weekly Roundup: Check Issue Prices of 5 Upcoming IPOs in December 2026",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVBlakZ6UVpfbWw5Q29Pd3BMaTMyM29yajJxcWtQYk8tbDVZOFpfdVBRVEdxMFl3dWpOTUNJZWx3ZlA5cmJ6VDZHU3p6VTU5QTVidDNTSkJiM3I2Ti1hRjBnRUluOUI2ZWpIcjdZa3NMSlpvbGk1end6T0JlNGtpTU1JS3M3RGFmbXktWVRITzdZM2FPSkh4ZjRRZVdOTVpRdFdOT2JXZHR1N3ZDTGo00gG8AUFVX3lxTFBVUU5jRnhQdHBVbktrWHFpSU9pRktuVGV5Y0pRaHlXSmVzUjNweUdtZXViTDJGajBiUGVQSV9hTTEzMlRMZG1ZcW56ME83VWgyNzJqa2JzZDBOUFg0bjVhY05mYzh4TW1ZN09vQlpjN1daUzI1UFpKdmFZdWdDeUJlel9DWmxMaV9yM3l0UEdyejJDUjhjeHZoMmRCaURoY2ZmS3hldU5yeF83RDVYVWFXTzVPYnpRVTdxX2hF?oc=5"
-  },
-  {
-   "date": "2026-12-14T12:44+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Carlsberg India IPO: Price Band, Issue Size, Dates and Business Overview",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFo5UWlIY3VaMFFzMFJrckdvY3dtR3c3LTVZdTZsREItZjJiMjg1TTIwRGlsaE56RlRVTUo1QU1KT2FLaHFTM1NsNnlPdFNVMDQzNDNaV1JVWnVKM1Y4NGFIUzM4TnhPajZJZ0tCOFdEV3dfeTF1Ml9XZDM5WmpUdVpUVzFtaC1FMmpnUFZOZ0g0N3B5OE5seGp4WFBDMjA?oc=5"
   }
  ]
 }
