@@ -14,6 +14,13 @@
     {
      "IPO Watch": 200
     }
+   ],
+   [
+    "2026-12-15T10:40+05:30",
+    210,
+    {
+     "IPO Watch": 210
+    }
    ]
   ],
   "applcontainers": [
@@ -29,6 +36,13 @@
     17,
     {
      "IPO Watch": 17
+    }
+   ],
+   [
+    "2026-12-15T10:40+05:30",
+    24,
+    {
+     "IPO Watch": 24
     }
    ]
   ],
@@ -142,6 +156,14 @@
     62,
     {
      "IPO Watch": 62,
+     "Nifty Trader": 25
+    }
+   ],
+   [
+    "2026-12-15T10:40+05:30",
+    52,
+    {
+     "IPO Watch": 52,
      "Nifty Trader": 25
     }
    ]
@@ -526,6 +548,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 56
     }
+   ],
+   [
+    "2026-12-15T10:40+05:30",
+    97,
+    {
+     "IPO Watch": 97,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -839,6 +870,16 @@
      "InvestorGain": 1.1,
      "Nifty Trader": 0.2
     }
+   ],
+   [
+    "2026-12-15T10:40+05:30",
+    0.25,
+    {
+     "IPO GMP Radar": 0.7,
+     "IPO Watch": 0.25,
+     "InvestorGain": 1.1,
+     "Nifty Trader": 0.2
+    }
    ]
   ],
   "sillvertonindustries": [
@@ -942,6 +983,15 @@
     5,
     {
      "IPO Watch": 5,
+     "InvestorGain": 0,
+     "Nifty Trader": 7
+    }
+   ],
+   [
+    "2026-12-15T10:40+05:30",
+    2.25,
+    {
+     "IPO Watch": 2.25,
      "InvestorGain": 0,
      "Nifty Trader": 7
     }
@@ -1062,6 +1112,13 @@
     0,
     {
      "IPO Watch": 0
+    }
+   ],
+   [
+    "2026-12-15T10:40+05:30",
+    5,
+    {
+     "IPO Watch": 5
     }
    ]
   ],
@@ -1257,6 +1314,19 @@
      "retail": 30.67,
      "shareholder": 38.99,
      "snii": 38.99
+    }
+   ],
+   [
+    "2026-12-15T10:40+05:30",
+    21.64,
+    {
+     "bnii": 54.59,
+     "employee": 8.87,
+     "nii": 49.24,
+     "qib": 1.17,
+     "retail": 36.69,
+     "shareholder": 49.24,
+     "snii": 49.24
     }
    ]
   ],
@@ -1778,6 +1848,18 @@
      "retail": 1.46,
      "snii": 0.63
     }
+   ],
+   [
+    "2026-12-15T10:40+05:30",
+    0.93,
+    {
+     "bnii": 0.41,
+     "employee": 9.19,
+     "nii": 0.53,
+     "qib": 0.89,
+     "retail": 1.67,
+     "snii": 0.76
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -2053,5 +2135,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-14T20:13:09+05:30"
+ "updatedAt": "2026-12-15T10:40:19+05:30"
 }

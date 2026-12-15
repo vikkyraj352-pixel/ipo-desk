@@ -26,8 +26,8 @@
   "crystalcropprotection": {
     "allot": "2026-11-23",
     "close": "2026-11-20",
-    "cmp": 242.0,
-    "cmpAt": "2026-12-14",
+    "cmp": 235.7,
+    "cmpAt": "2026-12-15",
     "gmp": 16.5,
     "gmpPreList": 16.5,
     "gmpSources": {
@@ -58,8 +58,8 @@
   "encubeethicals": {
     "allot": "2026-12-08",
     "close": "2026-12-07",
-    "cmp": 971.5,
-    "cmpAt": "2026-12-14",
+    "cmp": 958.3,
+    "cmpAt": "2026-12-15",
     "gmp": 229,
     "gmpPreList": 229,
     "gmpSources": {
@@ -71,7 +71,7 @@
     "id": "encubeethicals",
     "lastSeen": "2026-12-15",
     "list": "2026-12-10",
-    "listPrice": 1002,
+    "listPrice": 978.4,
     "lot": 22,
     "low": 625,
     "name": "Encube Ethicals",
@@ -95,8 +95,8 @@
   "foodlinkfbholdings": {
     "allot": "2026-12-01",
     "close": "2026-11-30",
-    "cmp": 183.17,
-    "cmpAt": "2026-12-14",
+    "cmp": 179.58,
+    "cmpAt": "2026-12-15",
     "gmp": 1,
     "gmpPreList": 1,
     "gmpSources": {
@@ -126,8 +126,8 @@
   "gujaratvictoryforging": {
     "allot": "2026-12-10",
     "close": "2026-12-09",
-    "cmp": 150.81,
-    "cmpAt": "2026-12-14",
+    "cmp": 151.02,
+    "cmpAt": "2026-12-15",
     "gmp": 0.5,
     "gmpPreList": 0.5,
     "gmpSources": {
@@ -138,7 +138,7 @@
     "id": "gujaratvictoryforging",
     "lastSeen": "2026-12-15",
     "list": "2026-12-14",
-    "listPrice": 152,
+    "listPrice": 150.0,
     "lot": 98,
     "low": 152,
     "name": "Gujarat Victory Forging",
@@ -161,8 +161,8 @@
   "integrismedtech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 509.5,
-    "cmpAt": "2026-12-14",
+    "cmp": 511.4,
+    "cmpAt": "2026-12-15",
     "gmp": 13,
     "gmpPreList": 13,
     "gmpSources": {
@@ -174,7 +174,7 @@
     "id": "integrismedtech",
     "lastSeen": "2026-12-15",
     "list": "2026-12-11",
-    "listPrice": 506,
+    "listPrice": 508.4,
     "lot": 31,
     "low": 450,
     "name": "Integris Medtech",
@@ -197,8 +197,8 @@
   "mahanadicoalfields": {
     "allot": "2026-11-25",
     "close": "2026-11-23",
-    "cmp": 135.05,
-    "cmpAt": "2026-12-14",
+    "cmp": 129.45,
+    "cmpAt": "2026-12-15",
     "gmp": 0.4,
     "gmpPreList": 0.4,
     "gmpSources": {
@@ -229,8 +229,8 @@
   "matangirubber": {
     "allot": "2026-12-04",
     "close": "2026-12-03",
-    "cmp": 162.6,
-    "cmpAt": "2026-12-14",
+    "cmp": 154.47,
+    "cmpAt": "2026-12-15",
     "gmp": 12,
     "gmpPreList": 12,
     "gmpSources": {
@@ -241,7 +241,7 @@
     "id": "matangirubber",
     "lastSeen": "2026-12-15",
     "list": "2026-12-08",
-    "listPrice": 167.65,
+    "listPrice": 156.0,
     "lot": 87,
     "low": 163,
     "name": "Matangi Rubber",
@@ -260,13 +260,16 @@
       "snii": 386.69
     },
     "symbol": "MATANGI.NS",
-    "url": "https://ipowatch.in/matangi-rubber-ipo-details/"
+    "url": "https://ipowatch.in/matangi-rubber-ipo-details/",
+    "perf": {
+      "w1": -10.19
+    }
   },
   "monomarkengineering": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
-    "cmp": 81.41,
-    "cmpAt": "2026-12-14",
+    "cmp": 80.5,
+    "cmpAt": "2026-12-15",
     "gmp": 10,
     "gmpPreList": 10,
     "gmpSources": {
@@ -277,7 +280,7 @@
     "id": "monomarkengineering",
     "lastSeen": "2026-12-15",
     "list": "2026-12-09",
-    "listPrice": 82.2,
+    "listPrice": 79.33,
     "lot": 225,
     "low": 60,
     "name": "Monomark Engineering (India)",
@@ -300,8 +303,8 @@
   "swarababyproducts": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
-    "cmp": 93.62,
-    "cmpAt": "2026-12-14",
+    "cmp": 92.6,
+    "cmpAt": "2026-12-15",
     "gmp": 0,
     "gmpPreList": 0,
     "gmpSources": {
@@ -312,7 +315,7 @@
     "id": "swarababyproducts",
     "lastSeen": "2026-12-15",
     "list": "2026-12-09",
-    "listPrice": 94.27,
+    "listPrice": 93.22,
     "lot": 135,
     "low": 105,
     "name": "Swara Baby Products",
@@ -336,8 +339,8 @@
   "tmctransformers": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 756.5,
-    "cmpAt": "2026-12-14",
+    "cmp": 737.4,
+    "cmpAt": "2026-12-15",
     "gmp": 13,
     "gmpPreList": 13,
     "gmpSources": {
@@ -373,8 +376,8 @@
   "travelstacktech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 159.93,
-    "cmpAt": "2026-12-14",
+    "cmp": 150.75,
+    "cmpAt": "2026-12-15",
     "gmp": 0,
     "gmpPreList": 0,
     "gmpSources": {
@@ -386,7 +389,7 @@
     "id": "travelstacktech",
     "lastSeen": "2026-12-15",
     "list": "2026-12-11",
-    "listPrice": 165.1,
+    "listPrice": 158.32,
     "lot": 85,
     "low": 166,
     "name": "Travelstack Tech",
