@@ -1,6 +1,131 @@
 {
- "fetchedAt": "2026-12-15T17:31:11+05:30",
+ "fetchedAt": "2026-12-15T19:11:24+05:30",
  "items": [
+  {
+   "date": "2026-12-15T19:04+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Paptech Corp IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCWHFhUEEzQ1FyMURkWHRaelMtRktOcTFZYmM3TjJrUnhPMWtQSWZHUm1tMmdST0pUV0xnSm04bC1tU2tyTS1sRWlNdUtPT05nM213?oc=5"
+  },
+  {
+   "date": "2026-12-15T18:44+05:30",
+   "ids": [
+    "sillvertonindustries"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Sillverton Industries IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14TFVNZXFrQTluc3hXZmZPNUwycEFxcHZOVVNsRVpFRVF3aUtkY3NZTWQ2SVRwelRXQlZNWElqalRMTTFaYUFIQXBwZUV3ZFpxZm5OS181dXFXY01ZeXpV?oc=5"
+  },
+  {
+   "date": "2026-12-15T18:30+05:30",
+   "ids": [
+    "lalbabaengineering"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Lalbaba Engineering IPO Draws 62.71 Times Demand Before Allotment",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzVROFJwOGpGMkR5QW4tUXdKck9WSF9UTGY1N2c1ZHg0bjZfVzlXNGxDaUJIX0JQNmJmYndweWdTWkdDbFNvdHgzcVBBZnZkR25TOGdJY2Rsc3laUnVjWXJtbjB3emxRLXZNRjBBeFlJMmVrWm55aEFQRHc1MU1ZZQ?oc=5"
+  },
+  {
+   "date": "2026-12-15T18:18+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Bharat Fast",
+   "tags": [
+    "Subscription",
+    "Allotment"
+   ],
+   "title": "Lalbaba IPO Allotment Today: 63x Subscription",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ3Zmd0N1Wnd5Z3prb0licmRsRTJQd19zemlBT1JYaE1zWXlqZ2tvYlhFazgyLWRiNDBuakFUamZNQ3l1Wm5IeWgyWTkyRjBhOEdqNEhuR3Rud3J3ZDhXS2M2bHJVQi1zM1VQUW9wc3dXd3lXU2ZVeDlvSGpjbDFJVjNiS1ZJMldhbkoyV0Z3cw?oc=5"
+  },
+  {
+   "date": "2026-12-15T18:00+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Appl Containers IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5"
+  },
+  {
+   "date": "2026-12-15T17:56+05:30",
+   "ids": [
+    "lalbabaengineering"
+   ],
+   "kind": "news",
+   "source": "FlipItMoney",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "How to check Lalbaba Engineering IPO allotment status online on BSE, NSE, MUFG",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbmR2d3p4cHZRR0thc0dxeThJcUhRSHlYWjF5MU1MX3EtNURHOEwyNm1RU0ozVHp4TXg1UzZucDhVQVRkU3draHZZb3NseTlPbFBoaXF2Q2d6YkN1WVU3eWVQczcxUnhJdUNhQXVtLXh1RmRMLXdTdE9jY09jOEh0TlZKNjZMVVNRZGJaOHJqbTZzOGgwM3dIZUtCWklvWlpVX3NRdVZB?oc=5"
+  },
+  {
+   "date": "2026-12-15T17:53+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Inc42",
+   "tags": [],
+   "title": "InCred Holdings IPO: KKR Books Loss, Other Investors Fetch Up To 4.72X Returns",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMUZuSk04cUc5eksyUUVGcDBsU21NQkJHV2J6WFAwNlpBRHd3WWlIeXRzUmtkRGxXdHNDMF9wX2EzZjVKNmZqRV9FOEpHSjRDelEzM1JhSDVIQW10VGJPd2pOSFBoTWxRNHNlWHZzYW9yOUlQeUc3VFZlQnlFR0dkZHp5SmJjTmJLVmRoeHhvRjY3OUo2a2FEU0NlZ1dydF9DZ1E?oc=5"
+  },
+  {
+   "date": "2026-12-15T17:52+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "FlipItMoney",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Carlsberg India IPO: Strong Brands, Debt-Free, Priced Below Peers - Subscribe?",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeExCRTdmTU5pWngxWXdqRnVIVE85bFp3aTJOZDhSX2lfb21qNE9ZUkZnbTJ6TUU2N1VyekhuVXY5dUgxT3BVMjVGa2NtbmMzOTM4RmwwLXVkclFRZVphTjlSUXpvcDBNNDNleXJsRlVHTnUyaVJQbG9fOGg5cnU0Yjl0VEYzakNRRF9EeWs0ZFF6bldheTJJVW5jbFlvZEl2?oc=5"
+  },
+  {
+   "date": "2026-12-15T17:35+05:30",
+   "ids": [
+    "lalbabaengineering"
+   ],
+   "kind": "news",
+   "source": "The Financial Express",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Lalbaba Engineering IPO allotment: How to check status online on BSE, NSE and MUFG Intime India",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaVpPSVRYNEN1cDRxOW9QdGVUWTR1YXFxcTV6Q0ZHeldwS1BDb01qZHdITXhJMUVHZkFDWl9paTMzTWdVYVRLMktrWDdaUnlSb1ZVRWZ0LWZnV2xNbDJyVVRneTlLa0dQcHlROVRsNV9ucmdBTmduMmxXMG5HUUh1dlEzYVBKZ0VLQUhyV3B5MV9qS1RsNnZRLWF6a0J5cldSeldYcVdvbk1TR3N2T3BpM3JsTmZfX2JWN3E2MXNidXc1b3hXN0RVbHVkMXh3QmI3VzhPX3dlNHVxUEJ5dnNoZzdwdE4wd9IB7AFBVV95cUxNYUpLZWpTVWt2eVBvRGQ5NzZwVGVDSUdlTVJ5MS1aRDZoSmdSVHBRN3hKX3dKb3VwRDNlOG85VTJkSDJpY09KelZ4dVJ6d3R0NW1RalFCZHplSDFpMVJPeG9MMVR0X2wtWk1lMVpud2p5eFVUMUxnbDZzQ0pCV2JEbTBYcjBYWG5LQ2lkS2s5ZHRFZ09xN0pjQmNjOWZ5eThXdWstLW9fa1VXalExYjVjeWxXbElIMGw0Tl9VSXpaQzZCT182d3pyaC1XTTBIMWQycTZUU3RSUFo0NVU5NW03akR6dTNrNXBycmlUWA?oc=5"
+  },
+  {
+   "date": "2026-12-15T17:31+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "InCred Holdings IPO Allotment Is Out With Three Issues",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbVhVODk3a190QjA5U0d1ek1UV1RGNVlJNGdfSE5WUE83cGlxa1BMYU5RV2QxWFp2NU81VmswNUZGUUdJcE9leGFKdGtsbDMzbzNOM3F3bGJjSDNUQmhURkFrSElzdUZEckdvMlREVWxzdjE3ekxTcHRXOU1SQTBESlFR?oc=5"
+  },
   {
    "date": "2026-12-15T17:16+05:30",
    "ids": [
@@ -67,6 +192,17 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wS3lFaEFHSm14ci1WTklGWG9kd1BONlAxTk0wdHNpeTlORTk4MDZZeFI2VXZsdEJtY28tQWF0OVhPcU11ZTVWel9qZVdja3kxbmc?oc=5"
   },
   {
+   "date": "2026-12-15T16:24+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "SEBI"
+   ],
+   "title": "Prasaditya ARC files draft papers with SEBI for Rs 500-crore IPO",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMDNqS0xiMmh4YXo2c1NzTkZoSUdnZFBGenUyTjlORUlnb3NJLVZTRFlENjBZd1ozV3MxZkhtY0dLel9uVkNmeE9LTDBaa1cyQUU1d0d1VlJNX2QxSDVQYkhKRFM1VDY3OTF6RkxoQWoxT2xTMWtfby15ZEtLcldZTkZnMEtyTUl2LWFtZDY3YWlpcUQ4d0pIZjRKcGg4ZVdXSUFPaG4xMGlhOTN3SkNjTGh2S2pmbXMwdHFNNTlxeUNtXzTSAcgBQVVfeXFMT1RreEdZUnNCZ0JsV0Z5dGhrMmI1SUZjY2xObVJmVDVXZlNDUTlOQXFlS2t1eDdLcnNfTjNWYURUVVRWNXVLUG5uZWFRRW9tV3ZBU1pCZERINXBHbVhyUVhSSGNzSkg3VmF2dmZpeFlTdFVRcXVkRlhGMzlQTGtlWTl1M1Q2Skxrc2ZCMVBIZ3c2MlEzc041aC1ad3pCbG1SMGRHbFdjd09jak9Xa3IydERsSjRySExyUHZIRk5Zb1NpUXdhdXNiS3k?oc=5"
+  },
+  {
    "date": "2026-12-15T16:20+05:30",
    "ids": [],
    "kind": "news",
@@ -91,28 +227,17 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5"
   },
   {
-   "date": "2026-12-15T16:04+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Paptech Corp IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCWHFhUEEzQ1FyMURkWHRaelMtRktOcTFZYmM3TjJrUnhPMWtQSWZHUm1tMmdST0pUV0xnSm04bC1tU2tyTS1sRWlNdUtPT05nM213?oc=5"
-  },
-  {
-   "date": "2026-12-15T15:44+05:30",
+   "date": "2026-12-15T15:50+05:30",
    "ids": [
-    "sillvertonindustries"
+    "svatantramicrofin"
    ],
    "kind": "news",
    "source": "IPO Watch",
    "tags": [
     "GMP"
    ],
-   "title": "Sillverton Industries IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14TFVNZXFrQTluc3hXZmZPNUwycEFxcHZOVVNsRVpFRVF3aUtkY3NZTWQ2SVRwelRXQlZNWElqalRMTTFaYUFIQXBwZUV3ZFpxZm5OS181dXFXY01ZeXpV?oc=5"
+   "title": "Svatantra Microfin IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oVk40TXQzbmpsVGsyOU5qZ2U5WGR2bUhucTViMjNydTBneW1VeVhueFpYUXByVWJKQ3F2MHlZUklDdUtiUXlzQ3ZUYW9iUGJsMndxNlZ6S3JndE0?oc=5"
   },
   {
    "date": "2026-12-15T15:33+05:30",
@@ -124,6 +249,19 @@
    "tags": [],
    "title": "Carlsberg India Rs 3,672 Crore IPO From December 17",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbU5ZbEtEa29raEV3UnlHZWo3dER6RlN1SnBOZkp6d2Z6TW5iRlpiN1RBYllET2RwRjdBdEk4clF6cjN4bEdUZE1jN0Z5V0t4M2xya1B2LUFsTThrdndPMG9YcHhuQ0VMWWtPX3FCYktDaWg3NUwzenplNlpuYkNqNzF1QVotUVVWYmtUM1h2Sk9aQUoyWldnSHppMndwN3RzUTBuZkNxY0pGd9IBrwFBVV95cUxOUU1BdS1JbXJWWjI2aHRROW5lNmxVZFE4bEdZQXJIUk4tWXRaSGo3amtQX19rRWJNZ3drZGpIeXl2RV9pdGtscTcySlNoc2VQUkVobHpWNE1wZG9zMVJZSklLS1M0eUthQU5pR2VlMDVhamxzRFlRSDZKUHhFN3JrbXpHdmJvNFRaSThGNkJBem1pZHg1YVpYUy1nWmM5ZzdVTmdwems0YmRWM3Blc1VB?oc=5"
+  },
+  {
+   "date": "2026-12-15T15:26+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Dalal Street Investment Journal",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Carlsberg India IPO: Strong Brands, Debt-Free Balance Sheet and Peer Discount Valuation – Should You Subscribe?",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUFBkdnFVY0NvWWh6eUxwaktBTkxTVExtYkMtZVhmRldhTl9jbnVUVThDVVJIMlZUQnYyZGc3ZzhKR3IzZVlFckFaN0ZGRFh4ejBBOFVnSkZ5TzVxVEltOUNNRlNWdEhEZ05JSVZ4MndmMDNwVVJYa0tqWEh4TXhNYk1CSGJ3dUltZHNBSVNSRXg0TVE3eVZONFBCMVVMVXVEMUtNa3M4VTJiMTFjTHJEaHJhQXJwdGxwTjg4RV9yeHJuTkk3UWpqb3R5WjI0cEVQRVNoNVFhc0hINFZOWHE3V1ZjR3RSOUV5djc0?oc=5"
   },
   {
    "date": "2026-12-15T15:15+05:30",
@@ -161,19 +299,6 @@
    ],
    "title": "Atomberg Technologies IPO subscribed 90 times so far on closing day",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOalQ1emY1VVF3MnFCam5KLWhWRUNfWHZ3dVFEZVpLRW1Vd00yS0hiTWVJNFI0V2ZFOER5RmMybjJnTWFNWTBVSTRnZDdqb201X2tTTkNjNW92RjJiMklJbXNRcjZpUmMyMHhEUlJQdnY1OUl5dEctWlVKVTBpRVhnUmxHTFN4QWpycGs0RUZXVkpTLVhhS1Q5SnFTeGZvU1pUdFJtU2NDWWM4TngxdEZmNG0wNlRINDV6NHU1cVgzVjJxUUZXYlFfa2ZkY2fSAdMBQVVfeXFMUGRmZ3VjdExKTVpsYXJMeGlzWFM1aWFjNVVQSDV5eDlWTzFGZmxrRDRMN2RRRnV6RzJFamloVzNxTS16dElIeG5jWDBJZHBYQ2RvMVIyUGxNd2hSQkhQZUw0ay15Wlkwb3BfNk1BVDcyYXJiNUc5dkpobTFJX29oVE1TSVhCZExVVXVzSktZb1BWdTRkOGtmbVBVZ21LSk16TU84LVRReUhqdDNCN3RyOFVsNXV3ZXJBcFIwalZERHdMQlNlVjJyS2VNU2QzNGZYSldMSQ?oc=5"
-  },
-  {
-   "date": "2026-12-15T15:00+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Appl Containers IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5"
   },
   {
    "date": "2026-12-15T15:00+05:30",
@@ -313,17 +438,17 @@
    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPeUJQYnlubDFQQXhOWDlaUTBDV212TE1qQktMc25fbWNmeDU4ZjRmT2hQMGVMNXpWU3hXM0V4NDlfejhMemhiN3I3b2dhM21QXzllSnlwdFh2cEUwTTJaMWk5Zm1YZkxnSVBfQnFZX05oWEtvVWxpekVnTEhKaE1IUmdkZVdQMlUyQVQtZEhTeElHaGg2UEpHWHZzM3lFSkd3eGo5MkE3dm9raUJsSkhVdzJaclRmQ2hTQXFucmRvWV9WZnVody0xYjd3dHhQRmx4b3F0VWNGd1hSVTdmNWN2Rm0xTmp1cUFfX3VZOEIwaWR5cEF0Z0JpMTdDcF9jSXNXU1RGX1BHTlRDZ3RYSkZOTnM3ODF0OHpMOGlIVmRnWGZSdGs?oc=5"
   },
   {
-   "date": "2026-12-15T12:51+05:30",
+   "date": "2026-12-15T12:44+05:30",
    "ids": [
-    "svatantramicrofin"
+    "lalbabaengineering"
    ],
    "kind": "news",
-   "source": "IPO Watch",
+   "source": "Univest",
    "tags": [
-    "GMP"
+    "Allotment"
    ],
-   "title": "Svatantra Microfin IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oVk40TXQzbmpsVGsyOU5qZ2U5WGR2bUhucTViMjNydTBneW1VeVhueFpYUXByVWJKQ3F2MHlZUklDdUtiUXlzQ3ZUYW9iUGJsMndxNlZ6S3JndE0?oc=5"
+   "title": "Lalbaba Engineering IPO Allotment Status: Check Online",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGhvbTUxTHJldktsYTBMRmFpYldTclBkc01hdUQyTlJVbDNYXzcycnhWZHo5VGNtSHo3RThVOTRIUE1MbHV0WUs3aHJxWEhmeDJpcDdoZzI1Si1XS3JEWVdLUng0dWo5OU5IQ0NTRDZSVWtob2MzU1lEYmY1NUQ3RGVMcjBxNFBIM0l2RTZfVWkwRmhRLV9GVjEtMnVscWRxa0pqRkdWZDhEZ3Q5TTRxVFdpUG11VDF2WnE2TWZoZ1F2d2dxVVY4WW5xRVBpQWc?oc=5"
   },
   {
    "date": "2026-12-15T12:35+05:30",
@@ -335,19 +460,6 @@
    ],
    "title": "Meta Tech Ventures IPO GMP Today with Trend",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kZ21MbVcwOHRucm11WjZsRHhFVEdqZkJIR3E1YnNGc1ZtcThPUTZkVmF1MWpTeDdIazNPUmpvazdmOEYtVFR4ZERybWpNSUZUbUhiQTd5SExpTUE?oc=5"
-  },
-  {
-   "date": "2026-12-15T12:22+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "BW Businessworld",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Anjali LabTech Sets Rs 539 Upper Price Band For Rs 1,100 Cr IPO; Issue Opens 18 Dec",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEpsc3BwalR0YjhDMllLSGRSUGpSSU9RRmtlN2EtelF4Z0E1R0hyNFpCR3Yzc2NXQ0doM1dNenRyQ0dDNTM0d0J6dHljVUVReDJNZWNwZGZXZUJHUEVOMzM3N1k3T1F6UmpSRDN5VWQ5ZDNfRmkybmQwOVdXWFRDLVZGdUV6MVoyTkY2bTREaDJqMHhOMDdHX05XVGpUaTRoRnRaSFlaNGxNalc4TF9CbW9PRDZDOWgwSzlNdndwSThQVmxF?oc=5"
   },
   {
    "date": "2026-12-15T12:19+05:30",
@@ -725,20 +837,6 @@
   {
    "date": "2026-12-15T05:07+05:30",
    "ids": [
-    "hotelpolotowers"
-   ],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [
-    "Subscription",
-    "Allotment"
-   ],
-   "title": "Hotel Polo Towers Ltd. IPO Review - Hotel Polo Towers Ltd. IPO Dates, Issue Price, Subscription and Allotment Status",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSGt3UnNOREp2aVMwZmpEczFRWGxsUnhzSnk4a1BHalB3VC1LNldwOEVSUkNOMk5SUkdLLTZYdFVfdE9MbHNzMDJOYkhmeGVuU05henR6WE5KUzlLQkdYSXpOUHBqWHp4MXFBRXhDb2ZTbF94NTlQeDZIQ2YxXzNfVTFn?oc=5"
-  },
-  {
-   "date": "2026-12-15T05:07+05:30",
-   "ids": [
     "carlsbergindia"
    ],
    "kind": "news",
@@ -751,6 +849,20 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92VG9TMElrNUNKSzJRU0llbXI1cm0xWjZLQmpvQWRHdE9wOGFMcFNWdklURDRkUXhJTmxtOFlGZXF6SEJiQU5LTTNKUWg2VUQzdFhmOFVuVDNLUndtRVN0R0VzZVltSlJmLVIwZnVNaDlmajNUa0VrT0VHREFIZjQ?oc=5"
   },
   {
+   "date": "2026-12-15T05:07+05:30",
+   "ids": [
+    "hotelpolotowers"
+   ],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [
+    "Subscription",
+    "Allotment"
+   ],
+   "title": "Hotel Polo Towers Ltd. IPO Review - Hotel Polo Towers Ltd. IPO Dates, Issue Price, Subscription and Allotment Status",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSGt3UnNOREp2aVMwZmpEczFRWGxsUnhzSnk4a1BHalB3VC1LNldwOEVSUkNOMk5SUkdLLTZYdFVfdE9MbHNzMDJOYkhmeGVuU05henR6WE5KUzlLQkdYSXpOUHBqWHp4MXFBRXhDb2ZTbF94NTlQeDZIQ2YxXzNfVTFn?oc=5"
+  },
+  {
    "date": "2026-12-15T04:57+05:30",
    "ids": [
     "carlsbergindia"
@@ -760,6 +872,19 @@
    "tags": [],
    "title": "Carlsberg India Limited has Rs 3,672.8 crores IPO",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFZ5Q3NzRU0xdVEyRmZ3ai1LQ3Y3QXB6VlBuZU12aHFHUmRJdVNmMG14eExkd1VSUGtTTm5VYUJ4clRsUWpMR0xPS2FHTnlJVjA5al9EcEZxcUtId3E2czNLaFJ4azFFSEd1RTJmLXJVUGR0enlpeXJ1NWFpT1BadkMwYjA0UXRfZGdN?oc=5"
+  },
+  {
+   "date": "2026-12-15T04:00+05:30",
+   "ids": [
+    "anjalilabtech"
+   ],
+   "kind": "news",
+   "source": "BW Businessworld",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Anjali LabTech Sets Rs 539 Upper Price Band For Rs 1,100 Cr IPO; Issue Opens 18 Dec",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEpsc3BwalR0YjhDMllLSGRSUGpSSU9RRmtlN2EtelF4Z0E1R0hyNFpCR3Yzc2NXQ0doM1dNenRyQ0dDNTM0d0J6dHljVUVReDJNZWNwZGZXZUJHUEVOMzM3N1k3T1F6UmpSRDN5VWQ5ZDNfRmkybmQwOVdXWFRDLVZGdUV6MVoyTkY2bTREaDJqMHhOMDdHX05XVGpUaTRoRnRaSFlaNGxNalc4TF9CbW9PRDZDOWgwSzlNdndwSThQVmxF?oc=5"
   },
   {
    "date": "2026-12-15T02:20+05:30",
@@ -1252,7 +1377,7 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVXFkZGMtN2d6UG9MUV9TOGNGWkktbDd4dFB5NmRYenZ2eGx6R3JDSzRWQ3ljSG03Tzc5QUVkTXBvWHZIOW5WZnE4SUJzQWx4VGxpZGtXY2NjXy1sZkJJMWV2QlYyNDBLc0FmMmhHM3VPc1VqT1M2MFh6R0NLMEdsNHVB?oc=5"
   },
   {
-   "date": "2026-12-14T17:02+05:30",
+   "date": "2026-12-14T17:04+05:30",
    "ids": [
     "carlsbergindia"
    ],
@@ -1613,17 +1738,6 @@
   },
   {
    "date": "2026-12-14T13:07+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [],
-   "title": "Carlsberg India gains mainstream share but trails premium leader",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeDlRV1g1ZWd6X3FDWVUwYWVBRG1CNUpoQVlSd25GcG1GMWtPNHlaMkJiYmxpcGQ4eTc3RXh5OXJRcG5XdERPYzA2MzVtOFJQNF9lY2c1b3lQdXFLUnRRdENSZ0ZpVy1aQWpJVDBodm9pZWxFN2QzMHpqdkhERzRNbm1PMEl1Wk92cC0xTVctdmV0ZFUzTW5iQkpjRQ?oc=5"
-  },
-  {
-   "date": "2026-12-14T13:07+05:30",
    "ids": [],
    "kind": "news",
    "source": "Moneycontrol.com",
@@ -1632,6 +1746,17 @@
    ],
    "title": "Tiger Global-backed Battery Smart to soon file papers for up to Rs 1,500-crore IPO",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU0l1WTFyT2RZVkU2V05pZ2V3Mk5DZTNLR3lDSExQSjdMbWZyTVYtOHd4ZVNsRDNINzRJM3dnMGhlV3V0WDNRZFhVMVlSQW9TVjBPWW9hZE9QRDNHd2lReTRCcWZUSnI2U3U5OXpfU2RFdk9NQVotYVY3YUlReElDMEE5cnY1V1lQWDM1VjFUX1NLNnplTGNwRVFqU1RkWWI2Y190S0EyU1BRV3RycnloYmVHRnUxSlNpWUZyWkJ0a2pnVHkzMU56QmctOWFLQ2NZa3hlbWMzNk0xU254WTAzadIB4AFBVV95cUxQU0l1WTFyT2RZVkU2V05pZ2V3Mk5DZTNLR3lDSExQSjdMbWZyTVYtOHd4ZVNsRDNINzRJM3dnMGhlV3V0WDNRZFhVMVlSQW9TVjBPWW9hZE9QRDNHd2lReTRCcWZUSnI2U3U5OXpfU2RFdk9NQVotYVY3YUlReElDMEE5cnY1V1lQWDM1VjFUX1NLNnplTGNwRVFqU1RkWWI2Y190S0EyU1BRV3RycnloYmVHRnUxSlNpWUZyWkJ0a2pnVHkzMU56QmctOWFLQ2NZa3hlbWMzNk0xU254WTAzaQ?oc=5"
+  },
+  {
+   "date": "2026-12-14T13:07+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Carlsberg India gains mainstream share but trails premium leader",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeDlRV1g1ZWd6X3FDWVUwYWVBRG1CNUpoQVlSd25GcG1GMWtPNHlaMkJiYmxpcGQ4eTc3RXh5OXJRcG5XdERPYzA2MzVtOFJQNF9lY2c1b3lQdXFLUnRRdENSZ0ZpVy1aQWpJVDBodm9pZWxFN2QzMHpqdkhERzRNbm1PMEl1Wk92cC0xTVctdmV0ZFUzTW5iQkpjRQ?oc=5"
   },
   {
    "date": "2026-12-14T13:06+05:30",
@@ -1689,118 +1814,6 @@
    "tags": [],
    "title": "Carlsberg Foundation Holds 77.53% Voting Power in Carlsberg A/S",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTWRneDVtdXktc2VFYnY2dG5pb29wN1BTU0RZbDN6ZzZ3YVJNRGdTVURJcHJEdU9aMU5wOTBNX2pESlRyaklROGNOSW52WEwwbzh6V3Z6cndaRVY3bFhJX0pJMXJzSmY3N3k5TEozRWZuRkROT196cWJNNnJPZlJGODE2S3U0UGVwT3FkZDZyWmdCQ1JkZG1LZ0t1djc?oc=5"
-  },
-  {
-   "date": "2026-12-14T13:01+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [],
-   "title": "Carlsberg India Alwar brewery resumed on December 8, 2026",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc0t4UF9CV0N3STJtVmhaTEhiNmQzaHkyaG5RU3QyU2FMemRpbTM5QVdpV3JjVXFNRjAtN2I1RGpNNGZiZ1RuNWs1V0hWMWdSNl9BSl84X3hnSzNOTHFkLU1pMzFPNDhQX3NIaEdhRWY4NGZSTGJjVmhTWFBxNzB4QU8zNWxzNWNieFdiZWZTbHlkTUpmU3Ew?oc=5"
-  },
-  {
-   "date": "2026-12-14T13:00+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [],
-   "title": "Carlsberg India faces proposed Mysuru brewery shutdown directions",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWN1V1k2ZVFKZDFzNzE2SjItbTRSR3dkbDVGekF6WTVNdmd0WjJkV0cxbHpHTVJmRl9ybFE4Sm4yQ2syREV3S1Axend6dUFJV0dXc3Q0a1FuQTJZTGp5QnRoUDAwNmZ4eVo5ZXNPTkNIRTRGLUNORnVOTU4yc3NSanY3X3ZicFJacndzSm90NGNnTmtOT0E?oc=5"
-  },
-  {
-   "date": "2026-12-14T12:59+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [],
-   "title": "Carlsberg India faces Rs 40.54 crore Rajasthan excise demands",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3RRU1dlVkNkTDFXVjRrSF9FSFZIWXBmRTVSS2xzb3pRNFAtZ3hESXloVWtfd1F6TGdDa3VQUEY0RFRBNzV4NTdLR3J3VnozUnJLVFB4YjU5ckw1dS1oaWlFSzVUdEJOVVRzRW5tQUJnQVpxb3hRRjhfc2c4WnVwZE5lT2FjeVZqcUFfeHZBVnN4WmZ6UkFQNEVrWQ?oc=5"
-  },
-  {
-   "date": "2026-12-14T12:58+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Fortune India",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Carlsberg India sets price band at ₹404-425 for ₹3,673 crore IPO; issue to open on Dec 17",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeVJRdjBWanoyZFRlS243eTV5aVRKbXR3eEEzTURodXJ5WDhEQ1ZwRkN1ZWpMV0FyWkVGZDVLVFVWSEw4YVhkd3dxVWg3ZEpyNWF4bjdYTGlOS2ZReVBVejNUTDMzX19jS0hMdUtRU0pyUml5QzFvdEo5SmtoMVBGdTYxTC1laXhQZ3J6XzNSMkViUXh4Y3dCOUo1N0o1WFFTTVJXSUlOb2JVOWt4V19jbXdtMENSZGhUeGZmMDRuMTVrQW5WUi0tcjV4SmkxQdIB2wFBVV95cUxPd1d3Q0pQNkhjZUZBTVJuREVGdEpnQktZc2IwbDhDeVBVTTRzMThFWHlmdk9vX2xHbVRCUEU4OHVMM2FtWXdzcFBXajM2a1NWbl9XSElLd0dhMXptOGVqUEJGQmZ2dm4xQWVqWVFLTmo2Q0NBdDJLcDctVUJxeGRXLTE0ZVRDbDFNNUR5ckNsSnUzMGtpd2k0aHY1OXExc2szZ1QxYXAtVmVjLUE4TlJwWVNqUmI1RWNvLTlGWWxtNWVZWENFbERVUWlLVGg5ZkhTanAyWlNSd2NWbGM?oc=5"
-  },
-  {
-   "date": "2026-12-14T12:58+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [],
-   "title": "Carlsberg India restates FY25 profit after Rs 6.59 crore GST",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNanpfSmhNVU12b0p6cHowUGVfRFJHb2U4YzEwWDlsQ2xQZDZWUG4zWnd6MUhsOEN6UUNqVEFDYUlJMzFETFRCNEpaODFac21wcTMzemtJbUxZdHhNc0ljTFNYRnIxWVMxZHNjY2hHd2lNNi1YSk1mT1Y0czZYejA5LW9neG5PanVPWU9GUjhqckxicjRTWGlycA?oc=5"
-  },
-  {
-   "date": "2026-12-14T12:57+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [],
-   "title": "Carlsberg India’s core-brand licence runs five years at 1.8% royalty",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT19ONl9EWjJOZ2tYNWUzSEpySEgzd3NTcWxjcEtXbVhUYlV5dlpxcG53TlVGUXVhR1dqN2ZyWEVXZlhiRGxaQlpmMEUtWF9IaVljN0dzdmpHV1lVU2xFVnZyYXltczF2czF3TExaZ01UcldZOTRoUkpBM2xrcmV0TWdab09aaWxINUpCOUY0V2E3QkxZ?oc=5"
-  },
-  {
-   "date": "2026-12-14T12:56+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [],
-   "title": "Carlsberg India Limited sees Rs 3.14 crore further cost",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTzZTbmNXQm9pLWhSOTFobEdHWUsxSFg1T1J3cXVXTEZVR1JmZVVqbnQtUGhkM01ybVNNQVdIZ2xhaGFxeEVkUEQ2a0I3ODg0a2ZiSUlpamxZMlNpaE5IOGRxYkgtY2wyZmpJNkNvQmotWWEwWUMzZFJvbmo5Z0lxMHNqM3B0ekVybVNFalJsRE1CcHlUWmc?oc=5"
-  },
-  {
-   "date": "2026-12-14T12:56+05:30",
-   "ids": [
-    "lalbabaengineering"
-   ],
-   "kind": "news",
-   "source": "Tube & Pipe India",
-   "tags": [],
-   "title": "Lalbaba Engineering to Invest INR 300 Crore in Haldia Tube Plant Expansion",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pMjhNRG9FaFB6bzBjT1gyQVJRZDVESzBzS0hNZ0F2ZUVhTkdBdkg0dmo4UDZPN3FqajU5VDR6RnZXM3B2X0VxUnFpcVBLMW1YZURyc3RkRnVnMG9FSU1KVENXQUdoR1U?oc=5"
-  },
-  {
-   "date": "2026-12-14T12:55+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [],
-   "title": "Carlsberg India faces ₹209.15 crore state-excise contingencies",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQakVJaHZWNU9yV04xMG1xQ1k4YzZWbzJscUZPTm04dEN6Y3BkNFpNWlB2NXFSUE9TaWZSczhDRHN5LXlWaUJhTXhrRmZGLVN2QmxYOUMzODZNSGg1ZFZzYXViUjZ1MGt2Uk1VbWQ5VTAwbUl2X0JJZUllNWVTNmNLTVprS2pRR2tMZDRQcW4zZHlRS25wYlQ4b3ZmWHNrUQ?oc=5"
-  },
-  {
-   "date": "2026-12-14T12:53+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Multibagg AI",
-   "tags": [],
-   "title": "Carlsberg India records CMU beer sales gross and holds inventory",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3p6TVFWVlhwRWkzZHduNXJSNHdTX3ZIdmEwWWFnemNpLUNPbVhmX1U3ZEx2WlgwR18zVG5qZy11bGRUTWpXZTNCbTQ4Sm5acXpJRFdBbEZEUjhCSjlPVDhuUlZLMHBpZzgtOEtwc2VybldmWXBaZDNGQm9MRlhDb2xHbzUxckp2VjFwV0p3QkhEWElLNkE?oc=5"
   }
  ]
 }

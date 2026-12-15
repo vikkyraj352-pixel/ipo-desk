@@ -173,6 +173,14 @@
      "IPO Watch": 52,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-15T19:11+05:30",
+    53,
+    {
+     "IPO Watch": 53,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "carlsbergindia": [
@@ -578,6 +586,15 @@
     94,
     {
      "IPO Watch": 94,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
+   ],
+   [
+    "2026-12-15T19:11+05:30",
+    92,
+    {
+     "IPO Watch": 92,
      "InvestorGain": 0,
      "Nifty Trader": 56
     }
@@ -2275,5 +2292,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-15T17:31:11+05:30"
+ "updatedAt": "2026-12-15T19:11:24+05:30"
 }

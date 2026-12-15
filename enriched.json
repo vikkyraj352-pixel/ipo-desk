@@ -157,7 +157,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-15T17:31:11+05:30",
+  "fetchedAt": "2026-12-15T19:11:24+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -655,7 +655,7 @@
   }
  },
  "incredholdings": {
-  "fetchedAt": "2026-12-15T17:31:11+05:30",
+  "fetchedAt": "2026-12-15T19:11:24+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -861,7 +861,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-15T17:31:11+05:30",
+  "fetchedAt": "2026-12-15T19:11:24+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1396,7 +1396,7 @@
   }
  },
  "oravelstays": {
-  "fetchedAt": "2026-12-15T17:31:11+05:30",
+  "fetchedAt": "2026-12-15T19:11:24+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1602,7 +1602,7 @@
   }
  },
  "socialworthtechnologies": {
-  "fetchedAt": "2026-12-15T17:31:11+05:30",
+  "fetchedAt": "2026-12-15T19:11:24+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2141,7 +2141,7 @@
   }
  },
  "ujinpharma": {
-  "fetchedAt": "2026-12-14T09:08:12+05:30",
+  "fetchedAt": "2026-12-15T19:11:24+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2152,7 +2152,7 @@
    "eps": [
     null,
     null,
-    6.64
+    8.21
    ],
    "netWorth": [
     108.58,
@@ -2198,8 +2198,8 @@
   "url": "https://ipowatch.in/ujin-pharma-ipo-details/",
   "valuation": {
    "bookValuePerShare": 27.42,
-   "eps": 6.64,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "eps": 8.21,
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
    "fy": "FY2026",
    "peers": [
     {
