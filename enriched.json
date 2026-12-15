@@ -1,6 +1,6 @@
 {
  "anjalilabtech": {
-  "fetchedAt": "2026-12-14T15:32:37+05:30",
+  "fetchedAt": "2026-12-15T15:57:22+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -11,7 +11,7 @@
    "eps": [
     null,
     null,
-    13.4
+    13.39
    ],
    "netWorth": [
     172.33,
@@ -57,24 +57,24 @@
   "url": "https://ipowatch.in/anjali-labtech-ipo-details/",
   "valuation": {
    "bookValuePerShare": 34.6,
-   "eps": 13.4,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "eps": 13.39,
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
    "fy": "FY2026",
    "peers": [
     {
-     "eps": 15.11,
+     "eps": 11.33,
      "evEbitda": null,
      "name": "Goldiam International Limited",
      "nav": 97.95,
      "pb": null,
-     "pe": 21.18,
+     "pe": 24.49,
      "ronw": 18.4
     }
    ]
   }
  },
  "applcontainers": {
-  "fetchedAt": "2026-12-14T15:32:37+05:30",
+  "fetchedAt": "2026-12-15T15:57:22+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -85,7 +85,7 @@
    "eps": [
     null,
     null,
-    11.74
+    11.46
    ],
    "netWorth": [
     -27.38,
@@ -130,9 +130,9 @@
   "source": "IPO Watch",
   "url": "https://ipowatch.in/appl-containers-ipo-details/",
   "valuation": {
-   "bookValuePerShare": 69.74,
-   "eps": 11.74,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "bookValuePerShare": 70.44,
+   "eps": 11.46,
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
    "fy": "FY2026",
    "peers": [
     {
@@ -157,7 +157,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-15T14:19:43+05:30",
+  "fetchedAt": "2026-12-15T15:57:22+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -655,7 +655,7 @@
   }
  },
  "incredholdings": {
-  "fetchedAt": "2026-12-15T14:19:43+05:30",
+  "fetchedAt": "2026-12-15T15:57:22+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -861,7 +861,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-15T14:19:43+05:30",
+  "fetchedAt": "2026-12-15T15:57:22+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1396,7 +1396,7 @@
   }
  },
  "oravelstays": {
-  "fetchedAt": "2026-12-15T14:19:43+05:30",
+  "fetchedAt": "2026-12-15T15:57:22+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
