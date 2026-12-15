@@ -1,11 +1,11 @@
 {
   "id": "anjalilabtech",
   "name": "Anjali Labtech",
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-15",
   "sources": [
     {
       "label": "Official RHP",
-      "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sillverton%20Industries%20Limited-p_p.pdf"
+      "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Anjali%20LabTech%20Limited-p_p.PDF"
     }
   ],
   "financials": {
@@ -57,12 +57,15 @@
     "disclosed": {
       "risks": [
         "The following are the top 10 internal risk factors as disclosed in the Red Herring Prospectus:",
-        "The Competition Commission of India (“CCI”) had conducted a search operation at our Registered and Corporate Office, and any adverse outcome arising from or pursuant to such proceedings may adversely affect our business, financial condition and results of operations.",
-        "Our dependence on our Subsidiary, Garg Duplex and Paper Mills Private Limited, for leased machinery, and land under an unregistered lease agreement, and regulatory approvals for our cupstock paper manufacturing operations exposes us to operational and compliance-related risks.",
-        "Our business is dependent on our Manufacturing Facility and any slowdowns, shutdowns or prolonged disruptions of"
+        "We generated 38.95%, 31.84%, 29.31% and 53.74% of our revenue from operations for three months ended June 30, 2026, Fiscals 2026, 2025 and 2024, respectively from the sale of MPCVD Machines which are used to grow rough lab-grown diamonds (“Rough LGDs”). Any reduction in the demand for our MPCVD Machines may have an adverse impact on our business, results of operations and cash flows.",
+        "We generated 65.12%, 59.37%, 60.06% and 69.80% of our revenue from operations from our top 10 customers for the three months ended June 30, 2026 and Fiscals 2026, 2025 and 2024, respectively. Any reduction in the demand or loss of business from our top 10 customers may have an adverse impact on our business, results of operations and cash flows.",
+        "Imposition of United States tariffs and other trade measures on diamond products sourced from India could adversely affect our results of operations, cash flows and competitiveness.",
+        "Lab-grown diamond demand depends on consumer perception and market acceptance compared to natural diamonds. Any shift in preferences or cultural attitudes may adversely affect our business, results of operations, and financial condition.",
+        "Our business is subject to seasonal fluctuations in demand for Lab-Grown Diamonds, which may adversely affect our business, results of operations, financial condition, and cash flows.",
+        "Our credit ratings may fluctuate or be downgraded, and certain past ratings have been withdrawn or assigned under “Issuer Not Cooperating” status. Any negative rating change, withdrawal or adverse commentary could adversely 11 affect our ability to raise funds and may have an adverse effect on our reputation, business, financial condition and results of operations."
       ],
       "proceeds": [
-        "The Offer comprises of a Fresh Issue of [●] Equity Shares, aggregating up to ₹ 2,558.00 million by our Company and an Offer for Sale of up to 23,500,000 Equity Shares, aggregating to ₹ [●] million by the Selling Shareholders. See “The Offer” on page 69 of the Red Herring Prospectus. Our Company proposes to utilise the Net Proceeds of the Fresh Issue towards funding the following objects: Sr. No. Particulars"
+        "The Net Proceeds from the Fresh Issue are proposed to be utilized towards following objects: (in ₹ million) Particulars Estimated amount proposed to be utilized from Net Proceeds (in ₹ million)"
       ]
     }
   }
