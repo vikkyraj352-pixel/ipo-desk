@@ -157,7 +157,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-15T12:15:49+05:30",
+  "fetchedAt": "2026-12-15T14:19:43+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -215,7 +215,7 @@
   }
  },
  "carlsbergindia": {
-  "fetchedAt": "2026-12-14T13:00:58+05:30",
+  "fetchedAt": "2026-12-15T14:19:43+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -273,7 +273,7 @@
   "valuation": {
    "bookValuePerShare": 37.31,
    "eps": 9.28,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
    "fy": "FY2026",
    "peers": [
     {
@@ -655,7 +655,7 @@
   }
  },
  "incredholdings": {
-  "fetchedAt": "2026-12-15T12:15:49+05:30",
+  "fetchedAt": "2026-12-15T14:19:43+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -861,7 +861,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-15T12:15:49+05:30",
+  "fetchedAt": "2026-12-15T14:19:43+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1396,7 +1396,7 @@
   }
  },
  "oravelstays": {
-  "fetchedAt": "2026-12-15T12:15:49+05:30",
+  "fetchedAt": "2026-12-15T14:19:43+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1602,7 +1602,7 @@
   }
  },
  "socialworthtechnologies": {
-  "fetchedAt": "2026-12-15T12:15:49+05:30",
+  "fetchedAt": "2026-12-15T14:19:43+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [

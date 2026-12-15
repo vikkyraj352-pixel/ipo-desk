@@ -557,6 +557,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 56
     }
+   ],
+   [
+    "2026-12-15T14:19+05:30",
+    94,
+    {
+     "IPO Watch": 94,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -880,6 +889,16 @@
      "InvestorGain": 1.1,
      "Nifty Trader": 0.2
     }
+   ],
+   [
+    "2026-12-15T14:19+05:30",
+    0.3,
+    {
+     "IPO GMP Radar": 0.7,
+     "IPO Watch": 0.3,
+     "InvestorGain": 1.1,
+     "Nifty Trader": 0.2
+    }
    ]
   ],
   "sillvertonindustries": [
@@ -992,6 +1011,15 @@
     2.25,
     {
      "IPO Watch": 2.25,
+     "InvestorGain": 0,
+     "Nifty Trader": 7
+    }
+   ],
+   [
+    "2026-12-15T14:19+05:30",
+    2,
+    {
+     "IPO Watch": 2,
      "InvestorGain": 0,
      "Nifty Trader": 7
     }
@@ -1339,6 +1367,19 @@
      "qib": 1.63,
      "retail": 46.78,
      "shareholder": 66.31,
+     "snii": 69.76
+    }
+   ],
+   [
+    "2026-12-15T14:19+05:30",
+    58.37,
+    {
+     "bnii": 84.74,
+     "employee": 13.55,
+     "nii": 94.2,
+     "qib": 28.23,
+     "retail": 64.98,
+     "shareholder": 94.2,
      "snii": 69.76
     }
    ]
@@ -2160,5 +2201,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-15T12:15:49+05:30"
+ "updatedAt": "2026-12-15T14:19:43+05:30"
 }
