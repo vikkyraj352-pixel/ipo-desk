@@ -157,7 +157,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-15T19:11:24+05:30",
+  "fetchedAt": "2026-12-15T20:51:19+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -536,7 +536,7 @@
   }
  },
  "hotelpolotowers": {
-  "fetchedAt": "2026-12-14T20:13:09+05:30",
+  "fetchedAt": "2026-12-15T20:51:19+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -547,7 +547,7 @@
    "eps": [
     null,
     null,
-    3.4
+    3.74
    ],
    "netWorth": [
     101.77,
@@ -593,69 +593,69 @@
   "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
   "valuation": {
    "bookValuePerShare": 22.55,
-   "eps": 3.4,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "eps": 3.74,
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
    "fy": "FY2026",
    "peers": [
     {
-     "eps": 3.92,
+     "eps": 3.08,
      "evEbitda": null,
      "name": "Apeejay Surrendra Park Hotels Limited",
-     "nav": 60.17,
+     "nav": 62.9,
      "pb": null,
-     "pe": 40.7,
-     "ronw": 6.51
+     "pe": 33.15,
+     "ronw": 4.9
     },
     {
-     "eps": 1.97,
+     "eps": 12.43,
      "evEbitda": null,
-     "name": "Schloss Bangalore Limited",
-     "nav": 148.88,
+     "name": "Leela Palaces Hotels & Resorts Limited (formerly known as “Schloss Bangalore Limited”)",
+     "nav": 193.22,
      "pb": null,
-     "pe": 214.85,
-     "ronw": 1.32
+     "pe": 56.16,
+     "ronw": 6.25
     },
     {
-     "eps": 2.48,
+     "eps": 2.87,
      "evEbitda": null,
      "name": "Lemon Tree Hotels Limited",
-     "nav": 22.6,
+     "nav": 26.26,
      "pb": null,
-     "pe": 69.41,
-     "ronw": 13.59
+     "pe": 44.44,
+     "ronw": 13.87
     },
     {
-     "eps": 11.82,
+     "eps": 10.05,
      "evEbitda": null,
      "name": "EIH Limited",
-     "nav": 75.86,
+     "nav": 86.5,
      "pb": null,
-     "pe": 34.0,
-     "ronw": 16.23
+     "pe": 33.25,
+     "ronw": 12.15
     },
     {
-     "eps": 3.05,
+     "eps": 3.92,
      "evEbitda": null,
      "name": "ITC Hotels Limited",
-     "nav": 51.55,
+     "nav": 56.16,
      "pb": null,
-     "pe": 79.16,
-     "ronw": 5.94
+     "pe": 47.0,
+     "ronw": 7.02
     },
     {
-     "eps": 13.4,
+     "eps": 14.64,
      "evEbitda": null,
      "name": "The Indian Hotels Company Limited",
-     "nav": 87.22,
+     "nav": 104.95,
      "pb": null,
-     "pe": 58.36,
-     "ronw": 16.42
+     "pe": 62.3,
+     "ronw": 15.04
     }
    ]
   }
  },
  "incredholdings": {
-  "fetchedAt": "2026-12-15T19:11:24+05:30",
+  "fetchedAt": "2026-12-15T20:51:19+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -861,7 +861,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-15T19:11:24+05:30",
+  "fetchedAt": "2026-12-15T20:51:19+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1396,7 +1396,7 @@
   }
  },
  "oravelstays": {
-  "fetchedAt": "2026-12-15T19:11:24+05:30",
+  "fetchedAt": "2026-12-15T20:51:19+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1602,7 +1602,7 @@
   }
  },
  "socialworthtechnologies": {
-  "fetchedAt": "2026-12-15T19:11:24+05:30",
+  "fetchedAt": "2026-12-15T20:51:19+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
