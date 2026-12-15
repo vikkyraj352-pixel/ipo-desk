@@ -48,6 +48,10 @@ jobs:
         continue-on-error: true
         run: python scripts/listing_sync.py
 
+      - name: Fill missing IPO details from trusted sources
+        continue-on-error: true
+        run: python scripts/web_fallback.py
+
       - name: Commit data if it changed
         run: |
           FILES="data.json history.json archive.json news.json enriched.json overrides.json details/index.json"
