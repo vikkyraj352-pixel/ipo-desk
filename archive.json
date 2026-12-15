@@ -33,11 +33,13 @@
     "gmpSources": {
       "Nifty Trader": 16.5
     },
+    "high": 272,
     "id": "crystalcropprotection",
     "lastSeen": "2026-12-15",
     "list": "2026-11-26",
     "listPrice": 276,
     "lot": 55,
+    "low": 259,
     "name": "Crystal Crop Protection",
     "open": "2026-11-18",
     "priceSource": "Yahoo Finance (CRYSTALCP.BO)",
@@ -53,7 +55,10 @@
       "shareholder": 27.11,
       "snii": 27.11
     },
-    "symbol": "CRYSTALCP.BO"
+    "symbol": "CRYSTALCP.BO",
+    "perf": {
+      "w1": -7.63
+    }
   },
   "encubeethicals": {
     "allot": "2026-12-08",
@@ -138,7 +143,7 @@
     "id": "gujaratvictoryforging",
     "lastSeen": "2026-12-15",
     "list": "2026-12-14",
-    "listPrice": 150.0,
+    "listPrice": 150,
     "lot": 98,
     "low": 152,
     "name": "Gujarat Victory Forging",
@@ -204,11 +209,13 @@
     "gmpSources": {
       "Nifty Trader": 0.4
     },
+    "high": 136,
     "id": "mahanadicoalfields",
     "lastSeen": "2026-12-15",
     "list": "2026-11-27",
     "listPrice": 131.6,
     "lot": 110,
+    "low": 129,
     "name": "Mahanadi Coalfields",
     "open": "2026-11-19",
     "priceSource": "Yahoo Finance (MAHACOAL.BO)",
@@ -224,7 +231,10 @@
       "shareholder": 0.56,
       "snii": 0.75
     },
-    "symbol": "MAHACOAL.BO"
+    "symbol": "MAHACOAL.BO",
+    "perf": {
+      "w1": -0.59
+    }
   },
   "matangirubber": {
     "allot": "2026-12-04",
@@ -241,12 +251,15 @@
     "id": "matangirubber",
     "lastSeen": "2026-12-15",
     "list": "2026-12-08",
-    "listPrice": 156.0,
+    "listPrice": 156,
     "lot": 87,
     "low": 163,
     "name": "Matangi Rubber",
     "note": "Listing day. Listing price not captured in this snapshot.",
     "open": "2026-12-01",
+    "perf": {
+      "w1": -10.19
+    },
     "priceSource": "Yahoo Finance (MATANGI.NS)",
     "size": 125.16,
     "sub": 218.26,
@@ -260,10 +273,7 @@
       "snii": 386.69
     },
     "symbol": "MATANGI.NS",
-    "url": "https://ipowatch.in/matangi-rubber-ipo-details/",
-    "perf": {
-      "w1": -10.19
-    }
+    "url": "https://ipowatch.in/matangi-rubber-ipo-details/"
   },
   "monomarkengineering": {
     "allot": "2026-12-07",
