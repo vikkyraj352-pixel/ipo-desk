@@ -35,6 +35,13 @@
     {
      "IPO Watch": 295
     }
+   ],
+   [
+    "2026-12-16T17:27+05:30",
+    300,
+    {
+     "IPO Watch": 300
+    }
    ]
   ],
   "applcontainers": [
@@ -2264,6 +2271,18 @@
      "shareholder": 0.89,
      "snii": 0.89
     }
+   ],
+   [
+    "2026-12-16T17:27+05:30",
+    1.09,
+    {
+     "bnii": 3.37,
+     "nii": 0.93,
+     "qib": 0.75,
+     "retail": 0.65,
+     "shareholder": 0.93,
+     "snii": 0.93
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -2502,6 +2521,19 @@
      "shareholder": 0.09,
      "snii": 0.09
     }
+   ],
+   [
+    "2026-12-16T17:27+05:30",
+    0.39,
+    {
+     "bnii": 0.03,
+     "employee": 0.4,
+     "nii": 0.1,
+     "qib": 1.13,
+     "retail": 0.12,
+     "shareholder": 0.1,
+     "snii": 0.1
+    }
    ]
   ],
   "swarababyproducts": [
@@ -2658,5 +2690,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-16T16:44:56+05:30"
+ "updatedAt": "2026-12-16T17:27:12+05:30"
 }
