@@ -1,6 +1,77 @@
 {
- "fetchedAt": "2026-12-16T12:14:43+05:30",
+ "fetchedAt": "2026-12-16T13:13:45+05:30",
  "items": [
+  {
+   "date": "2026-12-16T13:10+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Paptech Corp IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCWHFhUEEzQ1FyMURkWHRaelMtRktOcTFZYmM3TjJrUnhPMWtQSWZHUm1tMmdST0pUV0xnSm04bC1tU2tyTS1sRWlNdUtPT05nM213?oc=5"
+  },
+  {
+   "date": "2026-12-16T13:08+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Alps Digital Devices IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JVWhFdFlWZ3JLTTRNZnRvc2lLT0gycXlKU0NoOWM1OGlrVlRwa25wamFVRGNGbHJ1RDdxS2xhcjAzcXd6dF9CNWxDMExvRnEyUW9lYjVaOWhOMWwxWEE?oc=5"
+  },
+  {
+   "date": "2026-12-16T12:48+05:30",
+   "ids": [
+    "sillvertonindustries"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Sillverton Industries IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14TFVNZXFrQTluc3hXZmZPNUwycEFxcHZOVVNsRVpFRVF3aUtkY3NZTWQ2SVRwelRXQlZNWElqalRMTTFaYUFIQXBwZUV3ZFpxZm5OS181dXFXY01ZeXpV?oc=5"
+  },
+  {
+   "date": "2026-12-16T12:40+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Dasra Healthcare IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zWE9EeWNuNks3UFJFMkVvaktKM0dLb0FaZ3ZCb2VjSmtmSXRGaUd2eG05OXI3cUpRUERCT2E4cE9GLURwUERvYmRISm13Y3VtZ2x5MWRHMXM?oc=5"
+  },
+  {
+   "date": "2026-12-16T12:38+05:30",
+   "ids": [
+    "hotelpolotowers"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Hotel Polo Towers IPO GMP Today with Trend",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXNDRVZnprS3BDcUlUWEUzTjl6Z25Bcm5qZlJhbHlRRVRhUnZtUXVlLWQwelc2ZGVTZ3BRQ2ZzeFNEWER2X29ITUowOTR4U3NsYzR5endpNk5LZw?oc=5"
+  },
+  {
+   "date": "2026-12-16T12:19+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Daily Excelsior",
+   "tags": [
+    "SEBI",
+    "Announcement"
+   ],
+   "title": "Prasaditya ARC files papers with SEBI for Rs 500-cr IPO",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFBHZ3FZRHVUbGxtejRtb2Z4VDFteXE3bEpaU20wVGFwQWxVR1JnOXJzLVBBZnpLTGZWWjFUUEpnLUN3d3Z2U3AyckxIZF95RllubHBQTmxUalk1UkpyV044LThraEpzbElVYWRtQXZMb1cyYWtaNko4X1RER0lQV1N6aTlSZVJLWHVYMTdjZV_SAZQBQVVfeXFMT1pLQ2xjTkE3Xzlxb01jdExZTl9WXzcydl9ab2ZhaEFUWmlrWEdfS2RsNXg4ZDI4emJIaEVObmQ1WTdCeEFNbXpyYzI4andiM0E5b1piX3ljbDVBVm5HdmxnS21fZ2dWb2hMSVFkSVp1UFNmZWY2WGI4U01FSENlY3hEMjQ1WFdoSUZrVW9GMU1TVmNmQQ?oc=5"
+  },
   {
    "date": "2026-12-16T12:12+05:30",
    "ids": [
@@ -11,6 +82,17 @@
    "tags": [],
    "title": "InCred Holdings Shares See Tepid Market Debut, Fall 1%",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRGg5MFVya2RyN2I5RGlZaThjZkNyT2psanZQVU41OFV0TGZNbHg1VlJyU1ZJNzJad0NMUTU3a1B2blVWM1JMN0hqME54RFNzWjhqbTlJcVZYb2VmM29JNFc0XzgzU0xQWF9sQkJiS0NhVTFCUXBMVTdsNFdRTFU2Q1BBSU40TFFPSDFPVE4tTzN5ejlGSDBraGVLaHFjNUIyVURELXZsSdIBrAFBVV95cUxOTE5lSUs2WVJ5YmpsOS12STk2ZWtpcFI5TG5xdVRzZ0NQX0FaOXUwTmY2eTFiejJxRVc1LTg0NW1WMkRMWW5MRU5WZFBBbHM0aEc0RzhVb0lBTnVtODU4VWlSQzZGX0dlUmQ1emNNV2VwREF2SnJsRmVjd2hwOU0zdW9zWlJJbjBDV1hTWV9weXAzSGFJNktVdGhOanRwazdtd1E2SlJqQmdjb1dj?oc=5"
+  },
+  {
+   "date": "2026-12-16T12:03+05:30",
+   "ids": [
+    "mehtahitechindustries"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "Mehta Hitech Industries Presents Q1 FY27 Revenue of ₹867.92 Million",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkNlRVYyZ0pFOFVuNDhxekgtazBaSWItTjRzcE9pY2p2eTVIYzkxWDRocEkzeVp3WWp1RnhOUFFfcFU5X1RMRklET0kzM3hJeDhoektSOFRsZzVXdV91VjIzN0g4b0tybEtQTHJZNjYycUZGUTZEVlpWVUxXckdQMw?oc=5"
   },
   {
    "date": "2026-12-16T11:56+05:30",
@@ -63,6 +145,17 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zQ3ltdU5tNExjcWZ2VjRQTEhLT0xrMVBaWDNxQUJqZnNhYmllcTJKelFtbmVjVzBSR05CQUZQMWN3QmYxQjVnSDNENm9fdWk1UFJRc3JFZnhHUjVXTmc?oc=5"
   },
   {
+   "date": "2026-12-16T11:28+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "BW Businessworld",
+   "tags": [],
+   "title": "KKR-backed InCred Holdings Shares List At Discount To IPO Price",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaDVMQWVkMnBCM3JGN2ZSOFVRRExha0tJYWhBelR5eTFfMDVYVWNMc2htTFFseVB1UnYwM2lfd2RXVWZ1bjNxN2NLWEtGR0ZxVVBaSWNReXRkSndkLW1qZHBDckpGSHNaZnp5c3phV3lPY09fVTU3QzY0QTByODRBdmJkS0x2XzdoSFlvVGRTRnJMY2Z5QklTdVpWeEVNYlZCZGJLbzgwNzlPdU0?oc=5"
+  },
+  {
    "date": "2026-12-16T11:24+05:30",
    "ids": [],
    "kind": "news",
@@ -105,12 +198,12 @@
     "carlsbergindia"
    ],
    "kind": "news",
-   "source": "Moneycontrol.com",
+   "source": "TradingView",
    "tags": [
     "Subscription"
    ],
    "title": "Subscribe for Carlsberg India Ltd IPO; Anand Rathi",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ015OXlyVXJOU1RDSzUwMFNIc1dBUlVrNmNPb3F5ZlFBcVRGa0lyZW44ZTF2dEh2VlpOMVFHV0VWeTBpNTJUamVzeWxUaVVrbm1KVTNPUTk5OS0yc0gxNXlpTllYMkloZnZPTWFuRW1zYVU4Q0RQeGRjY21ENlQ1bHI5Z2xmUTB4Q1BPVHJubC1xeExsUFk5dnRFN3VmV1lpRWdaTlh0X1VUZENOeW5J0gG0AUFVX3lxTE92OUZmQ0g4T0JOWVN3QklkSnpuZHRCNnZzUHpQQjlLNkZObkc3OW10NXVlejRzZ2YxNUtqbHBlUUE4S0dFT0g5TUpZd2sxaWRDOUVnR2FsVmdZeDBFVDNBLThWTnZOM2xBTjNHczFYdWRwQnhyYnl1aldZVFNIcWxBb3N5WjlfdFZqYU9PREIxWnpqVy0xVlJadEhxYVVTY05QdXpyQ3N6SU5ydU1pc1VhaGVhNg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXlMaW5hMXhBdWs2bjhSaG5SWEtyek54TlI0alRWNUxEMDZJTm9JM1ZjZHFrSFZRQjdGTDFPN21pS2xxVURqc0N1NldDeHFWR242OUdoem9RRXRYMW81b3FuLXI1UThmUm40Ujdkcl9hcTFndlRjZVhTaVlkRnc4TFp3NFZvaDVkZ2J5QVI0S05TMUtGRkx5TzBnbHBNU1lMcE1taUZoMEhDWjVfLXZZYXN3?oc=5"
   },
   {
    "date": "2026-12-16T11:08+05:30",
@@ -133,6 +226,17 @@
    ],
    "title": "Meta Tech Ventures IPO GMP Today with Trend",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kZ21MbVcwOHRucm11WjZsRHhFVEdqZkJIR3E1YnNGc1ZtcThPUTZkVmF1MWpTeDdIazNPUmpvazdmOEYtVFR4ZERybWpNSUZUbUhiQTd5SExpTUE?oc=5"
+  },
+  {
+   "date": "2026-12-16T11:02+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "HDFC Sky",
+   "tags": [],
+   "title": "InCred Holdings Shares Fall 0.77% On BSE Debut",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTV9WczVkXzZNeGRfVFRQWXZnWmt6ck9jR3ducE1YUFdfTUZNVkdtbHRXU0xaVnZCalZ5VGxnR1d4dGJCZjdzcWpHVjZGeDBDdGtyaEZPcEJseGZpRk1qc3RQc2dQaWNvWFp0ZGd2RkFzbHlSczZDMmZfZ0hOcno1SnFlbDI?oc=5"
   },
   {
    "date": "2026-12-16T10:52+05:30",
@@ -229,7 +333,7 @@
    "source": "BusinessLine",
    "tags": [],
    "title": "InCred Holdings, Veritas Finance make subdued stock market debut",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHNUZHR1a3J6a1BDYURIUHE3UzRsMUVtdGpmY2dQMHlTMnNKblNnVTlEZXJUUDFIVERBeS0zUGFRUlFiejBseHJGcjBXTGd5ZXB6b08wVUtkWHVXYnRvUDRtdmczMEl1U3ByYktLcHI0X1VrMm1WbTVuWGdhbmFyV3ZWSld0dnpsZHAwYk5oSUh0aFdJU3k2SUxicU5HX1UzWG5hb3dZN3FHTlVaSHFtSHE0NUtVQXhCQlR3QXJDeWlmUzl6YmxF?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHNUZHR1a3J6a1BDYURIUHE3UzRsMUVtdGpmY2dQMHlTMnNKblNnVTlEZXJUUDFIVERBeS0zUGFRUlFiejBseHJGcjBXTGd5ZXB6b08wVUtkWHVXYnRvUDRtdmczMEl1U3ByYktLcHI0X1VrMm1WbTVuWGdhbmFyV3ZWSld0dnpsZHAwYk5oSUh0aFdJU3k2SUxicU5HX1UzWG5hb3dZN3FHTlVaSHFtSHE0NUtVQXhCQlR3QXJDeWlmUzl6YmxF0gHOAUFVX3lxTE44d2x6VERsRmhpUTJFV2p1NmIzQlNaLWZjSVdhYnVXUHh6X2pGdmNTN1hyTnIxbGVJUXZTRkUzVTdzODh0MnFkLW82bGNJV3NzNDU4QmVaMFdaYmtrVFV4aHJ6NDVSS0ItdU1lOHhhVjI4V3R2bVJIdVVVV0xmZkFuZVo1SG9rTENfN2JJbGdjem8wcExlU0NSZU03SVJUZkVOYmtiZUlqblhpSHFtVHhpMzdaQnhxRTdGNTh6ajgwYmtCN1ZFanZPZERUbGFB?oc=5"
   },
   {
    "date": "2026-12-16T10:22+05:30",
@@ -270,26 +374,13 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYk5ESGJaTHdVU1FSWnpJUF9qV2psUjk1SHFIblktd1hpWGF2cE5xMm80Mjh1UTlPMV9yX3ZFYmlDejNhV2xLdTNsbk5wMzV1SzlROUE0NTZDTHBNQUlIOW94N2JCV1hEYXhaNkNhR0FwNFdYaWFRbHlhRUwwai1la3ZIdGhqLWJsMGpGQ2dDb2dFTmJLamNiOFVOOFRYMlZvUVVXcTdaMF9VZU1POVIyNXBrbExrWkxkdjdRWWdVYlRMTmFDMldzeWNFaGlQbW5vNEE?oc=5"
   },
   {
-   "date": "2026-12-16T10:10+05:30",
+   "date": "2026-12-16T10:01+05:30",
    "ids": [],
    "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Paptech Corp IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCWHFhUEEzQ1FyMURkWHRaelMtRktOcTFZYmM3TjJrUnhPMWtQSWZHUm1tMmdST0pUV0xnSm04bC1tU2tyTS1sRWlNdUtPT05nM213?oc=5"
-  },
-  {
-   "date": "2026-12-16T10:08+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Alps Digital Devices IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JVWhFdFlWZ3JLTTRNZnRvc2lLT0gycXlKU0NoOWM1OGlrVlRwa25wamFVRGNGbHJ1RDdxS2xhcjAzcXd6dF9CNWxDMExvRnEyUW9lYjVaOWhOMWwxWEE?oc=5"
+   "source": "TradingView",
+   "tags": [],
+   "title": "News by CNBC TV18 on TradingView, 2026-12-16 — cnbctv:84cafd12c094b:0",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VdEQ3alpoWlVZYjlrY1QtdDgzQ3NGS2NoSGMwVk84WUhRSTZjbmg1TEVET1lBMUluVnVwaTdDUy1lcHpTWi1hVmRjNGxrZEhoLTkwS0xZUUJGU3Q4eWV5aGhWeWk1SjQ?oc=5"
   },
   {
    "date": "2026-12-16T10:01+05:30",
@@ -338,30 +429,6 @@
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ0RmOUVlQWhoYmVhRFlCWGw5bnBGR2JmR25jSFBETy1qRlRvS25uZlFkaFl4MUtLYU5oZU9yOExmRXJZUnFYcmFtNWo3TVJ0LTNBZ3FYNlhXSUd3TTJhVG4wV0NSOFczYjhKOXRvdkVRS19BRENEZHVmTW1ydmhfUzNSTVNfeVEwUkJvRTdxLWtfVjdSWnhVT0tHNlZtTWx2bkkzVmJyTjJBSEVNVkRrQXlqNGUxc19YdFVNal9ET0QyQWt2RjFyeF9zUWM1dEppRjVWUGJHZ1pfaEJyRGZxVWxn?oc=5"
   },
   {
-   "date": "2026-12-16T09:48+05:30",
-   "ids": [
-    "sillvertonindustries"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Sillverton Industries IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14TFVNZXFrQTluc3hXZmZPNUwycEFxcHZOVVNsRVpFRVF3aUtkY3NZTWQ2SVRwelRXQlZNWElqalRMTTFaYUFIQXBwZUV3ZFpxZm5OS181dXFXY01ZeXpV?oc=5"
-  },
-  {
-   "date": "2026-12-16T09:40+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Dasra Healthcare IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zWE9EeWNuNks3UFJFMkVvaktKM0dLb0FaZ3ZCb2VjSmtmSXRGaUd2eG05OXI3cUpRUERCT2E4cE9GLURwUERvYmRISm13Y3VtZ2x5MWRHMXM?oc=5"
-  },
-  {
    "date": "2026-12-16T09:40+05:30",
    "ids": [],
    "kind": "news",
@@ -373,17 +440,28 @@
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOelRKZV9aNU5qQVRPWlB6ZlZIdVZ0US14a2lFVHpUQVBycEpzaFVEdlBxbnRQQjI1Y0J2MUljOWtiX2g1SnN5T25DbGpzYUhLaDNqc18yUkJJNGt2LXFfNFBLdXhPMjhQdURJaDA5blQxUmVWQVpWTklPbEVPemhFclBqcm9ON1dWTkVoX0dpWlViUHZhNms1RDZWT1o3UlVJQmJiZ2ZFR2hULTRhMVZhbHp3T2cyQk9nV3BKUWg1Skxmbmp0OG9Oa21XZ2pSbjNaUHFFOFNRbk4yWVBmTTNzdEFoM0pnQ0g4YXJjM3NzN1piZHhaYWRrM3NtWkdodnoxY295U2N6SGdfRGlo0gGUAkFVX3lxTE9vWTYxX0lQX1R1MjFrQ2x2UlhDZFZEU1ZrV2JxUE9mMTlpbnBUUHRsNGxYMFBBWVE3WC1OTkVSY3hnLXVGejNrcnFheF92dTQ3Y3llVFpZUC03b3puSkVZYU85Q1lrd0lfcGZyWmFsZjdORmIzYnN1LUtlRXE1QWVROGR4MG1qNUNINTJlZDVLZ2xWdkI4UkdCQ3B3OE5YVHAxMWVOWEc4WUI5QTlfVDRqeHQzNXF6bi11NzcwNjB0MHVZT0d2R2ZRblNWUE5MdjRGOEYxZVhybk43Q1hDVUwzSU8wTmJoV3NQLTZMZmNJWjZCRFpvOHR2WHZvZXMtSE1rcGRYZENZb0ZGZTFEeFpObGREdg?oc=5"
   },
   {
-   "date": "2026-12-16T09:36+05:30",
+   "date": "2026-12-16T09:25+05:30",
    "ids": [
-    "hotelpolotowers"
+    "incredholdings"
    ],
    "kind": "news",
-   "source": "IPO Watch",
+   "source": "Facebook",
    "tags": [
-    "GMP"
+    "Listing"
    ],
-   "title": "Hotel Polo Towers IPO GMP Today with Trend",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXNDRVZnprS3BDcUlUWEUzTjl6Z25Bcm5qZlJhbHlRRVRhUnZtUXVlLWQwelc2ZGVTZ3BRQ2ZzeFNEWER2X29ITUowOTR4U3NsYzR5endpNk5LZw?oc=5"
+   "title": "IPO LISTING \n\nInCred Holdings की लिस्टिंग, IPO 4 गुना भरा \n\nलिस्टिंग के बाद क्या करें इनवेस्टर्स?  \n\nजानिए InCred Holdings की लिस्टिंग पर अनिल सिंघवी की राय  \n\n#InCredHoldings #InCredHoldingsIPO #IPOListing \n \nIPO में निवेश करना अब बहुत आसान हो गया है। भारत के अपने पेमेंट ऐप, BHIM App के जरिए आप आसानी से IPO में पैसे लगा सकते हैं। बस अपने Demat अकाउंट से IPO चुनें, पेमेंट मैनडेट सेट करें, BHIM App का UPI ID  डालें और हो गया निवेश आसान!",
+   "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxQNGFXSkYyLVI0YmRLMlRnYmZwX2xmNnhoeE9iVnNnZXFEUmQyUHNxSzRTUUdUOFotZ09rUmtLVUtNRTZBQ2xnQTg4SUluYUlESFZsa0Vod0Q3bHVzU2lCeUxaZXh1UWc5ZkxOX1hDbnVfSXFtSGZMYmZiazJaQWluUjRBQ1FlTkxIUkxWaXNHVGZsWnVRY2t3d2pMWUdfMVBlcXpTVnMyWkN0SWdkYVlTTTlsOUZBMGF3alRMOGpVbkJBOS1Lbmw3Z2gwT1B6aTMyN3M2QXpKb3lidlJYaURyUEprVmRwY3NQZE5oM1JYcTRiREE1dVktX0JNVlZaWVlCTDFld0hJQzgzN0VEWVNmZzRQMEtDbnZOZmtCbk9LMExJZjhPdDIxVHBtbUdmdjkyczFvT2xRQVBIblVqNHdOT1ZERXBrbExOOE1Xb3JUay1oZnRYcnRKQTBfWF9BeTlETXJZWWRkZFlmRU9DZmlUakxBQzlDYUpOQ3FuQkVON3FfOTBLWlNJZUtGdEJmNDVlOFNNNDZKNlpwcHVTWFQ1eGJpeThsdHlUdVo1RU5JNkRCSW8xRlJwRHJrWHAwVUx6aEhWdTZncHh5OVJkeFRLZkU5V2FiSE44ekh6UW1sQ245NHZyazJPUjNMWEpsMDNEM2haNk5wSUNQUFhwamxkR3ZQUzR2cnFNQ29paHU3VUFKUTI0amdreE1TWC1XZUYtVXpxWXdBZFZLZ3lyUGFkblE0TVdnTTM1Q3NsQ2taNEhzbVYtaUszNWVwS3lVaUhOc044ellwQjY5NUs1NzUwa2NqaVFNV0tnRGVrc2lzMVUzRHFUaDhF?oc=5"
+  },
+  {
+   "date": "2026-12-16T09:09+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Smartkarma",
+   "tags": [],
+   "title": "Aequitas: InCred Holdings IPO Trading - Subdued Demand",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPekJGVTZXNXk4ekY3R0lYN2ttTnFrQ044RGotSV9Pc2cteHNxZmZIWm5iMGZqVF84Zk5QRGxaVjlMVkZlbWZYV2h1aVd0NGR3TW5XaFNwX01nZDZFbUE0Rm9ydFhLWVdsQlhyUlR3anJQa3BYQlJ2QXNnRjdiZ0NuZmN2Wm92X2NKeFdxUGRKMjY3UkQ5TE9OWkU2MDBGaENRSXZkRlpqSHpVNHpkaXJMX1oxSVVCSFlXbXc?oc=5"
   },
   {
    "date": "2026-12-16T09:04+05:30",
@@ -398,6 +476,15 @@
   },
   {
    "date": "2026-12-16T08:44+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "TradingView",
+   "tags": [],
+   "title": "News by CNBC TV18 on TradingView, 2026-12-16 — cnbctv:161459575094b:0",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nYzQ1ZVlTMjExZWtUczJtbjIyeFZyRlZxRUtVQkRJMUJqRWZCclE5ZS1BMkxlNUVGZjFVRWpSeGlWb2RCdDRDNGpRWkE3bkxhQ0tHd21CYng3ZUFwLTRfUGtwSjNwQXc?oc=5"
+  },
+  {
+   "date": "2026-12-16T08:44+05:30",
    "ids": [
     "atombergtechnologies"
    ],
@@ -409,15 +496,6 @@
    ],
    "title": "Atomberg Technologies IPO subscribed 132 times at close; Here's how to check allotment status",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYWVpakw5dmhVaW1PSXBLbHVmaFdjMkN1RVQ0NEtrRUg4Vmk2Y1hKaFU5YlBKYlNPRDRRSW9GU0ZfWlZ2eHY5RXNiSmJueHF6Yk82TFdVQVJYZ3lTX0dtY0JnaXJvdElZOTNIbEg4dXk2RHM3UkxMNFZ6bzhlU1FqMVRKM1JSR3JuU3hxSjl1MFUwTzBiYzYzUzczMWFTRVRjNjRPVnhaMzJ6aW9CTHJFOGYxcG5EdU1JTWxRRGVkRW9QcHRXQ204T3hYbUpkZ9IBzgFBVV95cUxOYWVpakw5dmhVaW1PSXBLbHVmaFdjMkN1RVQ0NEtrRUg4Vmk2Y1hKaFU5YlBKYlNPRDRRSW9GU0ZfWlZ2eHY5RXNiSmJueHF6Yk82TFdVQVJYZ3lTX0dtY0JnaXJvdElZOTNIbEg4dXk2RHM3UkxMNFZ6bzhlU1FqMVRKM1JSR3JuU3hxSjl1MFUwTzBiYzYzUzczMWFTRVRjNjRPVnhaMzJ6aW9CTHJFOGYxcG5EdU1JTWxRRGVkRW9QcHRXQ204T3hYbUpkZw?oc=5"
-  },
-  {
-   "date": "2026-12-16T08:44+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "TradingView",
-   "tags": [],
-   "title": "News by CNBC TV18 on TradingView, 2026-12-16 — cnbctv:161459575094b:0",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nYzQ1ZVlTMjExZWtUczJtbjIyeFZyRlZxRUtVQkRJMUJqRWZCclE5ZS1BMkxlNUVGZjFVRWpSeGlWb2RCdDRDNGpRWkE3bkxhQ0tHd21CYng3ZUFwLTRfUGtwSjNwQXc?oc=5"
   },
   {
    "date": "2026-12-16T08:38+05:30",
@@ -548,17 +626,6 @@
   },
   {
    "date": "2026-12-16T00:08+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Apar Advertisers IPO Date, Price Band, Issue Size",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5"
-  },
-  {
-   "date": "2026-12-16T00:08+05:30",
    "ids": [
     "mehtahitechindustries"
    ],
@@ -569,6 +636,17 @@
    ],
    "title": "Mehta Hitech Industries Shares List At 12.5% Premium After IPO Sees 51 Times Subscription",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeUt3MktmWUZycGE0RW92RHdyNGRSZkJKR0JHUzQ3SGdUSS1hLTFadUUxZ2UtZEtSLUNtTUdFTXoyblZ5dDh0a3V1cGNNZXJMZml5eWVrME4yVlhzRDZRUS1FenZsdHYwT0ZHT08tbGZIOVdJdFdURFN6Zm9kSWZyenJjRjlieXBXSFhLWDllRHlWOHlJMGg3aGhaaWJqOGRjSVZJSnhsQjFVdkY2VUc5Sy1LSmNZUGtuT01lcl8xUzJqbkhJX0F1UXBOb20?oc=5"
+  },
+  {
+   "date": "2026-12-16T00:08+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Apar Advertisers IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5"
   },
   {
    "date": "2026-12-15T23:36+05:30",
@@ -608,20 +686,7 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4S0ZrbDJQQ0ZxTVpndV8yaTJ4MDRLRWEzYXlQMVFKSzJTLW9vLXpybXRQaVFsd2dPdFlZaEJkYzA3eEgxeGpiOUhsWld4eHY4d2Jz?oc=5"
   },
   {
-   "date": "2026-12-15T21:56+05:30",
-   "ids": [
-    "incredholdings"
-   ],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Incred Holdings Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wYzFvSXk4VnlxUjdyS1RFZF9RSjViLTRmYXhMRWk1VW1kbndpOGk1X1JJdG94WXhCbVVSdkI2VGZ1dmYxbmVncXhaQUo5QWpZRWowWXR3cGlwRTVEVkJ0RlpSMWJlTDhPRmdHZklYSnZ1dw?oc=5"
-  },
-  {
-   "date": "2026-12-15T21:36+05:30",
+   "date": "2026-12-15T22:00+05:30",
    "ids": [],
    "kind": "news",
    "source": "The Times of India",
@@ -629,7 +694,18 @@
     "Subscription"
    ],
    "title": "Atomberg IPO subscribed 133 times, draws nearly Rs 1 lakh cr in demand",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX1BwelNyUjJaZVB1VjAzMDV4dmlVcUhpV2VMYnAyU1pTMzg1M0RVLVhISExSLU5vVEJYcE1YTW9jYnhRbjlSTlFwVEk4Zkc5VXhld3RkQkdNNnUyM0swWHo3eXVjM3J2VnM4bmlhaEY3Z3Z6d1ZoMTVyZHB0MmMyaW5vSDFnMFp4dzItTmgtWUZFYWdSaEU2VFgxRGx1M0dVUDRPRVFfZVV4UHk3NXpfdEhwWDMxWTBYNVBtRENZQy1FYWRXejNWT1k4SGp3TEg4ZkxvT3UxWTdGelNlZU9LTTVfSnY2dzjSAewBQVVfeXFMTlR2ZC13eUlQMzFEM1VVSS1pWWZjMVdBN3Rsd2NJekRhTHBRTjBQeFZfT0xSczZISzFQeGlVR0J5c1VKZWlOS3NlcHBDRGRGMTUzQUpXaGZvcGViQ2VncHhzSU5ycV9sY0NlTnA5WTVXOThLSUNwVkJaVjRoUkh0N28zYmQ0YjdPTlp3VlhUWkpBbFdRSUFpSERGc1U5SEJUOVpnYk1hbEtLaDZjTmR0bTVBYUhsZEcxenBVbWN1VTRWclRLbjA5X2NwM045anlHSDNkVko4VDh0U1ZOTGowUl9vc1RleWh0aElvaHg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX1BwelNyUjJaZVB1VjAzMDV4dmlVcUhpV2VMYnAyU1pTMzg1M0RVLVhISExSLU5vVEJYcE1YTW9jYnhRbjlSTlFwVEk4Zkc5VXhld3RkQkdNNnUyM0swWHo3eXVjM3J2VnM4bmlhaEY3Z3Z6d1ZoMTVyZHB0MmMyaW5vSDFnMFp4dzItTmgtWUZFYWdSaEU2VFgxRGx1M0dVUDRPRVFfZVV4UHk3NXpfdEhwWDMxWTBYNVBtRENZQy1FYWRXejNWT1k4SGp3TEg4ZkxvT3UxWTdGelNlZU9LTTVfSnY2dzjSAfABQVVfeXFMTW5sckxyS2VKZVRxRTNpaktxZmlzc2J1d3Flc0RmN2treHFFc1NtNVlGTHBBSFBoT3hGMWJIMkcwSS1zdXp2Ql8zdkNXdXNTTUczOGNZc1hERXR4RXNfQzJ3YWNpV081WjBKTTVJQ1h5QlQteFZQY285ZU9pZ1dlMzlFSjk1UG9RVklMMkJadHVvOVRaekstYm5JamtTbGYtRXVraW1ReE1hdnN3V0dWMWI0bW1RblVIVmxxV2xoQlpWMk53cHcyak9xREFib2R4bWQ2QmdlM0xwbklxbFJnV1pRT2pJMkF2Z3QxZ3ZUQjN2?oc=5"
+  },
+  {
+   "date": "2026-12-15T20:30+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "The Week",
+   "tags": [],
+   "title": "Asgard Alcobev extends co-manufacturing partnership with IPO bound Carlsberg India by 3 yrs",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUFJHb3VIQ2pJeUF0Rk5fNHJJNEpqTzA2UzdXS0RVSXM5N0RUMWNUemxOSUdaanFXTTRHUWZGT3k3cWd2Tmcwa082dnpkSF9YTjlhUTJxMXNsOW0yTEs1SGxtZEY0MnFqYnA2eXVXQmVlUlhUbmlONk5xSEJ1djZjUl9IM2RaeGNxN1o3bk80MldSR25TWl9haFVpQnhPeS1pVGtESDlJSm9UTjZXQ2JnZ3hQWTBvR3NMd2xrUFZOa2lBTEw2SWtVZ1U3SGNpdkgxN2xrYnJtblV4UUFiQm13U3ZRNmthSVnSAewBQVVfeXFMTmZOeUpENlpoUzNZTWNyX0UxQjBxTmtDcUVRbENpQmhzeWg1ZnpFZDYyblZfLVI3RU1RMWpSTGFLN2YwSzdRbTRoeG8tTzlkM0Q1enlmWkNNd1E1cHFUSzU1Sk9HYnFQUVBhMkE0bkxUWWh5RDhpemhCNVJNWndHSElTUktJSEJJWnNIRlVUX0tVajV5TzZJQzVya2NCSWMySF81bzNTVXRzYjBXZWJMTzZybWJncGRNMTJFOVRQWFE0Y3lrenl5YTZ0SDV0aVpVWEtZN0lRWDN3cl9fa2JJRFBlY2ZMX1N0QzlVM3E?oc=5"
   },
   {
    "date": "2026-12-15T19:54+05:30",
@@ -887,6 +963,19 @@
    ],
    "title": "Atomberg Technologies IPO Subscription Status Day 3: Issue Subscribed 132.64 Times",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb1Vta29uWmZ3TFkxajJhTXFPY0J4cEp1Q3g3VEJFTll2TDhzQlN1M3pUT2JWb0p1TnkzcGdsZHJLNHBjV0NtMzZoTUZIbEVxaXZOR1dBSUN2bndZWUVmUkYzMFBSYW9EemxHM0U0Qmh1bkoycUNicHBrd2xlb3FZLXlB?oc=5"
+  },
+  {
+   "date": "2026-12-15T17:26+05:30",
+   "ids": [
+    "translinetechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Transline Technologies IPO Date, Price Band, Issue Size",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5"
   },
   {
    "date": "2026-12-15T16:47+05:30",
@@ -1728,112 +1817,6 @@
    "tags": [],
    "title": "Atomberg IPO: Should you apply despite rich valuations? Check key risks",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa0tBUndmUG5fMk9sNHp2aWhLMTNSb29PS1d6VzUtT2VMc3dMU1VwMTRZMFVpZzJWU3A1bHhLcFZUTTFrNERqR2ZIelBzYV8zeDJVRF9pNXkyaW16bU1FOHFMRnJOX2tuWmdzVG05OWJfdzE0QlpRTFNkem1IZzlDZ2YxNVZVZzNwY1pUM0FJdm5HNG1xWjh2QjEwazdVdmk2UXNzX1NEeloyVldyWExvQ21HR1RwcnpZc3ZnS1VwbmdrTWlOSGfSAcwBQVVfeXFMTlI1N085WXVBMVkzNFp6a0JLaUY1MHBsU2RpSnZ0dVlBeWNJUzFGSjBiVzVEMjZKWldFWHpQUWJzdXNhSmdFZXlON2ZuRHc2NGoxOTVKTkJWZEtEa3BKUHpZNUxzcHktY3ZFNTZMUktvRV9JZkNIYXY5OURpdkl5V0psV3JTRmt0cnBEOENYODdHcmEweE4wMDBWdkNTZEE1OVhMX1piRlNYRFlwSExhMDdVZVFUQzlHaW95MUJhbEczOHQyc05iRm1nOERF?oc=5"
-  },
-  {
-   "date": "2026-12-15T08:17+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "NDTV Profit",
-   "tags": [
-    "Subscription",
-    "Announcement"
-   ],
-   "title": "Atomberg IPO Vs OYO IPO Day 3: Check Subscription Status, Price Band And More; Apply Or Not?",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdkFaZ3VnZGVBc3VfcHFSZW9VdkRsNXF5S1VVcjBlZ0FQdWNXaUx3aEUzN1NvT2N3MldoSlBRYTRFOUV2M0JnQS1xS1NQWkpDSEE3anFLM2k3Uy1rNlZZVzFCeEZhc3IxQUduOUhyN05ndGY3dTB2Yzd4QnQ5WXF4SDFqX0VzYmJLUHBscmV6X1Y5M3ZxajJ1cmlES2ZRYUZIV3JDdVZCVFlPdHZHRGlTeWtKcC15N1hVSHA5U0ZCMWtHaE41RXZaN0QySDc?oc=5"
-  },
-  {
-   "date": "2026-12-15T07:58+05:30",
-   "ids": [
-    "mehtahitechindustries"
-   ],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [
-    "Listing"
-   ],
-   "title": "Mehta Hitech Industries IPO listing today: Shares to hit D-Street after strong investor demand",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMms1NXZMN05LNTFDZnl4YXY5OGpsNG1HVGZkNnVzdHA5LTJHaFB4NHJUcTUzVU9uYU80SGIyUlowdzBzdEFSdzdKWWpiRjVYaE1jNUp6WEY4MUJTZHAyZWlVUjFLaHJFb3JOVXNpMmpQbF9sMFl3REdjb2hUN2tYYWJEUXE5cnlpMzl1d2NaMS1pRTlDMy1melBqX1ZJNGdDeDR2UlBXT0RNelQ0RXdWcDkxdWwxdC1xTFNOaENtYjN1VENUa3NJYXU4cW5EdDZMRW5YNm9DRmRtdXRJanFnclBxVDZsTlpjODZRTlFxUGE4Z2VNOFYzOVRmZ9IBgAJBVV95cUxPSXZITWotcjlkRVlxNVJuM08zRC1UWmNMbHpYWExhVkY2eFE5YzFoaG5FMVdIM1JkUVMtRmJKYURTRkhvQnBsQURIckNjM3ZjSzJvcE5UQ0J5WGtTSEg5MWFoemVCUkVYT29LRGNmTFZqSFZrV1ZBbFotZmh0ZGxvbXVTMldMWnp0bHFRVjFPdXpwTGtjNHFfQ2lKaTVzQ2lPc1dic1lFRnpYcUFISVpRejBncU9ZbEVLTTBKNktGUEVUMzRua2d2ajVFeVZfMFZwRkx1T05xd3NETGttb3AzVVBMRFQwTWpZVXV5YWpFT0ZDaU9CUEtCNEc3dkJqTGxl?oc=5"
-  },
-  {
-   "date": "2026-12-15T07:47+05:30",
-   "ids": [
-    "lalbabaengineering",
-    "socialworthtechnologies"
-   ],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Social Worth Technologies, Lalbaba Engineering IPO allotment today: How to check status on NSE, BSE, MUFG",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQb3p4ZDNfbFNCMHdHYjVpeGM4Wi1hcHR5dkRSMjVodFphZDhtekZDS1o3UDBxaDlMYTlJcGdsLXZvVnZaZVE2cTFqeUVyVEhqOVdOaTJxVlUwY1g1STZKSVVjQjk4cXhVNmlSeS00UFRJcV81UzBhenVyc0Z4enM5bHRicHFNRFRfU2hiUG9nSTRuSHE3bFdJOG96eEltdzlLb2JmUTlZMlppV1FsdWpZTkVDanB6MjJHQTYzcDhIS295cmJVbnNxcy0wQXMyWDZ1cGNVTWgwSWpEN3pSbF9HdEJOcWdzNFVZN2FMdDhKWDM3UGdfcDNSVGk0ZENvc0VpWlprYzh3R1pWTkFx0gGSAkFVX3lxTE9MbWhhRVo3VFEyM0tlUVRWaUg0a0kxcDVLMVE1akFpTHV6a0RDWktfdzFMeUtzQWJHcmJNVGhVYUd0MWRQUjdlS0FqUzBYV01nZUFzYXhzSVB5YmctSTVXLWo1ZnJXdUdxemdTX2FsZmhfVTh5OFNQeGg5aVJsMkREcW9rdHI5MnhvSzBqX2JKR3A1ODVtaGJ2cE9vWlhSaTJ4czRzSzkyM1RpSkVHbHZWNGJqZHRGY1dQWVJsTDNKUnRqbXV1VUNqM2FkLXJhUDNpbzNBaERxd2lPaWsxWmZkT0tLMDBVZk5wdDloWXVyZUt3RDhkM1Uza2JjR0lhM3hBS2NMM29kTm9OM05QbkdMYXc?oc=5"
-  },
-  {
-   "date": "2026-12-15T07:39+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "NewsBytes",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Anjali LabTech launches ₹1,100 crore IPO at ₹512-₹539 price band",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOXU2TUluZTdWbi1EVHJraVoyTTVHMVlkeENvaHRZLWFOc2JxNGF4UUlQc1dvcEVwT3pqSmtSbm9aaUQySHdaUFNfcGtMaFVaVHZkeGdYNGx0QjZpa2JaOTlBWU5hc3hNbW5OazJrZFR2YWtRTnp0R19PZjFyU19Ud3ZxajZ6SjQxc2tPaVgyZmZKRWlsZG1hS3pHdmNwa0loUXJYRTRqVWVySEt4bnBzenFHaDY?oc=5"
-  },
-  {
-   "date": "2026-12-15T07:37+05:30",
-   "ids": [
-    "lalbabaengineering"
-   ],
-   "kind": "news",
-   "source": "Business Today",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Lalbaba Engineering IPO allotment on December 15: What are your chances of getting shares",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQmhlUWppcHRucHJYelZtai1TYUZIaHVBLVFEUlZST3dyQXhNTXVwZjNpYXNjSXhvN3Zhbkk3QlM3UW5IM1dYWHBUbGtoeWl0eG1qckNidmExcFpoY3ZPbVBzU2tkNmhILVVROHY5SWpkNXZjM2RPM1Nlc1dXMFNZdjdOSzJKLXBBXzc0X0lvN29UTDd0VUVYVUJjMnFGX3N0cEd6NWh5Y2ZVemhINHpmc3NEZHpjc3ZDd0tmblY2eHFCRFltSmc4Ni1nc2Foa3ZhX2VfZXdiYk5iRFpwaEQ2dWFhWGRpMGNNSmVpcXg3X29KZ9IB9wFBVV95cUxNYmduU1Q5NGlfOF9XWGxwSUZlRjVWdkJBeGkyYkdWOFJjREo2Ry13WDNWMEhFZUdhTWVqcTBTVWpUbng1aUY2dEpKNGJ1TlhuTkJtclNkVzhtMUE4a2hoUy1nMUhodjNkTFFKZVU5TjNBMDFJeDVhNVNLLUZPTjZEWkozTFdXaTFlZXItcnZwVkp6S0o4RnF2SEFuZllwSGVwV2dfYzZWQkNLSTNtRzA3eXNMT2R6bXhYY25lNVZUdmNLMHMxeTVPRm1tdkNDdE51QkFtOTJkdmNHdzF5WnJiY2w2MHAxS090ZDJmREN5SEx5ZENrTU5N?oc=5"
-  },
-  {
-   "date": "2026-12-15T07:37+05:30",
-   "ids": [
-    "lalbabaengineering"
-   ],
-   "kind": "news",
-   "source": "Dailyhunt",
-   "tags": [
-    "Allotment",
-    "Listing"
-   ],
-   "title": "Lalbaba Engineering IPO allotment: How to check status online on MUFG Intime India, NSE, BSE; listing date, time revealed",
-   "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxOYk9qVDgxSzFVXzdxOVpRMUNBZGtuVlhlV0JQTVNLZGRDX2pIQ3ZKYWVEQlZ2MlhhVWM1cUdZb0pzRkZDVWM1bXFKOWV1M3BVdEVJNEdwSDZ1d3VSNUtrNjBRZlZ6b1JENFpXQk9lcWdEYzZ0ejFmT0FucGEzSFRpdmZkdEZMWWxsUEliaXMzLVNIRFVoa2M0RHNjSVlXWVA3NHNISDBVX2hKZnNsZ0dwWFRUMmFXWWZ0d2xyX3RpU2xpcUhCa29uWDU4TXl2OTZYcVVQelF1Z2N4UENCUWhTSTJpYllpdlczSlM2TFBVa1BqcXVFaHdQNzYwQ2k1QVhab2NZSzNYcDh0ZHZwYWMtME5JUDlxbHNjUHZWTVI1Mldqc3BYeTNSNjBEdGtGbEhyYk1NOFZnWkhrV2NMaXc4UTIxSkN4Y1hfeTVsQ1JhOXVacFZrT0dpOGRLdDFpckxRZUR4NXVRa3FaS2ppTFBWOFNvMWdCYVkwSmVGWlR6M1I5MFVlel9BaWpKSFQ?oc=5"
-  },
-  {
-   "date": "2026-12-15T07:26+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "CNBC TV18",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Anjali LabTech announces IPO price band; issue to open on December 18",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjFyZnBmXy14T0xFb0Rhc0VRYkkyUzJBWlREY29odkZoRHU4MGtsUjRnMkRwb1JvaTM1Q18tUEk4c1kxVnp6Sk05NERqODNZUHFlWWxfdk83TjBINnQ2eVRhSTJiTVdNNzJWa3VQM0JIV21EdTkzVy0waFdOdjJ3YURvbzdoY0VqN1U2Qy1ZbFN5M0lCMmN4REJyTXJ1RkI2TnZLWklFX1duUWFlMHo3cGFBUDlsTFA0T2ltS9IBwgFBVV95cUxOaHA1bXNqem1helFMaHd2NUQ3aGVSWU9iN0xmc3NvZ19DbVVCRXJNLVVSeDNDOGpxdXRXTmM0cXBZSnR2ay1kSzFEdWxpbkNpMXJTQzFFc01EUFY2RlJZbzJQNVEwY3hreWY3aENSRl9aWVN0YXlQYldPanhCRzZoa013QWxfdUNLUUs5c3ZYTHR2NF9nTzN3cjhNaElxZkd2eE1IZ281REZ0ZklTYVVSbnJqdV91QTIwcC1DN1dQLWFrdw?oc=5"
-  },
-  {
-   "date": "2026-12-15T07:17+05:30",
-   "ids": [
-    "lalbabaengineering"
-   ],
-   "kind": "news",
-   "source": "Upstox",
-   "tags": [
-    "Allotment",
-    "Listing"
-   ],
-   "title": "Lalbaba Engineering IPO allotment finalised: How to check status online on NSE, BSE, MUFG Intime India; listing date, time revealed",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdnE2cmVqYnExZjFTQ1JKeWJBaUo2RnJCX3BPNV8tSktBb1dyQi15ZHd1UzdtdTNJZWk1ajFTTHh4azA5YkpjMHpNalFlLS1EaHY0NUM3WkY3YVc4R3pQQk5wNS05RmExZlVMeGh4Sm85d1Bob21UY19hOTlEc3FTZF9WQ1Q2Yi1vWjZieXJQTk9LQ2k3V1pzQTA2czFGeEpnc1FIZWRiN1htLXRfS3YxSjVTTUZuNnZoRjllQXc3V2dIUW15S1VTM0lMMmxXVXQyODh4S1RmUDhhSVpYWHJ6Ti1WMzN1c2dGTkZYNGJfWHVhb2x6LTVpTDhLR3F3b1JtX3c?oc=5"
   }
  ]
 }

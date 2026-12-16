@@ -196,6 +196,14 @@
      "IPO Watch": 57,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-16T13:13+05:30",
+    56,
+    {
+     "IPO Watch": 56,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "carlsbergindia": [
@@ -1932,6 +1940,18 @@
      "shareholder": 263.26,
      "snii": 263.26
     }
+   ],
+   [
+    "2026-12-16T13:13+05:30",
+    139.82,
+    {
+     "bnii": 274.43,
+     "nii": 270.71,
+     "qib": 133.27,
+     "retail": 87.35,
+     "shareholder": 263.26,
+     "snii": 263.26
+    }
    ]
   ],
   "oravelstays": [
@@ -2140,6 +2160,18 @@
      "shareholder": 0.33,
      "snii": 0.33
     }
+   ],
+   [
+    "2026-12-16T13:13+05:30",
+    0.53,
+    {
+     "bnii": 1.37,
+     "nii": 0.51,
+     "qib": 0.41,
+     "retail": 0.37,
+     "shareholder": 0.51,
+     "snii": 0.51
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -2313,6 +2345,19 @@
      "shareholder": 0.05,
      "snii": 0.05
     }
+   ],
+   [
+    "2026-12-16T13:13+05:30",
+    0.05,
+    {
+     "bnii": 0.02,
+     "employee": 0.28,
+     "nii": 0.06,
+     "qib": 0,
+     "retail": 0.08,
+     "shareholder": 0.06,
+     "snii": 0.06
+    }
    ]
   ],
   "swarababyproducts": [
@@ -2456,5 +2501,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-16T12:14:43+05:30"
+ "updatedAt": "2026-12-16T13:13:45+05:30"
 }
