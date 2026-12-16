@@ -274,7 +274,13 @@
         "shareholder": 1.69,
         "snii": 1.69
       },
-      "url": "https://ipowatch.in/incred-holdings-ipo-details/"
+      "symbol": "INCREDIBLE.NS",
+      "url": "https://ipowatch.in/incred-holdings-ipo-details/",
+      "priceSource": "Yahoo Finance (INCREDIBLE.NS)",
+      "listPrice": 28.98,
+      "cmp": 28.5,
+      "cmpAt": "2026-12-15",
+      "gmpPreList": 0.5
     },
     {
       "allot": "2026-12-09",
@@ -346,7 +352,7 @@
     {
       "allot": "2026-11-25",
       "close": "2026-11-23",
-      "cmp": 133.0,
+      "cmp": 133,
       "cmpAt": "2026-12-15",
       "gmp": 0.4,
       "gmpSources": {
@@ -683,7 +689,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 763.0,
+      "cmp": 763,
       "cmpAt": "2026-12-15",
       "gmp": 13,
       "gmpPreList": 13,
@@ -817,5 +823,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-16T08:02:19+05:30"
+  "updatedAt": "2026-12-16T08:48:05+05:30"
 }

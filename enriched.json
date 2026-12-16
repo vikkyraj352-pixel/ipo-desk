@@ -1518,7 +1518,7 @@
   }
  },
  "sillvertonindustries": {
-  "fetchedAt": "2026-12-15T10:40:19+05:30",
+  "fetchedAt": "2026-12-16T08:48:05+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1576,7 +1576,7 @@
   "valuation": {
    "bookValuePerShare": 21.87,
    "eps": 4.14,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
    "fy": "FY2026",
    "peers": [
     {
@@ -1628,7 +1628,7 @@
   }
  },
  "socialworthtechnologies": {
-  "fetchedAt": "2026-12-15T22:37:54+05:30",
+  "fetchedAt": "2026-12-16T08:48:05+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1733,7 +1733,7 @@
   }
  },
  "svatantramicrofin": {
-  "fetchedAt": "2026-12-15T12:15:49+05:30",
+  "fetchedAt": "2026-12-16T08:48:05+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1744,7 +1744,7 @@
    "eps": [
     null,
     null,
-    9.17
+    8.09
    ],
    "netWorth": [
     2369.81,
@@ -1785,8 +1785,8 @@
   "url": "https://ipowatch.in/svatantra-microfin-ipo-details/",
   "valuation": {
    "bookValuePerShare": 58.82,
-   "eps": 9.17,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "eps": 8.09,
+   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
    "fy": "FY2026",
    "peers": [
     {
@@ -1795,7 +1795,7 @@
      "name": "Satin Creditcare Network Limited",
      "nav": 259.2,
      "pb": null,
-     "pe": 7.4,
+     "pe": 8.04,
      "ronw": 12.29
     },
     {
@@ -1804,7 +1804,7 @@
      "name": "Muthoot Microfin Limited",
      "nav": 167.42,
      "pb": null,
-     "pe": 20.99,
+     "pe": 15.45,
      "ronw": 6.21
     },
     {
