@@ -712,7 +712,7 @@
   }
  },
  "incredholdings": {
-  "fetchedAt": "2026-12-15T22:37:54+05:30",
+  "fetchedAt": "2026-12-16T22:38:20+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -759,6 +759,13 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Investment in the wholly owned subsidiary InCred Financial Services Limited for augmenting its capital base. The Net Proceeds will be utilised to increase InCred Financial Services Limited’s Tier – I capital base, towards onward lending and improving InCred Financial Services Limited’s CRAR : - Cr"
+    ]
+   }
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/incred-holdings-ipo-details/",
@@ -2638,7 +2645,7 @@
   }
  },
  "veritasfinance": {
-  "fetchedAt": "2026-12-15T22:37:54+05:30",
+  "fetchedAt": "2026-12-16T22:38:20+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2677,6 +2684,13 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Augmenting the capital base to meet future business requirements of the Company towards onward lending : - Cr"
+    ]
+   }
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/veritas-finance-ipo-details/",
