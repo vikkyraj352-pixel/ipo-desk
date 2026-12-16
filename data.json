@@ -85,8 +85,8 @@
     {
       "allot": "2026-11-23",
       "close": "2026-11-20",
-      "cmp": 236.5,
-      "cmpAt": "2026-12-14",
+      "cmp": 231.4,
+      "cmpAt": "2026-12-16",
       "gmp": 16.5,
       "gmpSources": {
         "Nifty Trader": 16.5
@@ -121,7 +121,7 @@
     {
       "allot": "2026-12-08",
       "close": "2026-12-07",
-      "cmp": 959.1,
+      "cmp": 950.05,
       "cmpAt": "2026-12-16",
       "gmp": 229,
       "gmpPreList": 229,
@@ -158,7 +158,7 @@
     {
       "allot": "2026-12-01",
       "close": "2026-11-30",
-      "cmp": 187.38,
+      "cmp": 183.95,
       "cmpAt": "2026-12-16",
       "gmp": 1,
       "gmpSources": {
@@ -188,7 +188,7 @@
     {
       "allot": "2026-12-10",
       "close": "2026-12-09",
-      "cmp": 148.41,
+      "cmp": 148.22,
       "cmpAt": "2026-12-16",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -246,7 +246,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 28.97,
+      "cmp": 29.69,
       "cmpAt": "2026-12-16",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -285,7 +285,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 503.75,
+      "cmp": 491.15,
       "cmpAt": "2026-12-16",
       "gmp": 13,
       "gmpPreList": 13,
@@ -352,8 +352,8 @@
     {
       "allot": "2026-11-25",
       "close": "2026-11-23",
-      "cmp": 133.25,
-      "cmpAt": "2026-12-14",
+      "cmp": 129.65,
+      "cmpAt": "2026-12-16",
       "gmp": 0.4,
       "gmpSources": {
         "Nifty Trader": 0.4
@@ -412,10 +412,10 @@
       "priceSource": "Yahoo Finance (MATANGI.NS)",
       "size": 125.16,
       "sub": 218.26,
-      "subNote": "From InvestorGain subscription",
+      "subNote": "From Chittorgarh subscription",
       "subs": {
         "bnii": 597.39,
-        "nii": 386.69,
+        "nii": 527.15,
         "qib": 166.19,
         "retail": 115.63,
         "shareholder": 386.69,
@@ -427,7 +427,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 261.0,
+      "cmp": 259.7,
       "cmpAt": "2026-12-16",
       "gmp": 24,
       "gmpPreList": 24,
@@ -441,7 +441,7 @@
       "id": "mehtahitechindustries",
       "lastSeen": "2026-12-16",
       "list": "2026-12-15",
-      "listPrice": 264.0,
+      "listPrice": 264,
       "lot": 60,
       "low": 240,
       "name": "Mehta Hitech Industries",
@@ -464,7 +464,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 229.1,
+      "cmp": 226.41,
       "cmpAt": "2026-12-16",
       "gmp": 8,
       "gmpPreList": 8,
@@ -501,7 +501,7 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 79.01,
+      "cmp": 79.85,
       "cmpAt": "2026-12-16",
       "gmp": 10,
       "gmpPreList": 10,
@@ -518,6 +518,9 @@
       "low": 60,
       "name": "Monomark Engineering (India)",
       "open": "2026-12-02",
+      "perf": {
+        "w1": 22.85
+      },
       "priceSource": "Yahoo Finance (MONOMARK.NS)",
       "size": 175.5,
       "sub": 139.82,
@@ -531,10 +534,7 @@
         "snii": 263.26
       },
       "symbol": "MONOMARK.NS",
-      "url": "https://ipowatch.in/monomark-engineering-ipo-details/",
-      "perf": {
-        "w1": 21.55
-      }
+      "url": "https://ipowatch.in/monomark-engineering-ipo-details/"
     },
     {
       "close": "2026-12-22",
@@ -656,7 +656,7 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 92.49,
+      "cmp": 92.17,
       "cmpAt": "2026-12-16",
       "gmp": 0,
       "gmpPreList": 0,
@@ -673,6 +673,9 @@
       "low": 105,
       "name": "Swara Baby Products",
       "open": "2026-12-02",
+      "perf": {
+        "w1": -16.96
+      },
       "priceSource": "Yahoo Finance (SWARA.NS)",
       "size": 799.88,
       "sub": 0.7,
@@ -687,15 +690,12 @@
         "snii": 0.39
       },
       "symbol": "SWARA.NS",
-      "url": "https://ipowatch.in/swara-baby-products-ipo-details/",
-      "perf": {
-        "w1": -16.68
-      }
+      "url": "https://ipowatch.in/swara-baby-products-ipo-details/"
     },
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 721.0,
+      "cmp": 712.75,
       "cmpAt": "2026-12-16",
       "gmp": 13,
       "gmpPreList": 13,
@@ -747,7 +747,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 147.26,
+      "cmp": 145.17,
       "cmpAt": "2026-12-16",
       "gmp": 0,
       "gmpPreList": 0,
@@ -826,8 +826,14 @@
         "shareholder": 0.27,
         "snii": 0.27
       },
-      "url": "https://ipowatch.in/veritas-finance-ipo-details/"
+      "url": "https://ipowatch.in/veritas-finance-ipo-details/",
+      "symbol": "VERITASFIN.NS",
+      "priceSource": "Yahoo Finance (VERITASFIN.NS)",
+      "listPrice": 325.0,
+      "cmp": 343.0,
+      "cmpAt": "2026-12-16",
+      "gmpPreList": 0
     }
   ],
-  "updatedAt": "2026-12-16T09:29:12+05:30"
+  "updatedAt": "2026-12-16T10:09:23+05:30"
 }
