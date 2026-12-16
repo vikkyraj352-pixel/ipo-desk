@@ -1609,6 +1609,19 @@
      "shareholder": 43.21,
      "snii": 43.21
     }
+   ],
+   [
+    "2026-12-16T16:44+05:30",
+    85.96,
+    {
+     "bnii": 77.62,
+     "employee": 6.19,
+     "nii": 43.21,
+     "qib": 237.95,
+     "retail": 8.31,
+     "shareholder": 43.21,
+     "snii": 43.21
+    }
    ]
   ],
   "foodlinkfbholdings": [
@@ -2239,6 +2252,18 @@
      "shareholder": 0.75,
      "snii": 0.75
     }
+   ],
+   [
+    "2026-12-16T16:44+05:30",
+    0.95,
+    {
+     "bnii": 2.54,
+     "nii": 0.89,
+     "qib": 0.75,
+     "retail": 0.62,
+     "shareholder": 0.89,
+     "snii": 0.89
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -2464,6 +2489,19 @@
      "shareholder": 0.08,
      "snii": 0.08
     }
+   ],
+   [
+    "2026-12-16T16:44+05:30",
+    0.39,
+    {
+     "bnii": 0.03,
+     "employee": 0.38,
+     "nii": 0.09,
+     "qib": 1.13,
+     "retail": 0.12,
+     "shareholder": 0.09,
+     "snii": 0.09
+    }
    ]
   ],
   "swarababyproducts": [
@@ -2620,5 +2658,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-16T15:52:09+05:30"
+ "updatedAt": "2026-12-16T16:44:56+05:30"
 }

@@ -26,7 +26,7 @@
   "crystalcropprotection": {
     "allot": "2026-11-23",
     "close": "2026-11-20",
-    "cmp": 223.0,
+    "cmp": 225.65,
     "cmpAt": "2026-12-16",
     "gmp": 16.5,
     "gmpPreList": 16.5,
@@ -84,11 +84,11 @@
     "priceSource": "Yahoo Finance (ENCUBE.NS)",
     "size": 2830.79,
     "sub": 85.96,
-    "subNote": "From Chittorgarh subscription",
+    "subNote": "From InvestorGain subscription",
     "subs": {
       "bnii": 77.62,
       "employee": 6.19,
-      "nii": 66.15,
+      "nii": 43.21,
       "qib": 237.95,
       "retail": 8.31,
       "shareholder": 43.21,
@@ -202,7 +202,7 @@
   "mahanadicoalfields": {
     "allot": "2026-11-25",
     "close": "2026-11-23",
-    "cmp": 130.25,
+    "cmp": 130.35,
     "cmpAt": "2026-12-16",
     "gmp": 0.4,
     "gmpPreList": 0.4,
