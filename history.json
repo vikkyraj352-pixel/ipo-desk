@@ -28,6 +28,13 @@
     {
      "IPO Watch": 250
     }
+   ],
+   [
+    "2026-12-16T09:29+05:30",
+    295,
+    {
+     "IPO Watch": 295
+    }
    ]
   ],
   "applcontainers": [
@@ -181,6 +188,14 @@
      "IPO Watch": 53,
      "Nifty Trader": 25
     }
+   ],
+   [
+    "2026-12-16T09:29+05:30",
+    57,
+    {
+     "IPO Watch": 57,
+     "Nifty Trader": 25
+    }
    ]
   ],
   "carlsbergindia": [
@@ -218,6 +233,14 @@
     100,
     {
      "IPO Watch": 100,
+     "Nifty Trader": 125
+    }
+   ],
+   [
+    "2026-12-16T09:29+05:30",
+    101,
+    {
+     "IPO Watch": 101,
      "Nifty Trader": 125
     }
    ]
@@ -598,6 +621,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 56
     }
+   ],
+   [
+    "2026-12-16T09:29+05:30",
+    102,
+    {
+     "IPO Watch": 102,
+     "InvestorGain": 0,
+     "Nifty Trader": 56
+    }
    ]
   ],
   "mahanadicoalfields": [
@@ -963,6 +995,14 @@
      "IPO Watch": 7,
      "Nifty Trader": 7
     }
+   ],
+   [
+    "2026-12-16T09:29+05:30",
+    10,
+    {
+     "IPO Watch": 10,
+     "Nifty Trader": 7
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -1063,6 +1103,15 @@
      "InvestorGain": 0,
      "Nifty Trader": 7
     }
+   ],
+   [
+    "2026-12-16T09:29+05:30",
+    1.5,
+    {
+     "IPO Watch": 1.5,
+     "InvestorGain": 0,
+     "Nifty Trader": 7
+    }
    ]
   ],
   "svatantramicrofin": [
@@ -1102,6 +1151,14 @@
     5,
     {
      "IPO Watch": 5,
+     "Nifty Trader": 9
+    }
+   ],
+   [
+    "2026-12-16T09:29+05:30",
+    2,
+    {
+     "IPO Watch": 2,
      "Nifty Trader": 9
     }
    ]
@@ -2308,5 +2365,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-16T08:02:19+05:30"
+ "updatedAt": "2026-12-16T09:29:12+05:30"
 }
