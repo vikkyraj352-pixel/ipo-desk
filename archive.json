@@ -26,7 +26,7 @@
   "crystalcropprotection": {
     "allot": "2026-11-23",
     "close": "2026-11-20",
-    "cmp": 233.45,
+    "cmp": 236.85,
     "cmpAt": "2026-12-15",
     "gmp": 16.5,
     "gmpPreList": 16.5,
@@ -35,13 +35,16 @@
     },
     "high": 272,
     "id": "crystalcropprotection",
-    "lastSeen": "2026-12-15",
+    "lastSeen": "2026-12-16",
     "list": "2026-11-26",
     "listPrice": 276,
     "lot": 55,
     "low": 259,
     "name": "Crystal Crop Protection",
     "open": "2026-11-18",
+    "perf": {
+      "w1": -7.63
+    },
     "priceSource": "Yahoo Finance (CRYSTALCP.BO)",
     "size": 455.49,
     "sub": 17.68,
@@ -55,10 +58,7 @@
       "shareholder": 27.11,
       "snii": 27.11
     },
-    "symbol": "CRYSTALCP.BO",
-    "perf": {
-      "w1": -7.63
-    }
+    "symbol": "CRYSTALCP.BO"
   },
   "encubeethicals": {
     "allot": "2026-12-08",
@@ -74,7 +74,7 @@
     },
     "high": 657,
     "id": "encubeethicals",
-    "lastSeen": "2026-12-15",
+    "lastSeen": "2026-12-16",
     "list": "2026-12-10",
     "listPrice": 978.4,
     "lot": 22,
@@ -108,7 +108,7 @@
       "Nifty Trader": 1
     },
     "id": "foodlinkfbholdings",
-    "lastSeen": "2026-12-15",
+    "lastSeen": "2026-12-16",
     "list": "2026-12-03",
     "listPrice": 192,
     "lot": 78,
@@ -141,7 +141,7 @@
     },
     "high": 152,
     "id": "gujaratvictoryforging",
-    "lastSeen": "2026-12-15",
+    "lastSeen": "2026-12-16",
     "list": "2026-12-14",
     "listPrice": 150,
     "lot": 98,
@@ -177,7 +177,7 @@
     },
     "high": 473,
     "id": "integrismedtech",
-    "lastSeen": "2026-12-15",
+    "lastSeen": "2026-12-16",
     "list": "2026-12-11",
     "listPrice": 508.4,
     "lot": 31,
@@ -202,7 +202,7 @@
   "mahanadicoalfields": {
     "allot": "2026-11-25",
     "close": "2026-11-23",
-    "cmp": 130.95,
+    "cmp": 133.0,
     "cmpAt": "2026-12-15",
     "gmp": 0.4,
     "gmpPreList": 0.4,
@@ -211,13 +211,16 @@
     },
     "high": 136,
     "id": "mahanadicoalfields",
-    "lastSeen": "2026-12-15",
+    "lastSeen": "2026-12-16",
     "list": "2026-11-27",
     "listPrice": 131.6,
     "lot": 110,
     "low": 129,
     "name": "Mahanadi Coalfields",
     "open": "2026-11-19",
+    "perf": {
+      "w1": -0.59
+    },
     "priceSource": "Yahoo Finance (MAHACOAL.BO)",
     "size": 8981.12,
     "sub": 1.52,
@@ -231,10 +234,7 @@
       "shareholder": 0.56,
       "snii": 0.75
     },
-    "symbol": "MAHACOAL.BO",
-    "perf": {
-      "w1": -0.59
-    }
+    "symbol": "MAHACOAL.BO"
   },
   "matangirubber": {
     "allot": "2026-12-04",
@@ -249,7 +249,7 @@
     },
     "high": 172,
     "id": "matangirubber",
-    "lastSeen": "2026-12-15",
+    "lastSeen": "2026-12-16",
     "list": "2026-12-08",
     "listPrice": 156,
     "lot": 87,
@@ -275,6 +275,80 @@
     "symbol": "MATANGI.NS",
     "url": "https://ipowatch.in/matangi-rubber-ipo-details/"
   },
+  "mehtahitechindustries": {
+    "allot": "2026-12-11",
+    "close": "2026-12-10",
+    "cmp": 268.9,
+    "cmpAt": "2026-12-15",
+    "gmp": 24,
+    "gmpPreList": 24,
+    "gmpSources": {
+      "IPO GMP Radar": 28,
+      "IPO Track": 29,
+      "IPO Watch": 24,
+      "Nifty Trader": 25
+    },
+    "high": 240,
+    "id": "mehtahitechindustries",
+    "lastSeen": "2026-12-16",
+    "list": "2026-12-15",
+    "listPrice": 270,
+    "lot": 60,
+    "low": 240,
+    "name": "Mehta Hitech Industries",
+    "open": "2026-12-08",
+    "priceSource": "Yahoo Finance (MEHTAHITEC.NS)",
+    "size": 153.5,
+    "sub": 83.03,
+    "subNote": "From Chittorgarh subscription",
+    "subs": {
+      "bnii": 270.35,
+      "employee": 5.4,
+      "nii": 227.9,
+      "qib": 65.14,
+      "retail": 35.41,
+      "snii": 142.98
+    },
+    "symbol": "MEHTAHITEC.NS",
+    "url": "https://ipowatch.in/mehta-hitech-industries-ipo-details/"
+  },
+  "milestonegears": {
+    "allot": "2026-12-11",
+    "close": "2026-12-10",
+    "cmp": 230.48,
+    "cmpAt": "2026-12-15",
+    "gmp": 8,
+    "gmpPreList": 8,
+    "gmpSources": {
+      "IPO GMP Radar": 4.5,
+      "IPO Track": 15,
+      "IPO Watch": 8,
+      "Nifty Trader": 5
+    },
+    "high": 222,
+    "id": "milestonegears",
+    "lastSeen": "2026-12-16",
+    "list": "2026-12-15",
+    "listPrice": 227,
+    "lot": 67,
+    "low": 222,
+    "name": "Milestone Gears",
+    "open": "2026-12-08",
+    "priceSource": "Yahoo Finance (MILEGEARS.NS)",
+    "size": 975,
+    "sub": 1.06,
+    "subNote": "From InvestorGain subscription",
+    "subs": {
+      "bnii": 0.22,
+      "nii": 0.47,
+      "qib": 2.87,
+      "retail": 0.34,
+      "shareholder": 0.47,
+      "snii": 0.47
+    },
+    "symbol": "MILEGEARS.NS",
+    "url": "https://ipowatch.in/milestone-gears-ipo-details/"
+  },
   "monomarkengineering": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
@@ -288,7 +362,7 @@
     },
     "high": 65,
     "id": "monomarkengineering",
-    "lastSeen": "2026-12-15",
+    "lastSeen": "2026-12-16",
     "list": "2026-12-09",
     "listPrice": 79.33,
     "lot": 225,
@@ -323,7 +397,7 @@
     },
     "high": 111,
     "id": "swarababyproducts",
-    "lastSeen": "2026-12-15",
+    "lastSeen": "2026-12-16",
     "list": "2026-12-09",
     "listPrice": 93.22,
     "lot": 135,
@@ -349,7 +423,7 @@
   "tmctransformers": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 687.1,
+    "cmp": 763.0,
     "cmpAt": "2026-12-15",
     "gmp": 13,
     "gmpPreList": 13,
@@ -360,7 +434,7 @@
     },
     "high": 642,
     "id": "tmctransformers",
-    "lastSeen": "2026-12-15",
+    "lastSeen": "2026-12-16",
     "list": "2026-12-11",
     "listPrice": 796,
     "lot": 23,
@@ -397,7 +471,7 @@
     },
     "high": 175,
     "id": "travelstacktech",
-    "lastSeen": "2026-12-15",
+    "lastSeen": "2026-12-16",
     "list": "2026-12-11",
     "listPrice": 158.32,
     "lot": 85,

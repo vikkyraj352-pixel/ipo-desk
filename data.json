@@ -8,13 +8,13 @@
       },
       "high": 539,
       "id": "anjalilabtech",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
+      "lot": 27,
       "low": 539,
       "name": "Anjali Labtech",
       "open": "2026-12-18",
-      "url": "https://ipowatch.in/anjali-labtech-ipo-details/",
-      "size": 1100.0,
-      "lot": 27
+      "size": 1100,
+      "url": "https://ipowatch.in/anjali-labtech-ipo-details/"
     },
     {
       "close": "2026-12-21",
@@ -24,13 +24,13 @@
       },
       "high": 819,
       "id": "applcontainers",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
+      "lot": 18,
       "low": 819,
       "name": "Appl Containers",
       "open": "2026-12-17",
-      "url": "https://ipowatch.in/appl-containers-ipo-details/",
       "size": 306.72,
-      "lot": 18
+      "url": "https://ipowatch.in/appl-containers-ipo-details/"
     },
     {
       "allot": "2026-12-16",
@@ -42,7 +42,7 @@
       },
       "high": 127,
       "id": "atombergtechnologies",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-18",
       "lot": 118,
       "low": 127,
@@ -73,7 +73,7 @@
       },
       "high": 425,
       "id": "carlsbergindia",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-24",
       "lot": 35,
       "low": 425,
@@ -85,19 +85,24 @@
     {
       "allot": "2026-11-23",
       "close": "2026-11-20",
-      "cmp": 233.45,
+      "cmp": 236.85,
       "cmpAt": "2026-12-15",
       "gmp": 16.5,
       "gmpSources": {
         "Nifty Trader": 16.5
       },
+      "high": 272,
       "id": "crystalcropprotection",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-11-26",
       "listPrice": 276,
       "lot": 55,
+      "low": 259,
       "name": "Crystal Crop Protection",
       "open": "2026-11-18",
+      "perf": {
+        "w1": -7.63
+      },
       "priceSource": "Yahoo Finance (CRYSTALCP.BO)",
       "size": 455.49,
       "sub": 17.68,
@@ -111,12 +116,7 @@
         "shareholder": 27.11,
         "snii": 27.11
       },
-      "symbol": "CRYSTALCP.BO",
-      "low": 259.0,
-      "high": 272.0,
-      "perf": {
-        "w1": -7.63
-      }
+      "symbol": "CRYSTALCP.BO"
     },
     {
       "allot": "2026-12-08",
@@ -132,7 +132,7 @@
       },
       "high": 657,
       "id": "encubeethicals",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-10",
       "listPrice": 978.4,
       "lot": 22,
@@ -165,7 +165,7 @@
         "Nifty Trader": 1
       },
       "id": "foodlinkfbholdings",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-03",
       "listPrice": 192,
       "lot": 78,
@@ -198,7 +198,7 @@
       },
       "high": 152,
       "id": "gujaratvictoryforging",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-14",
       "listPrice": 150,
       "lot": 98,
@@ -235,13 +235,13 @@
       },
       "high": 268,
       "id": "hotelpolotowers",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
+      "lot": 55,
       "low": 268,
       "name": "Hotel Polo Towers",
       "open": "2026-12-17",
-      "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
-      "size": 418.0,
-      "lot": 55
+      "size": 418,
+      "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/"
     },
     {
       "allot": "2026-12-14",
@@ -255,7 +255,7 @@
       },
       "high": 130,
       "id": "incredholdings",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-16",
       "lot": 115,
       "low": 130,
@@ -290,7 +290,7 @@
       },
       "high": 473,
       "id": "integrismedtech",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-11",
       "listPrice": 508.4,
       "lot": 31,
@@ -323,7 +323,7 @@
       },
       "high": 422,
       "id": "lalbabaengineering",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-17",
       "lot": 35,
       "low": 422,
@@ -346,19 +346,24 @@
     {
       "allot": "2026-11-25",
       "close": "2026-11-23",
-      "cmp": 130.95,
+      "cmp": 133.0,
       "cmpAt": "2026-12-15",
       "gmp": 0.4,
       "gmpSources": {
         "Nifty Trader": 0.4
       },
+      "high": 136,
       "id": "mahanadicoalfields",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-11-27",
       "listPrice": 131.6,
       "lot": 110,
+      "low": 129,
       "name": "Mahanadi Coalfields",
       "open": "2026-11-19",
+      "perf": {
+        "w1": -0.59
+      },
       "priceSource": "Yahoo Finance (MAHACOAL.BO)",
       "size": 8981.12,
       "sub": 1.52,
@@ -372,12 +377,7 @@
         "shareholder": 0.56,
         "snii": 0.75
       },
-      "symbol": "MAHACOAL.BO",
-      "low": 129.0,
-      "high": 136.0,
-      "perf": {
-        "w1": -0.59
-      }
+      "symbol": "MAHACOAL.BO"
     },
     {
       "allot": "2026-12-04",
@@ -392,7 +392,7 @@
       },
       "high": 172,
       "id": "matangirubber",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-08",
       "listPrice": 156,
       "lot": 87,
@@ -433,7 +433,7 @@
       },
       "high": 240,
       "id": "mehtahitechindustries",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-15",
       "listPrice": 270,
       "lot": 60,
@@ -470,7 +470,7 @@
       },
       "high": 222,
       "id": "milestonegears",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-15",
       "listPrice": 227,
       "lot": 67,
@@ -505,7 +505,7 @@
       },
       "high": 65,
       "id": "monomarkengineering",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-09",
       "listPrice": 79.33,
       "lot": 225,
@@ -535,13 +535,13 @@
       },
       "high": 145,
       "id": "ndrinvittrust",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
+      "lot": 103,
       "low": 145,
       "name": "NDR InvIT Trust",
       "open": "2026-12-18",
-      "url": "https://ipowatch.in/ndr-invit-trust-ipo-details/",
-      "size": 750.0,
-      "lot": 103
+      "size": 750,
+      "url": "https://ipowatch.in/ndr-invit-trust-ipo-details/"
     },
     {
       "allot": "2026-12-16",
@@ -555,7 +555,7 @@
       },
       "high": 13,
       "id": "oravelstays",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-18",
       "lot": 1153,
       "low": 13,
@@ -578,14 +578,14 @@
     {
       "allot": "2026-12-21",
       "close": "2026-12-18",
-      "gmp": 8,
+      "gmp": 7,
       "gmpSources": {
-        "IPO Watch": 8,
+        "IPO Watch": 7,
         "Nifty Trader": 7
       },
       "high": 72,
       "id": "sillvertonindustries",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-23",
       "lot": 208,
       "low": 72,
@@ -605,7 +605,7 @@
       },
       "high": 179,
       "id": "socialworthtechnologies",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-17",
       "lot": 83,
       "low": 179,
@@ -628,14 +628,14 @@
     {
       "allot": "2026-12-21",
       "close": "2026-12-18",
-      "gmp": 7,
+      "gmp": 5,
       "gmpSources": {
-        "IPO Watch": 7,
+        "IPO Watch": 5,
         "Nifty Trader": 9
       },
       "high": 110,
       "id": "svatantramicrofin",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-23",
       "lot": 136,
       "low": 110,
@@ -657,7 +657,7 @@
       },
       "high": 111,
       "id": "swarababyproducts",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-09",
       "listPrice": 93.22,
       "lot": 135,
@@ -683,7 +683,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 687.1,
+      "cmp": 763.0,
       "cmpAt": "2026-12-15",
       "gmp": 13,
       "gmpPreList": 13,
@@ -694,7 +694,7 @@
       },
       "high": 642,
       "id": "tmctransformers",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-11",
       "listPrice": 796,
       "lot": 23,
@@ -725,12 +725,12 @@
       },
       "high": 280,
       "id": "translinetechnologies",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
+      "lot": 53,
       "low": 280,
       "name": "Transline Technologies",
       "open": "2026-12-21",
-      "url": "https://ipowatch.in/transline-technologies-ipo-details/",
-      "lot": 53
+      "url": "https://ipowatch.in/transline-technologies-ipo-details/"
     },
     {
       "allot": "2026-12-09",
@@ -746,7 +746,7 @@
       },
       "high": 175,
       "id": "travelstacktech",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-11",
       "listPrice": 158.32,
       "lot": 85,
@@ -776,13 +776,13 @@
       },
       "high": 153,
       "id": "ujinpharma",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
+      "lot": 90,
       "low": 153,
       "name": "Ujin Pharma",
       "open": "2026-12-17",
-      "url": "https://ipowatch.in/ujin-pharma-ipo-details/",
       "size": 293.02,
-      "lot": 90
+      "url": "https://ipowatch.in/ujin-pharma-ipo-details/"
     },
     {
       "allot": "2026-12-14",
@@ -796,7 +796,7 @@
       },
       "high": 351,
       "id": "veritasfinance",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "list": "2026-12-16",
       "lot": 42,
       "low": 351,
@@ -817,5 +817,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-15T19:11:24+05:30"
+  "updatedAt": "2026-12-16T08:02:19+05:30"
 }

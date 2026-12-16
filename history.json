@@ -955,6 +955,14 @@
      "IPO Watch": 8,
      "Nifty Trader": 7
     }
+   ],
+   [
+    "2026-12-16T08:02+05:30",
+    7,
+    {
+     "IPO Watch": 7,
+     "Nifty Trader": 7
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -1086,6 +1094,14 @@
     7,
     {
      "IPO Watch": 7,
+     "Nifty Trader": 9
+    }
+   ],
+   [
+    "2026-12-16T08:02+05:30",
+    5,
+    {
+     "IPO Watch": 5,
      "Nifty Trader": 9
     }
    ]
@@ -2292,5 +2308,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-15T19:11:24+05:30"
+ "updatedAt": "2026-12-16T08:02:19+05:30"
 }
