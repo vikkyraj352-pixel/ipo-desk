@@ -26,7 +26,7 @@
   "crystalcropprotection": {
     "allot": "2026-11-23",
     "close": "2026-11-20",
-    "cmp": 228.0,
+    "cmp": 227.1,
     "cmpAt": "2026-12-16",
     "gmp": 16.5,
     "gmpPreList": 16.5,
@@ -63,7 +63,7 @@
   "encubeethicals": {
     "allot": "2026-12-08",
     "close": "2026-12-07",
-    "cmp": 940.7,
+    "cmp": 933.65,
     "cmpAt": "2026-12-16",
     "gmp": 229,
     "gmpPreList": 229,
@@ -84,11 +84,11 @@
     "priceSource": "Yahoo Finance (ENCUBE.NS)",
     "size": 2830.79,
     "sub": 85.96,
-    "subNote": "From InvestorGain subscription",
+    "subNote": "From Chittorgarh subscription",
     "subs": {
       "bnii": 77.62,
       "employee": 6.19,
-      "nii": 43.21,
+      "nii": 66.15,
       "qib": 237.95,
       "retail": 8.31,
       "shareholder": 43.21,
@@ -100,7 +100,7 @@
   "foodlinkfbholdings": {
     "allot": "2026-12-01",
     "close": "2026-11-30",
-    "cmp": 182.57,
+    "cmp": 182.98,
     "cmpAt": "2026-12-16",
     "gmp": 1,
     "gmpPreList": 1,
@@ -131,7 +131,7 @@
   "gujaratvictoryforging": {
     "allot": "2026-12-10",
     "close": "2026-12-09",
-    "cmp": 148.01,
+    "cmp": 148.0,
     "cmpAt": "2026-12-16",
     "gmp": 0.5,
     "gmpPreList": 0.5,
@@ -166,7 +166,7 @@
   "integrismedtech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 495.2,
+    "cmp": 490.25,
     "cmpAt": "2026-12-16",
     "gmp": 13,
     "gmpPreList": 13,
@@ -202,7 +202,7 @@
   "mahanadicoalfields": {
     "allot": "2026-11-25",
     "close": "2026-11-23",
-    "cmp": 130.85,
+    "cmp": 130.9,
     "cmpAt": "2026-12-16",
     "gmp": 0.4,
     "gmpPreList": 0.4,
@@ -278,7 +278,7 @@
   "mehtahitechindustries": {
     "allot": "2026-12-11",
     "close": "2026-12-10",
-    "cmp": 257.0,
+    "cmp": 256.95,
     "cmpAt": "2026-12-16",
     "gmp": 24,
     "gmpPreList": 24,
@@ -315,7 +315,7 @@
   "milestonegears": {
     "allot": "2026-12-11",
     "close": "2026-12-10",
-    "cmp": 227.3,
+    "cmp": 224.71,
     "cmpAt": "2026-12-16",
     "gmp": 8,
     "gmpPreList": 8,
@@ -390,7 +390,7 @@
   "swarababyproducts": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
-    "cmp": 91.46,
+    "cmp": 91.26,
     "cmpAt": "2026-12-16",
     "gmp": 0,
     "gmpPreList": 0,
@@ -408,18 +408,18 @@
     "name": "Swara Baby Products",
     "open": "2026-12-02",
     "perf": {
-      "w1": -17.6
+      "w1": -17.78
     },
     "priceSource": "Yahoo Finance (SWARA.NS)",
     "size": 799.88,
-    "sub": 0.7,
-    "subNote": "From InvestorGain subscription",
+    "sub": 1.01,
+    "subNote": "From Chittorgarh subscription",
     "subs": {
       "bnii": 0.43,
       "employee": 1.88,
-      "nii": 0.31,
-      "qib": 1.69,
-      "retail": 0.3,
+      "nii": 0.41,
+      "qib": 3.57,
+      "retail": 0.37,
       "shareholder": 0.31,
       "snii": 0.39
     },
@@ -466,7 +466,7 @@
   "travelstacktech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 144.3,
+    "cmp": 142.52,
     "cmpAt": "2026-12-16",
     "gmp": 0,
     "gmpPreList": 0,

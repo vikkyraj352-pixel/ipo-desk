@@ -161,7 +161,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-16T13:13:45+05:30",
+  "fetchedAt": "2026-12-16T15:00:12+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -229,7 +229,7 @@
   }
  },
  "carlsbergindia": {
-  "fetchedAt": "2026-12-15T14:19:43+05:30",
+  "fetchedAt": "2026-12-16T15:00:12+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -281,6 +281,13 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 The Carlsberg India Ltd. IPO is a 100% Offer for Sale (OFS), so the company will not receive any funding and the entire IPO proceeds will go to the selling shareholders. : - Cr"
+    ]
+   }
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/carlsberg-india-ipo-details/",
@@ -886,7 +893,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-16T13:13:45+05:30",
+  "fetchedAt": "2026-12-16T15:00:12+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1441,7 +1448,7 @@
   }
  },
  "oravelstays": {
-  "fetchedAt": "2026-12-16T13:13:45+05:30",
+  "fetchedAt": "2026-12-16T15:00:12+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1545,7 +1552,7 @@
   }
  },
  "sillvertonindustries": {
-  "fetchedAt": "2026-12-16T13:13:45+05:30",
+  "fetchedAt": "2026-12-16T15:00:12+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1667,7 +1674,7 @@
   }
  },
  "socialworthtechnologies": {
-  "fetchedAt": "2026-12-16T13:13:45+05:30",
+  "fetchedAt": "2026-12-16T15:00:12+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
