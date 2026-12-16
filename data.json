@@ -85,7 +85,7 @@
     {
       "allot": "2026-11-23",
       "close": "2026-11-20",
-      "cmp": 227.1,
+      "cmp": 223.0,
       "cmpAt": "2026-12-16",
       "gmp": 16.5,
       "gmpSources": {
@@ -121,7 +121,7 @@
     {
       "allot": "2026-12-08",
       "close": "2026-12-07",
-      "cmp": 933.65,
+      "cmp": 930.8,
       "cmpAt": "2026-12-16",
       "gmp": 229,
       "gmpPreList": 229,
@@ -158,7 +158,7 @@
     {
       "allot": "2026-12-01",
       "close": "2026-11-30",
-      "cmp": 182.98,
+      "cmp": 180.89,
       "cmpAt": "2026-12-16",
       "gmp": 1,
       "gmpSources": {
@@ -188,7 +188,7 @@
     {
       "allot": "2026-12-10",
       "close": "2026-12-09",
-      "cmp": 148.0,
+      "cmp": 148.22,
       "cmpAt": "2026-12-16",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -246,7 +246,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 32.38,
+      "cmp": 32.62,
       "cmpAt": "2026-12-16",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -285,7 +285,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 490.25,
+      "cmp": 490.7,
       "cmpAt": "2026-12-16",
       "gmp": 13,
       "gmpPreList": 13,
@@ -317,6 +317,20 @@
       },
       "symbol": "INTEGRIS.NS",
       "url": "https://ipowatch.in/integris-medtech-ipo-details/"
+    },
+    {
+      "close": "2026-12-24",
+      "gmp": 0,
+      "gmpSources": {
+        "IPO Watch": 0
+      },
+      "high": 0,
+      "id": "krishnabuildspace",
+      "lastSeen": "2026-12-16",
+      "low": 0,
+      "name": "Krishna Buildspace",
+      "open": "2026-12-22",
+      "url": "https://ipowatch.in/krishna-buildspace-ipo-details/"
     },
     {
       "allot": "2026-12-15",
@@ -352,7 +366,7 @@
     {
       "allot": "2026-11-25",
       "close": "2026-11-23",
-      "cmp": 130.9,
+      "cmp": 130.25,
       "cmpAt": "2026-12-16",
       "gmp": 0.4,
       "gmpSources": {
@@ -427,7 +441,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 256.95,
+      "cmp": 256.43,
       "cmpAt": "2026-12-16",
       "gmp": 24,
       "gmpPreList": 24,
@@ -464,7 +478,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 224.71,
+      "cmp": 222.81,
       "cmpAt": "2026-12-16",
       "gmp": 8,
       "gmpPreList": 8,
@@ -501,7 +515,7 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 80.5,
+      "cmp": 80.88,
       "cmpAt": "2026-12-16",
       "gmp": 10,
       "gmpPreList": 10,
@@ -519,7 +533,7 @@
       "name": "Monomark Engineering (India)",
       "open": "2026-12-02",
       "perf": {
-        "w1": 23.85
+        "w1": 24.43
       },
       "priceSource": "Yahoo Finance (MONOMARK.NS)",
       "size": 175.5,
@@ -601,15 +615,15 @@
       "name": "Sillverton Industries",
       "open": "2026-12-16",
       "size": 425,
-      "sub": 0.76,
+      "sub": 0.83,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 1.82,
-        "nii": 0.66,
-        "qib": 0.68,
-        "retail": 0.51,
-        "shareholder": 0.66,
-        "snii": 0.66
+        "bnii": 2.06,
+        "nii": 0.75,
+        "qib": 0.7,
+        "retail": 0.57,
+        "shareholder": 0.75,
+        "snii": 0.75
       },
       "url": "https://ipowatch.in/sillverton-industries-ipo-details/"
     },
@@ -645,6 +659,21 @@
       "url": "https://ipowatch.in/social-worth-technologies-ipo-details/"
     },
     {
+      "close": "2026-12-24",
+      "gmp": 0,
+      "gmpSources": {
+        "IPO Watch": 0
+      },
+      "high": 0,
+      "id": "supreetchemicals",
+      "lastSeen": "2026-12-16",
+      "low": 0,
+      "name": "Supreet Chemicals",
+      "open": "2026-12-22",
+      "url": "https://ipowatch.in/supreet-chemicals-ipo-details/",
+      "size": 400.0
+    },
+    {
       "allot": "2026-12-21",
       "close": "2026-12-18",
       "gmp": 2,
@@ -661,23 +690,23 @@
       "name": "Svatantra Microfin",
       "open": "2026-12-16",
       "size": 2116.21,
-      "sub": 0.26,
+      "sub": 0.28,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 0.02,
-        "employee": 0.33,
-        "nii": 0.07,
-        "qib": 0.71,
-        "retail": 0.1,
-        "shareholder": 0.07,
-        "snii": 0.07
+        "bnii": 0.03,
+        "employee": 0.36,
+        "nii": 0.08,
+        "qib": 0.77,
+        "retail": 0.11,
+        "shareholder": 0.08,
+        "snii": 0.08
       },
       "url": "https://ipowatch.in/svatantra-microfin-ipo-details/"
     },
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 91.26,
+      "cmp": 91.38,
       "cmpAt": "2026-12-16",
       "gmp": 0,
       "gmpPreList": 0,
@@ -695,7 +724,7 @@
       "name": "Swara Baby Products",
       "open": "2026-12-02",
       "perf": {
-        "w1": -17.78
+        "w1": -17.68
       },
       "priceSource": "Yahoo Finance (SWARA.NS)",
       "size": 799.88,
@@ -768,7 +797,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 142.52,
+      "cmp": 144.09,
       "cmpAt": "2026-12-16",
       "gmp": 0,
       "gmpPreList": 0,
@@ -820,7 +849,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 311.0,
+      "cmp": 312.8,
       "cmpAt": "2026-12-16",
       "gmp": 0,
       "gmpPreList": 0,
@@ -856,5 +885,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-16T15:00:12+05:30"
+  "updatedAt": "2026-12-16T15:52:09+05:30"
 }

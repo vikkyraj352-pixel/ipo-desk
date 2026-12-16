@@ -505,6 +505,15 @@
     }
    ]
   ],
+  "krishnabuildspace": [
+   [
+    "2026-12-16T15:52+05:30",
+    0,
+    {
+     "IPO Watch": 0
+    }
+   ]
+  ],
   "lalbabaengineering": [
    [
     "2026-12-08T10:15+05:30",
@@ -1119,6 +1128,15 @@
      "IPO Watch": 1.5,
      "InvestorGain": 0,
      "Nifty Trader": 7
+    }
+   ]
+  ],
+  "supreetchemicals": [
+   [
+    "2026-12-16T15:52+05:30",
+    0,
+    {
+     "IPO Watch": 0
     }
    ]
   ],
@@ -2209,6 +2227,18 @@
      "shareholder": 0.66,
      "snii": 0.66
     }
+   ],
+   [
+    "2026-12-16T15:52+05:30",
+    0.83,
+    {
+     "bnii": 2.06,
+     "nii": 0.75,
+     "qib": 0.7,
+     "retail": 0.57,
+     "shareholder": 0.75,
+     "snii": 0.75
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -2421,6 +2451,19 @@
      "shareholder": 0.07,
      "snii": 0.07
     }
+   ],
+   [
+    "2026-12-16T15:52+05:30",
+    0.28,
+    {
+     "bnii": 0.03,
+     "employee": 0.36,
+     "nii": 0.08,
+     "qib": 0.77,
+     "retail": 0.11,
+     "shareholder": 0.08,
+     "snii": 0.08
+    }
    ]
   ],
   "swarababyproducts": [
@@ -2577,5 +2620,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-16T15:00:12+05:30"
+ "updatedAt": "2026-12-16T15:52:09+05:30"
 }
