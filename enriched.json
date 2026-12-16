@@ -1,2674 +1,2683 @@
 {
- "anjalilabtech": {
-  "fetchedAt": "2026-12-15T20:59:43+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    109.87,
-    184.64,
-    264.22
-   ],
-   "eps": [
-    null,
-    null,
-    13.39
-   ],
-   "netWorth": [
-    172.33,
-    318.56,
-    518.96
-   ],
-   "pat": [
-    90.06,
-    146.79,
-    200.92
-   ],
-   "revenue": [
-    227.86,
-    478.48,
-    624.39
-   ],
-   "roce": [
-    null,
-    null,
-    46.23
-   ],
-   "roe": [
-    null,
-    null,
-    48.01
-   ],
-   "totalDebt": [
-    18.95,
-    111.94,
-    137.83
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
-  },
-  "offer": {
-   "lot": 27,
-   "retailPercent": 35.0,
-   "size": 1100.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/anjali-labtech-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 34.6,
-   "eps": 13.39,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 11.33,
-     "evEbitda": null,
-     "name": "Goldiam International Limited",
-     "nav": 97.95,
-     "pb": null,
-     "pe": 24.49,
-     "ronw": 18.4
+  "anjalilabtech": {
+    "fetchedAt": "2026-12-15T20:59:43+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        109.87,
+        184.64,
+        264.22
+      ],
+      "eps": [
+        null,
+        null,
+        13.39
+      ],
+      "netWorth": [
+        172.33,
+        318.56,
+        518.96
+      ],
+      "pat": [
+        90.06,
+        146.79,
+        200.92
+      ],
+      "revenue": [
+        227.86,
+        478.48,
+        624.39
+      ],
+      "roce": [
+        null,
+        null,
+        46.23
+      ],
+      "roe": [
+        null,
+        null,
+        48.01
+      ],
+      "totalDebt": [
+        18.95,
+        111.94,
+        137.83
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
+    },
+    "offer": {
+      "lot": 27,
+      "retailPercent": 35.0,
+      "size": 1100.0
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/anjali-labtech-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 34.6,
+      "eps": 13.39,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 11.33,
+          "evEbitda": null,
+          "name": "Goldiam International Limited",
+          "nav": 97.95,
+          "pb": null,
+          "pe": 24.49,
+          "ronw": 18.4
+        }
+      ]
     }
-   ]
-  }
- },
- "applcontainers": {
-  "fetchedAt": "2026-12-15T20:59:43+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    39.88,
-    71.54,
-    22.77
-   ],
-   "eps": [
-    null,
-    null,
-    11.46
-   ],
-   "netWorth": [
-    -27.38,
-    24.53,
-    93.48
-   ],
-   "pat": [
-    26.19,
-    51.92,
-    15.74
-   ],
-   "revenue": [
-    244.77,
-    328.94,
-    121.23
-   ],
-   "roce": [
-    null,
-    null,
-    17.77
-   ],
-   "roe": [
-    null,
-    null,
-    16.84
-   ],
-   "totalDebt": [
-    23.16,
-    23.11,
-    28.54
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "lot": 18,
-   "retailPercent": 35.0,
-   "size": 306.72
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/appl-containers-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 70.44,
-   "eps": 11.46,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 23.89,
-     "evEbitda": null,
-     "name": "Kalyani CastTech Ltd",
-     "nav": 113.75,
-     "pb": null,
-     "pe": 40.94,
-     "ronw": 20.91
+  "applcontainers": {
+    "fetchedAt": "2026-12-15T20:59:43+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        39.88,
+        71.54,
+        22.77
+      ],
+      "eps": [
+        null,
+        null,
+        11.46
+      ],
+      "netWorth": [
+        -27.38,
+        24.53,
+        93.48
+      ],
+      "pat": [
+        26.19,
+        51.92,
+        15.74
+      ],
+      "revenue": [
+        244.77,
+        328.94,
+        121.23
+      ],
+      "roce": [
+        null,
+        null,
+        17.77
+      ],
+      "roe": [
+        null,
+        null,
+        16.84
+      ],
+      "totalDebt": [
+        23.16,
+        23.11,
+        28.54
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 4.02,
-     "evEbitda": null,
-     "name": "Jupiter Wagons Ltd.",
-     "nav": 70.03,
-     "pb": null,
-     "pe": 48.64,
-     "ronw": 5.74
+    "offer": {
+      "lot": 18,
+      "retailPercent": 35.0,
+      "size": 306.72
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/appl-containers-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 70.44,
+      "eps": 11.46,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 23.89,
+          "evEbitda": null,
+          "name": "Kalyani CastTech Ltd",
+          "nav": 113.75,
+          "pb": null,
+          "pe": 40.94,
+          "ronw": 20.91
+        },
+        {
+          "eps": 4.02,
+          "evEbitda": null,
+          "name": "Jupiter Wagons Ltd.",
+          "nav": 70.03,
+          "pb": null,
+          "pe": 48.64,
+          "ronw": 5.74
+        }
+      ]
     }
-   ]
-  }
- },
- "atombergtechnologies": {
-  "fetchedAt": "2026-12-16T19:07:54+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    -132.33,
-    -20.79,
-    -33.04
-   ],
-   "eps": [
-    null,
-    null,
-    -2.89
-   ],
-   "netWorth": [
-    201.44,
-    107.91,
-    222.04
-   ],
-   "pat": [
-    -199.08,
-    -117.41,
-    -148.88
-   ],
-   "revenue": [
-    825.93,
-    1000.65,
-    1324.03
-   ],
-   "roe": [
-    null,
-    null,
-    -67.05
-   ],
-   "totalDebt": [
-    159.6,
-    176.31,
-    257.53
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 11.06
-  },
-  "prosCons": {
-   "disclosed": {
-    "proceeds": [
-     "01 Repayment / prepayment, in full or in part, of certain borrowings availed by our Company : 90.00 Cr",
-     "02 Brand awareness and performance marketing activities : 130.00 Cr",
-     "03 Investment in research and development : 100.00 Cr",
-     "04 General corporate purposes : - Cr"
-    ]
-   }
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/atomberg-technologies-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 5.21,
-   "eps": -2.89,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026"
-  }
- },
- "carlsbergindia": {
-  "fetchedAt": "2026-12-16T15:00:12+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    501.89,
-    682.55,
-    813.25
-   ],
-   "eps": [
-    null,
-    null,
-    9.28
-   ],
-   "netWorth": [
-    1823.45,
-    2261.4,
-    2149.31
-   ],
-   "pat": [
-    321.03,
-    437.94,
-    534.51
-   ],
-   "revenue": [
-    8022.54,
-    9018.15,
-    8814.96
-   ],
-   "roce": [
-    null,
-    null,
-    61.7
-   ],
-   "roe": [
-    null,
-    null,
-    24.87
-   ],
-   "totalDebt": [
-    24.51,
-    33.37,
-    0.96
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
-  },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "prosCons": {
-   "disclosed": {
-    "proceeds": [
-     "01 The Carlsberg India Ltd. IPO is a 100% Offer for Sale (OFS), so the company will not receive any funding and the entire IPO proceeds will go to the selling shareholders. : - Cr"
-    ]
-   }
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/carlsberg-india-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 37.31,
-   "eps": 9.28,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 8.16,
-     "evEbitda": null,
-     "name": "Allied Blenders and Distillers Limited",
-     "nav": 59.41,
-     "pb": null,
-     "pe": 101.66,
-     "ronw": 13.25
+  "atombergtechnologies": {
+    "fetchedAt": "2026-12-16T20:44:08+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        -132.33,
+        -20.79,
+        -33.04
+      ],
+      "eps": [
+        null,
+        null,
+        -2.89
+      ],
+      "netWorth": [
+        201.44,
+        107.91,
+        222.04
+      ],
+      "pat": [
+        -199.08,
+        -117.41,
+        -148.88
+      ],
+      "revenue": [
+        825.93,
+        1000.65,
+        1324.03
+      ],
+      "roe": [
+        null,
+        null,
+        -67.05
+      ],
+      "totalDebt": [
+        159.6,
+        176.31,
+        257.53
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 45.16,
-     "evEbitda": null,
-     "name": "Radico Khaitan Limited",
-     "nav": 247.63,
-     "pb": null,
-     "pe": 103.72,
-     "ronw": 18.23
+    "offer": {
+      "retailPercent": 11.06
     },
-    {
-     "eps": 24.07,
-     "evEbitda": null,
-     "name": "United Spirits Limited",
-     "nav": 116.3,
-     "pb": null,
-     "pe": 59.83,
-     "ronw": 21.73
+    "prosCons": {
+      "disclosed": {
+        "proceeds": [
+          "01 Repayment / prepayment, in full or in part, of certain borrowings availed by our Company : 90.00 Cr",
+          "02 Brand awareness and performance marketing activities : 130.00 Cr",
+          "03 Investment in research and development : 100.00 Cr",
+          "04 General corporate purposes : - Cr"
+        ]
+      }
     },
-    {
-     "eps": 15.63,
-     "evEbitda": null,
-     "name": "United Breweries Limited",
-     "nav": 171.03,
-     "pb": null,
-     "pe": 83.31,
-     "ronw": 9.14
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/atomberg-technologies-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 5.21,
+      "eps": -2.89,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026"
     }
-   ]
-  }
- },
- "crystalcropprotection": {
-  "fetchedAt": "2026-12-15T20:59:43+05:30",
-  "offer": {
-   "high": 272.0,
-   "low": 259.0
   },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/crystal-crop-protection-ipo-details/"
- },
- "encubeethicals": {
-  "fetchedAt": "2026-12-12T08:50:13+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    297.6,
-    452.1,
-    663.3
-   ],
-   "eps": [
-    null,
-    null,
-    14.32
-   ],
-   "netWorth": [
-    1258.4,
-    1512.8,
-    1953.6
-   ],
-   "pat": [
-    156.1,
-    249.6,
-    436.7
-   ],
-   "revenue": [
-    1098.2,
-    1369.0,
-    1911.8
-   ],
-   "roce": [
-    null,
-    null,
-    32.3
-   ],
-   "roe": [
-    null,
-    null,
-    25.21
-   ],
-   "totalDebt": [
-    228.1,
-    230.5,
-    221.7
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
-  },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/encube-ethicals-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 64.29,
-   "eps": 14.32,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": -6.44,
-     "evEbitda": null,
-     "name": "OneSource Specialty Pharma Limited",
-     "nav": 508.22,
-     "pb": null,
-     "pe": null,
-     "ronw": -1.26
+  "carlsbergindia": {
+    "fetchedAt": "2026-12-16T15:00:12+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        501.89,
+        682.55,
+        813.25
+      ],
+      "eps": [
+        null,
+        null,
+        9.28
+      ],
+      "netWorth": [
+        1823.45,
+        2261.4,
+        2149.31
+      ],
+      "pat": [
+        321.03,
+        437.94,
+        534.51
+      ],
+      "revenue": [
+        8022.54,
+        9018.15,
+        8814.96
+      ],
+      "roce": [
+        null,
+        null,
+        61.7
+      ],
+      "roe": [
+        null,
+        null,
+        24.87
+      ],
+      "totalDebt": [
+        24.51,
+        33.37,
+        0.96
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 62.35,
-     "evEbitda": null,
-     "name": "Gland Pharma Limited",
-     "nav": 625.62,
-     "pb": null,
-     "pe": 54.09,
-     "ronw": 10.53
+    "offer": {
+      "retailPercent": 35.0
     },
-    {
-     "eps": 15.52,
-     "evEbitda": null,
-     "name": "Rubicon Research Limited",
-     "nav": 77.1,
-     "pb": null,
-     "pe": 120.89,
-     "ronw": 26.97
+    "prosCons": {
+      "disclosed": {
+        "proceeds": [
+          "01 The Carlsberg India Ltd. IPO is a 100% Offer for Sale (OFS), so the company will not receive any funding and the entire IPO proceeds will go to the selling shareholders. : - Cr"
+        ]
+      }
     },
-    {
-     "eps": 34.33,
-     "evEbitda": null,
-     "name": "Alembic Pharmaceutical s Limited",
-     "nav": 288.7,
-     "pb": null,
-     "pe": 29.69,
-     "ronw": 12.42
-    },
-    {
-     "eps": 48.26,
-     "evEbitda": null,
-     "name": "Glenmark Pharmaceutical s Limited",
-     "nav": 372.33,
-     "pb": null,
-     "pe": 56.86,
-     "ronw": 14.07
-    },
-    {
-     "eps": 60.34,
-     "evEbitda": null,
-     "name": "Aurobindo Pharma Limited",
-     "nav": 652.39,
-     "pb": null,
-     "pe": 30.03,
-     "ronw": 9.94
-    },
-    {
-     "eps": 50.09,
-     "evEbitda": null,
-     "name": "Zydus Lifesciences Limited",
-     "nav": 269.43,
-     "pb": null,
-     "pe": 23.81,
-     "ronw": 19.74
-    },
-    {
-     "eps": 50.41,
-     "evEbitda": null,
-     "name": "Dr. Reddy’s Laboratories Limited",
-     "nav": 453.98,
-     "pb": null,
-     "pe": 27.57,
-     "ronw": 11.75
-    },
-    {
-     "eps": 116.75,
-     "evEbitda": null,
-     "name": "Lupin Limited",
-     "nav": 489.98,
-     "pb": null,
-     "pe": 17.23,
-     "ronw": 26.9
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/carlsberg-india-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 37.31,
+      "eps": 9.28,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 8.16,
+          "evEbitda": null,
+          "name": "Allied Blenders and Distillers Limited",
+          "nav": 59.41,
+          "pb": null,
+          "pe": 101.66,
+          "ronw": 13.25
+        },
+        {
+          "eps": 45.16,
+          "evEbitda": null,
+          "name": "Radico Khaitan Limited",
+          "nav": 247.63,
+          "pb": null,
+          "pe": 103.72,
+          "ronw": 18.23
+        },
+        {
+          "eps": 24.07,
+          "evEbitda": null,
+          "name": "United Spirits Limited",
+          "nav": 116.3,
+          "pb": null,
+          "pe": 59.83,
+          "ronw": 21.73
+        },
+        {
+          "eps": 15.63,
+          "evEbitda": null,
+          "name": "United Breweries Limited",
+          "nav": 171.03,
+          "pb": null,
+          "pe": 83.31,
+          "ronw": 9.14
+        }
+      ]
     }
-   ]
-  }
- },
- "gujaratvictoryforging": {
-  "fetchedAt": "2026-12-16T08:02:19+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    15.34,
-    28.38,
-    55.3
-   ],
-   "eps": [
-    null,
-    null,
-    7.4
-   ],
-   "netWorth": [
-    64.32,
-    87.01,
-    134.25
-   ],
-   "pat": [
-    9.31,
-    20.38,
-    49.92
-   ],
-   "revenue": [
-    515.46,
-    614.11,
-    834.1
-   ],
-   "roce": [
-    null,
-    null,
-    37.6
-   ],
-   "roe": [
-    null,
-    null,
-    37.19
-   ],
-   "totalDebt": [
-    25.5,
-    26.73,
-    40.86
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0
+  "crystalcropprotection": {
+    "fetchedAt": "2026-12-15T20:59:43+05:30",
+    "offer": {
+      "high": 272.0,
+      "low": 259.0
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/crystal-crop-protection-ipo-details/"
   },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/gujarat-victory-forgings-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 19.9,
-   "eps": 7.4,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 10.54,
-     "evEbitda": null,
-     "name": "Jain Resource Recycling Ltd",
-     "nav": 45.24,
-     "pb": null,
-     "pe": 27.52,
-     "ronw": 22.5
+  "encubeethicals": {
+    "fetchedAt": "2026-12-12T08:50:13+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        297.6,
+        452.1,
+        663.3
+      ],
+      "eps": [
+        null,
+        null,
+        14.32
+      ],
+      "netWorth": [
+        1258.4,
+        1512.8,
+        1953.6
+      ],
+      "pat": [
+        156.1,
+        249.6,
+        436.7
+      ],
+      "revenue": [
+        1098.2,
+        1369.0,
+        1911.8
+      ],
+      "roce": [
+        null,
+        null,
+        32.3
+      ],
+      "roe": [
+        null,
+        null,
+        25.21
+      ],
+      "totalDebt": [
+        228.1,
+        230.5,
+        221.7
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
+    },
+    "offer": {
+      "retailPercent": 35.0
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/encube-ethicals-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 64.29,
+      "eps": 14.32,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": -6.44,
+          "evEbitda": null,
+          "name": "OneSource Specialty Pharma Limited",
+          "nav": 508.22,
+          "pb": null,
+          "pe": null,
+          "ronw": -1.26
+        },
+        {
+          "eps": 62.35,
+          "evEbitda": null,
+          "name": "Gland Pharma Limited",
+          "nav": 625.62,
+          "pb": null,
+          "pe": 54.09,
+          "ronw": 10.53
+        },
+        {
+          "eps": 15.52,
+          "evEbitda": null,
+          "name": "Rubicon Research Limited",
+          "nav": 77.1,
+          "pb": null,
+          "pe": 120.89,
+          "ronw": 26.97
+        },
+        {
+          "eps": 34.33,
+          "evEbitda": null,
+          "name": "Alembic Pharmaceutical s Limited",
+          "nav": 288.7,
+          "pb": null,
+          "pe": 29.69,
+          "ronw": 12.42
+        },
+        {
+          "eps": 48.26,
+          "evEbitda": null,
+          "name": "Glenmark Pharmaceutical s Limited",
+          "nav": 372.33,
+          "pb": null,
+          "pe": 56.86,
+          "ronw": 14.07
+        },
+        {
+          "eps": 60.34,
+          "evEbitda": null,
+          "name": "Aurobindo Pharma Limited",
+          "nav": 652.39,
+          "pb": null,
+          "pe": 30.03,
+          "ronw": 9.94
+        },
+        {
+          "eps": 50.09,
+          "evEbitda": null,
+          "name": "Zydus Lifesciences Limited",
+          "nav": 269.43,
+          "pb": null,
+          "pe": 23.81,
+          "ronw": 19.74
+        },
+        {
+          "eps": 50.41,
+          "evEbitda": null,
+          "name": "Dr. Reddy’s Laboratories Limited",
+          "nav": 453.98,
+          "pb": null,
+          "pe": 27.57,
+          "ronw": 11.75
+        },
+        {
+          "eps": 116.75,
+          "evEbitda": null,
+          "name": "Lupin Limited",
+          "nav": 489.98,
+          "pb": null,
+          "pe": 17.23,
+          "ronw": 26.9
+        }
+      ]
     }
-   ]
-  }
- },
- "hotelpolotowers": {
-  "fetchedAt": "2026-12-15T20:59:43+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    35.8,
-    55.14,
-    57.75
-   ],
-   "eps": [
-    null,
-    null,
-    3.74
-   ],
-   "netWorth": [
-    101.77,
-    112.14,
-    130.51
-   ],
-   "pat": [
-    12.0,
-    22.09,
-    21.67
-   ],
-   "revenue": [
-    96.77,
-    123.62,
-    137.14
-   ],
-   "roce": [
-    null,
-    null,
-    15.0
-   ],
-   "roe": [
-    null,
-    null,
-    16.61
-   ],
-   "totalDebt": [
-    56.77,
-    48.33,
-    71.15
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "lot": 55,
-   "retailPercent": 35.0,
-   "size": 418.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 22.55,
-   "eps": 3.74,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 3.08,
-     "evEbitda": null,
-     "name": "Apeejay Surrendra Park Hotels Limited",
-     "nav": 62.9,
-     "pb": null,
-     "pe": 33.15,
-     "ronw": 4.9
+  "gujaratvictoryforging": {
+    "fetchedAt": "2026-12-16T08:02:19+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        15.34,
+        28.38,
+        55.3
+      ],
+      "eps": [
+        null,
+        null,
+        7.4
+      ],
+      "netWorth": [
+        64.32,
+        87.01,
+        134.25
+      ],
+      "pat": [
+        9.31,
+        20.38,
+        49.92
+      ],
+      "revenue": [
+        515.46,
+        614.11,
+        834.1
+      ],
+      "roce": [
+        null,
+        null,
+        37.6
+      ],
+      "roe": [
+        null,
+        null,
+        37.19
+      ],
+      "totalDebt": [
+        25.5,
+        26.73,
+        40.86
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 12.43,
-     "evEbitda": null,
-     "name": "Leela Palaces Hotels & Resorts Limited (formerly known as “Schloss Bangalore Limited”)",
-     "nav": 193.22,
-     "pb": null,
-     "pe": 56.16,
-     "ronw": 6.25
+    "offer": {
+      "retailPercent": 35.0
     },
-    {
-     "eps": 2.87,
-     "evEbitda": null,
-     "name": "Lemon Tree Hotels Limited",
-     "nav": 26.26,
-     "pb": null,
-     "pe": 44.44,
-     "ronw": 13.87
-    },
-    {
-     "eps": 10.05,
-     "evEbitda": null,
-     "name": "EIH Limited",
-     "nav": 86.5,
-     "pb": null,
-     "pe": 33.25,
-     "ronw": 12.15
-    },
-    {
-     "eps": 3.92,
-     "evEbitda": null,
-     "name": "ITC Hotels Limited",
-     "nav": 56.16,
-     "pb": null,
-     "pe": 47.0,
-     "ronw": 7.02
-    },
-    {
-     "eps": 14.64,
-     "evEbitda": null,
-     "name": "The Indian Hotels Company Limited",
-     "nav": 104.95,
-     "pb": null,
-     "pe": 62.3,
-     "ronw": 15.04
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/gujarat-victory-forgings-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 19.9,
+      "eps": 7.4,
+      "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 10.54,
+          "evEbitda": null,
+          "name": "Jain Resource Recycling Ltd",
+          "nav": 45.24,
+          "pb": null,
+          "pe": 27.52,
+          "ronw": 22.5
+        }
+      ]
     }
-   ]
-  }
- },
- "incredholdings": {
-  "fetchedAt": "2026-12-15T22:37:54+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    871.5,
-    1152.89,
-    1536.91
-   ],
-   "eps": [
-    null,
-    null,
-    6.37
-   ],
-   "netWorth": [
-    3386.77,
-    3335.29,
-    4348.98
-   ],
-   "pat": [
-    309.04,
-    373.15,
-    415.73
-   ],
-   "revenue": [
-    1296.13,
-    1893.77,
-    2572.72
-   ],
-   "roe": [
-    null,
-    null,
-    10.2
-   ],
-   "totalDebt": [
-    5017.15,
-    8358.51,
-    10968.13
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/incred-holdings-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 66.3,
-   "eps": 6.37,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 4.13,
-     "evEbitda": null,
-     "name": "SBFC Limited",
-     "nav": 32.73,
-     "pb": null,
-     "pe": 20.83,
-     "ronw": 14.18
+  "hotelpolotowers": {
+    "fetchedAt": "2026-12-15T20:59:43+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        35.8,
+        55.14,
+        57.75
+      ],
+      "eps": [
+        null,
+        null,
+        3.74
+      ],
+      "netWorth": [
+        101.77,
+        112.14,
+        130.51
+      ],
+      "pat": [
+        12.0,
+        22.09,
+        21.67
+      ],
+      "revenue": [
+        96.77,
+        123.62,
+        137.14
+      ],
+      "roce": [
+        null,
+        null,
+        15.0
+      ],
+      "roe": [
+        null,
+        null,
+        16.61
+      ],
+      "totalDebt": [
+        56.77,
+        48.33,
+        71.15
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 37.31,
-     "evEbitda": null,
-     "name": "Five-Star Business Finance Limited",
-     "nav": 248.32,
-     "pb": null,
-     "pe": 11.44,
-     "ronw": 16.06
+    "offer": {
+      "lot": 55,
+      "retailPercent": 35.0,
+      "size": 418.0
     },
-    {
-     "eps": 22.77,
-     "evEbitda": null,
-     "name": "SBI Cards & Payment Service Limited",
-     "nav": 165.18,
-     "pb": null,
-     "pe": 25.87,
-     "ronw": 14.6
-    },
-    {
-     "eps": 6.84,
-     "evEbitda": null,
-     "name": "Poonawalla Fincorp Limited",
-     "nav": 123.26,
-     "pb": null,
-     "pe": 75.29,
-     "ronw": 5.91
-    },
-    {
-     "eps": 14.41,
-     "evEbitda": null,
-     "name": "Aditya Birla Capital Limited",
-     "nav": 138.11,
-     "pb": null,
-     "pe": 29.63,
-     "ronw": 15.1
-    },
-    {
-     "eps": 30.97,
-     "evEbitda": null,
-     "name": "HDB Financial Services Limited",
-     "nav": 247.56,
-     "pb": null,
-     "pe": 18.07,
-     "ronw": 13.94
-    },
-    {
-     "eps": 30.6,
-     "evEbitda": null,
-     "name": "Bajaj Finance Limited",
-     "nav": 186.45,
-     "pb": null,
-     "pe": 37.08,
-     "ronw": 18.05
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 22.55,
+      "eps": 3.74,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 3.08,
+          "evEbitda": null,
+          "name": "Apeejay Surrendra Park Hotels Limited",
+          "nav": 62.9,
+          "pb": null,
+          "pe": 33.15,
+          "ronw": 4.9
+        },
+        {
+          "eps": 12.43,
+          "evEbitda": null,
+          "name": "Leela Palaces Hotels & Resorts Limited (formerly known as “Schloss Bangalore Limited”)",
+          "nav": 193.22,
+          "pb": null,
+          "pe": 56.16,
+          "ronw": 6.25
+        },
+        {
+          "eps": 2.87,
+          "evEbitda": null,
+          "name": "Lemon Tree Hotels Limited",
+          "nav": 26.26,
+          "pb": null,
+          "pe": 44.44,
+          "ronw": 13.87
+        },
+        {
+          "eps": 10.05,
+          "evEbitda": null,
+          "name": "EIH Limited",
+          "nav": 86.5,
+          "pb": null,
+          "pe": 33.25,
+          "ronw": 12.15
+        },
+        {
+          "eps": 3.92,
+          "evEbitda": null,
+          "name": "ITC Hotels Limited",
+          "nav": 56.16,
+          "pb": null,
+          "pe": 47.0,
+          "ronw": 7.02
+        },
+        {
+          "eps": 14.64,
+          "evEbitda": null,
+          "name": "The Indian Hotels Company Limited",
+          "nav": 104.95,
+          "pb": null,
+          "pe": 62.3,
+          "ronw": 15.04
+        }
+      ]
     }
-   ]
-  }
- },
- "integrismedtech": {
-  "fetchedAt": "2026-12-13T09:07:17+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    190.45,
-    309.4,
-    412.38
-   ],
-   "eps": [
-    null,
-    null,
-    26.92
-   ],
-   "netWorth": [
-    2681.02,
-    2752.52,
-    3789.75
-   ],
-   "pat": [
-    -4.88,
-    70.68,
-    291.65
-   ],
-   "revenue": [
-    1582.26,
-    1959.58,
-    2656.76
-   ],
-   "roce": [
-    null,
-    null,
-    19.94
-   ],
-   "roe": [
-    null,
-    null,
-    7.47
-   ],
-   "totalDebt": [
-    813.1,
-    1729.46,
-    832.46
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 10.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/integris-medtech-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 363.77,
-   "eps": 26.92,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 5.27,
-     "evEbitda": null,
-     "name": "Laxmi Dental Limited",
-     "nav": 43.95,
-     "pb": null,
-     "pe": 36.06,
-     "ronw": 12.0
+  "incredholdings": {
+    "fetchedAt": "2026-12-15T22:37:54+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        871.5,
+        1152.89,
+        1536.91
+      ],
+      "eps": [
+        null,
+        null,
+        6.37
+      ],
+      "netWorth": [
+        3386.77,
+        3335.29,
+        4348.98
+      ],
+      "pat": [
+        309.04,
+        373.15,
+        415.73
+      ],
+      "revenue": [
+        1296.13,
+        1893.77,
+        2572.72
+      ],
+      "roe": [
+        null,
+        null,
+        10.2
+      ],
+      "totalDebt": [
+        5017.15,
+        8358.51,
+        10968.13
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 31.79,
-     "evEbitda": null,
-     "name": "Poly Medicure Limited",
-     "nav": 300.8,
-     "pb": null,
-     "pe": 51.55,
-     "ronw": 10.57
+    "offer": {
+      "retailPercent": 35.0
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/incred-holdings-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 66.3,
+      "eps": 6.37,
+      "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 4.13,
+          "evEbitda": null,
+          "name": "SBFC Limited",
+          "nav": 32.73,
+          "pb": null,
+          "pe": 20.83,
+          "ronw": 14.18
+        },
+        {
+          "eps": 37.31,
+          "evEbitda": null,
+          "name": "Five-Star Business Finance Limited",
+          "nav": 248.32,
+          "pb": null,
+          "pe": 11.44,
+          "ronw": 16.06
+        },
+        {
+          "eps": 22.77,
+          "evEbitda": null,
+          "name": "SBI Cards & Payment Service Limited",
+          "nav": 165.18,
+          "pb": null,
+          "pe": 25.87,
+          "ronw": 14.6
+        },
+        {
+          "eps": 6.84,
+          "evEbitda": null,
+          "name": "Poonawalla Fincorp Limited",
+          "nav": 123.26,
+          "pb": null,
+          "pe": 75.29,
+          "ronw": 5.91
+        },
+        {
+          "eps": 14.41,
+          "evEbitda": null,
+          "name": "Aditya Birla Capital Limited",
+          "nav": 138.11,
+          "pb": null,
+          "pe": 29.63,
+          "ronw": 15.1
+        },
+        {
+          "eps": 30.97,
+          "evEbitda": null,
+          "name": "HDB Financial Services Limited",
+          "nav": 247.56,
+          "pb": null,
+          "pe": 18.07,
+          "ronw": 13.94
+        },
+        {
+          "eps": 30.6,
+          "evEbitda": null,
+          "name": "Bajaj Finance Limited",
+          "nav": 186.45,
+          "pb": null,
+          "pe": 37.08,
+          "ronw": 18.05
+        }
+      ]
     }
-   ]
-  }
- },
- "krishnabuildspace": {
-  "fetchedAt": "2026-12-16T15:52:09+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    22.52,
-    28.41,
-    42.51
-   ],
-   "eps": [
-    null,
-    null,
-    8.29
-   ],
-   "netWorth": [
-    29.8,
-    46.07,
-    81.62
-   ],
-   "pat": [
-    11.3,
-    15.1,
-    25.08
-   ],
-   "revenue": [
-    172.76,
-    184.53,
-    256.9
-   ],
-   "roce": [
-    null,
-    null,
-    31.26
-   ],
-   "roe": [
-    null,
-    null,
-    30.73
-   ],
-   "totalDebt": [
-    52.17,
-    59.46,
-    null
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "prosCons": {
-   "disclosed": {
-    "proceeds": [
-     "01 Funding working capital requirements of the Company : 80.00 Cr",
-     "02 Funding capital expenditure requirements towards purchase of equipment/machineries; and : 5.17 Cr",
-     "03 General corporate purposes : - Cr"
-    ]
-   }
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/krishna-buildspace-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 27.65,
-   "eps": 8.29,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 4.18,
-     "evEbitda": null,
-     "name": "Globe Civil Projects Limited",
-     "nav": 39.83,
-     "pb": null,
-     "pe": 9.15,
-     "ronw": 9.79
+  "integrismedtech": {
+    "fetchedAt": "2026-12-13T09:07:17+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        190.45,
+        309.4,
+        412.38
+      ],
+      "eps": [
+        null,
+        null,
+        26.92
+      ],
+      "netWorth": [
+        2681.02,
+        2752.52,
+        3789.75
+      ],
+      "pat": [
+        -4.88,
+        70.68,
+        291.65
+      ],
+      "revenue": [
+        1582.26,
+        1959.58,
+        2656.76
+      ],
+      "roce": [
+        null,
+        null,
+        19.94
+      ],
+      "roe": [
+        null,
+        null,
+        7.47
+      ],
+      "totalDebt": [
+        813.1,
+        1729.46,
+        832.46
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 0.07,
-     "evEbitda": null,
-     "name": "B. L. Kashyap & Sons Ltd",
-     "nav": 23.37,
-     "pb": null,
-     "pe": 743.57,
-     "ronw": 0.29
+    "offer": {
+      "retailPercent": 10.0
     },
-    {
-     "eps": 39.69,
-     "evEbitda": null,
-     "name": "Ahluwalia Contracts India Ltd",
-     "nav": 307.36,
-     "pb": null,
-     "pe": 13.7,
-     "ronw": 12.91
-    },
-    {
-     "eps": 13.17,
-     "evEbitda": null,
-     "name": "Garuda Construction & Engineering Limited",
-     "nav": 48.84,
-     "pb": null,
-     "pe": 11.51,
-     "ronw": 26.96
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/integris-medtech-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 363.77,
+      "eps": 26.92,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 5.27,
+          "evEbitda": null,
+          "name": "Laxmi Dental Limited",
+          "nav": 43.95,
+          "pb": null,
+          "pe": 36.06,
+          "ronw": 12.0
+        },
+        {
+          "eps": 31.79,
+          "evEbitda": null,
+          "name": "Poly Medicure Limited",
+          "nav": 300.8,
+          "pb": null,
+          "pe": 51.55,
+          "ronw": 10.57
+        }
+      ]
     }
-   ]
-  }
- },
- "lalbabaengineering": {
-  "fetchedAt": "2026-12-16T19:07:54+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    71.84,
-    97.48,
-    150.34
-   ],
-   "eps": [
-    null,
-    null,
-    5.8
-   ],
-   "netWorth": [
-    140.85,
-    181.63,
-    241.15
-   ],
-   "pat": [
-    26.61,
-    42.44,
-    71.36
-   ],
-   "revenue": [
-    600.44,
-    773.45,
-    1097.95
-   ],
-   "roce": [
-    null,
-    null,
-    24.79
-   ],
-   "roe": [
-    null,
-    null,
-    28.07
-   ],
-   "totalDebt": [
-    197.02,
-    264.72,
-    369.22
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "prosCons": {
-   "disclosed": {
-    "proceeds": [
-     "01 Funding capital expenditure requirement for expansion of our Haldia Facility : 265.03 Cr",
-     "02 Repayment/ prepayment, in full or in part, of certain outstanding borrowings availed by our Company : 250.00 Cr",
-     "03 General corporate purposes : - Cr"
-    ]
-   }
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 23.67,
-   "eps": 5.8,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 18.15,
-     "evEbitda": null,
-     "name": "Goodluck India Limited",
-     "nav": 448.56,
-     "pb": null,
-     "pe": 28.64,
-     "ronw": 12.9
+  "krishnabuildspace": {
+    "fetchedAt": "2026-12-16T15:52:09+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        22.52,
+        28.41,
+        42.51
+      ],
+      "eps": [
+        null,
+        null,
+        8.29
+      ],
+      "netWorth": [
+        29.8,
+        46.07,
+        81.62
+      ],
+      "pat": [
+        11.3,
+        15.1,
+        25.08
+      ],
+      "revenue": [
+        172.76,
+        184.53,
+        256.9
+      ],
+      "roce": [
+        null,
+        null,
+        31.26
+      ],
+      "roe": [
+        null,
+        null,
+        30.73
+      ],
+      "totalDebt": [
+        52.17,
+        59.46,
+        null
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 32.91,
-     "evEbitda": null,
-     "name": "Tube Investments of India Limited",
-     "nav": 398.61,
-     "pb": null,
-     "pe": 70.21,
-     "ronw": 9.59
+    "offer": {
+      "retailPercent": 35.0
     },
-    {
-     "eps": 49.51,
-     "evEbitda": null,
-     "name": "Venus Pipes & Tubes Limited",
-     "nav": 322.69,
-     "pb": null,
-     "pe": 34.96,
-     "ronw": 16.99
+    "prosCons": {
+      "disclosed": {
+        "proceeds": [
+          "01 Funding working capital requirements of the Company : 80.00 Cr",
+          "02 Funding capital expenditure requirements towards purchase of equipment/machineries; and : 5.17 Cr",
+          "03 General corporate purposes : - Cr"
+        ]
+      }
     },
-    {
-     "eps": 51.07,
-     "evEbitda": null,
-     "name": "Frontier Springs Limited",
-     "nav": 155.28,
-     "pb": null,
-     "pe": 29.66,
-     "ronw": 39.89
-    },
-    {
-     "eps": 4.02,
-     "evEbitda": null,
-     "name": "Jupiter Wagons Limited",
-     "nav": 69.69,
-     "pb": null,
-     "pe": 52.95,
-     "ronw": 5.97
-    },
-    {
-     "eps": 4.84,
-     "evEbitda": null,
-     "name": "Texmaco Rail & Engineering Limited",
-     "nav": 58.35,
-     "pb": null,
-     "pe": 25.17,
-     "ronw": 7.55
-    },
-    {
-     "eps": 9.12,
-     "evEbitda": null,
-     "name": "Titagarh Rail Systems Limited",
-     "nav": 179.53,
-     "pb": null,
-     "pe": 82.29,
-     "ronw": 5.18
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/krishna-buildspace-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 27.65,
+      "eps": 8.29,
+      "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 4.18,
+          "evEbitda": null,
+          "name": "Globe Civil Projects Limited",
+          "nav": 39.83,
+          "pb": null,
+          "pe": 9.15,
+          "ronw": 9.79
+        },
+        {
+          "eps": 0.07,
+          "evEbitda": null,
+          "name": "B. L. Kashyap & Sons Ltd",
+          "nav": 23.37,
+          "pb": null,
+          "pe": 743.57,
+          "ronw": 0.29
+        },
+        {
+          "eps": 39.69,
+          "evEbitda": null,
+          "name": "Ahluwalia Contracts India Ltd",
+          "nav": 307.36,
+          "pb": null,
+          "pe": 13.7,
+          "ronw": 12.91
+        },
+        {
+          "eps": 13.17,
+          "evEbitda": null,
+          "name": "Garuda Construction & Engineering Limited",
+          "nav": 48.84,
+          "pb": null,
+          "pe": 11.51,
+          "ronw": 26.96
+        }
+      ]
     }
-   ]
-  }
- },
- "mahanadicoalfields": {
-  "fetchedAt": "2026-12-15T20:59:43+05:30",
-  "offer": {
-   "high": 136.0,
-   "low": 129.0
   },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/mahanadi-coalfields-ipo-details/"
- },
- "matangirubber": {
-  "fetchedAt": "2026-12-10T18:24:21+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    10.38,
-    30.89,
-    35.06
-   ],
-   "netWorth": [
-    40.2,
-    85.16,
-    127.75
-   ],
-   "pat": [
-    4.81,
-    20.03,
-    22.33
-   ],
-   "revenue": [
-    91.26,
-    106.3,
-    132.22
-   ],
-   "totalDebt": [
-    61.86,
-    93.68,
-    108.91
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
-  },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/matangi-rubber-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 60.65,
-   "eps": 10.36,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 9.03,
-     "evEbitda": null,
-     "name": "Tolins Tyre Limited",
-     "pb": null,
-     "pe": 9.51,
-     "ronw": 10.41
+  "lalbabaengineering": {
+    "fetchedAt": "2026-12-16T20:44:08+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        71.84,
+        97.48,
+        150.34
+      ],
+      "eps": [
+        null,
+        null,
+        5.8
+      ],
+      "netWorth": [
+        140.85,
+        181.63,
+        241.15
+      ],
+      "pat": [
+        26.61,
+        42.44,
+        71.36
+      ],
+      "revenue": [
+        600.44,
+        773.45,
+        1097.95
+      ],
+      "roce": [
+        null,
+        null,
+        24.79
+      ],
+      "roe": [
+        null,
+        null,
+        28.07
+      ],
+      "totalDebt": [
+        197.02,
+        264.72,
+        369.22
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 93.03,
-     "evEbitda": null,
-     "name": "TVS Srichakra Limited",
-     "pb": null,
-     "pe": 49.54,
-     "ronw": 10.34
+    "offer": {
+      "retailPercent": 35.0
     },
-    {
-     "eps": 172.78,
-     "evEbitda": null,
-     "name": "Ceat Limited",
-     "pb": null,
-     "pe": 20.5,
-     "ronw": 14.81
+    "prosCons": {
+      "disclosed": {
+        "proceeds": [
+          "01 Funding capital expenditure requirement for expansion of our Haldia Facility : 265.03 Cr",
+          "02 Repayment/ prepayment, in full or in part, of certain outstanding borrowings availed by our Company : 250.00 Cr",
+          "03 General corporate purposes : - Cr"
+        ]
+      }
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 23.67,
+      "eps": 5.8,
+      "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 18.15,
+          "evEbitda": null,
+          "name": "Goodluck India Limited",
+          "nav": 448.56,
+          "pb": null,
+          "pe": 28.64,
+          "ronw": 12.9
+        },
+        {
+          "eps": 32.91,
+          "evEbitda": null,
+          "name": "Tube Investments of India Limited",
+          "nav": 398.61,
+          "pb": null,
+          "pe": 70.21,
+          "ronw": 9.59
+        },
+        {
+          "eps": 49.51,
+          "evEbitda": null,
+          "name": "Venus Pipes & Tubes Limited",
+          "nav": 322.69,
+          "pb": null,
+          "pe": 34.96,
+          "ronw": 16.99
+        },
+        {
+          "eps": 51.07,
+          "evEbitda": null,
+          "name": "Frontier Springs Limited",
+          "nav": 155.28,
+          "pb": null,
+          "pe": 29.66,
+          "ronw": 39.89
+        },
+        {
+          "eps": 4.02,
+          "evEbitda": null,
+          "name": "Jupiter Wagons Limited",
+          "nav": 69.69,
+          "pb": null,
+          "pe": 52.95,
+          "ronw": 5.97
+        },
+        {
+          "eps": 4.84,
+          "evEbitda": null,
+          "name": "Texmaco Rail & Engineering Limited",
+          "nav": 58.35,
+          "pb": null,
+          "pe": 25.17,
+          "ronw": 7.55
+        },
+        {
+          "eps": 9.12,
+          "evEbitda": null,
+          "name": "Titagarh Rail Systems Limited",
+          "nav": 179.53,
+          "pb": null,
+          "pe": 82.29,
+          "ronw": 5.18
+        }
+      ]
     }
-   ]
-  }
- },
- "mehtahitechindustries": {
-  "fetchedAt": "2026-12-16T08:02:19+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    15.33,
-    29.56,
-    19.89
-   ],
-   "eps": [
-    null,
-    null,
-    6.78
-   ],
-   "netWorth": [
-    22.8,
-    41.35,
-    68.98
-   ],
-   "pat": [
-    6.61,
-    18.53,
-    11.98
-   ],
-   "revenue": [
-    195.58,
-    257.52,
-    330.27
-   ],
-   "roce": [
-    null,
-    null,
-    18.24
-   ],
-   "roe": [
-    null,
-    null,
-    17.36
-   ],
-   "totalDebt": [
-    32.57,
-    45.4,
-    43.09
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/mehta-hitech-industries-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 39.07,
-   "eps": 6.78,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 14.78,
-     "evEbitda": null,
-     "name": "Jyoti CNC Automation Limited",
-     "nav": 88.01,
-     "pb": null,
-     "pe": 70.36,
-     "ronw": 16.79
+  "mahanadicoalfields": {
+    "fetchedAt": "2026-12-15T20:59:43+05:30",
+    "offer": {
+      "high": 136.0,
+      "low": 129.0
     },
-    {
-     "eps": 33.86,
-     "evEbitda": null,
-     "name": "MacPower CNC Machines Limited",
-     "nav": 175.17,
-     "pb": null,
-     "pe": 61.9,
-     "ronw": 19.33
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/mahanadi-coalfields-ipo-details/"
+  },
+  "matangirubber": {
+    "fetchedAt": "2026-12-10T18:24:21+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        10.38,
+        30.89,
+        35.06
+      ],
+      "netWorth": [
+        40.2,
+        85.16,
+        127.75
+      ],
+      "pat": [
+        4.81,
+        20.03,
+        22.33
+      ],
+      "revenue": [
+        91.26,
+        106.3,
+        132.22
+      ],
+      "totalDebt": [
+        61.86,
+        93.68,
+        108.91
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
+    },
+    "offer": {
+      "retailPercent": 35.0
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/matangi-rubber-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 60.65,
+      "eps": 10.36,
+      "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 9.03,
+          "evEbitda": null,
+          "name": "Tolins Tyre Limited",
+          "pb": null,
+          "pe": 9.51,
+          "ronw": 10.41
+        },
+        {
+          "eps": 93.03,
+          "evEbitda": null,
+          "name": "TVS Srichakra Limited",
+          "pb": null,
+          "pe": 49.54,
+          "ronw": 10.34
+        },
+        {
+          "eps": 172.78,
+          "evEbitda": null,
+          "name": "Ceat Limited",
+          "pb": null,
+          "pe": 20.5,
+          "ronw": 14.81
+        }
+      ]
     }
-   ]
-  }
- },
- "milestonegears": {
-  "fetchedAt": "2026-12-16T08:02:19+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    70.56,
-    96.31,
-    138.96
-   ],
-   "eps": [
-    null,
-    null,
-    3.17
-   ],
-   "netWorth": [
-    104.1,
-    126.26,
-    160.21
-   ],
-   "pat": [
-    6.72,
-    22.06,
-    33.51
-   ],
-   "revenue": [
-    535.99,
-    546.89,
-    734.14
-   ],
-   "roce": [
-    null,
-    null,
-    14.48
-   ],
-   "roe": [
-    null,
-    null,
-    20.91
-   ],
-   "totalDebt": [
-    315.25,
-    372.76,
-    441.8
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/milestone-gears-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 17.8,
-   "eps": 3.17,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 12.52,
-     "evEbitda": null,
-     "name": "Shanthi Gears Ltd",
-     "nav": 52.53,
-     "pb": null,
-     "pe": 38.49,
-     "ronw": 23.83
+  "mehtahitechindustries": {
+    "fetchedAt": "2026-12-16T08:02:19+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        15.33,
+        29.56,
+        19.89
+      ],
+      "eps": [
+        null,
+        null,
+        6.78
+      ],
+      "netWorth": [
+        22.8,
+        41.35,
+        68.98
+      ],
+      "pat": [
+        6.61,
+        18.53,
+        11.98
+      ],
+      "revenue": [
+        195.58,
+        257.52,
+        330.27
+      ],
+      "roce": [
+        null,
+        null,
+        18.24
+      ],
+      "roe": [
+        null,
+        null,
+        17.36
+      ],
+      "totalDebt": [
+        32.57,
+        45.4,
+        43.09
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 22.95,
-     "evEbitda": null,
-     "name": "Ramkrishna Forgings Ltd",
-     "nav": 167.78,
-     "pb": null,
-     "pe": 23.67,
-     "ronw": 11.7
+    "offer": {
+      "retailPercent": 35.0
     },
-    {
-     "eps": 28.37,
-     "evEbitda": null,
-     "name": "Happy Forgings Ltd",
-     "nav": 196.25,
-     "pb": null,
-     "pe": 35.38,
-     "ronw": 15.4
-    },
-    {
-     "eps": 9.92,
-     "evEbitda": null,
-     "name": "Sona BLW Precision Forgings Ltd",
-     "nav": 90.79,
-     "pb": null,
-     "pe": 49.38,
-     "ronw": 17.7
-    },
-    {
-     "eps": 20.05,
-     "evEbitda": null,
-     "name": "Bharat Forge Ltd",
-     "nav": 192.86,
-     "pb": null,
-     "pe": 69.93,
-     "ronw": 12.1
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/mehta-hitech-industries-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 39.07,
+      "eps": 6.78,
+      "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 14.78,
+          "evEbitda": null,
+          "name": "Jyoti CNC Automation Limited",
+          "nav": 88.01,
+          "pb": null,
+          "pe": 70.36,
+          "ronw": 16.79
+        },
+        {
+          "eps": 33.86,
+          "evEbitda": null,
+          "name": "MacPower CNC Machines Limited",
+          "nav": 175.17,
+          "pb": null,
+          "pe": 61.9,
+          "ronw": 19.33
+        }
+      ]
     }
-   ]
-  }
- },
- "monomarkengineering": {
-  "fetchedAt": "2026-12-10T23:39:26+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    31.89,
-    39.26,
-    null
-   ],
-   "netWorth": [
-    9.68,
-    16.64,
-    null
-   ],
-   "pat": [
-    14.83,
-    18.21,
-    3.02
-   ],
-   "revenue": [
-    392.14,
-    477.29,
-    142.82
-   ],
-   "totalDebt": [
-    null,
-    null,
-    null
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/monomark-engineering-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 16.91,
-   "eps": 3.75,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 63.95,
-     "evEbitda": null,
-     "name": "Thermax Limited",
-     "nav": 495.27,
-     "pb": null,
-     "pe": 48.66,
-     "ronw": 12.91
+  "milestonegears": {
+    "fetchedAt": "2026-12-16T08:02:19+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        70.56,
+        96.31,
+        138.96
+      ],
+      "eps": [
+        null,
+        null,
+        3.17
+      ],
+      "netWorth": [
+        104.1,
+        126.26,
+        160.21
+      ],
+      "pat": [
+        6.72,
+        22.06,
+        33.51
+      ],
+      "revenue": [
+        535.99,
+        546.89,
+        734.14
+      ],
+      "roce": [
+        null,
+        null,
+        14.48
+      ],
+      "roe": [
+        null,
+        null,
+        20.91
+      ],
+      "totalDebt": [
+        315.25,
+        372.76,
+        441.8
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 115.12,
-     "evEbitda": null,
-     "name": "Power Mech Projects Limited",
-     "nav": 796.55,
-     "pb": null,
-     "pe": 18.79,
-     "ronw": 16.35
+    "offer": {
+      "retailPercent": 35.0
     },
-    {
-     "eps": 45.41,
-     "evEbitda": null,
-     "name": "Thejo Engineering Limited",
-     "nav": 349.34,
-     "pb": null,
-     "pe": 44.24,
-     "ronw": 12.89
-    },
-    {
-     "eps": 5.17,
-     "evEbitda": null,
-     "name": "ANI Integrated Services Limited",
-     "nav": 71.41,
-     "pb": null,
-     "pe": 5.99,
-     "ronw": 6.46
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/milestone-gears-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 17.8,
+      "eps": 3.17,
+      "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 12.52,
+          "evEbitda": null,
+          "name": "Shanthi Gears Ltd",
+          "nav": 52.53,
+          "pb": null,
+          "pe": 38.49,
+          "ronw": 23.83
+        },
+        {
+          "eps": 22.95,
+          "evEbitda": null,
+          "name": "Ramkrishna Forgings Ltd",
+          "nav": 167.78,
+          "pb": null,
+          "pe": 23.67,
+          "ronw": 11.7
+        },
+        {
+          "eps": 28.37,
+          "evEbitda": null,
+          "name": "Happy Forgings Ltd",
+          "nav": 196.25,
+          "pb": null,
+          "pe": 35.38,
+          "ronw": 15.4
+        },
+        {
+          "eps": 9.92,
+          "evEbitda": null,
+          "name": "Sona BLW Precision Forgings Ltd",
+          "nav": 90.79,
+          "pb": null,
+          "pe": 49.38,
+          "ronw": 17.7
+        },
+        {
+          "eps": 20.05,
+          "evEbitda": null,
+          "name": "Bharat Forge Ltd",
+          "nav": 192.86,
+          "pb": null,
+          "pe": 69.93,
+          "ronw": 12.1
+        }
+      ]
     }
-   ]
-  }
- },
- "ndrinvittrust": {
-  "fetchedAt": "2026-12-15T20:59:43+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    null,
-    null
-   ],
-   "netWorth": [
-    null,
-    null
-   ],
-   "pat": [
-    136.73,
-    113.44
-   ],
-   "revenue": [
-    338.35,
-    436.09
-   ],
-   "totalDebt": [
-    1353.86,
-    1993.11
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "lot": 103,
-   "retailPercent": 10.0,
-   "size": 750.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/ndr-invit-trust-ipo-details/",
-  "valuation": {
-   "peers": [
-    {
-     "evEbitda": null,
-     "name": "Intelligent Supply Chain Infrastructure Trust",
-     "nav": 103.34,
-     "pb": null,
-     "pe": null
+  "monomarkengineering": {
+    "fetchedAt": "2026-12-10T23:39:26+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        31.89,
+        39.26,
+        null
+      ],
+      "netWorth": [
+        9.68,
+        16.64,
+        null
+      ],
+      "pat": [
+        14.83,
+        18.21,
+        3.02
+      ],
+      "revenue": [
+        392.14,
+        477.29,
+        142.82
+      ],
+      "totalDebt": [
+        null,
+        null,
+        null
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "evEbitda": null,
-     "name": "TVS Infrastructure Trust",
-     "nav": 119.24,
-     "pb": null,
-     "pe": null
+    "offer": {
+      "retailPercent": 35.0
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/monomark-engineering-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 16.91,
+      "eps": 3.75,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 63.95,
+          "evEbitda": null,
+          "name": "Thermax Limited",
+          "nav": 495.27,
+          "pb": null,
+          "pe": 48.66,
+          "ronw": 12.91
+        },
+        {
+          "eps": 115.12,
+          "evEbitda": null,
+          "name": "Power Mech Projects Limited",
+          "nav": 796.55,
+          "pb": null,
+          "pe": 18.79,
+          "ronw": 16.35
+        },
+        {
+          "eps": 45.41,
+          "evEbitda": null,
+          "name": "Thejo Engineering Limited",
+          "nav": 349.34,
+          "pb": null,
+          "pe": 44.24,
+          "ronw": 12.89
+        },
+        {
+          "eps": 5.17,
+          "evEbitda": null,
+          "name": "ANI Integrated Services Limited",
+          "nav": 71.41,
+          "pb": null,
+          "pe": 5.99,
+          "ronw": 6.46
+        }
+      ]
     }
-   ]
-  }
- },
- "oravelstays": {
-  "fetchedAt": "2026-12-16T19:07:54+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    1279.98,
-    953.43,
-    2885.07
-   ],
-   "eps": [
-    null,
-    null,
-    0.66
-   ],
-   "netWorth": [
-    1856.55,
-    4763.9,
-    6547.13
-   ],
-   "pat": [
-    229.58,
-    244.82,
-    994.18
-   ],
-   "revenue": [
-    5541.59,
-    6325.89,
-    9697.93
-   ],
-   "roe": [
-    null,
-    null,
-    15.17
-   ],
-   "totalDebt": [
-    3602.97,
-    7144.05,
-    7809.56
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 10.0
-  },
-  "prosCons": {
-   "disclosed": {
-    "proceeds": [
-     "01 Investment in the Subsidiary, Oravel Stays Singapore Pte. Ltd. for repayment/prepayment, in part or full, of certain of its borrowings : 2.00 Cr",
-     "02 General corporate purposes : - Cr"
-    ]
-   }
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/oravel-stays-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 4.51,
-   "eps": 0.66,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 3.92,
-     "evEbitda": null,
-     "name": "Itc Hotels Ltd.",
-     "nav": 57.09,
-     "pb": null,
-     "pe": 50.67,
-     "ronw": 7.4
+  "ndrinvittrust": {
+    "fetchedAt": "2026-12-15T20:59:43+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        null,
+        null
+      ],
+      "netWorth": [
+        null,
+        null
+      ],
+      "pat": [
+        136.73,
+        113.44
+      ],
+      "revenue": [
+        338.35,
+        436.09
+      ],
+      "totalDebt": [
+        1353.86,
+        1993.11
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 14.64,
-     "evEbitda": null,
-     "name": "The Indian Hotels Company Limited",
-     "nav": 91.7,
-     "pb": null,
-     "pe": 61.88,
-     "ronw": 17.22
+    "offer": {
+      "lot": 103,
+      "retailPercent": 10.0,
+      "size": 750.0
     },
-    {
-     "eps": 2.87,
-     "evEbitda": null,
-     "name": "Lemon Tree Hotels Ltd.",
-     "nav": 26.25,
-     "pb": null,
-     "pe": 43.22,
-     "ronw": 16.31
-    },
-    {
-     "eps": 22.88,
-     "evEbitda": null,
-     "name": "Tbo Tek Ltd.",
-     "nav": 79.6,
-     "pb": null,
-     "pe": 65.97,
-     "ronw": 6.53
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/ndr-invit-trust-ipo-details/",
+    "valuation": {
+      "peers": [
+        {
+          "evEbitda": null,
+          "name": "Intelligent Supply Chain Infrastructure Trust",
+          "nav": 103.34,
+          "pb": null,
+          "pe": null
+        },
+        {
+          "evEbitda": null,
+          "name": "TVS Infrastructure Trust",
+          "nav": 119.24,
+          "pb": null,
+          "pe": null
+        }
+      ]
     }
-   ]
-  }
- },
- "sillvertonindustries": {
-  "fetchedAt": "2026-12-16T19:07:54+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    120.05,
-    158.23,
-    167.15
-   ],
-   "eps": [
-    null,
-    null,
-    4.14
-   ],
-   "netWorth": [
-    331.37,
-    435.05,
-    536.91
-   ],
-   "pat": [
-    88.62,
-    103.81,
-    101.57
-   ],
-   "revenue": [
-    890.09,
-    1008.27,
-    1048.4
-   ],
-   "roce": [
-    null,
-    null,
-    15.28
-   ],
-   "roe": [
-    null,
-    null,
-    18.92
-   ],
-   "totalDebt": [
-    186.21,
-    204.82,
-    500.7
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "prosCons": {
-   "disclosed": {
-    "proceeds": [
-     "01 General corporate purposes. : - Cr",
-     "02 Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - Captive Power Plant : 107.55 Cr",
-     "03 Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - CBG Plant : 8.30 Cr",
-     "04 Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - enhancement of rewinder and sheeter capacity : 10.53 Cr",
-     "05 Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - construction of in-house warehouses : 6.54 Cr",
-     "06 Repayment and/or prepayment, in part or full, of certain borrowings availed by Company : 60.00 Cr"
-    ]
-   }
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/sillverton-industries-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 21.87,
-   "eps": 4.14,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 25.68,
-     "evEbitda": null,
-     "name": "N R Agarwal Industries Limited",
-     "nav": 479.11,
-     "pb": null,
-     "pe": 23.41,
-     "ronw": 5.36
+  "oravelstays": {
+    "fetchedAt": "2026-12-16T20:44:08+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        1279.98,
+        953.43,
+        2885.07
+      ],
+      "eps": [
+        null,
+        null,
+        0.66
+      ],
+      "netWorth": [
+        1856.55,
+        4763.9,
+        6547.13
+      ],
+      "pat": [
+        229.58,
+        244.82,
+        994.18
+      ],
+      "revenue": [
+        5541.59,
+        6325.89,
+        9697.93
+      ],
+      "roe": [
+        null,
+        null,
+        15.17
+      ],
+      "totalDebt": [
+        3602.97,
+        7144.05,
+        7809.56
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 22.8,
-     "evEbitda": null,
-     "name": "West Coast Paper Mills Limited",
-     "nav": 546.23,
-     "pb": null,
-     "pe": 27.67,
-     "ronw": 4.32
+    "offer": {
+      "retailPercent": 10.0
     },
-    {
-     "eps": 13.7,
-     "evEbitda": null,
-     "name": "Seshasayee Paper And Boards Limited",
-     "nav": 323.77,
-     "pb": null,
-     "pe": 15.89,
-     "ronw": 4.04
+    "prosCons": {
+      "disclosed": {
+        "proceeds": [
+          "01 Investment in the Subsidiary, Oravel Stays Singapore Pte. Ltd. for repayment/prepayment, in part or full, of certain of its borrowings : 2.00 Cr",
+          "02 General corporate purposes : - Cr"
+        ]
+      }
     },
-    {
-     "eps": 4.81,
-     "evEbitda": null,
-     "name": "Kuantam Papers Limited",
-     "nav": 140.76,
-     "pb": null,
-     "pe": 13.14,
-     "ronw": 3.42
-    },
-    {
-     "eps": 14.66,
-     "evEbitda": null,
-     "name": "JK Paper Limited",
-     "nav": 304.47,
-     "pb": null,
-     "pe": 23.74,
-     "ronw": 4.92
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/oravel-stays-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 4.51,
+      "eps": 0.66,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 3.92,
+          "evEbitda": null,
+          "name": "Itc Hotels Ltd.",
+          "nav": 57.09,
+          "pb": null,
+          "pe": 50.67,
+          "ronw": 7.4
+        },
+        {
+          "eps": 14.64,
+          "evEbitda": null,
+          "name": "The Indian Hotels Company Limited",
+          "nav": 91.7,
+          "pb": null,
+          "pe": 61.88,
+          "ronw": 17.22
+        },
+        {
+          "eps": 2.87,
+          "evEbitda": null,
+          "name": "Lemon Tree Hotels Ltd.",
+          "nav": 26.25,
+          "pb": null,
+          "pe": 43.22,
+          "ronw": 16.31
+        },
+        {
+          "eps": 22.88,
+          "evEbitda": null,
+          "name": "Tbo Tek Ltd.",
+          "nav": 79.6,
+          "pb": null,
+          "pe": 65.97,
+          "ronw": 6.53
+        }
+      ]
     }
-   ]
-  }
- },
- "socialworthtechnologies": {
-  "fetchedAt": "2026-12-16T19:07:54+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    265.89,
-    357.09,
-    647.78
-   ],
-   "eps": [
-    null,
-    null,
-    8.6
-   ],
-   "netWorth": [
-    1038.36,
-    1705.96,
-    2185.81
-   ],
-   "pat": [
-    101.25,
-    113.73,
-    257.47
-   ],
-   "revenue": [
-    780.09,
-    1224.86,
-    1601.47
-   ],
-   "roe": [
-    null,
-    null,
-    14.95
-   ],
-   "totalDebt": [
-    1434.45,
-    1872.75,
-    3553.37
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "prosCons": {
-   "disclosed": {
-    "proceeds": [
-     "01 Investment in the Material Subsidiary, ESPL for augmenting its capital base, to meet its onward lending requirement : 562.60 Cr",
-     "02 General corporate purposes : - Cr"
-    ]
-   }
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/social-worth-technologies-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 68.0,
-   "eps": 8.6,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 1.6,
-     "evEbitda": null,
-     "name": "Moneyview Limited",
-     "nav": 19.03,
-     "pb": null,
-     "pe": 34.29,
-     "ronw": 11.71
+  "sillvertonindustries": {
+    "fetchedAt": "2026-12-16T20:44:08+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        120.05,
+        158.23,
+        167.15
+      ],
+      "eps": [
+        null,
+        null,
+        4.14
+      ],
+      "netWorth": [
+        331.37,
+        435.05,
+        536.91
+      ],
+      "pat": [
+        88.62,
+        103.81,
+        101.57
+      ],
+      "revenue": [
+        890.09,
+        1008.27,
+        1048.4
+      ],
+      "roce": [
+        null,
+        null,
+        15.28
+      ],
+      "roe": [
+        null,
+        null,
+        18.92
+      ],
+      "totalDebt": [
+        186.21,
+        204.82,
+        500.7
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 46.8,
-     "evEbitda": null,
-     "name": "OnEMI  Technology  Solutions Limited",
-     "nav": 133.48,
-     "pb": null,
-     "pe": 15.34,
-     "ronw": 23.97
+    "offer": {
+      "retailPercent": 35.0
     },
-    {
-     "eps": 6.84,
-     "evEbitda": null,
-     "name": "Poonawalla Fincorp Ltd",
-     "nav": 156.19,
-     "pb": null,
-     "pe": 73.16,
-     "ronw": 5.85
+    "prosCons": {
+      "disclosed": {
+        "proceeds": [
+          "01 General corporate purposes. : - Cr",
+          "02 Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - Captive Power Plant : 107.55 Cr",
+          "03 Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - CBG Plant : 8.30 Cr",
+          "04 Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - enhancement of rewinder and sheeter capacity : 10.53 Cr",
+          "05 Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - construction of in-house warehouses : 6.54 Cr",
+          "06 Repayment and/or prepayment, in part or full, of certain borrowings availed by Company : 60.00 Cr"
+        ]
+      }
     },
-    {
-     "eps": 22.77,
-     "evEbitda": null,
-     "name": "Sbi Cards And Payment Services Ltd",
-     "nav": 180.45,
-     "pb": null,
-     "pe": 24.7,
-     "ronw": 14.69
-    },
-    {
-     "eps": 30.6,
-     "evEbitda": null,
-     "name": "Bajaj Finance Ltd",
-     "nav": 197.85,
-     "pb": null,
-     "pe": 35.56,
-     "ronw": 18.35
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/sillverton-industries-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 21.87,
+      "eps": 4.14,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 25.68,
+          "evEbitda": null,
+          "name": "N R Agarwal Industries Limited",
+          "nav": 479.11,
+          "pb": null,
+          "pe": 23.41,
+          "ronw": 5.36
+        },
+        {
+          "eps": 22.8,
+          "evEbitda": null,
+          "name": "West Coast Paper Mills Limited",
+          "nav": 546.23,
+          "pb": null,
+          "pe": 27.67,
+          "ronw": 4.32
+        },
+        {
+          "eps": 13.7,
+          "evEbitda": null,
+          "name": "Seshasayee Paper And Boards Limited",
+          "nav": 323.77,
+          "pb": null,
+          "pe": 15.89,
+          "ronw": 4.04
+        },
+        {
+          "eps": 4.81,
+          "evEbitda": null,
+          "name": "Kuantam Papers Limited",
+          "nav": 140.76,
+          "pb": null,
+          "pe": 13.14,
+          "ronw": 3.42
+        },
+        {
+          "eps": 14.66,
+          "evEbitda": null,
+          "name": "JK Paper Limited",
+          "nav": 304.47,
+          "pb": null,
+          "pe": 23.74,
+          "ronw": 4.92
+        }
+      ]
     }
-   ]
-  }
- },
- "supreetchemicals": {
-  "fetchedAt": "2026-12-16T15:52:35+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    40.33,
-    78.42,
-    92.08
-   ],
-   "eps": [
-    null,
-    null,
-    9.17
-   ],
-   "netWorth": [
-    null,
-    null,
-    null
-   ],
-   "pat": [
-    25.59,
-    51.92,
-    58.22
-   ],
-   "revenue": [
-    243.27,
-    369.15,
-    416.3
-   ],
-   "roce": [
-    null,
-    null,
-    19.63
-   ],
-   "roe": [
-    null,
-    null,
-    21.91
-   ],
-   "totalDebt": [
-    null,
-    null,
-    null
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0,
-   "size": 400.0
-  },
-  "prosCons": {
-   "disclosed": {
-    "proceeds": [
-     "01 Financing the capital expenditure requirements of the Company towards Manufacturing Facility 4 (“Proposed Greenfield Project”) : 272.50 Cr",
-     "02 Repayment or prepayment, in full or in part, of all or a portion of certain outstanding borrowings availed by the Company : 65.00 Cr",
-     "03 General corporate purposes : - Cr",
-     "04 General corporate purposes : - Cr"
-    ]
-   }
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/supreet-chemicals-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 46.31,
-   "eps": 9.17,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 26.95,
-     "evEbitda": null,
-     "name": "Rossari Biotech Ltd",
-     "nav": 240.75,
-     "pb": null,
-     "pe": 15.22,
-     "ronw": 11.85
+  "socialworthtechnologies": {
+    "fetchedAt": "2026-12-16T20:44:08+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        265.89,
+        357.09,
+        647.78
+      ],
+      "eps": [
+        null,
+        null,
+        8.6
+      ],
+      "netWorth": [
+        1038.36,
+        1705.96,
+        2185.81
+      ],
+      "pat": [
+        101.25,
+        113.73,
+        257.47
+      ],
+      "revenue": [
+        780.09,
+        1224.86,
+        1601.47
+      ],
+      "roe": [
+        null,
+        null,
+        14.95
+      ],
+      "totalDebt": [
+        1434.45,
+        1872.75,
+        3553.37
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 10.9,
-     "evEbitda": null,
-     "name": "Neogen Chemicals Ltd",
-     "nav": 309.4,
-     "pb": null,
-     "pe": 269.2,
-     "ronw": 3.58
+    "offer": {
+      "retailPercent": 35.0
     },
-    {
-     "eps": 35.2,
-     "evEbitda": null,
-     "name": "Alkyl Amines Chemicals Ltd",
-     "nav": 299.81,
-     "pb": null,
-     "pe": 44.98,
-     "ronw": 12.26
+    "prosCons": {
+      "disclosed": {
+        "proceeds": [
+          "01 Investment in the Material Subsidiary, ESPL for augmenting its capital base, to meet its onward lending requirement : 562.60 Cr",
+          "02 General corporate purposes : - Cr"
+        ]
+      }
     },
-    {
-     "eps": 51.6,
-     "evEbitda": null,
-     "name": "Balaji Amines Ltd",
-     "nav": 610.0,
-     "pb": null,
-     "pe": 37.05,
-     "ronw": 8.75
-    },
-    {
-     "eps": 230.25,
-     "evEbitda": null,
-     "name": "Atul Ltd",
-     "nav": 2113.31,
-     "pb": null,
-     "pe": 21.96,
-     "ronw": 11.47
-    },
-    {
-     "eps": 11.56,
-     "evEbitda": null,
-     "name": "Aarti Industries Ltd",
-     "nav": 164.23,
-     "pb": null,
-     "pe": 37.74,
-     "ronw": 7.25
-    },
-    {
-     "eps": 40.36,
-     "evEbitda": null,
-     "name": "Deepak Nitrite Ltd",
-     "nav": 427.94,
-     "pb": null,
-     "pe": 38.01,
-     "ronw": 9.81
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/social-worth-technologies-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 68.0,
+      "eps": 8.6,
+      "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 1.6,
+          "evEbitda": null,
+          "name": "Moneyview Limited",
+          "nav": 19.03,
+          "pb": null,
+          "pe": 34.29,
+          "ronw": 11.71
+        },
+        {
+          "eps": 46.8,
+          "evEbitda": null,
+          "name": "OnEMI  Technology  Solutions Limited",
+          "nav": 133.48,
+          "pb": null,
+          "pe": 15.34,
+          "ronw": 23.97
+        },
+        {
+          "eps": 6.84,
+          "evEbitda": null,
+          "name": "Poonawalla Fincorp Ltd",
+          "nav": 156.19,
+          "pb": null,
+          "pe": 73.16,
+          "ronw": 5.85
+        },
+        {
+          "eps": 22.77,
+          "evEbitda": null,
+          "name": "Sbi Cards And Payment Services Ltd",
+          "nav": 180.45,
+          "pb": null,
+          "pe": 24.7,
+          "ronw": 14.69
+        },
+        {
+          "eps": 30.6,
+          "evEbitda": null,
+          "name": "Bajaj Finance Ltd",
+          "nav": 197.85,
+          "pb": null,
+          "pe": 35.56,
+          "ronw": 18.35
+        }
+      ]
     }
-   ]
-  }
- },
- "svatantramicrofin": {
-  "fetchedAt": "2026-12-16T19:07:54+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    1436.31,
-    1852.65,
-    2132.63
-   ],
-   "eps": [
-    null,
-    null,
-    8.09
-   ],
-   "netWorth": [
-    2369.81,
-    3569.72,
-    4738.01
-   ],
-   "pat": [
-    345.14,
-    445.38,
-    649.4
-   ],
-   "revenue": [
-    2465.2,
-    3494.01,
-    4188.84
-   ],
-   "roe": [
-    null,
-    null,
-    15.63
-   ],
-   "totalDebt": [
-    12917.28,
-    11988.37,
-    18613.26
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "prosCons": {
-   "disclosed": {
-    "proceeds": [
-     "01 Tier I capital base to meet the future capital requirements including onward lending, arising out of growth of the business and assets : - Cr"
-    ]
-   }
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/svatantra-microfin-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 58.82,
-   "eps": 8.09,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 30.2,
-     "evEbitda": null,
-     "name": "Satin Creditcare Network Limited",
-     "nav": 259.2,
-     "pb": null,
-     "pe": 8.04,
-     "ronw": 12.29
+  "supreetchemicals": {
+    "fetchedAt": "2026-12-16T15:52:35+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        40.33,
+        78.42,
+        92.08
+      ],
+      "eps": [
+        null,
+        null,
+        9.17
+      ],
+      "netWorth": [
+        null,
+        null,
+        null
+      ],
+      "pat": [
+        25.59,
+        51.92,
+        58.22
+      ],
+      "revenue": [
+        243.27,
+        369.15,
+        416.3
+      ],
+      "roce": [
+        null,
+        null,
+        19.63
+      ],
+      "roe": [
+        null,
+        null,
+        21.91
+      ],
+      "totalDebt": [
+        null,
+        null,
+        null
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 10.16,
-     "evEbitda": null,
-     "name": "Muthoot Microfin Limited",
-     "nav": 167.42,
-     "pb": null,
-     "pe": 15.45,
-     "ronw": 6.21
+    "offer": {
+      "retailPercent": 35.0,
+      "size": 400.0
     },
-    {
-     "eps": 48.63,
-     "evEbitda": null,
-     "name": "CreditAccess Grameen Limited",
-     "nav": 481.79,
-     "pb": null,
-     "pe": 31.9,
-     "ronw": 10.58
+    "prosCons": {
+      "disclosed": {
+        "proceeds": [
+          "01 Financing the capital expenditure requirements of the Company towards Manufacturing Facility 4 (“Proposed Greenfield Project”) : 272.50 Cr",
+          "02 Repayment or prepayment, in full or in part, of all or a portion of certain outstanding borrowings availed by the Company : 65.00 Cr",
+          "03 General corporate purposes : - Cr",
+          "04 General corporate purposes : - Cr"
+        ]
+      }
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/supreet-chemicals-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 46.31,
+      "eps": 9.17,
+      "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 26.95,
+          "evEbitda": null,
+          "name": "Rossari Biotech Ltd",
+          "nav": 240.75,
+          "pb": null,
+          "pe": 15.22,
+          "ronw": 11.85
+        },
+        {
+          "eps": 10.9,
+          "evEbitda": null,
+          "name": "Neogen Chemicals Ltd",
+          "nav": 309.4,
+          "pb": null,
+          "pe": 269.2,
+          "ronw": 3.58
+        },
+        {
+          "eps": 35.2,
+          "evEbitda": null,
+          "name": "Alkyl Amines Chemicals Ltd",
+          "nav": 299.81,
+          "pb": null,
+          "pe": 44.98,
+          "ronw": 12.26
+        },
+        {
+          "eps": 51.6,
+          "evEbitda": null,
+          "name": "Balaji Amines Ltd",
+          "nav": 610.0,
+          "pb": null,
+          "pe": 37.05,
+          "ronw": 8.75
+        },
+        {
+          "eps": 230.25,
+          "evEbitda": null,
+          "name": "Atul Ltd",
+          "nav": 2113.31,
+          "pb": null,
+          "pe": 21.96,
+          "ronw": 11.47
+        },
+        {
+          "eps": 11.56,
+          "evEbitda": null,
+          "name": "Aarti Industries Ltd",
+          "nav": 164.23,
+          "pb": null,
+          "pe": 37.74,
+          "ronw": 7.25
+        },
+        {
+          "eps": 40.36,
+          "evEbitda": null,
+          "name": "Deepak Nitrite Ltd",
+          "nav": 427.94,
+          "pb": null,
+          "pe": 38.01,
+          "ronw": 9.81
+        }
+      ]
     }
-   ]
-  }
- },
- "swarababyproducts": {
-  "fetchedAt": "2026-12-10T23:39:26+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    153.59,
-    162.72,
-    192.77
-   ],
-   "netWorth": [
-    319.36,
-    399.92,
-    553.22
-   ],
-   "pat": [
-    93.97,
-    80.67,
-    95.59
-   ],
-   "revenue": [
-    766.61,
-    959.67,
-    1212.44
-   ],
-   "totalDebt": [
-    260.08,
-    354.82,
-    443.06
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/swara-baby-products-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 22.65,
-   "eps": 3.91,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "evEbitda": null,
-     "name": "NA",
-     "pb": null,
-     "pe": null
+  "svatantramicrofin": {
+    "fetchedAt": "2026-12-16T20:44:08+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        1436.31,
+        1852.65,
+        2132.63
+      ],
+      "eps": [
+        null,
+        null,
+        8.09
+      ],
+      "netWorth": [
+        2369.81,
+        3569.72,
+        4738.01
+      ],
+      "pat": [
+        345.14,
+        445.38,
+        649.4
+      ],
+      "revenue": [
+        2465.2,
+        3494.01,
+        4188.84
+      ],
+      "roe": [
+        null,
+        null,
+        15.63
+      ],
+      "totalDebt": [
+        12917.28,
+        11988.37,
+        18613.26
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
+    },
+    "offer": {
+      "retailPercent": 35.0
+    },
+    "prosCons": {
+      "disclosed": {
+        "proceeds": [
+          "01 Tier I capital base to meet the future capital requirements including onward lending, arising out of growth of the business and assets : - Cr"
+        ]
+      }
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/svatantra-microfin-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 58.82,
+      "eps": 8.09,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 30.2,
+          "evEbitda": null,
+          "name": "Satin Creditcare Network Limited",
+          "nav": 259.2,
+          "pb": null,
+          "pe": 8.04,
+          "ronw": 12.29
+        },
+        {
+          "eps": 10.16,
+          "evEbitda": null,
+          "name": "Muthoot Microfin Limited",
+          "nav": 167.42,
+          "pb": null,
+          "pe": 15.45,
+          "ronw": 6.21
+        },
+        {
+          "eps": 48.63,
+          "evEbitda": null,
+          "name": "CreditAccess Grameen Limited",
+          "nav": 481.79,
+          "pb": null,
+          "pe": 31.9,
+          "ronw": 10.58
+        }
+      ]
     }
-   ]
-  }
- },
- "tmctransformers": {
-  "fetchedAt": "2026-12-12T16:46:28+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    22.39,
-    66.69,
-    133.05
-   ],
-   "eps": [
-    null,
-    null,
-    13.51
-   ],
-   "netWorth": [
-    55.42,
-    102.04,
-    205.33
-   ],
-   "pat": [
-    15.1,
-    46.65,
-    95.71
-   ],
-   "revenue": [
-    248.0,
-    273.16,
-    419.65
-   ],
-   "roce": [
-    null,
-    null,
-    79.31
-   ],
-   "roe": [
-    null,
-    null,
-    62.28
-   ],
-   "totalDebt": [
-    22.86,
-    20.7,
-    117.42
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 10.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/tmc-transformers-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 26.27,
-   "eps": 13.51,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 9.07,
-     "evEbitda": null,
-     "name": "Transformers & Rectifiers India Limited",
-     "nav": 51.4,
-     "pb": null,
-     "pe": 37.56,
-     "ronw": 19.34
+  "swarababyproducts": {
+    "fetchedAt": "2026-12-10T23:39:26+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        153.59,
+        162.72,
+        192.77
+      ],
+      "netWorth": [
+        319.36,
+        399.92,
+        553.22
+      ],
+      "pat": [
+        93.97,
+        80.67,
+        95.59
+      ],
+      "revenue": [
+        766.61,
+        959.67,
+        1212.44
+      ],
+      "totalDebt": [
+        260.08,
+        354.82,
+        443.06
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 301.85,
-     "evEbitda": null,
-     "name": "Voltamp Transformers Limited",
-     "nav": 1771.06,
-     "pb": null,
-     "pe": 34.65,
-     "ronw": 18.07
+    "offer": {
+      "retailPercent": 35.0
     },
-    {
-     "eps": 27.17,
-     "evEbitda": null,
-     "name": "Atlanta Electricals Limited",
-     "nav": 120.84,
-     "pb": null,
-     "pe": 67.46,
-     "ronw": 31.52
-    },
-    {
-     "eps": 138.25,
-     "evEbitda": null,
-     "name": "Shilchar Technologies Limited",
-     "nav": 429.05,
-     "pb": null,
-     "pe": 33.22,
-     "ronw": 37.91
-    },
-    {
-     "eps": 2.69,
-     "evEbitda": null,
-     "name": "Marsons Limited",
-     "nav": 12.64,
-     "pb": null,
-     "pe": 43.59,
-     "ronw": 27.23
-    },
-    {
-     "eps": 87.36,
-     "evEbitda": null,
-     "name": "Indo Tech Transformers Limited",
-     "nav": 351.89,
-     "pb": null,
-     "pe": 33.27,
-     "ronw": 51.43
-    },
-    {
-     "eps": 35.03,
-     "evEbitda": null,
-     "name": "Danish Power Limited",
-     "nav": 234.32,
-     "pb": null,
-     "pe": 29.31,
-     "ronw": 17.76
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/swara-baby-products-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 22.65,
+      "eps": 3.91,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "evEbitda": null,
+          "name": "NA",
+          "pb": null,
+          "pe": null
+        }
+      ]
     }
-   ]
-  }
- },
- "translinetechnologies": {
-  "fetchedAt": "2026-12-15T20:59:43+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    30.05,
-    52.27,
-    79.37
-   ],
-   "eps": [
-    null,
-    null,
-    5.44
-   ],
-   "netWorth": [
-    30.05,
-    83.7,
-    178.56
-   ],
-   "pat": [
-    9.88,
-    35.47,
-    48.33
-   ],
-   "revenue": [
-    115.49,
-    226.34,
-    371.91
-   ],
-   "roce": [
-    null,
-    null,
-    53.37
-   ],
-   "roe": [
-    null,
-    null,
-    36.86
-   ],
-   "totalDebt": [
-    6.9,
-    41.43,
-    86.08
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2023",
-    "FY2024",
-    "FY2025"
-   ]
   },
-  "offer": {
-   "lot": 53,
-   "retailPercent": 35.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/transline-technologies-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 19.91,
-   "eps": 5.44,
-   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2025",
-   "peers": [
-    {
-     "eps": 4.98,
-     "evEbitda": null,
-     "name": "Allied Digital Services Ltd",
-     "nav": 106.7,
-     "pb": null,
-     "pe": 31.27,
-     "ronw": 5.44
+  "tmctransformers": {
+    "fetchedAt": "2026-12-12T16:46:28+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        22.39,
+        66.69,
+        133.05
+      ],
+      "eps": [
+        null,
+        null,
+        13.51
+      ],
+      "netWorth": [
+        55.42,
+        102.04,
+        205.33
+      ],
+      "pat": [
+        15.1,
+        46.65,
+        95.71
+      ],
+      "revenue": [
+        248.0,
+        273.16,
+        419.65
+      ],
+      "roce": [
+        null,
+        null,
+        79.31
+      ],
+      "roe": [
+        null,
+        null,
+        62.28
+      ],
+      "totalDebt": [
+        22.86,
+        20.7,
+        117.42
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 12.85,
-     "evEbitda": null,
-     "name": "Orient Technologies Ltd",
-     "nav": 79.17,
-     "pb": null,
-     "pe": 24.86,
-     "ronw": 19.98
+    "offer": {
+      "retailPercent": 10.0
     },
-    {
-     "eps": 4.18,
-     "evEbitda": null,
-     "name": "Nelco Limited",
-     "nav": 56.05,
-     "pb": null,
-     "pe": 212.5,
-     "ronw": 7.58
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/tmc-transformers-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 26.27,
+      "eps": 13.51,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 9.07,
+          "evEbitda": null,
+          "name": "Transformers & Rectifiers India Limited",
+          "nav": 51.4,
+          "pb": null,
+          "pe": 37.56,
+          "ronw": 19.34
+        },
+        {
+          "eps": 301.85,
+          "evEbitda": null,
+          "name": "Voltamp Transformers Limited",
+          "nav": 1771.06,
+          "pb": null,
+          "pe": 34.65,
+          "ronw": 18.07
+        },
+        {
+          "eps": 27.17,
+          "evEbitda": null,
+          "name": "Atlanta Electricals Limited",
+          "nav": 120.84,
+          "pb": null,
+          "pe": 67.46,
+          "ronw": 31.52
+        },
+        {
+          "eps": 138.25,
+          "evEbitda": null,
+          "name": "Shilchar Technologies Limited",
+          "nav": 429.05,
+          "pb": null,
+          "pe": 33.22,
+          "ronw": 37.91
+        },
+        {
+          "eps": 2.69,
+          "evEbitda": null,
+          "name": "Marsons Limited",
+          "nav": 12.64,
+          "pb": null,
+          "pe": 43.59,
+          "ronw": 27.23
+        },
+        {
+          "eps": 87.36,
+          "evEbitda": null,
+          "name": "Indo Tech Transformers Limited",
+          "nav": 351.89,
+          "pb": null,
+          "pe": 33.27,
+          "ronw": 51.43
+        },
+        {
+          "eps": 35.03,
+          "evEbitda": null,
+          "name": "Danish Power Limited",
+          "nav": 234.32,
+          "pb": null,
+          "pe": 29.31,
+          "ronw": 17.76
+        }
+      ]
     }
-   ]
-  }
- },
- "travelstacktech": {
-  "fetchedAt": "2026-12-12T16:46:28+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    -109.87,
-    3.35,
-    17.64
-   ],
-   "eps": [
-    null,
-    null,
-    2.96
-   ],
-   "netWorth": [
-    -572.81,
-    130.74,
-    193.45
-   ],
-   "pat": [
-    -114.07,
-    -6.27,
-    43.16
-   ],
-   "revenue": [
-    559.08,
-    725.22,
-    975.07
-   ],
-   "roce": [
-    null,
-    null,
-    6.87
-   ],
-   "roe": [
-    null,
-    null,
-    26.63
-   ],
-   "totalDebt": [
-    71.55,
-    41.46,
-    80.03
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 10.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/travelstack-tech-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 13.16,
-   "eps": 2.96,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "evEbitda": null,
-     "name": "NA",
-     "pb": null,
-     "pe": null
+  "translinetechnologies": {
+    "fetchedAt": "2026-12-15T20:59:43+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        30.05,
+        52.27,
+        79.37
+      ],
+      "eps": [
+        null,
+        null,
+        5.44
+      ],
+      "netWorth": [
+        30.05,
+        83.7,
+        178.56
+      ],
+      "pat": [
+        9.88,
+        35.47,
+        48.33
+      ],
+      "revenue": [
+        115.49,
+        226.34,
+        371.91
+      ],
+      "roce": [
+        null,
+        null,
+        53.37
+      ],
+      "roe": [
+        null,
+        null,
+        36.86
+      ],
+      "totalDebt": [
+        6.9,
+        41.43,
+        86.08
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2023",
+        "FY2024",
+        "FY2025"
+      ]
+    },
+    "offer": {
+      "lot": 53,
+      "retailPercent": 35.0
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/transline-technologies-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 19.91,
+      "eps": 5.44,
+      "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+      "fy": "FY2025",
+      "peers": [
+        {
+          "eps": 4.98,
+          "evEbitda": null,
+          "name": "Allied Digital Services Ltd",
+          "nav": 106.7,
+          "pb": null,
+          "pe": 31.27,
+          "ronw": 5.44
+        },
+        {
+          "eps": 12.85,
+          "evEbitda": null,
+          "name": "Orient Technologies Ltd",
+          "nav": 79.17,
+          "pb": null,
+          "pe": 24.86,
+          "ronw": 19.98
+        },
+        {
+          "eps": 4.18,
+          "evEbitda": null,
+          "name": "Nelco Limited",
+          "nav": 56.05,
+          "pb": null,
+          "pe": 212.5,
+          "ronw": 7.58
+        }
+      ]
     }
-   ]
-  }
- },
- "ujinpharma": {
-  "fetchedAt": "2026-12-15T20:59:43+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    29.62,
-    35.45,
-    72.92
-   ],
-   "eps": [
-    null,
-    null,
-    8.21
-   ],
-   "netWorth": [
-    108.58,
-    132.29,
-    177.46
-   ],
-   "pat": [
-    16.01,
-    14.29,
-    45.16
-   ],
-   "revenue": [
-    1497.33,
-    1636.06,
-    2211.26
-   ],
-   "roce": [
-    null,
-    null,
-    19.05
-   ],
-   "roe": [
-    null,
-    null,
-    29.16
-   ],
-   "totalDebt": [
-    147.22,
-    207.68,
-    288.78
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2024",
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "lot": 90,
-   "retailPercent": 35.0,
-   "size": 293.02
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/ujin-pharma-ipo-details/",
-  "valuation": {
-   "bookValuePerShare": 27.42,
-   "eps": 8.21,
-   "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
-   "fy": "FY2026",
-   "peers": [
-    {
-     "eps": 35.2,
-     "evEbitda": null,
-     "name": "Alkyl Amines Chemical Limited",
-     "nav": 299.52,
-     "pb": null,
-     "pe": 45.93,
-     "ronw": 13.48
+  "travelstacktech": {
+    "fetchedAt": "2026-12-12T16:46:28+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        -109.87,
+        3.35,
+        17.64
+      ],
+      "eps": [
+        null,
+        null,
+        2.96
+      ],
+      "netWorth": [
+        -572.81,
+        130.74,
+        193.45
+      ],
+      "pat": [
+        -114.07,
+        -6.27,
+        43.16
+      ],
+      "revenue": [
+        559.08,
+        725.22,
+        975.07
+      ],
+      "roce": [
+        null,
+        null,
+        6.87
+      ],
+      "roe": [
+        null,
+        null,
+        26.63
+      ],
+      "totalDebt": [
+        71.55,
+        41.46,
+        80.03
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 51.6,
-     "evEbitda": null,
-     "name": "Balaji Amines",
-     "nav": 664.09,
-     "pb": null,
-     "pe": 35.32,
-     "ronw": 8.64
+    "offer": {
+      "retailPercent": 10.0
     },
-    {
-     "eps": 40.36,
-     "evEbitda": null,
-     "name": "Deepak Nitrite",
-     "nav": 430.3,
-     "pb": null,
-     "pe": 39.37,
-     "ronw": 10.67
-    },
-    {
-     "eps": 49.61,
-     "evEbitda": null,
-     "name": "Shiv Shakti",
-     "nav": 177.22,
-     "pb": null,
-     "pe": 2.41,
-     "ronw": 20.93
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/travelstack-tech-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 13.16,
+      "eps": 2.96,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "evEbitda": null,
+          "name": "NA",
+          "pb": null,
+          "pe": null
+        }
+      ]
     }
-   ]
-  }
- },
- "veritasfinance": {
-  "fetchedAt": "2026-12-15T22:37:54+05:30",
-  "financials": {
-   "basis": "Restated figures as published by IPO Watch from the RHP",
-   "ebitda": [
-    900.31,
-    1046.45
-   ],
-   "eps": [
-    null,
-    26.66
-   ],
-   "netWorth": [
-    2783.18,
-    3127.66
-   ],
-   "pat": [
-    295.11,
-    330.4
-   ],
-   "revenue": [
-    1557.4,
-    1848.6
-   ],
-   "roe": [
-    null,
-    11.25
-   ],
-   "totalDebt": [
-    5629.24,
-    7374.1
-   ],
-   "unit": "₹ crore (as shown by IPO Watch)",
-   "years": [
-    "FY2025",
-    "FY2026"
-   ]
   },
-  "offer": {
-   "retailPercent": 35.0
-  },
-  "source": "IPO Watch",
-  "url": "https://ipowatch.in/veritas-finance-ipo-details/",
-  "valuation": {
-   "peers": [
-    {
-     "eps": 186.81,
-     "evEbitda": null,
-     "name": "Sundaram  Finance  Limited",
-     "nav": 1340.51,
-     "pb": null,
-     "pe": 23.15
+  "ujinpharma": {
+    "fetchedAt": "2026-12-15T20:59:43+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        29.62,
+        35.45,
+        72.92
+      ],
+      "eps": [
+        null,
+        null,
+        8.21
+      ],
+      "netWorth": [
+        108.58,
+        132.29,
+        177.46
+      ],
+      "pat": [
+        16.01,
+        14.29,
+        45.16
+      ],
+      "revenue": [
+        1497.33,
+        1636.06,
+        2211.26
+      ],
+      "roce": [
+        null,
+        null,
+        19.05
+      ],
+      "roe": [
+        null,
+        null,
+        29.16
+      ],
+      "totalDebt": [
+        147.22,
+        207.68,
+        288.78
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ]
     },
-    {
-     "eps": 18.84,
-     "evEbitda": null,
-     "name": "Aptus  Value  Housing  Finance  India Limited",
-     "nav": 101.05,
-     "pb": null,
-     "pe": 9.78
+    "offer": {
+      "lot": 90,
+      "retailPercent": 35.0,
+      "size": 293.02
     },
-    {
-     "eps": 82.72,
-     "evEbitda": null,
-     "name": "Aavas  Financiers  Limited",
-     "nav": 637.07,
-     "pb": null,
-     "pe": 13.44,
-     "ronw": 13.96
-    },
-    {
-     "eps": 4.13,
-     "evEbitda": null,
-     "name": "SBFC  Finance  Limited",
-     "nav": 33.67,
-     "pb": null,
-     "pe": 20.73,
-     "ronw": 13.09
-    },
-    {
-     "eps": 37.31,
-     "evEbitda": null,
-     "name": "Five  Star  Business  Finance",
-     "nav": 250.03,
-     "pb": null,
-     "pe": 10.59,
-     "ronw": 16.09
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/ujin-pharma-ipo-details/",
+    "valuation": {
+      "bookValuePerShare": 27.42,
+      "eps": 8.21,
+      "epsBasis": "As shown in IPO Watch's KPI table (its P/E matches the upper band)",
+      "fy": "FY2026",
+      "peers": [
+        {
+          "eps": 35.2,
+          "evEbitda": null,
+          "name": "Alkyl Amines Chemical Limited",
+          "nav": 299.52,
+          "pb": null,
+          "pe": 45.93,
+          "ronw": 13.48
+        },
+        {
+          "eps": 51.6,
+          "evEbitda": null,
+          "name": "Balaji Amines",
+          "nav": 664.09,
+          "pb": null,
+          "pe": 35.32,
+          "ronw": 8.64
+        },
+        {
+          "eps": 40.36,
+          "evEbitda": null,
+          "name": "Deepak Nitrite",
+          "nav": 430.3,
+          "pb": null,
+          "pe": 39.37,
+          "ronw": 10.67
+        },
+        {
+          "eps": 49.61,
+          "evEbitda": null,
+          "name": "Shiv Shakti",
+          "nav": 177.22,
+          "pb": null,
+          "pe": 2.41,
+          "ronw": 20.93
+        }
+      ]
     }
-   ]
+  },
+  "veritasfinance": {
+    "fetchedAt": "2026-12-15T22:37:54+05:30",
+    "financials": {
+      "basis": "Restated figures as published by IPO Watch from the RHP",
+      "ebitda": [
+        900.31,
+        1046.45
+      ],
+      "eps": [
+        null,
+        26.66
+      ],
+      "netWorth": [
+        2783.18,
+        3127.66
+      ],
+      "pat": [
+        295.11,
+        330.4
+      ],
+      "revenue": [
+        1557.4,
+        1848.6
+      ],
+      "roe": [
+        null,
+        11.25
+      ],
+      "totalDebt": [
+        5629.24,
+        7374.1
+      ],
+      "unit": "₹ crore (as shown by IPO Watch)",
+      "years": [
+        "FY2025",
+        "FY2026"
+      ]
+    },
+    "offer": {
+      "retailPercent": 35.0
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/veritas-finance-ipo-details/",
+    "valuation": {
+      "peers": [
+        {
+          "eps": 186.81,
+          "evEbitda": null,
+          "name": "Sundaram  Finance  Limited",
+          "nav": 1340.51,
+          "pb": null,
+          "pe": 23.15
+        },
+        {
+          "eps": 18.84,
+          "evEbitda": null,
+          "name": "Aptus  Value  Housing  Finance  India Limited",
+          "nav": 101.05,
+          "pb": null,
+          "pe": 9.78
+        },
+        {
+          "eps": 82.72,
+          "evEbitda": null,
+          "name": "Aavas  Financiers  Limited",
+          "nav": 637.07,
+          "pb": null,
+          "pe": 13.44,
+          "ronw": 13.96
+        },
+        {
+          "eps": 4.13,
+          "evEbitda": null,
+          "name": "SBFC  Finance  Limited",
+          "nav": 33.67,
+          "pb": null,
+          "pe": 20.73,
+          "ronw": 13.09
+        },
+        {
+          "eps": 37.31,
+          "evEbitda": null,
+          "name": "Five  Star  Business  Finance",
+          "nav": 250.03,
+          "pb": null,
+          "pe": 10.59,
+          "ronw": 16.09
+        }
+      ]
+    }
+  },
+  "sagardefenceengineering": {
+    "offer": {
+      "size": 3412.0,
+      "lot": 152
+    },
+    "source": "IPO Watch",
+    "url": "https://ipowatch.in/sagar-defence-engineering-ipo-details/",
+    "fetchedAt": "2026-12-16T20:44:50+05:30"
   }
- }
 }
