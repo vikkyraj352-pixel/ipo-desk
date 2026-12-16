@@ -161,7 +161,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-16T10:50:53+05:30",
+  "fetchedAt": "2026-12-16T12:14:43+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -208,6 +208,16 @@
   },
   "offer": {
    "retailPercent": 11.06
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Repayment / prepayment, in full or in part, of certain borrowings availed by our Company : 90.00 Cr",
+     "02 Brand awareness and performance marketing activities : 130.00 Cr",
+     "03 Investment in research and development : 100.00 Cr",
+     "04 General corporate purposes : - Cr"
+    ]
+   }
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/atomberg-technologies-ipo-details/",
@@ -876,7 +886,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-16T10:50:53+05:30",
+  "fetchedAt": "2026-12-16T12:14:43+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -928,6 +938,15 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Funding capital expenditure requirement for expansion of our Haldia Facility : 265.03 Cr",
+     "02 Repayment/ prepayment, in full or in part, of certain outstanding borrowings availed by our Company : 250.00 Cr",
+     "03 General corporate purposes : - Cr"
+    ]
+   }
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/",
@@ -1422,7 +1441,7 @@
   }
  },
  "oravelstays": {
-  "fetchedAt": "2026-12-16T10:50:53+05:30",
+  "fetchedAt": "2026-12-16T12:14:43+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1469,6 +1488,14 @@
   },
   "offer": {
    "retailPercent": 10.0
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Investment in the Subsidiary, Oravel Stays Singapore Pte. Ltd. for repayment/prepayment, in part or full, of certain of its borrowings : 2.00 Cr",
+     "02 General corporate purposes : - Cr"
+    ]
+   }
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/oravel-stays-ipo-details/",

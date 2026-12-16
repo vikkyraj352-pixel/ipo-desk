@@ -85,7 +85,7 @@
     {
       "allot": "2026-11-23",
       "close": "2026-11-20",
-      "cmp": 228.0,
+      "cmp": 228.4,
       "cmpAt": "2026-12-16",
       "gmp": 16.5,
       "gmpSources": {
@@ -121,7 +121,7 @@
     {
       "allot": "2026-12-08",
       "close": "2026-12-07",
-      "cmp": 949.45,
+      "cmp": 943.9,
       "cmpAt": "2026-12-16",
       "gmp": 229,
       "gmpPreList": 229,
@@ -158,7 +158,7 @@
     {
       "allot": "2026-12-01",
       "close": "2026-11-30",
-      "cmp": 183.69,
+      "cmp": 182.63,
       "cmpAt": "2026-12-16",
       "gmp": 1,
       "gmpSources": {
@@ -188,7 +188,7 @@
     {
       "allot": "2026-12-10",
       "close": "2026-12-09",
-      "cmp": 148.26,
+      "cmp": 148.0,
       "cmpAt": "2026-12-16",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -246,7 +246,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 29.69,
+      "cmp": 29.9,
       "cmpAt": "2026-12-16",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -285,7 +285,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 493.15,
+      "cmp": 496.0,
       "cmpAt": "2026-12-16",
       "gmp": 13,
       "gmpPreList": 13,
@@ -352,7 +352,7 @@
     {
       "allot": "2026-11-25",
       "close": "2026-11-23",
-      "cmp": 131.05,
+      "cmp": 130.25,
       "cmpAt": "2026-12-16",
       "gmp": 0.4,
       "gmpSources": {
@@ -427,7 +427,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 257.0,
+      "cmp": 258.0,
       "cmpAt": "2026-12-16",
       "gmp": 24,
       "gmpPreList": 24,
@@ -464,7 +464,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 225.14,
+      "cmp": 224.16,
       "cmpAt": "2026-12-16",
       "gmp": 8,
       "gmpPreList": 8,
@@ -501,7 +501,7 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 80.97,
+      "cmp": 80.6,
       "cmpAt": "2026-12-16",
       "gmp": 10,
       "gmpPreList": 10,
@@ -519,7 +519,7 @@
       "name": "Monomark Engineering (India)",
       "open": "2026-12-02",
       "perf": {
-        "w1": 24.57
+        "w1": 24.0
       },
       "priceSource": "Yahoo Finance (MONOMARK.NS)",
       "size": 175.5,
@@ -601,15 +601,15 @@
       "name": "Sillverton Industries",
       "open": "2026-12-16",
       "size": 425,
-      "sub": 0.2,
+      "sub": 0.3,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 0.67,
-        "nii": 0.18,
-        "qib": 0.01,
-        "retail": 0.19,
-        "shareholder": 0.18,
-        "snii": 0.19
+        "bnii": 0.91,
+        "nii": 0.33,
+        "qib": 0.03,
+        "retail": 0.28,
+        "shareholder": 0.33,
+        "snii": 0.33
       },
       "url": "https://ipowatch.in/sillverton-industries-ipo-details/"
     },
@@ -661,23 +661,23 @@
       "name": "Svatantra Microfin",
       "open": "2026-12-16",
       "size": 2116.21,
-      "sub": 0.03,
+      "sub": 0.04,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 0.02,
-        "employee": 0.21,
-        "nii": 0.04,
+        "employee": 0.24,
+        "nii": 0.05,
         "qib": 0,
-        "retail": 0.05,
-        "shareholder": 0.04,
-        "snii": 0.04
+        "retail": 0.07,
+        "shareholder": 0.05,
+        "snii": 0.05
       },
       "url": "https://ipowatch.in/svatantra-microfin-ipo-details/"
     },
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 92.36,
+      "cmp": 92.75,
       "cmpAt": "2026-12-16",
       "gmp": 0,
       "gmpPreList": 0,
@@ -695,7 +695,7 @@
       "name": "Swara Baby Products",
       "open": "2026-12-02",
       "perf": {
-        "w1": -16.79
+        "w1": -16.44
       },
       "priceSource": "Yahoo Finance (SWARA.NS)",
       "size": 799.88,
@@ -716,7 +716,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 722.1,
+      "cmp": 732.8,
       "cmpAt": "2026-12-16",
       "gmp": 13,
       "gmpPreList": 13,
@@ -768,7 +768,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 143.79,
+      "cmp": 142.5,
       "cmpAt": "2026-12-16",
       "gmp": 0,
       "gmpPreList": 0,
@@ -820,7 +820,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 336.75,
+      "cmp": 336.25,
       "cmpAt": "2026-12-16",
       "gmp": 0,
       "gmpPreList": 0,
@@ -856,5 +856,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-16T11:28:37+05:30"
+  "updatedAt": "2026-12-16T12:14:43+05:30"
 }
