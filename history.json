@@ -2116,6 +2116,18 @@
      "shareholder": 0.11,
      "snii": 0.12
     }
+   ],
+   [
+    "2026-12-16T11:28+05:30",
+    0.2,
+    {
+     "bnii": 0.67,
+     "nii": 0.18,
+     "qib": 0.01,
+     "retail": 0.19,
+     "shareholder": 0.18,
+     "snii": 0.19
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -2263,6 +2275,19 @@
      "shareholder": 0.03,
      "snii": 0.03
     }
+   ],
+   [
+    "2026-12-16T11:28+05:30",
+    0.03,
+    {
+     "bnii": 0.02,
+     "employee": 0.21,
+     "nii": 0.04,
+     "qib": 0,
+     "retail": 0.05,
+     "shareholder": 0.04,
+     "snii": 0.04
+    }
    ]
   ],
   "swarababyproducts": [
@@ -2406,5 +2431,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-16T10:50:53+05:30"
+ "updatedAt": "2026-12-16T11:28:37+05:30"
 }

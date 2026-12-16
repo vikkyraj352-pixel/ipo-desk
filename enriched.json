@@ -1518,7 +1518,7 @@
   }
  },
  "sillvertonindustries": {
-  "fetchedAt": "2026-12-16T10:09:23+05:30",
+  "fetchedAt": "2026-12-16T11:28:37+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1570,6 +1570,18 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 General corporate purposes. : - Cr",
+     "02 Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - Captive Power Plant : 107.55 Cr",
+     "03 Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - CBG Plant : 8.30 Cr",
+     "04 Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - enhancement of rewinder and sheeter capacity : 10.53 Cr",
+     "05 Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - construction of in-house warehouses : 6.54 Cr",
+     "06 Repayment and/or prepayment, in part or full, of certain borrowings availed by Company : 60.00 Cr"
+    ]
+   }
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/sillverton-industries-ipo-details/",
@@ -1628,7 +1640,7 @@
   }
  },
  "socialworthtechnologies": {
-  "fetchedAt": "2026-12-16T10:09:23+05:30",
+  "fetchedAt": "2026-12-16T11:28:37+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1675,6 +1687,14 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Investment in the Material Subsidiary, ESPL for augmenting its capital base, to meet its onward lending requirement : 562.60 Cr",
+     "02 General corporate purposes : - Cr"
+    ]
+   }
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/social-worth-technologies-ipo-details/",
@@ -1733,7 +1753,7 @@
   }
  },
  "svatantramicrofin": {
-  "fetchedAt": "2026-12-16T10:09:23+05:30",
+  "fetchedAt": "2026-12-16T11:28:37+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1780,6 +1800,13 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Tier I capital base to meet the future capital requirements including onward lending, arising out of growth of the business and assets : - Cr"
+    ]
+   }
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/svatantra-microfin-ipo-details/",
