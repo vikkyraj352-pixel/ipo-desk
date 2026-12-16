@@ -2104,6 +2104,20 @@
     }
    ]
   ],
+  "sillvertonindustries": [
+   [
+    "2026-12-16T10:50+05:30",
+    0.13,
+    {
+     "bnii": 0.44,
+     "nii": 0.11,
+     "qib": 0,
+     "retail": 0.13,
+     "shareholder": 0.11,
+     "snii": 0.12
+    }
+   ]
+  ],
   "socialworthtechnologies": [
    [
     "2026-12-10T23:30+05:30",
@@ -2233,6 +2247,21 @@
      "retail": 0.61,
      "shareholder": 1.22,
      "snii": 1.22
+    }
+   ]
+  ],
+  "svatantramicrofin": [
+   [
+    "2026-12-16T10:50+05:30",
+    0.02,
+    {
+     "bnii": 0.01,
+     "employee": 0.15,
+     "nii": 0.03,
+     "qib": 0,
+     "retail": 0.04,
+     "shareholder": 0.03,
+     "snii": 0.03
     }
    ]
   ],
@@ -2377,5 +2406,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-16T10:09:23+05:30"
+ "updatedAt": "2026-12-16T10:50:53+05:30"
 }
