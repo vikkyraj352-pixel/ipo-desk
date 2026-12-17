@@ -85,7 +85,7 @@
     {
       "allot": "2026-11-23",
       "close": "2026-11-20",
-      "cmp": 224.75,
+      "cmp": 224.4,
       "cmpAt": "2026-12-17",
       "gmp": 16.5,
       "gmpSources": {
@@ -121,7 +121,7 @@
     {
       "allot": "2026-12-08",
       "close": "2026-12-07",
-      "cmp": 996.8,
+      "cmp": 986.0,
       "cmpAt": "2026-12-17",
       "gmp": 229,
       "gmpPreList": 229,
@@ -155,13 +155,13 @@
       "symbol": "ENCUBE.NS",
       "url": "https://ipowatch.in/encube-ethicals-ipo-details/",
       "perf": {
-        "w1": 51.72
+        "w1": 50.08
       }
     },
     {
       "allot": "2026-12-01",
       "close": "2026-11-30",
-      "cmp": 185.22,
+      "cmp": 185.59,
       "cmpAt": "2026-12-17",
       "gmp": 1,
       "gmpSources": {
@@ -191,7 +191,7 @@
     {
       "allot": "2026-12-10",
       "close": "2026-12-09",
-      "cmp": 154.48,
+      "cmp": 152.61,
       "cmpAt": "2026-12-17",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -249,7 +249,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 29.77,
+      "cmp": 29.47,
       "cmpAt": "2026-12-17",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -288,7 +288,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 491.9,
+      "cmp": 487.65,
       "cmpAt": "2026-12-17",
       "gmp": 13,
       "gmpPreList": 13,
@@ -333,7 +333,9 @@
       "low": 0,
       "name": "Krishna Buildspace",
       "open": "2026-12-22",
-      "url": "https://ipowatch.in/krishna-buildspace-ipo-details/"
+      "url": "https://ipowatch.in/krishna-buildspace-ipo-details/",
+      "size": 134.64,
+      "lot": 110
     },
     {
       "allot": "2026-12-15",
@@ -368,14 +370,14 @@
       "symbol": "LALBABA.NS",
       "priceSource": "Yahoo Finance (LALBABA.NS)",
       "listPrice": 530.05,
-      "cmp": 531.5,
+      "cmp": 535.0,
       "cmpAt": "2026-12-17",
       "gmpPreList": 102
     },
     {
       "allot": "2026-11-25",
       "close": "2026-11-23",
-      "cmp": 131.75,
+      "cmp": 131.85,
       "cmpAt": "2026-12-17",
       "gmp": 0.4,
       "gmpSources": {
@@ -411,7 +413,7 @@
     {
       "allot": "2026-12-04",
       "close": "2026-12-03",
-      "cmp": 152.0,
+      "cmp": 154.08,
       "cmpAt": "2026-12-17",
       "gmp": 12,
       "gmpPreList": 12,
@@ -430,7 +432,7 @@
       "note": "Listing day. Listing price not captured in this snapshot.",
       "open": "2026-12-01",
       "perf": {
-        "w1": -11.63
+        "w1": -10.42
       },
       "priceSource": "Yahoo Finance (MATANGI.NS)",
       "size": 125.16,
@@ -450,7 +452,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 244.0,
+      "cmp": 251.0,
       "cmpAt": "2026-12-17",
       "gmp": 24,
       "gmpPreList": 24,
@@ -487,7 +489,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 220.04,
+      "cmp": 221.93,
       "cmpAt": "2026-12-17",
       "gmp": 8,
       "gmpPreList": 8,
@@ -685,7 +687,7 @@
       "symbol": "FIBE.NS",
       "priceSource": "Yahoo Finance (FIBE.NS)",
       "listPrice": 177.95,
-      "cmp": 188.59,
+      "cmp": 190.27,
       "cmpAt": "2026-12-17",
       "gmpPreList": 1.5
     },
@@ -702,7 +704,8 @@
       "name": "Supreet Chemicals",
       "open": "2026-12-22",
       "size": 400,
-      "url": "https://ipowatch.in/supreet-chemicals-ipo-details/"
+      "url": "https://ipowatch.in/supreet-chemicals-ipo-details/",
+      "lot": 105
     },
     {
       "allot": "2026-12-21",
@@ -737,7 +740,7 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 90.59,
+      "cmp": 91.11,
       "cmpAt": "2026-12-17",
       "gmp": 0,
       "gmpPreList": 0,
@@ -755,7 +758,7 @@
       "name": "Swara Baby Products",
       "open": "2026-12-02",
       "perf": {
-        "w1": -18.39
+        "w1": -17.92
       },
       "priceSource": "Yahoo Finance (SWARA.NS)",
       "size": 799.88,
@@ -776,7 +779,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 792.0,
+      "cmp": 793.35,
       "cmpAt": "2026-12-17",
       "gmp": 13,
       "gmpPreList": 13,
@@ -828,7 +831,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 156.97,
+      "cmp": 155.62,
       "cmpAt": "2026-12-17",
       "gmp": 0,
       "gmpPreList": 0,
@@ -880,7 +883,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 314.6,
+      "cmp": 312.85,
       "cmpAt": "2026-12-17",
       "gmp": 0,
       "gmpPreList": 0,
