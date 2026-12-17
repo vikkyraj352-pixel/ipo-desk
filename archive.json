@@ -26,8 +26,8 @@
   "crystalcropprotection": {
     "allot": "2026-11-23",
     "close": "2026-11-20",
-    "cmp": 235.95,
-    "cmpAt": "2026-12-16",
+    "cmp": 233.45,
+    "cmpAt": "2026-12-15",
     "gmp": 16.5,
     "gmpPreList": 16.5,
     "gmpSources": {
@@ -63,8 +63,8 @@
   "encubeethicals": {
     "allot": "2026-12-08",
     "close": "2026-12-07",
-    "cmp": 930.8,
-    "cmpAt": "2026-12-16",
+    "cmp": 952.95,
+    "cmpAt": "2026-12-17",
     "gmp": 229,
     "gmpPreList": 229,
     "gmpSources": {
@@ -76,7 +76,7 @@
     "id": "encubeethicals",
     "lastSeen": "2026-12-17",
     "list": "2026-12-10",
-    "listPrice": 955.2,
+    "listPrice": 924.0,
     "lot": 22,
     "low": 625,
     "name": "Encube Ethicals",
@@ -95,13 +95,16 @@
       "snii": 43.21
     },
     "symbol": "ENCUBE.NS",
-    "url": "https://ipowatch.in/encube-ethicals-ipo-details/"
+    "url": "https://ipowatch.in/encube-ethicals-ipo-details/",
+    "perf": {
+      "w1": 45.05
+    }
   },
   "foodlinkfbholdings": {
     "allot": "2026-12-01",
     "close": "2026-11-30",
-    "cmp": 186.8,
-    "cmpAt": "2026-12-16",
+    "cmp": 179.71,
+    "cmpAt": "2026-12-17",
     "gmp": 1,
     "gmpPreList": 1,
     "gmpSources": {
@@ -131,8 +134,8 @@
   "gujaratvictoryforging": {
     "allot": "2026-12-10",
     "close": "2026-12-09",
-    "cmp": 148.22,
-    "cmpAt": "2026-12-16",
+    "cmp": 149.87,
+    "cmpAt": "2026-12-17",
     "gmp": 0.5,
     "gmpPreList": 0.5,
     "gmpSources": {
@@ -143,7 +146,7 @@
     "id": "gujaratvictoryforging",
     "lastSeen": "2026-12-17",
     "list": "2026-12-14",
-    "listPrice": 149.8,
+    "listPrice": 147.48,
     "lot": 98,
     "low": 152,
     "name": "Gujarat Victory Forging",
@@ -166,8 +169,8 @@
   "incredholdings": {
     "allot": "2026-12-14",
     "close": "2026-12-11",
-    "cmp": 32.62,
-    "cmpAt": "2026-12-16",
+    "cmp": 32.22,
+    "cmpAt": "2026-12-17",
     "gmp": 0.5,
     "gmpPreList": 0.5,
     "gmpSources": {
@@ -205,8 +208,8 @@
   "integrismedtech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 490.7,
-    "cmpAt": "2026-12-16",
+    "cmp": 489.45,
+    "cmpAt": "2026-12-17",
     "gmp": 13,
     "gmpPreList": 13,
     "gmpSources": {
@@ -218,7 +221,7 @@
     "id": "integrismedtech",
     "lastSeen": "2026-12-17",
     "list": "2026-12-11",
-    "listPrice": 496.7,
+    "listPrice": 494.0,
     "lot": 31,
     "low": 450,
     "name": "Integris Medtech",
@@ -241,8 +244,8 @@
   "mahanadicoalfields": {
     "allot": "2026-11-25",
     "close": "2026-11-23",
-    "cmp": 129.65,
-    "cmpAt": "2026-12-16",
+    "cmp": 130.95,
+    "cmpAt": "2026-12-15",
     "gmp": 0.4,
     "gmpPreList": 0.4,
     "gmpSources": {
@@ -278,8 +281,8 @@
   "matangirubber": {
     "allot": "2026-12-04",
     "close": "2026-12-03",
-    "cmp": 146.75,
-    "cmpAt": "2026-12-16",
+    "cmp": 144.5,
+    "cmpAt": "2026-12-17",
     "gmp": 12,
     "gmpPreList": 12,
     "gmpSources": {
@@ -290,14 +293,14 @@
     "id": "matangirubber",
     "lastSeen": "2026-12-17",
     "list": "2026-12-08",
-    "listPrice": 146.75,
+    "listPrice": 139.42,
     "lot": 87,
     "low": 163,
     "name": "Matangi Rubber",
     "note": "Listing day. Listing price not captured in this snapshot.",
     "open": "2026-12-01",
     "perf": {
-      "w1": -14.68
+      "w1": -15.99
     },
     "priceSource": "Yahoo Finance (MATANGI.NS)",
     "size": 125.16,
@@ -317,8 +320,8 @@
   "mehtahitechindustries": {
     "allot": "2026-12-11",
     "close": "2026-12-10",
-    "cmp": 256.43,
-    "cmpAt": "2026-12-16",
+    "cmp": 243.61,
+    "cmpAt": "2026-12-17",
     "gmp": 24,
     "gmpPreList": 24,
     "gmpSources": {
@@ -331,7 +334,7 @@
     "id": "mehtahitechindustries",
     "lastSeen": "2026-12-17",
     "list": "2026-12-15",
-    "listPrice": 264,
+    "listPrice": 250.5,
     "lot": 60,
     "low": 240,
     "name": "Mehta Hitech Industries",
@@ -354,8 +357,8 @@
   "milestonegears": {
     "allot": "2026-12-11",
     "close": "2026-12-10",
-    "cmp": 222.81,
-    "cmpAt": "2026-12-16",
+    "cmp": 218.11,
+    "cmpAt": "2026-12-17",
     "gmp": 8,
     "gmpPreList": 8,
     "gmpSources": {
@@ -368,7 +371,7 @@
     "id": "milestonegears",
     "lastSeen": "2026-12-17",
     "list": "2026-12-15",
-    "listPrice": 228.01,
+    "listPrice": 222.0,
     "lot": 67,
     "low": 222,
     "name": "Milestone Gears",
@@ -391,8 +394,8 @@
   "monomarkengineering": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
-    "cmp": 80.88,
-    "cmpAt": "2026-12-16",
+    "cmp": 80.5,
+    "cmpAt": "2026-12-17",
     "gmp": 10,
     "gmpPreList": 10,
     "gmpSources": {
@@ -403,13 +406,13 @@
     "id": "monomarkengineering",
     "lastSeen": "2026-12-17",
     "list": "2026-12-09",
-    "listPrice": 81.5,
+    "listPrice": 80.88,
     "lot": 225,
     "low": 60,
     "name": "Monomark Engineering (India)",
     "open": "2026-12-02",
     "perf": {
-      "w1": 24.43
+      "w1": 23.85
     },
     "priceSource": "Yahoo Finance (MONOMARK.NS)",
     "size": 175.5,
@@ -429,8 +432,8 @@
   "swarababyproducts": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
-    "cmp": 91.38,
-    "cmpAt": "2026-12-16",
+    "cmp": 91.33,
+    "cmpAt": "2026-12-17",
     "gmp": 0,
     "gmpPreList": 0,
     "gmpSources": {
@@ -441,13 +444,13 @@
     "id": "swarababyproducts",
     "lastSeen": "2026-12-17",
     "list": "2026-12-09",
-    "listPrice": 91.05,
+    "listPrice": 91.0,
     "lot": 135,
     "low": 105,
     "name": "Swara Baby Products",
     "open": "2026-12-02",
     "perf": {
-      "w1": -17.68
+      "w1": -17.72
     },
     "priceSource": "Yahoo Finance (SWARA.NS)",
     "size": 799.88,
@@ -468,8 +471,8 @@
   "tmctransformers": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 755.8,
-    "cmpAt": "2026-12-16",
+    "cmp": 776.35,
+    "cmpAt": "2026-12-17",
     "gmp": 13,
     "gmpPreList": 13,
     "gmpSources": {
@@ -505,8 +508,8 @@
   "travelstacktech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 144.09,
-    "cmpAt": "2026-12-16",
+    "cmp": 142.31,
+    "cmpAt": "2026-12-17",
     "gmp": 0,
     "gmpPreList": 0,
     "gmpSources": {
@@ -518,7 +521,7 @@
     "id": "travelstacktech",
     "lastSeen": "2026-12-17",
     "list": "2026-12-11",
-    "listPrice": 148.99,
+    "listPrice": 144.5,
     "lot": 85,
     "low": 166,
     "name": "Travelstack Tech",
@@ -541,8 +544,8 @@
   "veritasfinance": {
     "allot": "2026-12-14",
     "close": "2026-12-11",
-    "cmp": 312.8,
-    "cmpAt": "2026-12-16",
+    "cmp": 315.95,
+    "cmpAt": "2026-12-17",
     "gmp": 0,
     "gmpPreList": 0,
     "gmpSources": {
@@ -555,7 +558,7 @@
     "id": "veritasfinance",
     "lastSeen": "2026-12-17",
     "list": "2026-12-16",
-    "listPrice": 325,
+    "listPrice": 316.0,
     "lot": 42,
     "low": 351,
     "name": "Veritas Finance",
