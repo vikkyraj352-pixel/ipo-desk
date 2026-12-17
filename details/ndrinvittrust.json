@@ -1,11 +1,11 @@
 {
   "id": "ndrinvittrust",
   "name": "NDR InvIT Trust",
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-17",
   "sources": [
     {
       "label": "Official RHP",
-      "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sillverton%20Industries%20Limited-p_p.pdf"
+      "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sagar%20Defence%20Engineering%20Limite%20-%20AP_p.pdf"
     }
   ],
   "financials": {
@@ -49,20 +49,15 @@
     ]
   },
   "valuation": {
-    "eps": 6.0,
-    "bookValuePerShare": null,
+    "eps": 4.0,
+    "bookValuePerShare": 7.0,
     "epsBasis": "Extracted from Official RHP (Basis for Issue Price)"
   },
   "prosCons": {
     "disclosed": {
-      "risks": [
-        "The following are the top 10 internal risk factors as disclosed in the Red Herring Prospectus:",
-        "The Competition Commission of India (“CCI”) had conducted a search operation at our Registered and Corporate Office, and any adverse outcome arising from or pursuant to such proceedings may adversely affect our business, financial condition and results of operations.",
-        "Our dependence on our Subsidiary, Garg Duplex and Paper Mills Private Limited, for leased machinery, and land under an unregistered lease agreement, and regulatory approvals for our cupstock paper manufacturing operations exposes us to operational and compliance-related risks.",
-        "Our business is dependent on our Manufacturing Facility and any slowdowns, shutdowns or prolonged disruptions of"
-      ],
       "proceeds": [
-        "The Offer comprises of a Fresh Issue of [●] Equity Shares, aggregating up to ₹ 2,558.00 million by our Company and an Offer for Sale of up to 23,500,000 Equity Shares, aggregating to ₹ [●] million by the Selling Shareholders. See “The Offer” on page 69 of the Red Herring Prospectus. Our Company proposes to utilise the Net Proceeds of the Fresh Issue towards funding the following objects: Sr. No. Particulars"
+        "We propose to utilize the Net Proceeds in the manner set forth in the table below: 8 S. No. Particulars Estimated Amount (in ₹ million)",
+        "Funding of capital expenditure to be incurred for setting up of the"
       ]
     }
   }

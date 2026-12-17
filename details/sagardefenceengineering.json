@@ -1,0 +1,24 @@
+{
+  "id": "sagardefenceengineering",
+  "name": "Sagar Defence Engineering",
+  "asOf": "2026-12-17",
+  "sources": [
+    {
+      "label": "Official RHP",
+      "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sagar%20Defence%20Engineering%20Limite%20-%20AP_p.pdf"
+    }
+  ],
+  "valuation": {
+    "eps": 4.0,
+    "bookValuePerShare": 7.0,
+    "epsBasis": "Extracted from Official RHP (Basis for Issue Price)"
+  },
+  "prosCons": {
+    "disclosed": {
+      "proceeds": [
+        "We propose to utilize the Net Proceeds in the manner set forth in the table below: 8 S. No. Particulars Estimated Amount (in ₹ million)",
+        "Funding of capital expenditure to be incurred for setting up of the"
+      ]
+    }
+  }
+}
