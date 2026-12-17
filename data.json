@@ -85,7 +85,7 @@
     {
       "allot": "2026-11-23",
       "close": "2026-11-20",
-      "cmp": 223.0,
+      "cmp": 222.95,
       "cmpAt": "2026-12-17",
       "gmp": 16.5,
       "gmpSources": {
@@ -121,7 +121,7 @@
     {
       "allot": "2026-12-08",
       "close": "2026-12-07",
-      "cmp": 972.5,
+      "cmp": 983.5,
       "cmpAt": "2026-12-17",
       "gmp": 229,
       "gmpPreList": 229,
@@ -155,13 +155,13 @@
       "symbol": "ENCUBE.NS",
       "url": "https://ipowatch.in/encube-ethicals-ipo-details/",
       "perf": {
-        "w1": 48.02
+        "w1": 49.7
       }
     },
     {
       "allot": "2026-12-01",
       "close": "2026-11-30",
-      "cmp": 182.0,
+      "cmp": 182.78,
       "cmpAt": "2026-12-17",
       "gmp": 1,
       "gmpSources": {
@@ -191,7 +191,7 @@
     {
       "allot": "2026-12-10",
       "close": "2026-12-09",
-      "cmp": 148.32,
+      "cmp": 152.65,
       "cmpAt": "2026-12-17",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -249,7 +249,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 30.19,
+      "cmp": 29.63,
       "cmpAt": "2026-12-17",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -288,7 +288,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 487.75,
+      "cmp": 492.7,
       "cmpAt": "2026-12-17",
       "gmp": 13,
       "gmpPreList": 13,
@@ -368,14 +368,14 @@
       "symbol": "LALBABA.NS",
       "priceSource": "Yahoo Finance (LALBABA.NS)",
       "listPrice": 530.05,
-      "cmp": 542.7,
+      "cmp": 547.25,
       "cmpAt": "2026-12-17",
       "gmpPreList": 102
     },
     {
       "allot": "2026-11-25",
       "close": "2026-11-23",
-      "cmp": 130.7,
+      "cmp": 131.55,
       "cmpAt": "2026-12-17",
       "gmp": 0.4,
       "gmpSources": {
@@ -411,7 +411,7 @@
     {
       "allot": "2026-12-04",
       "close": "2026-12-03",
-      "cmp": 152.0,
+      "cmp": 149.85,
       "cmpAt": "2026-12-17",
       "gmp": 12,
       "gmpPreList": 12,
@@ -430,7 +430,7 @@
       "note": "Listing day. Listing price not captured in this snapshot.",
       "open": "2026-12-01",
       "perf": {
-        "w1": -11.63
+        "w1": -12.88
       },
       "priceSource": "Yahoo Finance (MATANGI.NS)",
       "size": 125.16,
@@ -487,7 +487,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 220.9,
+      "cmp": 217.83,
       "cmpAt": "2026-12-17",
       "gmp": 8,
       "gmpPreList": 8,
@@ -524,7 +524,7 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 80.11,
+      "cmp": 79.8,
       "cmpAt": "2026-12-17",
       "gmp": 10,
       "gmpPreList": 10,
@@ -542,7 +542,7 @@
       "name": "Monomark Engineering (India)",
       "open": "2026-12-02",
       "perf": {
-        "w1": 23.25
+        "w1": 22.77
       },
       "priceSource": "Yahoo Finance (MONOMARK.NS)",
       "size": 175.5,
@@ -685,7 +685,7 @@
       "symbol": "FIBE.NS",
       "priceSource": "Yahoo Finance (FIBE.NS)",
       "listPrice": 177.95,
-      "cmp": 180.92,
+      "cmp": 187.01,
       "cmpAt": "2026-12-17",
       "gmpPreList": 1.5
     },
@@ -737,7 +737,7 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 91.03,
+      "cmp": 91.55,
       "cmpAt": "2026-12-17",
       "gmp": 0,
       "gmpPreList": 0,
@@ -755,7 +755,7 @@
       "name": "Swara Baby Products",
       "open": "2026-12-02",
       "perf": {
-        "w1": -17.99
+        "w1": -17.52
       },
       "priceSource": "Yahoo Finance (SWARA.NS)",
       "size": 799.88,
@@ -776,7 +776,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 779.7,
+      "cmp": 787.25,
       "cmpAt": "2026-12-17",
       "gmp": 13,
       "gmpPreList": 13,
@@ -828,7 +828,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 141.64,
+      "cmp": 157.9,
       "cmpAt": "2026-12-17",
       "gmp": 0,
       "gmpPreList": 0,
@@ -880,7 +880,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 305.1,
+      "cmp": 305.15,
       "cmpAt": "2026-12-17",
       "gmp": 0,
       "gmpPreList": 0,
