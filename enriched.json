@@ -84,7 +84,7 @@
   }
  },
  "applcontainers": {
-  "fetchedAt": "2026-12-16T21:23:32+05:30",
+  "fetchedAt": "2026-12-17T08:03:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -176,7 +176,7 @@
   }
  },
  "atombergtechnologies": {
-  "fetchedAt": "2026-12-16T21:54:25+05:30",
+  "fetchedAt": "2026-12-17T08:03:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -244,7 +244,7 @@
   }
  },
  "carlsbergindia": {
-  "fetchedAt": "2026-12-16T15:00:12+05:30",
+  "fetchedAt": "2026-12-17T08:03:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -581,7 +581,7 @@
   }
  },
  "hotelpolotowers": {
-  "fetchedAt": "2026-12-16T21:23:32+05:30",
+  "fetchedAt": "2026-12-17T08:03:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1255,7 +1255,7 @@
   }
  },
  "mehtahitechindustries": {
-  "fetchedAt": "2026-12-16T08:02:19+05:30",
+  "fetchedAt": "2026-12-17T08:03:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1308,6 +1308,15 @@
   "offer": {
    "retailPercent": 35.0
   },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Funding capital expenditure requirements for civil construction work and towards purchase of equipment, plant and machinery for setting up new manufacturing facility at Sanand GIDC, Ahmedabad District, Gujarat : 75.00 Cr",
+     "02 Funding long-term working capital requirements of the Company : 30.00 Cr",
+     "03 General corporate purposes : - Cr"
+    ]
+   }
+  },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/mehta-hitech-industries-ipo-details/",
   "valuation": {
@@ -1338,7 +1347,7 @@
   }
  },
  "milestonegears": {
-  "fetchedAt": "2026-12-16T08:02:19+05:30",
+  "fetchedAt": "2026-12-17T08:03:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1390,6 +1399,15 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Repayment/ prepayment, in full or in part, of certain outstanding borrowings and accrued interest thereon availed by the Company; : 356.86 Cr",
+     "02 Financing the capital expenditure requirements in relation to setting up of a new manufacturing facility at Mohal Bated, Tehsil Baddi, District Solan, Himachal Pradesh (the “Proposed Greenfield Project”); and : 296.42 Cr",
+     "03 General corporate purposes. : - Cr"
+    ]
+   }
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/milestone-gears-ipo-details/",
