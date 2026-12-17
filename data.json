@@ -85,8 +85,8 @@
     {
       "allot": "2026-11-23",
       "close": "2026-11-20",
-      "cmp": 233.45,
-      "cmpAt": "2026-12-15",
+      "cmp": 223.0,
+      "cmpAt": "2026-12-17",
       "gmp": 16.5,
       "gmpSources": {
         "Nifty Trader": 16.5
@@ -121,7 +121,7 @@
     {
       "allot": "2026-12-08",
       "close": "2026-12-07",
-      "cmp": 952.95,
+      "cmp": 972.5,
       "cmpAt": "2026-12-17",
       "gmp": 229,
       "gmpPreList": 229,
@@ -155,13 +155,13 @@
       "symbol": "ENCUBE.NS",
       "url": "https://ipowatch.in/encube-ethicals-ipo-details/",
       "perf": {
-        "w1": 45.05
+        "w1": 48.02
       }
     },
     {
       "allot": "2026-12-01",
       "close": "2026-11-30",
-      "cmp": 179.8,
+      "cmp": 182.0,
       "cmpAt": "2026-12-17",
       "gmp": 1,
       "gmpSources": {
@@ -191,7 +191,7 @@
     {
       "allot": "2026-12-10",
       "close": "2026-12-09",
-      "cmp": 149.87,
+      "cmp": 148.32,
       "cmpAt": "2026-12-17",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -249,7 +249,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 32.22,
+      "cmp": 30.19,
       "cmpAt": "2026-12-17",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -288,7 +288,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 489.45,
+      "cmp": 487.75,
       "cmpAt": "2026-12-17",
       "gmp": 13,
       "gmpPreList": 13,
@@ -364,13 +364,19 @@
         "shareholder": 57.05,
         "snii": 57.05
       },
-      "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/"
+      "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/",
+      "symbol": "LALBABA.NS",
+      "priceSource": "Yahoo Finance (LALBABA.NS)",
+      "listPrice": 530.05,
+      "cmp": 542.7,
+      "cmpAt": "2026-12-17",
+      "gmpPreList": 102
     },
     {
       "allot": "2026-11-25",
       "close": "2026-11-23",
-      "cmp": 130.95,
-      "cmpAt": "2026-12-15",
+      "cmp": 130.7,
+      "cmpAt": "2026-12-17",
       "gmp": 0.4,
       "gmpSources": {
         "Nifty Trader": 0.4
@@ -405,7 +411,7 @@
     {
       "allot": "2026-12-04",
       "close": "2026-12-03",
-      "cmp": 144.5,
+      "cmp": 152.0,
       "cmpAt": "2026-12-17",
       "gmp": 12,
       "gmpPreList": 12,
@@ -424,7 +430,7 @@
       "note": "Listing day. Listing price not captured in this snapshot.",
       "open": "2026-12-01",
       "perf": {
-        "w1": -15.99
+        "w1": -11.63
       },
       "priceSource": "Yahoo Finance (MATANGI.NS)",
       "size": 125.16,
@@ -481,7 +487,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 218.11,
+      "cmp": 220.9,
       "cmpAt": "2026-12-17",
       "gmp": 8,
       "gmpPreList": 8,
@@ -518,7 +524,7 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 80.5,
+      "cmp": 80.11,
       "cmpAt": "2026-12-17",
       "gmp": 10,
       "gmpPreList": 10,
@@ -536,7 +542,7 @@
       "name": "Monomark Engineering (India)",
       "open": "2026-12-02",
       "perf": {
-        "w1": 23.85
+        "w1": 23.25
       },
       "priceSource": "Yahoo Finance (MONOMARK.NS)",
       "size": 175.5,
@@ -675,7 +681,13 @@
         "shareholder": 1.22,
         "snii": 1.22
       },
-      "url": "https://ipowatch.in/social-worth-technologies-ipo-details/"
+      "url": "https://ipowatch.in/social-worth-technologies-ipo-details/",
+      "symbol": "FIBE.NS",
+      "priceSource": "Yahoo Finance (FIBE.NS)",
+      "listPrice": 177.95,
+      "cmp": 180.92,
+      "cmpAt": "2026-12-17",
+      "gmpPreList": 1.5
     },
     {
       "close": "2026-12-24",
@@ -725,7 +737,7 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 91.33,
+      "cmp": 91.03,
       "cmpAt": "2026-12-17",
       "gmp": 0,
       "gmpPreList": 0,
@@ -743,7 +755,7 @@
       "name": "Swara Baby Products",
       "open": "2026-12-02",
       "perf": {
-        "w1": -17.72
+        "w1": -17.99
       },
       "priceSource": "Yahoo Finance (SWARA.NS)",
       "size": 799.88,
@@ -764,7 +776,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 776.85,
+      "cmp": 779.7,
       "cmpAt": "2026-12-17",
       "gmp": 13,
       "gmpPreList": 13,
@@ -816,7 +828,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 142.31,
+      "cmp": 141.64,
       "cmpAt": "2026-12-17",
       "gmp": 0,
       "gmpPreList": 0,
@@ -868,7 +880,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 315.95,
+      "cmp": 305.1,
       "cmpAt": "2026-12-17",
       "gmp": 0,
       "gmpPreList": 0,

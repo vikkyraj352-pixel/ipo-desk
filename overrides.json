@@ -43,5 +43,11 @@
   },
   "veritasfinance": {
     "symbol": "VERITASFIN.NS"
+  },
+  "lalbabaengineering": {
+    "symbol": "LALBABA.NS"
+  },
+  "socialworthtechnologies": {
+    "symbol": "FIBE.NS"
   }
 }
