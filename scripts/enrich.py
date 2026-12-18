@@ -15,13 +15,18 @@ import urllib.request
 
 from bs4 import BeautifulSoup
 
+try:
+    from overview_fetch import fetch_overview_once
+except ImportError:
+    fetch_overview_once = None
+
 UA = "IPODeskBot/1.0 (personal IPO tracker; low-frequency, respects robots.txt)"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 MAX_PAGES_PER_RUN = 6
 PAUSE_SECONDS = 2.0
 LIVE_REFRESH_MIN = 55          # subscription changes while bidding, so re-read open / awaiting issues hourly
 STATIC_REFRESH_HOURS = 24      # financials rarely change; re-read once a day while the issue is active
-SECTIONS = ("financials", "valuation", "offer", "registrar", "leadManagers", "subs", "business", "prosCons")
+SECTIONS = ("financials", "valuation", "offer", "registrar", "leadManagers", "subs", "business", "prosCons", "overview")
 
 
 def to_num(text):
@@ -431,6 +436,28 @@ def refresh_enrichment(prev, recs, now, fetch=http_get, allowed=lambda url: True
             status.append({"name": name, "ok": True, "count": len(got), "parsed": sorted(got)})
         except Exception as e:  # noqa: BLE001
             status.append({"name": name, "ok": False, "count": 0, "error": f"{type(e).__name__}: {e}"[:160]})
+
+    # Fetch company overview ONCE per IPO via overview_fetch.py (if available)
+    if fetch_overview_once is not None:
+        ov_done = 0
+        for r in recs:
+            cur_entry = enriched.get(r["id"]) or {}
+            existing_ov = cur_entry.get("overview")
+            if existing_ov and existing_ov.get("coreBusiness"):
+                continue  # Already cached once; skip
+            if ov_done >= MAX_PAGES_PER_RUN:
+                break
+            ov_done += 1
+            try:
+                ov = fetch_overview_once(r["name"], existing_ov)
+                if ov:
+                    cur_entry["overview"] = ov
+                    cur_entry.setdefault("fetchedAt", now.isoformat(timespec="seconds"))
+                    enriched[r["id"]] = cur_entry
+                    status.append({"name": f"Overview: {r['name'][:40]}", "ok": True, "count": 1})
+            except Exception as e:  # noqa: BLE001
+                status.append({"name": f"Overview: {r['name'][:40]}", "ok": False, "count": 0, "error": f"{type(e).__name__}: {e}"[:160]})
+
     for r in recs:
         e = enriched.get(r["id"])
         if not e:
@@ -446,6 +473,10 @@ def refresh_enrichment(prev, recs, now, fetch=http_get, allowed=lambda url: True
         if r.get("sub") is None and subs.get("total") is not None:
             p["sub"] = subs["total"]
             p["subNote"] = "Category figures from the IPO Watch details page (third-party)"
+        ov = e.get("overview") or {}
+        for k in ("founded", "founders", "coreBusiness", "overviewSource"):
+            if ov.get(k) and not r.get(k):
+                p[k] = ov[k]
         if p:
             patches[r["id"]] = p
     keep = {r["id"] for r in recs}
