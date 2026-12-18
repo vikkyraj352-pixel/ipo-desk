@@ -26,7 +26,7 @@
   "crystalcropprotection": {
     "allot": "2026-11-23",
     "close": "2026-11-20",
-    "cmp": 225.05,
+    "cmp": 225.15,
     "cmpAt": "2026-12-18",
     "gmp": 16.5,
     "gmpPreList": 16.5,
@@ -63,7 +63,7 @@
   "encubeethicals": {
     "allot": "2026-12-08",
     "close": "2026-12-07",
-    "cmp": 990.9,
+    "cmp": 990.1,
     "cmpAt": "2026-12-18",
     "gmp": 229,
     "gmpPreList": 229,
@@ -82,7 +82,7 @@
     "name": "Encube Ethicals",
     "open": "2026-12-03",
     "perf": {
-      "w1": 50.82
+      "w1": 50.7
     },
     "priceSource": "Yahoo Finance (ENCUBE.NS)",
     "size": 2830.79,
@@ -103,7 +103,7 @@
   "foodlinkfbholdings": {
     "allot": "2026-12-01",
     "close": "2026-11-30",
-    "cmp": 190.13,
+    "cmp": 190.02,
     "cmpAt": "2026-12-18",
     "gmp": 1,
     "gmpPreList": 1,
@@ -134,7 +134,7 @@
   "gujaratvictoryforging": {
     "allot": "2026-12-10",
     "close": "2026-12-07",
-    "cmp": 164.24,
+    "cmp": 164.1,
     "cmpAt": "2026-12-18",
     "gmp": 0.5,
     "gmpPreList": 0.5,
@@ -169,7 +169,7 @@
   "incredholdings": {
     "allot": "2026-12-14",
     "close": "2026-12-09",
-    "cmp": 29.22,
+    "cmp": 29.0,
     "cmpAt": "2026-12-18",
     "gmp": 0.5,
     "gmpPreList": 0.5,
@@ -208,7 +208,7 @@
   "integrismedtech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 484.5,
+    "cmp": 483.0,
     "cmpAt": "2026-12-18",
     "gmp": 13,
     "gmpPreList": 13,
@@ -227,7 +227,7 @@
     "name": "Integris Medtech",
     "open": "2026-12-04",
     "perf": {
-      "w1": 2.43
+      "w1": 2.11
     },
     "priceSource": "Yahoo Finance (INTEGRIS.NS)",
     "size": 1112.6,
@@ -247,7 +247,7 @@
   "lalbabaengineering": {
     "allot": "2026-12-15",
     "close": "2026-12-10",
-    "cmp": 516.0,
+    "cmp": 513.75,
     "cmpAt": "2026-12-18",
     "gmp": 102,
     "gmpPreList": 102,
@@ -284,7 +284,7 @@
   "mahanadicoalfields": {
     "allot": "2026-11-25",
     "close": "2026-11-23",
-    "cmp": 134.75,
+    "cmp": 134.65,
     "cmpAt": "2026-12-18",
     "gmp": 0.4,
     "gmpPreList": 0.4,
@@ -360,7 +360,7 @@
   "mehtahitechindustries": {
     "allot": "2026-12-11",
     "close": "2026-12-08",
-    "cmp": 244,
+    "cmp": 244.1,
     "cmpAt": "2026-12-18",
     "gmp": 24,
     "gmpPreList": 24,
@@ -397,7 +397,7 @@
   "milestonegears": {
     "allot": "2026-12-11",
     "close": "2026-12-08",
-    "cmp": 232.14,
+    "cmp": 229.05,
     "cmpAt": "2026-12-18",
     "gmp": 8,
     "gmpPreList": 8,
@@ -434,7 +434,7 @@
   "monomarkengineering": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
-    "cmp": 82.35,
+    "cmp": 82.36,
     "cmpAt": "2026-12-18",
     "gmp": 10,
     "gmpPreList": 10,
@@ -452,7 +452,7 @@
     "name": "Monomark Engineering (India)",
     "open": "2026-12-02",
     "perf": {
-      "w1": 26.69
+      "w1": 26.71
     },
     "priceSource": "Yahoo Finance (MONOMARK.NS)",
     "size": 175.5,
@@ -472,7 +472,7 @@
   "socialworthtechnologies": {
     "allot": "2026-12-15",
     "close": "2026-12-10",
-    "cmp": 192.05,
+    "cmp": 192.4,
     "cmpAt": "2026-12-18",
     "gmp": 1.5,
     "gmpPreList": 1.5,
@@ -509,7 +509,7 @@
   "swarababyproducts": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
-    "cmp": 88.52,
+    "cmp": 88.28,
     "cmpAt": "2026-12-18",
     "gmp": 0,
     "gmpPreList": 0,
@@ -527,7 +527,7 @@
     "name": "Swara Baby Products",
     "open": "2026-12-02",
     "perf": {
-      "w1": -20.25
+      "w1": -20.47
     },
     "priceSource": "Yahoo Finance (SWARA.NS)",
     "size": 799.88,
@@ -548,7 +548,7 @@
   "tmctransformers": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 780.15,
+    "cmp": 776.45,
     "cmpAt": "2026-12-18",
     "gmp": 13,
     "gmpPreList": 13,
@@ -567,7 +567,7 @@
     "name": "TMC Transformers (India)",
     "open": "2026-12-04",
     "perf": {
-      "w1": 21.52
+      "w1": 20.94
     },
     "priceSource": "Yahoo Finance (TMCINDIA.NS)",
     "size": 550,
@@ -588,7 +588,7 @@
   "travelstacktech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 159.99,
+    "cmp": 160.0,
     "cmpAt": "2026-12-18",
     "gmp": 0,
     "gmpPreList": 0,
@@ -607,7 +607,7 @@
     "name": "Travelstack Tech",
     "open": "2026-12-04",
     "perf": {
-      "w1": -8.58
+      "w1": -8.57
     },
     "priceSource": "Yahoo Finance (TRAVELPLUS.NS)",
     "size": 662.65,
@@ -627,7 +627,7 @@
   "veritasfinance": {
     "allot": "2026-12-14",
     "close": "2026-12-09",
-    "cmp": 307.0,
+    "cmp": 307,
     "cmpAt": "2026-12-18",
     "gmp": 0,
     "gmpPreList": 0,
