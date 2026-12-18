@@ -61,7 +61,13 @@
         "shareholder": 117.88,
         "snii": 117.88
       },
-      "url": "https://ipowatch.in/atomberg-technologies-ipo-details/"
+      "url": "https://ipowatch.in/atomberg-technologies-ipo-details/",
+      "symbol": "ATOMBERG.NS",
+      "priceSource": "Yahoo Finance (ATOMBERG.NS)",
+      "listPrice": 0.0,
+      "cmp": 127.0,
+      "cmpAt": "2026-12-18",
+      "gmpPreList": 56
     },
     {
       "allot": "2026-12-22",
@@ -85,8 +91,8 @@
     {
       "allot": "2026-11-23",
       "close": "2026-11-20",
-      "cmp": 222.05,
-      "cmpAt": "2026-12-17",
+      "cmp": 226.0,
+      "cmpAt": "2026-12-18",
       "gmp": 16.5,
       "gmpSources": {
         "Nifty Trader": 16.5
@@ -121,8 +127,8 @@
     {
       "allot": "2026-12-08",
       "close": "2026-12-07",
-      "cmp": 991.9,
-      "cmpAt": "2026-12-17",
+      "cmp": 996.05,
+      "cmpAt": "2026-12-18",
       "gmp": 229,
       "gmpPreList": 229,
       "gmpSources": {
@@ -134,7 +140,7 @@
       "id": "encubeethicals",
       "lastSeen": "2026-12-17",
       "list": "2026-12-10",
-      "listPrice": 924.0,
+      "listPrice": 1000.05,
       "lot": 22,
       "low": 625,
       "name": "Encube Ethicals",
@@ -155,14 +161,14 @@
       "symbol": "ENCUBE.NS",
       "url": "https://ipowatch.in/encube-ethicals-ipo-details/",
       "perf": {
-        "w1": 50.97
+        "w1": 51.61
       }
     },
     {
       "allot": "2026-12-01",
       "close": "2026-11-30",
-      "cmp": 181.0,
-      "cmpAt": "2026-12-17",
+      "cmp": 185.51,
+      "cmpAt": "2026-12-18",
       "gmp": 1,
       "gmpSources": {
         "Nifty Trader": 1
@@ -191,8 +197,8 @@
     {
       "allot": "2026-12-10",
       "close": "2026-12-09",
-      "cmp": 163.59,
-      "cmpAt": "2026-12-17",
+      "cmp": 166.89,
+      "cmpAt": "2026-12-18",
       "gmp": 0.5,
       "gmpPreList": 0.5,
       "gmpSources": {
@@ -203,7 +209,7 @@
       "id": "gujaratvictoryforging",
       "lastSeen": "2026-12-17",
       "list": "2026-12-14",
-      "listPrice": 147.48,
+      "listPrice": 168.2,
       "lot": 98,
       "low": 152,
       "name": "Gujarat Victory Forging",
@@ -249,8 +255,8 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 29.21,
-      "cmpAt": "2026-12-17",
+      "cmp": 29.3,
+      "cmpAt": "2026-12-18",
       "gmp": 0.5,
       "gmpPreList": 0.5,
       "gmpSources": {
@@ -288,8 +294,8 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 486.85,
-      "cmpAt": "2026-12-17",
+      "cmp": 494.5,
+      "cmpAt": "2026-12-18",
       "gmp": 13,
       "gmpPreList": 13,
       "gmpSources": {
@@ -301,7 +307,7 @@
       "id": "integrismedtech",
       "lastSeen": "2026-12-17",
       "list": "2026-12-11",
-      "listPrice": 494.0,
+      "listPrice": 492.0,
       "lot": 31,
       "low": 450,
       "name": "Integris Medtech",
@@ -319,7 +325,10 @@
         "snii": 3.12
       },
       "symbol": "INTEGRIS.NS",
-      "url": "https://ipowatch.in/integris-medtech-ipo-details/"
+      "url": "https://ipowatch.in/integris-medtech-ipo-details/",
+      "perf": {
+        "w1": 4.55
+      }
     },
     {
       "close": "2026-12-24",
@@ -369,16 +378,16 @@
       "url": "https://ipowatch.in/lalbaba-engineering-ipo-details/",
       "symbol": "LALBABA.NS",
       "priceSource": "Yahoo Finance (LALBABA.NS)",
-      "listPrice": 530.05,
-      "cmp": 539.75,
-      "cmpAt": "2026-12-17",
+      "listPrice": 529.9,
+      "cmp": 523.85,
+      "cmpAt": "2026-12-18",
       "gmpPreList": 102
     },
     {
       "allot": "2026-11-25",
       "close": "2026-11-23",
-      "cmp": 130.6,
-      "cmpAt": "2026-12-17",
+      "cmp": 132.3,
+      "cmpAt": "2026-12-18",
       "gmp": 0.4,
       "gmpSources": {
         "Nifty Trader": 0.4
@@ -413,8 +422,8 @@
     {
       "allot": "2026-12-04",
       "close": "2026-12-03",
-      "cmp": 153.95,
-      "cmpAt": "2026-12-17",
+      "cmp": 149.4,
+      "cmpAt": "2026-12-18",
       "gmp": 12,
       "gmpPreList": 12,
       "gmpSources": {
@@ -425,14 +434,14 @@
       "id": "matangirubber",
       "lastSeen": "2026-12-17",
       "list": "2026-12-08",
-      "listPrice": 139.42,
+      "listPrice": 149.9,
       "lot": 87,
       "low": 163,
       "name": "Matangi Rubber",
       "note": "Listing day. Listing price not captured in this snapshot.",
       "open": "2026-12-01",
       "perf": {
-        "w1": -10.49
+        "w1": -13.14
       },
       "priceSource": "Yahoo Finance (MATANGI.NS)",
       "size": 125.16,
@@ -452,8 +461,8 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 250.61,
-      "cmpAt": "2026-12-17",
+      "cmp": 243.0,
+      "cmpAt": "2026-12-18",
       "gmp": 24,
       "gmpPreList": 24,
       "gmpSources": {
@@ -466,7 +475,7 @@
       "id": "mehtahitechindustries",
       "lastSeen": "2026-12-17",
       "list": "2026-12-15",
-      "listPrice": 250.5,
+      "listPrice": 245.0,
       "lot": 60,
       "low": 240,
       "name": "Mehta Hitech Industries",
@@ -489,8 +498,8 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 227.37,
-      "cmpAt": "2026-12-17",
+      "cmp": 226.0,
+      "cmpAt": "2026-12-18",
       "gmp": 8,
       "gmpPreList": 8,
       "gmpSources": {
@@ -503,7 +512,7 @@
       "id": "milestonegears",
       "lastSeen": "2026-12-17",
       "list": "2026-12-15",
-      "listPrice": 222.0,
+      "listPrice": 227.4,
       "lot": 67,
       "low": 222,
       "name": "Milestone Gears",
@@ -526,8 +535,8 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 81.09,
-      "cmpAt": "2026-12-17",
+      "cmp": 82.25,
+      "cmpAt": "2026-12-18",
       "gmp": 10,
       "gmpPreList": 10,
       "gmpSources": {
@@ -538,13 +547,13 @@
       "id": "monomarkengineering",
       "lastSeen": "2026-12-17",
       "list": "2026-12-09",
-      "listPrice": 80.88,
+      "listPrice": 82.0,
       "lot": 225,
       "low": 60,
       "name": "Monomark Engineering (India)",
       "open": "2026-12-02",
       "perf": {
-        "w1": 24.75
+        "w1": 26.54
       },
       "priceSource": "Yahoo Finance (MONOMARK.NS)",
       "size": 175.5,
@@ -686,9 +695,9 @@
       "url": "https://ipowatch.in/social-worth-technologies-ipo-details/",
       "symbol": "FIBE.NS",
       "priceSource": "Yahoo Finance (FIBE.NS)",
-      "listPrice": 177.95,
-      "cmp": 193.24,
-      "cmpAt": "2026-12-17",
+      "listPrice": 196.0,
+      "cmp": 190.96,
+      "cmpAt": "2026-12-18",
       "gmpPreList": 1.5
     },
     {
@@ -740,8 +749,8 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 91.08,
-      "cmpAt": "2026-12-17",
+      "cmp": 90.3,
+      "cmpAt": "2026-12-18",
       "gmp": 0,
       "gmpPreList": 0,
       "gmpSources": {
@@ -752,13 +761,13 @@
       "id": "swarababyproducts",
       "lastSeen": "2026-12-17",
       "list": "2026-12-09",
-      "listPrice": 91.0,
+      "listPrice": 91.08,
       "lot": 135,
       "low": 105,
       "name": "Swara Baby Products",
       "open": "2026-12-02",
       "perf": {
-        "w1": -17.95
+        "w1": -18.65
       },
       "priceSource": "Yahoo Finance (SWARA.NS)",
       "size": 799.88,
@@ -779,8 +788,8 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 786.2,
-      "cmpAt": "2026-12-17",
+      "cmp": 787.0,
+      "cmpAt": "2026-12-18",
       "gmp": 13,
       "gmpPreList": 13,
       "gmpSources": {
@@ -811,7 +820,10 @@
         "snii": 4.87
       },
       "symbol": "TMCINDIA.NS",
-      "url": "https://ipowatch.in/tmc-transformers-ipo-details/"
+      "url": "https://ipowatch.in/tmc-transformers-ipo-details/",
+      "perf": {
+        "w1": 22.59
+      }
     },
     {
       "close": "2026-12-23",
@@ -831,8 +843,8 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 158.03,
-      "cmpAt": "2026-12-17",
+      "cmp": 157.0,
+      "cmpAt": "2026-12-18",
       "gmp": 0,
       "gmpPreList": 0,
       "gmpSources": {
@@ -844,7 +856,7 @@
       "id": "travelstacktech",
       "lastSeen": "2026-12-17",
       "list": "2026-12-11",
-      "listPrice": 144.5,
+      "listPrice": 157.56,
       "lot": 85,
       "low": 166,
       "name": "Travelstack Tech",
@@ -862,7 +874,10 @@
         "snii": 0.18
       },
       "symbol": "TRAVELPLUS.NS",
-      "url": "https://ipowatch.in/travelstack-tech-ipo-details/"
+      "url": "https://ipowatch.in/travelstack-tech-ipo-details/",
+      "perf": {
+        "w1": -10.29
+      }
     },
     {
       "close": "2026-12-21",
@@ -883,8 +898,8 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 311.0,
-      "cmpAt": "2026-12-17",
+      "cmp": 309.6,
+      "cmpAt": "2026-12-18",
       "gmp": 0,
       "gmpPreList": 0,
       "gmpSources": {
@@ -897,7 +912,7 @@
       "id": "veritasfinance",
       "lastSeen": "2026-12-17",
       "list": "2026-12-16",
-      "listPrice": 316.0,
+      "listPrice": 310.0,
       "lot": 42,
       "low": 351,
       "name": "Veritas Finance",
