@@ -26,7 +26,7 @@
   "crystalcropprotection": {
     "allot": "2026-11-23",
     "close": "2026-11-20",
-    "cmp": 224.95,
+    "cmp": 224.65,
     "cmpAt": "2026-12-18",
     "gmp": 16.5,
     "gmpPreList": 16.5,
@@ -63,7 +63,7 @@
   "encubeethicals": {
     "allot": "2026-12-08",
     "close": "2026-12-07",
-    "cmp": 995.0,
+    "cmp": 991.0,
     "cmpAt": "2026-12-18",
     "gmp": 229,
     "gmpPreList": 229,
@@ -97,13 +97,13 @@
     "symbol": "ENCUBE.NS",
     "url": "https://ipowatch.in/encube-ethicals-ipo-details/",
     "perf": {
-      "w1": 51.45
+      "w1": 50.84
     }
   },
   "foodlinkfbholdings": {
     "allot": "2026-12-01",
     "close": "2026-11-30",
-    "cmp": 188.5,
+    "cmp": 189.85,
     "cmpAt": "2026-12-18",
     "gmp": 1,
     "gmpPreList": 1,
@@ -134,7 +134,7 @@
   "gujaratvictoryforging": {
     "allot": "2026-12-10",
     "close": "2026-12-09",
-    "cmp": 163.78,
+    "cmp": 163.66,
     "cmpAt": "2026-12-18",
     "gmp": 0.5,
     "gmpPreList": 0.5,
@@ -169,7 +169,7 @@
   "incredholdings": {
     "allot": "2026-12-14",
     "close": "2026-12-11",
-    "cmp": 29.54,
+    "cmp": 29.69,
     "cmpAt": "2026-12-18",
     "gmp": 0.5,
     "gmpPreList": 0.5,
@@ -208,7 +208,7 @@
   "integrismedtech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 483.15,
+    "cmp": 490.1,
     "cmpAt": "2026-12-18",
     "gmp": 13,
     "gmpPreList": 13,
@@ -241,13 +241,13 @@
     "symbol": "INTEGRIS.NS",
     "url": "https://ipowatch.in/integris-medtech-ipo-details/",
     "perf": {
-      "w1": 2.15
+      "w1": 3.62
     }
   },
   "mahanadicoalfields": {
     "allot": "2026-11-25",
     "close": "2026-11-23",
-    "cmp": 134.5,
+    "cmp": 134.15,
     "cmpAt": "2026-12-18",
     "gmp": 0.4,
     "gmpPreList": 0.4,
@@ -284,7 +284,7 @@
   "matangirubber": {
     "allot": "2026-12-04",
     "close": "2026-12-03",
-    "cmp": 146.45,
+    "cmp": 146.26,
     "cmpAt": "2026-12-18",
     "gmp": 12,
     "gmpPreList": 12,
@@ -303,7 +303,7 @@
     "note": "Listing day. Listing price not captured in this snapshot.",
     "open": "2026-12-01",
     "perf": {
-      "w1": -14.85
+      "w1": -14.97
     },
     "priceSource": "Yahoo Finance (MATANGI.NS)",
     "size": 125.16,
@@ -323,7 +323,7 @@
   "mehtahitechindustries": {
     "allot": "2026-12-11",
     "close": "2026-12-10",
-    "cmp": 243.0,
+    "cmp": 243.99,
     "cmpAt": "2026-12-18",
     "gmp": 24,
     "gmpPreList": 24,
@@ -360,7 +360,7 @@
   "milestonegears": {
     "allot": "2026-12-11",
     "close": "2026-12-10",
-    "cmp": 223.0,
+    "cmp": 222.79,
     "cmpAt": "2026-12-18",
     "gmp": 8,
     "gmpPreList": 8,
@@ -397,7 +397,7 @@
   "monomarkengineering": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
-    "cmp": 82.5,
+    "cmp": 82.13,
     "cmpAt": "2026-12-18",
     "gmp": 10,
     "gmpPreList": 10,
@@ -415,7 +415,7 @@
     "name": "Monomark Engineering (India)",
     "open": "2026-12-02",
     "perf": {
-      "w1": 26.92
+      "w1": 26.35
     },
     "priceSource": "Yahoo Finance (MONOMARK.NS)",
     "size": 175.5,
@@ -435,7 +435,7 @@
   "swarababyproducts": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
-    "cmp": 88.25,
+    "cmp": 88.7,
     "cmpAt": "2026-12-18",
     "gmp": 0,
     "gmpPreList": 0,
@@ -453,7 +453,7 @@
     "name": "Swara Baby Products",
     "open": "2026-12-02",
     "perf": {
-      "w1": -20.5
+      "w1": -20.09
     },
     "priceSource": "Yahoo Finance (SWARA.NS)",
     "size": 799.88,
@@ -474,7 +474,7 @@
   "tmctransformers": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 789.0,
+    "cmp": 784.0,
     "cmpAt": "2026-12-18",
     "gmp": 13,
     "gmpPreList": 13,
@@ -508,13 +508,13 @@
     "symbol": "TMCINDIA.NS",
     "url": "https://ipowatch.in/tmc-transformers-ipo-details/",
     "perf": {
-      "w1": 22.9
+      "w1": 22.12
     }
   },
   "travelstacktech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 160.04,
+    "cmp": 160.34,
     "cmpAt": "2026-12-18",
     "gmp": 0,
     "gmpPreList": 0,
@@ -547,13 +547,13 @@
     "symbol": "TRAVELPLUS.NS",
     "url": "https://ipowatch.in/travelstack-tech-ipo-details/",
     "perf": {
-      "w1": -8.55
+      "w1": -8.38
     }
   },
   "veritasfinance": {
     "allot": "2026-12-14",
     "close": "2026-12-11",
-    "cmp": 305.25,
+    "cmp": 306.25,
     "cmpAt": "2026-12-18",
     "gmp": 0,
     "gmpPreList": 0,
