@@ -1562,6 +1562,18 @@
      "shareholder": 6.4,
      "snii": 6.28
     }
+   ],
+   [
+    "2026-12-18T14:08+05:30",
+    1.99,
+    {
+     "bnii": 3.1,
+     "nii": 6.61,
+     "qib": 0,
+     "retail": 2.15,
+     "shareholder": 6.61,
+     "snii": 6.61
+    }
    ]
   ],
   "applcontainers": [
@@ -1599,6 +1611,18 @@
      "retail": 0.83,
      "shareholder": 0.78,
      "snii": 0.77
+    }
+   ],
+   [
+    "2026-12-18T14:08+05:30",
+    3.58,
+    {
+     "bnii": 0.34,
+     "nii": 0.78,
+     "qib": 10.71,
+     "retail": 0.84,
+     "shareholder": 0.78,
+     "snii": 0.78
     }
    ]
   ],
@@ -1847,6 +1871,18 @@
      "retail": 1.72,
      "shareholder": 4.43,
      "snii": 4.39
+    }
+   ],
+   [
+    "2026-12-18T14:08+05:30",
+    1.74,
+    {
+     "bnii": 3.39,
+     "nii": 4.5,
+     "qib": 0.23,
+     "retail": 1.74,
+     "shareholder": 4.5,
+     "snii": 4.5
     }
    ]
   ],
@@ -2669,6 +2705,18 @@
      "shareholder": 7.16,
      "snii": 7.04
     }
+   ],
+   [
+    "2026-12-18T14:08+05:30",
+    4.4,
+    {
+     "bnii": 9.11,
+     "nii": 7.41,
+     "qib": 1.69,
+     "retail": 4.18,
+     "shareholder": 7.41,
+     "snii": 7.41
+    }
    ]
   ],
   "socialworthtechnologies": [
@@ -2985,6 +3033,19 @@
      "shareholder": 0.74,
      "snii": 0.72
     }
+   ],
+   [
+    "2026-12-18T14:08+05:30",
+    1.16,
+    {
+     "bnii": 0.56,
+     "employee": 1.12,
+     "nii": 0.77,
+     "qib": 2.75,
+     "retail": 0.49,
+     "shareholder": 0.77,
+     "snii": 0.77
+    }
    ]
   ],
   "swarababyproducts": [
@@ -3102,6 +3163,18 @@
      "shareholder": 0.44,
      "snii": 0.43
     }
+   ],
+   [
+    "2026-12-18T14:08+05:30",
+    1.3,
+    {
+     "bnii": 2.11,
+     "nii": 0.45,
+     "qib": 2.76,
+     "retail": 0.36,
+     "shareholder": 0.45,
+     "snii": 0.45
+    }
    ]
   ],
   "veritasfinance": [
@@ -3179,5 +3252,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-18T13:54:49+05:30"
+ "updatedAt": "2026-12-18T14:08:14+05:30"
 }
