@@ -34,6 +34,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt
+          pip install -U ddgs
           python -m playwright install --with-deps chromium
 
       - name: Run tests
