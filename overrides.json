@@ -1,59 +1,53 @@
 {
-  "crystalcropprotection": {
-    "symbol": "CRYSTALCP.BO"
+  "anjalilabtech": {
+    "open": "2026-12-18",
+    "close": "2026-12-22",
+    "allot": "2026-12-23",
+    "list": "2026-12-28",
+    "size": 1100
   },
-  "encubeethicals": {
-    "symbol": "ENCUBE.NS"
+  "ndrinvittrust": {
+    "open": "2026-12-18",
+    "close": "2026-12-22"
   },
-  "foodlinkfbholdings": {
-    "symbol": "FOODLINK.NS"
+  "carlsbergindia": {
+    "open": "2026-12-17",
+    "close": "2026-12-21"
   },
-  "gujaratvictoryforging": {
-    "symbol": "GUJVICTORY.NS"
+  "ujinpharma": {
+    "open": "2026-12-17",
+    "close": "2026-12-21"
   },
-  "integrismedtech": {
-    "symbol": "INTEGRIS.NS"
+  "hotelpolotowers": {
+    "open": "2026-12-17",
+    "close": "2026-12-21"
   },
-  "mahanadicoalfields": {
-    "symbol": "MAHACOAL.BO"
+  "applcontainers": {
+    "open": "2026-12-17",
+    "close": "2026-12-21"
   },
-  "matangirubber": {
-    "symbol": "MATANGI.NS"
+  "svatantramicrofin": {
+    "open": "2026-12-16",
+    "close": "2026-12-18"
   },
-  "monomarkengineering": {
-    "symbol": "MONOMARK.NS"
+  "sillvertonindustries": {
+    "open": "2026-12-16",
+    "close": "2026-12-18"
   },
-  "swarababyproducts": {
-    "symbol": "SWARA.NS"
+  "sagardefenceengineering": {
+    "open": "2026-12-22",
+    "close": "2026-12-24"
   },
-  "tmctransformers": {
-    "symbol": "TMCINDIA.NS"
+  "krishnabuildspace": {
+    "open": "2026-12-22",
+    "close": "2026-12-24"
   },
-  "travelstacktech": {
-    "symbol": "TRAVELPLUS.NS"
+  "supreetchemicals": {
+    "open": "2026-12-22",
+    "close": "2026-12-24"
   },
-  "mehtahitechindustries": {
-    "symbol": "MEHTAHITEC.NS"
-  },
-  "milestonegears": {
-    "symbol": "MILEGEARS.NS"
-  },
-  "incredholdings": {
-    "symbol": "INCREDIBLE.NS"
-  },
-  "veritasfinance": {
-    "symbol": "VERITASFIN.NS"
-  },
-  "lalbabaengineering": {
-    "symbol": "LALBABA.NS"
-  },
-  "socialworthtechnologies": {
-    "symbol": "FIBE.NS"
-  },
-  "atombergtechnologies": {
-    "symbol": "ATOMBERG.NS"
-  },
-  "oravelstays": {
-    "symbol": "PRISMOYO.NS"
+  "translinetechnologies": {
+    "open": "2026-12-28",
+    "close": "2026-12-30"
   }
 }
