@@ -47,7 +47,7 @@
   --radius-sm: 9px;
 }
 
-* { box-sizing: border-box; }
+- { box-sizing: border-box; }
 html { background: var(--bg); scroll-behavior: smooth; }
 body {
   margin: 0;
@@ -333,10 +333,10 @@ h1 span { color: var(--accent); }
 .list { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
 .head, .row-main {
   display: grid;
-  gap: 12px;
+  gap: 10px;
   align-items: center;
-  padding: 14px 20px;
-  grid-template-columns: minmax(0, 1.85fr) minmax(0, .95fr) minmax(0, 1.35fr) minmax(0, 1.05fr) minmax(0, 1.15fr) minmax(0, .68fr) minmax(0, .68fr) minmax(0, .85fr) minmax(0, .95fr);
+  padding: 14px 18px;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, .9fr) minmax(0, 1.25fr) minmax(0, .95fr) minmax(0, .95fr) minmax(0, 1.05fr) minmax(0, .62fr) minmax(0, .62fr) minmax(0, .75fr) minmax(0, .88fr);
 }
 .head {
   background: var(--bg2);
@@ -593,6 +593,15 @@ h1 span { color: var(--accent); }
   background: var(--accent-soft);
   color: var(--accent);
 }
+.biz-brief-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.biz-brief-meta b { color: var(--fg); font-weight: 600; }
 .biz-brief-txt {
   margin: 0;
   color: var(--fg);
@@ -847,10 +856,19 @@ function normalize(r) {
   const q = Object.values(src).filter((v) => typeof v === 'number');
   const e = (ENRICH && ENRICH[r.id]) || {};
   const off = (e && e.offer) || {};
+  const ov = (e && e.overview) || {};
+  const lp = r.listPrice ?? r.listingPrice ?? null;
+  const high = r.high ?? off.high ?? e.high ?? null;
+  let lGain = typeof r.listingGain === 'number' ? r.listingGain : null;
+  let lGainPct = typeof r.listingGainPct === 'number' ? r.listingGainPct : null;
+  if (lGain == null && typeof lp === 'number' && typeof high === 'number' && high > 0) {
+    lGain = Math.round((lp - high) * 100) / 100;
+    lGainPct = Math.round(((lp - high) / high) * 10000) / 100;
+  }
   return {
     ...r,
     low: r.low ?? off.low ?? e.low ?? null,
-    high: r.high ?? off.high ?? e.high ?? null,
+    high,
     lot: r.lot ?? off.lot ?? e.lot ?? null,
     size: r.size ?? off.size ?? e.size ?? null,
     registrar: r.registrar || off.registrar || e.registrar || null,
@@ -858,6 +876,14 @@ function normalize(r) {
     close: r.close || off.close || e.close || null,
     allot: r.allot || off.allot || e.allot || null,
     list: r.list || off.list || e.list || null,
+    listPrice: lp,
+    listingPrice: lp,
+    listingGain: lGain,
+    listingGainPct: lGainPct,
+    founded: r.founded || ov.founded || null,
+    founders: r.founders || ov.founders || null,
+    coreBusiness: r.coreBusiness || ov.coreBusiness || null,
+    overviewSource: r.overviewSource || ov.overviewSource || null,
     gmpSources: src,
     gmp: typeof r.gmp === 'number' ? r.gmp : null,
     sub: typeof r.sub === 'number' ? r.sub : null,
@@ -876,14 +902,20 @@ function isClosedAt5PM(closeDate) {
   if (TODAY === closeDate && nowMinsIST() >= 17 * 60) return true;
   return false;
 }
+function isListedAt330PM(listDate) {
+  if (!listDate) return false;
+  if (TODAY > listDate) return true;
+  if (TODAY === listDate && nowMinsIST() >= 15 * 60 + 30) return true;
+  return false;
+}
 function statusOf(i) {
   if (!i.open) return 'pipeline';
   if (TODAY < i.open) return 'upcoming';
   if (i.close && !isClosedAt5PM(i.close)) return 'open';
   if (!i.close && TODAY === i.open && nowMinsIST() < 17 * 60) return 'open';
   if (!i.list || TODAY < i.list) return 'awaiting';
-  if (TODAY === i.list) return 'listing';
-  return 'listed';
+  if (isListedAt330PM(i.list)) return 'listed';
+  return 'listing';
 }
 const STATUS_TEXT = { pipeline:'Announced', open:'Open', awaiting:'Closed · awaiting listing', listing:'Listing today', listed:'Listed' };
 const RANK = { open:0, upcoming:1, pipeline:2, awaiting:3, listing:3, listed:4 };
@@ -979,7 +1011,7 @@ function tick() {
   s.className = 'sess' + (on ? ' on' : '');
   s.title = 'Regular hours Mon to Fri, 9:15 to 15:30 IST. Exchange holidays are not tracked.';
   s.innerHTML = `<i class="led"></i>${on ? 'Cash session open' : 'Cash session closed'}`;
-  if (mins === 17 * 60 && Number(p.second) === 0 && IPOS.length) {
+  if ((mins === 15 * 60 + 30 || mins === 17 * 60) && Number(p.second) === 0 && IPOS.length) {
     renderSpotlight(); renderHome(); renderSocialBuzz();
   }
 }
@@ -1033,6 +1065,14 @@ function estCell(i) {
   const p = gmpPct(i);
   return `<div class="gv">${inr2(e)}</div><div class="sub-line ${dirCls(p)}">${sgn(p)}${Math.abs(p).toFixed(2)}% vs issue</div>`;
 }
+function listingGainCell(i) {
+  if (typeof i.listingGain !== 'number' || typeof i.listingGainPct !== 'number') {
+    return `<span class="na">—</span>`;
+  }
+  const lp = num(i.listPrice);
+  return `<div class="num ${dirCls(i.listingGain)}" style="font-weight:600">${sgn(i.listingGain)}₹${trim(Math.abs(i.listingGain))}</div>
+    <div class="sub-line ${dirCls(i.listingGainPct)}">${sgn(i.listingGainPct)}${Math.abs(i.listingGainPct).toFixed(2)}%${lp != null ? ' · ' + inr2(lp) : ''}</div>`;
+}
 function subCell(i) {
   const s = i.subs && typeof i.subs === 'object' ? i.subs : {};
   if (i.sub == null && !Object.keys(s).length) return `<span class="na">—</span>`;
@@ -1069,6 +1109,7 @@ function row(i) {
       </div>
       <div class="cell" data-label="GMP">${gmpCell(i)}</div>
       <div class="cell" data-label="Est. listing">${estCell(i)}</div>
+      <div class="cell" data-label="Listing gain">${listingGainCell(i)}</div>
       <div class="cell" data-label="Subscription">${subCell(i)}</div>
       <div class="cell" data-label="Opens"><span class="num">${fmtDate(i.open)}</span></div>
       <div class="cell" data-label="Closes"><span class="num">${fmtDate(i.close)}</span></div>
@@ -1106,7 +1147,7 @@ function renderHome() {
   const sel = document.getElementById('sort');
   if (sel && sel.value !== sortBy) sel.value = sortBy;
   const items = visible();
-  const head = `<div class="head"><div>Company</div><div>Issue price</div><div>GMP</div><div>Est. listing</div><div>Sub (Q/N/R)</div><div>Opens</div><div>Closes</div><div>Move</div><div>GMP updated</div></div>`;
+  const head = `<div class="head"><div>Company</div><div>Issue price</div><div>GMP</div><div>Est. listing</div><div>Listing gain</div><div>Sub (Q/N/R)</div><div>Opens</div><div>Closes</div><div>Move</div><div>GMP updated</div></div>`;
   document.getElementById('list').innerHTML = items.length
     ? head + items.map(safeRow).join('')
     : `<div class="empty">${LOAD_ERROR ? 'No data loaded.' : filter === 'watch' ? 'Tap ☆ beside an issue to add it to your watchlist.' : 'No issues match.'}</div>`;
@@ -1175,14 +1216,19 @@ const TABS = [['overview', 'Overview'], ['gmp', 'GMP'], ['subscription', 'Subscr
 function tabOverview(i) {
   const m = minInvest(i), lad = ladder(i), subBox = overviewSubBlock(i);
   const d = D(i.id);
-  const rawBiz = (d && d.business ? String(d.business).trim() : '') || (i.note ? String(i.note).trim() : '');
+  const rawBiz = (d && d.business ? String(d.business).trim() : '') || (i.coreBusiness ? String(i.coreBusiness).trim() : '') || (i.note ? String(i.note).trim() : '');
   const isRhpBiz = !!(d && d.business && !(d._origin && d._origin.prosCons === 'third'));
-  const bizCard = rawBiz ? `<div class="biz-brief">
+  const badgeText = isRhpBiz ? 'From Official RHP' : (i.overviewSource || 'Company Summary');
+  const metaParts = [];
+  if (i.founded) metaParts.push(`<span><b>Founded:</b> ${esc(i.founded)}</span>`);
+  if (i.founders) metaParts.push(`<span><b>Founders / Promoters:</b> ${esc(i.founders)}</span>`);
+  const bizCard = (rawBiz || metaParts.length) ? `<div class="biz-brief">
     <div class="biz-brief-head">
       <span class="lab2" style="margin:0">About ${esc(short(i.name))}</span>
-      <span class="biz-src">${isRhpBiz ? 'From Official RHP' : 'Company Summary'}</span>
+      <span class="biz-src">${esc(badgeText)}</span>
     </div>
-    <p class="biz-brief-txt">${esc(rawBiz)}</p>
+    ${metaParts.length ? `<div class="biz-brief-meta">${metaParts.join('')}</div>` : ''}
+    ${rawBiz ? `<p class="biz-brief-txt">${esc(rawBiz)}</p>` : ''}
   </div>` : '';
   return `${bizCard}<div class="cols">
     <div class="col">
@@ -1843,7 +1889,7 @@ const HF = { fy: '', perf: '', size: '', sign: '', q: '' };
 const fyOf = (s) => { if (!s) return null; const [y, m] = s.split('-').map(Number); return m >= 4 ? `FY${y}-${String(y + 1).slice(2)}` : `FY${y - 1}-${String(y).slice(2)}`; };
 function historyRows() {
   const map = {};
-  IPOS.filter((x) => x.list && x.list < TODAY).forEach((x) => { map[x.id] = x; });
+  IPOS.filter((x) => x.list && isListedAt330PM(x.list)).forEach((x) => { map[x.id] = x; });
   Object.values(ARCH).forEach((a) => { map[a.id] = { ...(map[a.id] || {}), ...a }; });
   return Object.values(map).sort((a, b) => (b.list || '').localeCompare(a.list || ''));
 }
@@ -1886,7 +1932,7 @@ function renderHistoryResults() {
     <td class="r num ${dirCls(r.gmpPreList)}">${cell(r.gmpPreList, (v) => sgn(v) + '₹' + trim(Math.abs(v)))}</td><td class="r num">${cell(num(r.listPrice), inr2)}</td><td class="r num ${lgs[k] != null ? dirCls(lgs[k]) : ''}">${cell(lgs[k], (v) => pctS(v, 1))}</td>
     <td class="r num">${fmtDate(r.list)}</td><td class="r num">${cell(num(r.cmp), inr2)}</td>${['w1', 'm1', 'm3', 'y1'].map((k2) => `<td class="r num ${p[k2] != null ? dirCls(p[k2]) : ''}">${cell(p[k2], (v) => pctS(v, 1))}</td>`).join('')}</tr>`; }).join('');
   el.innerHTML = `${stats}<div style="margin-top:14px">${chart}</div><div class="tblwrap" style="margin-top:14px"><table class="tblx" style="min-width:880px"><thead><tr><th>Company</th><th class="r">Issue price</th><th class="r">Size</th><th class="r">GMP before listing</th><th class="r">Listing price</th><th class="r">Listing gain</th><th class="r">Listed</th><th class="r">Market price</th><th class="r">1W</th><th class="r">1M</th><th class="r">3M</th><th class="r">1Y</th></tr></thead>
-    <tbody>${body || '<tr><td colspan="12" class="empty-s">No listed issues recorded yet. Issues are added the day after they list.</td></tr>'}</tbody></table></div>
+    <tbody>${body || '<tr><td colspan="12" class="empty-s">No listed issues recorded yet. Issues are added after 3:30 PM IST on their listing day.</td></tr>'}</tbody></table></div>
     <div class="sub-line" style="margin-top:6px">1W / 1M / 3M / 1Y = market close that many days after listing versus the upper-band issue price, where available.</div>`;
 }
 
@@ -1897,7 +1943,7 @@ function aiContext() {
   let ids = [];
   if (parts[0] === 'ipo' && parts[1]) ids = [decodeURIComponent(parts[1])]; else if (parts[0] === 'compare' && parts[1]) ids = parts[1].split(',');
   ids = [...new Set(ids.concat(CMP))].slice(0, 5);
-  const trimRec = (i) => { const o = {}; ['name', 'open', 'close', 'allot', 'list', 'low', 'high', 'lot', 'size', 'gmp', 'gmpSources', 'sub', 'subs', 'listPrice', 'cmp', 'perf', 'registrar'].forEach((k) => { if (i[k] != null) o[k] = i[k]; }); o.status = statusOf(i); return o; };
+  const trimRec = (i) => { const o = {}; ['name', 'open', 'close', 'allot', 'list', 'low', 'high', 'lot', 'size', 'gmp', 'gmpSources', 'sub', 'subs', 'listPrice', 'listingGain', 'listingGainPct', 'cmp', 'perf', 'registrar', 'founded', 'founders', 'coreBusiness'].forEach((k) => { if (i[k] != null) o[k] = i[k]; }); o.status = statusOf(i); return o; };
   return {
     today: TODAY,
     issues: ids.map(allIpo).filter(Boolean).map((i) => ({ id: i.id, record: trimRec(i), details: D(i.id) || null,
