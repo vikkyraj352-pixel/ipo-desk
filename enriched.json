@@ -1037,7 +1037,7 @@
   }
  },
  "lalbabaengineering": {
-  "fetchedAt": "2026-12-16T21:54:25+05:30",
+  "fetchedAt": "2026-12-18T13:08:13+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1554,7 +1554,7 @@
   }
  },
  "ndrinvittrust": {
-  "fetchedAt": "2026-12-16T21:23:32+05:30",
+  "fetchedAt": "2026-12-18T13:08:13+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1619,7 +1619,7 @@
   }
  },
  "oravelstays": {
-  "fetchedAt": "2026-12-17T08:48:22+05:30",
+  "fetchedAt": "2026-12-18T13:08:13+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1723,16 +1723,134 @@
   }
  },
  "sagardefenceengineering": {
-  "fetchedAt": "2026-12-16T20:44:50+05:30",
+  "fetchedAt": "2026-12-18T13:08:13+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    5.29,
+    49.55,
+    120.93
+   ],
+   "eps": [
+    null,
+    null,
+    0.42
+   ],
+   "netWorth": [
+    -1.44,
+    267.98,
+    451.44
+   ],
+   "pat": [
+    -6.26,
+    30.86,
+    87.9
+   ],
+   "revenue": [
+    40.09,
+    119.01,
+    264.95
+   ],
+   "roce": [
+    null,
+    null,
+    24.31
+   ],
+   "roe": [
+    null,
+    null,
+    19.47
+   ],
+   "totalDebt": [
+    72.21,
+    28.43,
+    54.62
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
   "offer": {
-   "lot": 152,
-   "size": 3412.0
+   "retailPercent": 10.0
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Funding of capital expenditure to be incurred for setting up of the Manufacturing and Technology Campus at Juvvaladinne Fishing Harbor, in Bogole Mandal, SPSR, Nellore District, in Andhra Pradesh : 724.78 Cr",
+     "02 Funding purchase of new machinery for the facilities in Chakan, Pune, Maharashtra : 82.72 Cr",
+     "03 Investment in research and development : 170.00 Cr",
+     "04 Inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes : - Cr"
+    ]
+   }
   },
   "source": "IPO Watch",
-  "url": "https://ipowatch.in/sagar-defence-engineering-ipo-details/"
+  "url": "https://ipowatch.in/sagar-defence-engineering-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 3.14,
+   "eps": 0.42,
+   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "fy": "FY2026",
+   "peers": [
+    {
+     "eps": 8.29,
+     "evEbitda": null,
+     "name": "Bharat Electronics Ltd.",
+     "nav": 32.84,
+     "pb": null,
+     "pe": 48.16
+    },
+    {
+     "eps": 64.04,
+     "evEbitda": null,
+     "name": "Mazagon Dock Shipbuilders Ltd.",
+     "nav": 247.51,
+     "pb": null,
+     "pe": 28.86
+    },
+    {
+     "eps": 3.18,
+     "evEbitda": null,
+     "name": "Apollo Micro Systems Ltd.",
+     "nav": 35.41,
+     "pb": null,
+     "pe": 145.35,
+     "ronw": 11.21
+    },
+    {
+     "eps": 30.57,
+     "evEbitda": null,
+     "name": "Mtar Technologies Ltd.",
+     "nav": 267.42,
+     "pb": null,
+     "pe": 186.69,
+     "ronw": 12.1
+    },
+    {
+     "eps": -3.9,
+     "evEbitda": null,
+     "name": "Ideaforge Technology Ltd.",
+     "nav": 138.42,
+     "pb": null,
+     "pe": null,
+     "ronw": -3.0
+    },
+    {
+     "eps": 48.47,
+     "evEbitda": null,
+     "name": "Data Patterns (india) Ltd.",
+     "nav": 310.08,
+     "pb": null,
+     "pe": 86.87,
+     "ronw": 16.7
+    }
+   ]
+  }
  },
  "sillvertonindustries": {
-  "fetchedAt": "2026-12-17T08:48:22+05:30",
+  "fetchedAt": "2026-12-18T13:08:13+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1854,7 +1972,7 @@
   }
  },
  "socialworthtechnologies": {
-  "fetchedAt": "2026-12-16T21:54:25+05:30",
+  "fetchedAt": "2026-12-18T13:08:13+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [

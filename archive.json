@@ -26,7 +26,7 @@
   "crystalcropprotection": {
     "allot": "2026-11-23",
     "close": "2026-11-20",
-    "cmp": 224.8,
+    "cmp": 224.2,
     "cmpAt": "2026-12-18",
     "gmp": 16.5,
     "gmpPreList": 16.5,
@@ -63,7 +63,7 @@
   "encubeethicals": {
     "allot": "2026-12-08",
     "close": "2026-12-07",
-    "cmp": 992.0,
+    "cmp": 991.6,
     "cmpAt": "2026-12-18",
     "gmp": 229,
     "gmpPreList": 229,
@@ -82,7 +82,7 @@
     "name": "Encube Ethicals",
     "open": "2026-12-03",
     "perf": {
-      "w1": 50.99
+      "w1": 50.93
     },
     "priceSource": "Yahoo Finance (ENCUBE.NS)",
     "size": 2830.79,
@@ -103,7 +103,7 @@
   "foodlinkfbholdings": {
     "allot": "2026-12-01",
     "close": "2026-11-30",
-    "cmp": 190.0,
+    "cmp": 189.88,
     "cmpAt": "2026-12-18",
     "gmp": 1,
     "gmpPreList": 1,
@@ -134,7 +134,7 @@
   "gujaratvictoryforging": {
     "allot": "2026-12-10",
     "close": "2026-12-07",
-    "cmp": 163.53,
+    "cmp": 163.95,
     "cmpAt": "2026-12-18",
     "gmp": 0.5,
     "gmpPreList": 0.5,
@@ -169,7 +169,7 @@
   "incredholdings": {
     "allot": "2026-12-14",
     "close": "2026-12-09",
-    "cmp": 29.21,
+    "cmp": 29.22,
     "cmpAt": "2026-12-18",
     "gmp": 0.5,
     "gmpPreList": 0.5,
@@ -208,7 +208,7 @@
   "integrismedtech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 487.5,
+    "cmp": 490.95,
     "cmpAt": "2026-12-18",
     "gmp": 13,
     "gmpPreList": 13,
@@ -227,7 +227,7 @@
     "name": "Integris Medtech",
     "open": "2026-12-04",
     "perf": {
-      "w1": 3.07
+      "w1": 3.79
     },
     "priceSource": "Yahoo Finance (INTEGRIS.NS)",
     "size": 1112.6,
@@ -247,7 +247,7 @@
   "lalbabaengineering": {
     "allot": "2026-12-15",
     "close": "2026-12-10",
-    "cmp": 520.0,
+    "cmp": 515.4,
     "cmpAt": "2026-12-18",
     "gmp": 102,
     "gmpPreList": 102,
@@ -284,7 +284,7 @@
   "mahanadicoalfields": {
     "allot": "2026-11-25",
     "close": "2026-11-23",
-    "cmp": 134.5,
+    "cmp": 134.8,
     "cmpAt": "2026-12-18",
     "gmp": 0.4,
     "gmpPreList": 0.4,
@@ -360,7 +360,7 @@
   "mehtahitechindustries": {
     "allot": "2026-12-11",
     "close": "2026-12-08",
-    "cmp": 243.0,
+    "cmp": 243,
     "cmpAt": "2026-12-18",
     "gmp": 24,
     "gmpPreList": 24,
@@ -397,7 +397,7 @@
   "milestonegears": {
     "allot": "2026-12-11",
     "close": "2026-12-08",
-    "cmp": 221.28,
+    "cmp": 221.51,
     "cmpAt": "2026-12-18",
     "gmp": 8,
     "gmpPreList": 8,
@@ -472,7 +472,7 @@
   "socialworthtechnologies": {
     "allot": "2026-12-15",
     "close": "2026-12-10",
-    "cmp": 191.11,
+    "cmp": 191.15,
     "cmpAt": "2026-12-18",
     "gmp": 1.5,
     "gmpPreList": 1.5,
@@ -509,7 +509,7 @@
   "swarababyproducts": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
-    "cmp": 88.81,
+    "cmp": 88.79,
     "cmpAt": "2026-12-18",
     "gmp": 0,
     "gmpPreList": 0,
@@ -527,7 +527,7 @@
     "name": "Swara Baby Products",
     "open": "2026-12-02",
     "perf": {
-      "w1": -19.99
+      "w1": -20.01
     },
     "priceSource": "Yahoo Finance (SWARA.NS)",
     "size": 799.88,
@@ -548,7 +548,7 @@
   "tmctransformers": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 786.3,
+    "cmp": 786.9,
     "cmpAt": "2026-12-18",
     "gmp": 13,
     "gmpPreList": 13,
@@ -567,7 +567,7 @@
     "name": "TMC Transformers (India)",
     "open": "2026-12-04",
     "perf": {
-      "w1": 22.48
+      "w1": 22.57
     },
     "priceSource": "Yahoo Finance (TMCINDIA.NS)",
     "size": 550,
@@ -588,7 +588,7 @@
   "travelstacktech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 159.6,
+    "cmp": 159.36,
     "cmpAt": "2026-12-18",
     "gmp": 0,
     "gmpPreList": 0,
@@ -607,7 +607,7 @@
     "name": "Travelstack Tech",
     "open": "2026-12-04",
     "perf": {
-      "w1": -8.8
+      "w1": -8.94
     },
     "priceSource": "Yahoo Finance (TRAVELPLUS.NS)",
     "size": 662.65,
@@ -627,7 +627,7 @@
   "veritasfinance": {
     "allot": "2026-12-14",
     "close": "2026-12-09",
-    "cmp": 308.15,
+    "cmp": 309.85,
     "cmpAt": "2026-12-18",
     "gmp": 0,
     "gmpPreList": 0,
