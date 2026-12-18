@@ -58,7 +58,7 @@
   },
   {
    "allot": "2026-12-16",
-   "close": "2026-12-11",
+   "close": "2026-12-15",
    "cmp": 178.07,
    "cmpAt": "2026-12-18",
    "gmp": 56,
@@ -72,6 +72,7 @@
    "lastSeen": "2026-12-18",
    "list": "2026-12-18",
    "listPrice": 166,
+   "listingPrice": 166,
    "lot": 118,
    "low": 127,
    "name": "Atomberg Technologies",
@@ -90,7 +91,7 @@
     "shareholder": 117.88,
     "snii": 117.88
    },
-   "symbol": "ATOMBERG.NS",
+   "symbol": "ATOMBERG",
    "url": "https://ipowatch.in/atomberg-technologies-ipo-details/"
   },
   {
@@ -639,7 +640,7 @@
   },
   {
    "allot": "2026-12-16",
-   "close": "2026-12-11",
+   "close": "2026-12-15",
    "cmp": 14.68,
    "cmpAt": "2026-12-18",
    "gmp": 0.3,
@@ -655,6 +656,7 @@
    "lastSeen": "2026-12-18",
    "list": "2026-12-18",
    "listPrice": 13.5,
+   "listingPrice": 13.5,
    "lot": 1153,
    "low": 13,
    "name": "Oravel Stays (OYO)",
@@ -672,7 +674,7 @@
     "retail": 2.88,
     "snii": 2.04
    },
-   "symbol": "PRISMOYO.NS",
+   "symbol": "PRISMOYO",
    "url": "https://ipowatch.in/oravel-stays-ipo-details/"
   },
   {
@@ -1012,5 +1014,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-18T17:33:45+05:30"
+ "updatedAt": "2026-12-18T18:48:22+05:30"
 }
