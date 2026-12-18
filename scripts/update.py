@@ -440,6 +440,31 @@ def apply_overrides(recs, overrides):
     return recs
 
 
+def update_listing_gains(recs, today):
+    """Compute and store listingGain (₹) and listingGainPct (%) on or after listing day.
+
+    Uses `listingPrice` (from refresh_prices or overrides.json) vs upper issue price
+    (`high` or `low`). If not yet listed or prices are missing, leaves existing values intact.
+    """
+    changed = False
+    today_iso = today.isoformat()
+    for r in recs:
+        list_date = r.get("list")
+        lp = r.get("listingPrice")
+        issue_price = r.get("high") or r.get("low") or r.get("issuePrice")
+        if not list_date or list_date > today_iso:
+            continue
+        if lp is None or issue_price is None or float(issue_price) <= 0:
+            continue
+        gain = round(float(lp) - float(issue_price), 2)
+        gain_pct = round(((float(lp) - float(issue_price)) / float(issue_price)) * 100, 2)
+        if r.get("listingGain") != gain or r.get("listingGainPct") != gain_pct:
+            r["listingGain"] = gain
+            r["listingGainPct"] = gain_pct
+            changed = True
+    return changed
+
+
 def tidy(v):
     if isinstance(v, float) and v.is_integer():
         return int(v)
@@ -564,6 +589,11 @@ def main(argv=None):
         extra_status += st1 + st2
         arch_changed = arch_changed or ch2
 
+    # Compute listing gains (₹ and %) on or after listing day for active & archived issues
+    update_listing_gains(recs, today)
+    if update_listing_gains(list(archive.values()), today):
+        arch_changed = True
+
     recs = tidy(sorted(prune(recs, today), key=lambda r: r["id"]))
     old = tidy(sorted(prev.get("ipos", []), key=lambda r: r["id"]))
     changed = json.dumps(recs, sort_keys=True) != json.dumps(old, sort_keys=True)
@@ -600,3 +630,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
+```[cite: 20]
