@@ -17,15 +17,15 @@
    "name": "Anjali Labtech",
    "open": "2026-12-18",
    "size": 1100,
-   "sub": 3.04,
+   "sub": 3.09,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 5.33,
-    "nii": 10.22,
+    "bnii": 5.5,
+    "nii": 10.37,
     "qib": 0.01,
-    "retail": 3.07,
-    "shareholder": 10.22,
-    "snii": 10.14
+    "retail": 3.12,
+    "shareholder": 10.37,
+    "snii": 10.37
    },
    "url": "https://ipowatch.in/anjali-labtech-ipo-details/"
   },
@@ -47,12 +47,12 @@
    "sub": 3.73,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 0.53,
+    "bnii": 0.54,
     "nii": 1.05,
     "qib": 10.71,
-    "retail": 1.03,
+    "retail": 1.04,
     "shareholder": 1.05,
-    "snii": 1.03
+    "snii": 1.05
    },
    "url": "https://ipowatch.in/appl-containers-ipo-details/"
   },
@@ -110,15 +110,15 @@
    "name": "Carlsberg India",
    "open": "2026-12-17",
    "size": 3672.8,
-   "sub": 2.29,
+   "sub": 2.32,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 4.98,
-    "nii": 6.02,
+    "bnii": 5.11,
+    "nii": 6.11,
     "qib": 0.28,
-    "retail": 2.13,
-    "shareholder": 6.02,
-    "snii": 6.01
+    "retail": 2.15,
+    "shareholder": 6.11,
+    "snii": 6.11
    },
    "url": "https://ipowatch.in/carlsberg-india-ipo-details/"
   },
@@ -289,11 +289,11 @@
    "subNote": "From InvestorGain subscription",
    "subs": {
     "bnii": 0.35,
-    "nii": 0.03,
+    "nii": 0.04,
     "qib": 0,
     "retail": 0.07,
-    "shareholder": 0.03,
-    "snii": 0.03
+    "shareholder": 0.04,
+    "snii": 0.04
    },
    "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/"
   },
@@ -718,15 +718,15 @@
    "name": "Sillverton Industries",
    "open": "2026-12-16",
    "size": 425,
-   "sub": 7.61,
+   "sub": 7.66,
    "subNote": "From InvestorGain subscription",
    "subs": {
     "bnii": 18.17,
-    "nii": 13.84,
+    "nii": 13.92,
     "qib": 3.23,
-    "retail": 6.2,
-    "shareholder": 13.84,
-    "snii": 13.79
+    "retail": 6.3,
+    "shareholder": 13.92,
+    "snii": 13.92
    },
    "url": "https://ipowatch.in/sillverton-industries-ipo-details/"
   },
@@ -800,16 +800,16 @@
    "name": "Svatantra Microfin",
    "open": "2026-12-16",
    "size": 2116.21,
-   "sub": 2.43,
+   "sub": 2.45,
    "subNote": "From InvestorGain subscription",
    "subs": {
     "bnii": 1.61,
-    "employee": 1.33,
-    "nii": 1.81,
+    "employee": 1.34,
+    "nii": 1.83,
     "qib": 5.36,
-    "retail": 1.09,
-    "shareholder": 1.81,
-    "snii": 1.8
+    "retail": 1.14,
+    "shareholder": 1.83,
+    "snii": 1.83
    },
    "url": "https://ipowatch.in/svatantra-microfin-ipo-details/"
   },
@@ -961,15 +961,15 @@
    "name": "Ujin Pharma",
    "open": "2026-12-17",
    "size": 293.02,
-   "sub": 1.4,
+   "sub": 1.42,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 2.36,
-    "nii": 0.67,
+    "bnii": 2.43,
+    "nii": 0.7,
     "qib": 2.76,
     "retail": 0.46,
-    "shareholder": 0.67,
-    "snii": 0.67
+    "shareholder": 0.7,
+    "snii": 0.7
    },
    "url": "https://ipowatch.in/ujin-pharma-ipo-details/"
   },
@@ -1012,5 +1012,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-18T16:57:01+05:30"
+ "updatedAt": "2026-12-18T17:33:45+05:30"
 }
