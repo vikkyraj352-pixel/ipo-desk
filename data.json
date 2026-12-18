@@ -72,6 +72,8 @@
    "lastSeen": "2026-12-18",
    "list": "2026-12-18",
    "listPrice": 166,
+   "listingGain": 39,
+   "listingGainPct": 30.71,
    "listingPrice": 166,
    "lot": 118,
    "low": 127,
@@ -656,6 +658,8 @@
    "lastSeen": "2026-12-18",
    "list": "2026-12-18",
    "listPrice": 13.5,
+   "listingGain": 0.5,
+   "listingGainPct": 3.85,
    "listingPrice": 13.5,
    "lot": 1153,
    "low": 13,
@@ -1014,5 +1018,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-18T18:48:22+05:30"
+ "updatedAt": "2026-12-18T19:11:00+05:30"
 }
