@@ -925,7 +925,7 @@
   }
  },
  "krishnabuildspace": {
-  "fetchedAt": "2026-12-17T14:09:40+05:30",
+  "fetchedAt": "2026-12-18T14:11:33+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -966,7 +966,7 @@
    "totalDebt": [
     52.17,
     59.46,
-    null
+    77.4
    ],
    "unit": "₹ crore (as shown by IPO Watch)",
    "years": [
@@ -976,9 +976,7 @@
    ]
   },
   "offer": {
-   "lot": 110,
-   "retailPercent": 35.0,
-   "size": 134.64
+   "retailPercent": 35.0
   },
   "prosCons": {
    "disclosed": {
@@ -2085,7 +2083,7 @@
   }
  },
  "supreetchemicals": {
-  "fetchedAt": "2026-12-17T14:09:40+05:30",
+  "fetchedAt": "2026-12-18T14:11:33+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2099,9 +2097,9 @@
     9.17
    ],
    "netWorth": [
-    null,
-    null,
-    null
+    186.48,
+    237.21,
+    294.19
    ],
    "pat": [
     25.59,
@@ -2124,9 +2122,9 @@
     21.91
    ],
    "totalDebt": [
-    null,
-    null,
-    null
+    80.89,
+    200.7,
+    193.35
    ],
    "unit": "₹ crore (as shown by IPO Watch)",
    "years": [
@@ -2136,17 +2134,14 @@
    ]
   },
   "offer": {
-   "lot": 105,
-   "retailPercent": 35.0,
-   "size": 400.0
+   "retailPercent": 35.0
   },
   "prosCons": {
    "disclosed": {
     "proceeds": [
      "01 Financing the capital expenditure requirements of the Company towards Manufacturing Facility 4 (“Proposed Greenfield Project”) : 272.50 Cr",
      "02 Repayment or prepayment, in full or in part, of all or a portion of certain outstanding borrowings availed by the Company : 65.00 Cr",
-     "03 General corporate purposes : - Cr",
-     "04 General corporate purposes : - Cr"
+     "03 General corporate purposes : - Cr"
     ]
    }
   },
