@@ -64,8 +64,8 @@
       "url": "https://ipowatch.in/atomberg-technologies-ipo-details/",
       "symbol": "ATOMBERG.NS",
       "priceSource": "Yahoo Finance (ATOMBERG.NS)",
-      "listPrice": 0.0,
-      "cmp": 127.0,
+      "listPrice": 166.0,
+      "cmp": 175.13,
       "cmpAt": "2026-12-18",
       "gmpPreList": 56
     },
@@ -91,7 +91,7 @@
     {
       "allot": "2026-11-23",
       "close": "2026-11-20",
-      "cmp": 226.0,
+      "cmp": 225.0,
       "cmpAt": "2026-12-18",
       "gmp": 16.5,
       "gmpSources": {
@@ -127,7 +127,7 @@
     {
       "allot": "2026-12-08",
       "close": "2026-12-07",
-      "cmp": 996.05,
+      "cmp": 986.1,
       "cmpAt": "2026-12-18",
       "gmp": 229,
       "gmpPreList": 229,
@@ -161,13 +161,13 @@
       "symbol": "ENCUBE.NS",
       "url": "https://ipowatch.in/encube-ethicals-ipo-details/",
       "perf": {
-        "w1": 51.61
+        "w1": 50.09
       }
     },
     {
       "allot": "2026-12-01",
       "close": "2026-11-30",
-      "cmp": 185.51,
+      "cmp": 189.1,
       "cmpAt": "2026-12-18",
       "gmp": 1,
       "gmpSources": {
@@ -197,7 +197,7 @@
     {
       "allot": "2026-12-10",
       "close": "2026-12-09",
-      "cmp": 166.89,
+      "cmp": 163.09,
       "cmpAt": "2026-12-18",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -255,7 +255,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 29.3,
+      "cmp": 29.32,
       "cmpAt": "2026-12-18",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -294,7 +294,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 494.5,
+      "cmp": 486.55,
       "cmpAt": "2026-12-18",
       "gmp": 13,
       "gmpPreList": 13,
@@ -327,7 +327,7 @@
       "symbol": "INTEGRIS.NS",
       "url": "https://ipowatch.in/integris-medtech-ipo-details/",
       "perf": {
-        "w1": 4.55
+        "w1": 2.86
       }
     },
     {
@@ -379,14 +379,14 @@
       "symbol": "LALBABA.NS",
       "priceSource": "Yahoo Finance (LALBABA.NS)",
       "listPrice": 529.9,
-      "cmp": 523.85,
+      "cmp": 517.85,
       "cmpAt": "2026-12-18",
       "gmpPreList": 102
     },
     {
       "allot": "2026-11-25",
       "close": "2026-11-23",
-      "cmp": 132.3,
+      "cmp": 133.0,
       "cmpAt": "2026-12-18",
       "gmp": 0.4,
       "gmpSources": {
@@ -422,7 +422,7 @@
     {
       "allot": "2026-12-04",
       "close": "2026-12-03",
-      "cmp": 149.4,
+      "cmp": 147.0,
       "cmpAt": "2026-12-18",
       "gmp": 12,
       "gmpPreList": 12,
@@ -441,7 +441,7 @@
       "note": "Listing day. Listing price not captured in this snapshot.",
       "open": "2026-12-01",
       "perf": {
-        "w1": -13.14
+        "w1": -14.53
       },
       "priceSource": "Yahoo Finance (MATANGI.NS)",
       "size": 125.16,
@@ -461,7 +461,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 243.0,
+      "cmp": 240.5,
       "cmpAt": "2026-12-18",
       "gmp": 24,
       "gmpPreList": 24,
@@ -498,7 +498,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-10",
-      "cmp": 226.0,
+      "cmp": 225.26,
       "cmpAt": "2026-12-18",
       "gmp": 8,
       "gmpPreList": 8,
@@ -535,7 +535,7 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 82.25,
+      "cmp": 82.5,
       "cmpAt": "2026-12-18",
       "gmp": 10,
       "gmpPreList": 10,
@@ -553,7 +553,7 @@
       "name": "Monomark Engineering (India)",
       "open": "2026-12-02",
       "perf": {
-        "w1": 26.54
+        "w1": 26.92
       },
       "priceSource": "Yahoo Finance (MONOMARK.NS)",
       "size": 175.5,
@@ -616,7 +616,13 @@
         "retail": 2.88,
         "snii": 2.04
       },
-      "url": "https://ipowatch.in/oravel-stays-ipo-details/"
+      "url": "https://ipowatch.in/oravel-stays-ipo-details/",
+      "symbol": "PRISMOYO.NS",
+      "priceSource": "Yahoo Finance (PRISMOYO.NS)",
+      "listPrice": 13.5,
+      "cmp": 14.43,
+      "cmpAt": "2026-12-18",
+      "gmpPreList": 0.3
     },
     {
       "close": "2026-12-24",
@@ -696,7 +702,7 @@
       "symbol": "FIBE.NS",
       "priceSource": "Yahoo Finance (FIBE.NS)",
       "listPrice": 196.0,
-      "cmp": 190.96,
+      "cmp": 191.19,
       "cmpAt": "2026-12-18",
       "gmpPreList": 1.5
     },
@@ -749,7 +755,7 @@
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 90.3,
+      "cmp": 88.5,
       "cmpAt": "2026-12-18",
       "gmp": 0,
       "gmpPreList": 0,
@@ -767,7 +773,7 @@
       "name": "Swara Baby Products",
       "open": "2026-12-02",
       "perf": {
-        "w1": -18.65
+        "w1": -20.27
       },
       "priceSource": "Yahoo Finance (SWARA.NS)",
       "size": 799.88,
@@ -788,7 +794,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 787.0,
+      "cmp": 782.55,
       "cmpAt": "2026-12-18",
       "gmp": 13,
       "gmpPreList": 13,
@@ -822,7 +828,7 @@
       "symbol": "TMCINDIA.NS",
       "url": "https://ipowatch.in/tmc-transformers-ipo-details/",
       "perf": {
-        "w1": 22.59
+        "w1": 21.89
       }
     },
     {
@@ -843,7 +849,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 157.0,
+      "cmp": 159.66,
       "cmpAt": "2026-12-18",
       "gmp": 0,
       "gmpPreList": 0,
@@ -876,7 +882,7 @@
       "symbol": "TRAVELPLUS.NS",
       "url": "https://ipowatch.in/travelstack-tech-ipo-details/",
       "perf": {
-        "w1": -10.29
+        "w1": -8.77
       }
     },
     {
@@ -898,7 +904,7 @@
     {
       "allot": "2026-12-14",
       "close": "2026-12-11",
-      "cmp": 309.6,
+      "cmp": 308.15,
       "cmpAt": "2026-12-18",
       "gmp": 0,
       "gmpPreList": 0,
