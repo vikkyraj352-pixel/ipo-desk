@@ -34,6 +34,22 @@
     "open": "2026-12-16",
     "close": "2026-12-18"
   },
+  "atombergtechnologies": {
+    "open": "2026-12-11",
+    "close": "2026-12-15",
+    "allot": "2026-12-16",
+    "list": "2026-12-18",
+    "symbol": "ATOMBERG",
+    "listingPrice": 166
+  },
+  "oravelstays": {
+    "open": "2026-12-11",
+    "close": "2026-12-15",
+    "allot": "2026-12-16",
+    "list": "2026-12-18",
+    "symbol": "PRISMOYO",
+    "listingPrice": 13.5
+  },
   "sagardefenceengineering": {
     "open": "2026-12-22",
     "close": "2026-12-24"
