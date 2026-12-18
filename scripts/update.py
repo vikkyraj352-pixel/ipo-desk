@@ -7,9 +7,11 @@ Offline test:  python scripts/update.py --from-dir DIR --data /tmp/data.json --s
 
 Design rules:
 - Every source is optional. A failing source is reported in status.json and the
-  previous values are kept; nothing is overwritten with blanks.
+    previous values are kept; nothing is overwritten with blanks.
 - robots.txt is checked before each page is loaded. A disallowed page is skipped.
-- The script exits 1 only when no source could be read at all.
+- The script exits 1 only when no source at all could be read. When only the
+    required GMP sources fail, it logs a warning, keeps their old values and still
+    merges whatever the other sources returned.
 """
 from __future__ import annotations
 
@@ -32,16 +34,17 @@ import extras as X
 
 ROOT = Path(__file__).resolve().parent.parent
 UA = "IPODeskBot/1.0 (personal IPO tracker; low-frequency, respects robots.txt)"
-BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 
 # Order matters: sources that create records come first, subscription last.
+# "want" lists lowercase words that must appear in the real data table; the page
+# is not read until such a table has filled in (the tables are built by JavaScript).
 SOURCES = [
-    {"name": "Nifty Trader", "kind": "nifty", "url": "https://www.niftytrader.in/ipo/gmp/mainboard", "pages": 2},
-    {"name": "IPO Watch", "kind": "ipowatch", "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/", "pages": 2},
-    {"name": "IPO Watch subscription", "kind": "subs", "url": "https://ipowatch.in/ipo-subscription-status-today/", "pages": 1, "optional": True},
-    {"name": "Chittorgarh subscription", "kind": "subs", "url": "https://www.chittorgarh.com/report/ipo-subscription-status-live-bidding-data-bse-nse/21/", "pages": 1, "optional": True},
-    {"name": "InvestorGain subscription", "kind": "subs", "url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/", "pages": 1, "optional": True},
+    {"name": "Nifty Trader", "kind": "nifty", "url": "https://www.niftytrader.in/ipo/gmp/mainboard", "pages": 2, "want": ("company", "lot")},
+    {"name": "IPO Watch", "kind": "ipowatch", "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/", "pages": 2, "want": ("ipo name", "gmp")},
+    {"name": "IPO Watch subscription", "kind": "subs", "url": "https://ipowatch.in/ipo-subscription-status-today", "pages": 1, "optional": True, "want": ("qib",)},
+    {"name": "Chittorgarh subscription", "kind": "subs", "url": "https://www.chittorgarh.com/report/ipo-subscription-status-live-bidding-data-bse-nse/21/", "pages": 1, "optional": True, "want": ("qib",)},
+    {"name": "InvestorGain subscription", "kind": "subs", "url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/", "pages": 1, "optional": True, "want": ("qib",)},
 ]
 GMP_PRIORITY = ["IPO Watch", "Nifty Trader"]
 DETAIL_FIELDS = ("open", "close", "allot", "list", "low", "high", "lot", "size", "url")
@@ -69,7 +72,7 @@ def parse_gmp(text):
     v = num(t)
     if v is None:
         return None
-    if re.search(r"[-−]\s*₹?\s*\d", t):
+    if re.search(r"[-−–]\s*₹?\s*\d", t):
         v = -abs(v)
     return v
 
@@ -103,11 +106,36 @@ def infer_date(day, month, today):
     return best
 
 
+_RANGE_RE = re.compile(
+    r"(\d{1,2})(?:\s*([A-Za-z]{3,9}))?\s*(?:-|–|—|\bto\b)\s*(\d{1,2})\s*([A-Za-z]{3,9})",
+    re.I,
+)
+
+
 def parse_short_range(text, today):
-    parts = [(int(d), MON[m.lower()]) for d, m in re.findall(r"(\d{1,2})\s+([A-Za-z]{3})", text or "") if m.lower() in MON]
+    """Open/close dates from '14-16 July', '30 Jan - 2 Feb' or '14 Jul - 16 Jul' (no year in the text)."""
+    t = text or ""
+    m = _RANGE_RE.search(t)
+    if m:
+        d1, m1, d2, m2 = m.group(1), (m.group(2) or "").lower()[:3], m.group(3), m.group(4).lower()[:3]
+        if m2 in MON and (not m1 or m1 in MON):
+            end_month = MON[m2]
+            if m1:
+                start_month = MON[m1]
+            else:
+                start_month = end_month if int(d1) <= int(d2) else (end_month - 2) % 12 + 1
+            a, b = infer_date(int(d1), start_month, today), infer_date(int(d2), end_month, today)
+            if a and b:
+                if a > b:  # range crosses New Year
+                    try:
+                        a = a.replace(year=a.year - 1)
+                    except ValueError:
+                        pass
+                return a.isoformat(), b.isoformat()
+    parts = [(int(d), MON[mo.lower()]) for d, mo in re.findall(r"(\d{1,2})\s+([A-Za-z]{3})", t) if mo.lower() in MON]
     if len(parts) < 2:
         return None, None
-    a, b = (infer_date(d, m, today) for d, m in parts[:2])
+    a, b = (infer_date(d, mo, today) for d, mo in parts[:2])
     if a is None or b is None:
         return None, None
     return a.isoformat(), b.isoformat()
@@ -147,6 +175,9 @@ def match_key(key, known):
     return close[0] if close else None
 
 
+GLYPHS = re.compile(r"[⇅⇵↑↓↕▲▼]")
+
+
 def extract_tables(html):
     soup = BeautifulSoup(html, "html.parser")
     tables = []
@@ -163,10 +194,23 @@ def extract_tables(html):
             rows.append(row)
         if len(rows) < 2:
             continue
-        headers = [c["text"] for c in rows[0]]
-        body = [r for r in rows[1:] if len(r) == len(headers) and [c["text"] for c in r] != headers]
+        # the header is normally the first row; skip a one-cell title row above it
+        hi = next((i for i, r in enumerate(rows[:3]) if len(r) >= 3), 0)
+        raw_headers = [c["text"] for c in rows[hi]]
+        headers = [GLYPHS.sub("", h).strip() for h in raw_headers]
+        body = [r for r in rows[hi + 1:] if len(r) == len(headers) and [c["text"] for c in r] != raw_headers]
         tables.append({"headers": headers, "rows": body})
     return tables
+
+
+def describe_pages(pages):
+    """Short summary of what was actually loaded, so a failed parse can be diagnosed from the log."""
+    parts = []
+    for html in pages:
+        ts = extract_tables(html)
+        seen = "; ".join(f"[{','.join(t['headers'][:8])}] {len(t['rows'])} rows" for t in ts[:3])
+        parts.append(f"{len(html) // 1024}KB, {len(ts)} tables" + (f": {seen}" if seen else ""))
+    return " | ".join(parts)
 
 
 def idx(headers, includes, excludes=()):
@@ -177,17 +221,19 @@ def idx(headers, includes, excludes=()):
     return None
 
 
-# ---------------------------------------------------------------- source parsers (ORIGINAL STRICT MATCHING)
+# ---------------------------------------------------------------- source parsers
 def parse_nifty(pages, today):
     """Nifty Trader mainboard GMP table: details plus GMP, no price band."""
     out = []
     for html in pages:
         for t in extract_tables(html):
             h = t["headers"]
-            ci, li, oi = idx(h, ("company",)), idx(h, ("lot",)), idx(h, ("open",))
-            if None in (ci, li, oi):
+            ci = idx(h, ("company", "ipo name"))
+            oi = idx(h, ("open",), ("status",))
+            li = idx(h, ("lot",))
+            if ci is None or oi is None:
                 continue
-            gi, si = idx(h, ("gmp",)), idx(h, ("issue size", "issue price", "size"))
+            gi, si = idx(h, ("gmp",), ("est",)), idx(h, ("issue size", "issue price", "size"))
             xi, ai, ei = idx(h, ("close",)), idx(h, ("allot",)), idx(h, ("listing",), ("est",))
 
             def cell(r, i):
@@ -217,17 +263,21 @@ def parse_ipowatch(pages, today):
     for html in pages:
         for t in extract_tables(html):
             h = t["headers"]
-            ni, ti = idx(h, ("ipo name",)), idx(h, ("type",))
-            gi, bi, di = idx(h, ("ipo gmp", "gmp")), idx(h, ("price band",)), idx(h, ("date",), ("updated",))
-            if None in (ni, ti, gi, bi, di):
+            ni = idx(h, ("ipo name", "company", "name"))
+            ti = idx(h, ("type",))
+            gi = idx(h, ("ipo gmp", "gmp"))
+            bi = idx(h, ("price band", "issue price", "ipo price"))
+            di = idx(h, ("date",), ("updated",))
+            if None in (ni, gi, di):
                 continue
             for r in t["rows"]:
-                if "mainboard" not in r[ti]["text"].lower():
+                type_txt = r[ti]["text"] if ti is not None else ""
+                if ti is not None and "mainboard" not in type_txt.lower():
                     continue
                 name = clean_name(r[ni]["text"])
-                if not name or is_sme(name, r[ti]["text"]):
+                if not name or is_sme(name, type_txt):
                     continue
-                low, high = parse_band(r[bi]["text"])
+                low, high = parse_band(r[bi]["text"]) if bi is not None else (None, None)
                 opn, cls = parse_short_range(r[di]["text"], today)
                 href = r[ni]["href"]
                 out.append({
@@ -297,17 +347,43 @@ def robots_ok(url):
     return rp.can_fetch(UA, url)
 
 
-def fetch_rendered(url, pages=1):
+# True once a table holding every wanted word has at least one filled-in data row
+# (a loading placeholder row does not count).
+_WAIT_JS = """(want) => Array.from(document.querySelectorAll('table')).some(t => {
+  const txt = (t.innerText || '').toLowerCase();
+  if (!want.every(w => txt.includes(w))) return false;
+  return Array.from(t.querySelectorAll('tbody tr')).some(
+    r => r.querySelectorAll('td').length >= 3 && (r.innerText || '').trim().length > 10);
+})"""
+
+
+def _settle(page, want):
+    """Wait until the JavaScript-built table has real rows; never raises (the parser reports what it got)."""
+    try:
+        page.wait_for_load_state("networkidle", timeout=15000)
+    except Exception:  # noqa: BLE001 - some sites poll forever and never go idle
+        pass
+    try:
+        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")  # triggers lazy-loaded tables
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        page.wait_for_function(_WAIT_JS, arg=list(want), timeout=30000)
+    except Exception:  # noqa: BLE001
+        pass
+    page.wait_for_timeout(1000)
+
+
+def fetch_rendered(url, pages=1, want=()):
     """Load the page in headless Chromium (the tables are filled in by JavaScript)."""
     from playwright.sync_api import sync_playwright  # imported late so tests do not need it
 
     out = []
     with sync_playwright() as p:
         browser = p.chromium.launch()
-        page = browser.new_context(user_agent=BROWSER_UA).new_page()
+        page = browser.new_context(user_agent=UA).new_page()
         page.goto(url, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_selector("table tbody tr", timeout=30000)
-        page.wait_for_timeout(1500)
+        _settle(page, want)
         out.append(page.content())
         for _ in range(pages - 1):
             nxt = page.locator("button, a").filter(has_text=re.compile(r"^\s*Next")).first
@@ -315,6 +391,7 @@ def fetch_rendered(url, pages=1):
                 break
             nxt.click()
             page.wait_for_timeout(1500)
+            _settle(page, want)
             out.append(page.content())
         browser.close()
     return out
@@ -328,7 +405,7 @@ def get_pages(src, from_dir):
         return [path.read_text(encoding="utf-8")]
     if not robots_ok(src["url"]):
         raise PermissionError("robots.txt disallows this page")
-    return fetch_rendered(src["url"], src.get("pages", 1))
+    return fetch_rendered(src["url"], src.get("pages", 1), src.get("want", ()))
 
 
 # ---------------------------------------------------------------- merging
@@ -427,7 +504,12 @@ HISTORY_CAP = 800  # points kept per issue
 
 
 def update_history(history, recs, now):
-    """Append a point whenever an issue's GMP (or any tracker's quote) changes."""
+    """Append a point whenever an issue's GMP (or any tracker's quote) changes. Nothing is ever estimated or back-filled.
+
+    history = {"gmp": {issue_id: [[iso_time, gmp, {tracker: quote}], ...]},
+               "sub": {issue_id: [[iso_time, overall_x, {category: x}], ...]}}
+    Returns True when something was added.
+    """
     changed = False
     book = history.setdefault("gmp", {})
     subs = history.setdefault("sub", {})
@@ -473,26 +555,30 @@ def main(argv=None):
     for s in SOURCES:
         entry = {"name": s["name"], "ok": False, "count": 0, "optional": bool(s.get("optional"))}
         try:
-            rows = PARSERS[s["kind"]](get_pages(s, a.from_dir), today)
+            pages = get_pages(s, a.from_dir)
+            rows = PARSERS[s["kind"]](pages, today)
             if not rows:
-                raise ValueError("no matching table rows found")
+                raise ValueError("no matching table rows found; loaded " + describe_pages(pages))
             batches.append((s["name"], rows, s["kind"] != "subs"))
             entry.update(ok=True, count=len(rows))
         except Exception as e:  # noqa: BLE001 - every failure is reported, never fatal on its own
-            entry["error"] = f"{type(e).__name__}: {e}"[:200]
+            entry["error"] = f"{type(e).__name__}: {e}"[:400]
         status.append(entry)
 
     dump(a.status_out, {"checkedAt": now.isoformat(timespec="seconds"), "sources": status})
     for e in status:
         print(f"{'ok ' if e['ok'] else 'FAIL'} {e['name']}: {e['count']} rows" + (f" ({e['error']})" if e.get("error") else ""))
-
     if not any(e["ok"] for e in status):
         print("No source could be read. data.json left unchanged.", file=sys.stderr)
         return 1
+    if not any(e["ok"] and not e["optional"] for e in status):
+        # GMP sources are down: keep their last values, but still merge what the other sources gave us.
+        print("::warning::Nifty Trader and IPO Watch returned no rows; GMP and dates were not refreshed this run.")
 
     recs = merge([r for r in prev.get("ipos", []) if not is_sme(r.get("name"))], batches, today)
     recs = [r for r in recs if not is_sme(r.get("name"))]
     extra_status = []
+    # gap-filling from each issue's IPO Watch details page (third-party; fill-if-missing only; overrides below still win)
     enriched_prev = load_json(a.enriched, {})
     enriched = enriched_prev
     if not a.from_dir:
@@ -515,10 +601,12 @@ def main(argv=None):
     ov = load_json(a.overrides, {})
     recs = apply_overrides(recs, ov)
 
+    # permanent archive of issues whose listing day has passed (feeds the History page)
     archive = load_json(a.archive, {})
     arch_changed = X.archive_listed(archive, recs, today)
     apply_overrides(list(archive.values()), ov)
 
+    # listing price, market price and performance for issues with a `symbol` in overrides.json
     if not a.from_dir:
         ch1, st1 = X.refresh_prices(recs, now)
         ch2, st2 = X.refresh_prices(list(archive.values()), now)
