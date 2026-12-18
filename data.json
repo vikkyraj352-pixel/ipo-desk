@@ -15,15 +15,15 @@
       "name": "Anjali Labtech",
       "open": "2026-12-18",
       "size": 1100,
-      "sub": 1.99,
+      "sub": 2.08,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 3.1,
-        "nii": 6.61,
-        "qib": 0,
-        "retail": 2.15,
-        "shareholder": 6.61,
-        "snii": 6.61
+        "bnii": 3.32,
+        "nii": 6.91,
+        "qib": 0.01,
+        "retail": 2.24,
+        "shareholder": 6.91,
+        "snii": 6.97
       },
       "url": "https://ipowatch.in/anjali-labtech-ipo-details/"
     },
@@ -42,22 +42,22 @@
       "name": "Appl Containers",
       "open": "2026-12-17",
       "size": 306.72,
-      "sub": 3.58,
+      "sub": 3.59,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 0.34,
-        "nii": 0.78,
+        "nii": 0.79,
         "qib": 10.71,
-        "retail": 0.84,
-        "shareholder": 0.78,
-        "snii": 0.78
+        "retail": 0.85,
+        "shareholder": 0.79,
+        "snii": 0.79
       },
       "url": "https://ipowatch.in/appl-containers-ipo-details/"
     },
     {
       "allot": "2026-12-16",
       "close": "2026-12-11",
-      "cmp": 180.73,
+      "cmp": 179.5,
       "cmpAt": "2026-12-18",
       "gmp": 56,
       "gmpPreList": 56,
@@ -108,22 +108,22 @@
       "name": "Carlsberg India",
       "open": "2026-12-17",
       "size": 3672.8,
-      "sub": 1.74,
+      "sub": 1.79,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 3.39,
-        "nii": 4.5,
+        "bnii": 3.55,
+        "nii": 4.63,
         "qib": 0.23,
-        "retail": 1.74,
-        "shareholder": 4.5,
-        "snii": 4.5
+        "retail": 1.77,
+        "shareholder": 4.63,
+        "snii": 4.67
       },
       "url": "https://ipowatch.in/carlsberg-india-ipo-details/"
     },
     {
       "allot": "2026-11-23",
       "close": "2026-11-20",
-      "cmp": 224.65,
+      "cmp": 225.05,
       "cmpAt": "2026-12-18",
       "gmp": 16.5,
       "gmpSources": {
@@ -159,7 +159,7 @@
     {
       "allot": "2026-12-08",
       "close": "2026-12-07",
-      "cmp": 989.0,
+      "cmp": 990.9,
       "cmpAt": "2026-12-18",
       "gmp": 229,
       "gmpPreList": 229,
@@ -178,7 +178,7 @@
       "name": "Encube Ethicals",
       "open": "2026-12-03",
       "perf": {
-        "w1": 50.53
+        "w1": 50.82
       },
       "priceSource": "Yahoo Finance (ENCUBE.NS)",
       "size": 2830.79,
@@ -199,7 +199,7 @@
     {
       "allot": "2026-12-01",
       "close": "2026-11-30",
-      "cmp": 190.01,
+      "cmp": 190.13,
       "cmpAt": "2026-12-18",
       "gmp": 1,
       "gmpSources": {
@@ -229,7 +229,7 @@
     {
       "allot": "2026-12-10",
       "close": "2026-12-07",
-      "cmp": 164.81,
+      "cmp": 164.24,
       "cmpAt": "2026-12-18",
       "gmp": 0.5,
       "gmpPreList": 0.5,
@@ -337,7 +337,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 485.05,
+      "cmp": 484.5,
       "cmpAt": "2026-12-18",
       "gmp": 13,
       "gmpPreList": 13,
@@ -356,7 +356,7 @@
       "name": "Integris Medtech",
       "open": "2026-12-04",
       "perf": {
-        "w1": 2.55
+        "w1": 2.43
       },
       "priceSource": "Yahoo Finance (INTEGRIS.NS)",
       "size": 1112.6,
@@ -392,7 +392,7 @@
     {
       "allot": "2026-12-15",
       "close": "2026-12-10",
-      "cmp": 516.45,
+      "cmp": 516.0,
       "cmpAt": "2026-12-18",
       "gmp": 102,
       "gmpPreList": 102,
@@ -429,7 +429,7 @@
     {
       "allot": "2026-11-25",
       "close": "2026-11-23",
-      "cmp": 134.9,
+      "cmp": 134.75,
       "cmpAt": "2026-12-18",
       "gmp": 0.4,
       "gmpSources": {
@@ -504,7 +504,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-08",
-      "cmp": 244.0,
+      "cmp": 244,
       "cmpAt": "2026-12-18",
       "gmp": 24,
       "gmpPreList": 24,
@@ -541,7 +541,7 @@
     {
       "allot": "2026-12-11",
       "close": "2026-12-08",
-      "cmp": 230.78,
+      "cmp": 232.14,
       "cmpAt": "2026-12-18",
       "gmp": 8,
       "gmpPreList": 8,
@@ -638,7 +638,7 @@
     {
       "allot": "2026-12-16",
       "close": "2026-12-11",
-      "cmp": 15.05,
+      "cmp": 15.11,
       "cmpAt": "2026-12-18",
       "gmp": 0.3,
       "gmpPreList": 0.3,
@@ -716,22 +716,22 @@
       "name": "Sillverton Industries",
       "open": "2026-12-16",
       "size": 425,
-      "sub": 4.4,
+      "sub": 4.52,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 9.11,
-        "nii": 7.41,
+        "bnii": 9.67,
+        "nii": 7.7,
         "qib": 1.69,
-        "retail": 4.18,
-        "shareholder": 7.41,
-        "snii": 7.41
+        "retail": 4.28,
+        "shareholder": 7.7,
+        "snii": 7.89
       },
       "url": "https://ipowatch.in/sillverton-industries-ipo-details/"
     },
     {
       "allot": "2026-12-15",
       "close": "2026-12-10",
-      "cmp": 192.2,
+      "cmp": 192.05,
       "cmpAt": "2026-12-18",
       "gmp": 1.5,
       "gmpPreList": 1.5,
@@ -798,23 +798,23 @@
       "name": "Svatantra Microfin",
       "open": "2026-12-16",
       "size": 2116.21,
-      "sub": 1.16,
+      "sub": 1.18,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 0.56,
-        "employee": 1.12,
-        "nii": 0.77,
+        "bnii": 0.59,
+        "employee": 1.14,
+        "nii": 0.81,
         "qib": 2.75,
-        "retail": 0.49,
-        "shareholder": 0.77,
-        "snii": 0.77
+        "retail": 0.5,
+        "shareholder": 0.81,
+        "snii": 0.83
       },
       "url": "https://ipowatch.in/svatantra-microfin-ipo-details/"
     },
     {
       "allot": "2026-12-07",
       "close": "2026-12-04",
-      "cmp": 88.63,
+      "cmp": 88.52,
       "cmpAt": "2026-12-18",
       "gmp": 0,
       "gmpPreList": 0,
@@ -832,7 +832,7 @@
       "name": "Swara Baby Products",
       "open": "2026-12-02",
       "perf": {
-        "w1": -20.15
+        "w1": -20.25
       },
       "priceSource": "Yahoo Finance (SWARA.NS)",
       "size": 799.88,
@@ -853,7 +853,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 780.0,
+      "cmp": 780.4,
       "cmpAt": "2026-12-18",
       "gmp": 13,
       "gmpPreList": 13,
@@ -872,7 +872,7 @@
       "name": "TMC Transformers (India)",
       "open": "2026-12-04",
       "perf": {
-        "w1": 21.5
+        "w1": 21.56
       },
       "priceSource": "Yahoo Finance (TMCINDIA.NS)",
       "size": 550,
@@ -908,7 +908,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 159.63,
+      "cmp": 159.99,
       "cmpAt": "2026-12-18",
       "gmp": 0,
       "gmpPreList": 0,
@@ -927,7 +927,7 @@
       "name": "Travelstack Tech",
       "open": "2026-12-04",
       "perf": {
-        "w1": -8.78
+        "w1": -8.58
       },
       "priceSource": "Yahoo Finance (TRAVELPLUS.NS)",
       "size": 662.65,
@@ -959,22 +959,22 @@
       "name": "Ujin Pharma",
       "open": "2026-12-17",
       "size": 293.02,
-      "sub": 1.3,
+      "sub": 1.31,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 2.11,
-        "nii": 0.45,
+        "nii": 0.46,
         "qib": 2.76,
-        "retail": 0.36,
-        "shareholder": 0.45,
-        "snii": 0.45
+        "retail": 0.37,
+        "shareholder": 0.46,
+        "snii": 0.46
       },
       "url": "https://ipowatch.in/ujin-pharma-ipo-details/"
     },
     {
       "allot": "2026-12-14",
       "close": "2026-12-09",
-      "cmp": 307.05,
+      "cmp": 307.0,
       "cmpAt": "2026-12-18",
       "gmp": 0,
       "gmpPreList": 0,
@@ -1010,5 +1010,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-18T14:08:14+05:30"
+  "updatedAt": "2026-12-18T14:17:29+05:30"
 }
