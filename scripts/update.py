@@ -104,19 +104,37 @@ def infer_date(day, month, today):
 
 
 def parse_short_range(text, today):
+    s = re.sub(r"\s+", " ", (text or "")).strip()
+    if not s:
+        return None, None
+    # Pattern A: "18 - 22 Dec" or "18 to 22 Dec 2026" (shared month at the end)
+    m_shared = re.search(r"(\d{1,2})\s*(?:-|–|—|to)\s*(\d{1,2})\s+([A-Za-z]{3})[a-z]*(?:\s+(\d{4}))?", s, re.I)
+    if m_shared and m_shared.group(3).lower() in MON:
+        d1, d2 = int(m_shared.group(1)), int(m_shared.group(2))
+        mon = MON[m_shared.group(3).lower()]
+        yr = int(m_shared.group(4)) if m_shared.group(4) else None
+        if yr:
+            try:
+                return dt.date(yr, mon, d1).isoformat(), dt.date(yr, mon, d2).isoformat()
+            except ValueError:
+                pass
+        a, b = infer_date(d1, mon, today), infer_date(d2, mon, today)
+        if a and b:
+            return a.isoformat(), b.isoformat()
+    # Pattern B: "18 Dec - 22 Dec" or "29 Dec - 2 Jan" (separate months)
     parts = []
-    for d, m in re.findall(r"(\d{1,2})\s+([A-Za-z]{3})", text or ""):
+    for d, m in re.findall(r"(\d{1,2})\s+([A-Za-z]{3})", s):
         ml = m.lower()
         if ml in MON:
             item = (int(d), MON[ml])
             if not parts or parts[-1] != item:
                 parts.append(item)
-    if len(parts) < 2:
-        return None, None
-    a, b = (infer_date(d, m, today) for d, m in parts[:2])
-    if a is None or b is None:
-        return None, None
-    return a.isoformat(), b.isoformat()
+    if len(parts) >= 2:
+        a, b = (infer_date(d, m, today) for d, m in parts[:2])
+        if a and b:
+            return a.isoformat(), b.isoformat()
+    # Pattern C: Single date only -> return None for close rather than duplicating open == close!
+    return None, None
 
 
 def clean_name(text):
@@ -132,14 +150,22 @@ def is_sme(*texts):
     return any(SME_RE.search(t or "") for t in texts)
 
 
+ALIASES = {
+    "oyo": "oravelstays",
+    "oyomainboard": "oravelstays",
+    "oravelstaysoyo": "oravelstays",
+}
+
+
 def norm_key(name):
     s = (name or "").lower()
     prev = None
     while prev != s:
         prev = s
         s = re.sub(r"\([^()]*\)", " ", s)
-    s = re.sub(r"\b(ipo|limited|ltd|pvt|private|the)\b", " ", s)
-    return re.sub(r"[^a-z0-9]+", "", s)
+    s = re.sub(r"\b(ipo|limited|ltd|pvt|private|the|mainboard)\b", " ", s)
+    k = re.sub(r"[^a-z0-9]+", "", s)
+    return ALIASES.get(k, k)
 
 
 def match_key(key, known):
@@ -204,9 +230,16 @@ def parse_nifty(pages, today):
                 if not name or is_sme(*(c["text"] for c in r)):
                     continue
                 size_txt = cell(r, si)
+                opn = parse_full_date(cell(r, oi))
+                cls = parse_full_date(cell(r, xi))
+                if not cls and oi is not None:
+                    o2, c2 = parse_short_range(cell(r, oi), today)
+                    if c2:
+                        opn = opn or o2
+                        cls = c2
                 rec = {
                     "name": name, "key": norm_key(name),
-                    "open": parse_full_date(cell(r, oi)), "close": parse_full_date(cell(r, xi)),
+                    "open": opn, "close": cls,
                     "allot": parse_full_date(cell(r, ai)), "list": parse_full_date(cell(r, ei)),
                     "lot": to_int(cell(r, li)),
                     "size": num(size_txt) if "cr" in size_txt.lower() else None,
