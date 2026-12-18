@@ -2225,7 +2225,7 @@
   }
  },
  "svatantramicrofin": {
-  "fetchedAt": "2026-12-17T08:48:22+05:30",
+  "fetchedAt": "2026-12-18T13:54:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2503,54 +2503,54 @@
   }
  },
  "translinetechnologies": {
-  "fetchedAt": "2026-12-16T21:23:32+05:30",
+  "fetchedAt": "2026-12-18T13:54:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
-    30.05,
     52.27,
-    79.37
+    79.37,
+    109.23
    ],
    "eps": [
     null,
     null,
-    5.44
+    7.84
    ],
    "netWorth": [
-    30.05,
     83.7,
-    178.56
+    178.56,
+    249.09
    ],
    "pat": [
-    9.88,
     35.47,
-    48.33
+    48.33,
+    70.28
    ],
    "revenue": [
-    115.49,
     226.34,
-    371.91
+    371.91,
+    489.8
    ],
    "roce": [
     null,
     null,
-    53.37
+    46.99
    ],
    "roe": [
     null,
     null,
-    36.86
+    32.87
    ],
    "totalDebt": [
-    6.9,
     41.43,
-    86.08
+    86.08,
+    110.71
    ],
    "unit": "₹ crore (as shown by IPO Watch)",
    "years": [
-    "FY2023",
     "FY2024",
-    "FY2025"
+    "FY2025",
+    "FY2026"
    ]
   },
   "offer": {
@@ -2566,37 +2566,37 @@
   "source": "IPO Watch",
   "url": "https://ipowatch.in/transline-technologies-ipo-details/",
   "valuation": {
-   "bookValuePerShare": 19.91,
-   "eps": 5.44,
+   "bookValuePerShare": 27.78,
+   "eps": 7.84,
    "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
-   "fy": "FY2025",
+   "fy": "FY2026",
    "peers": [
     {
-     "eps": 4.98,
+     "eps": 6.3,
      "evEbitda": null,
      "name": "Allied Digital Services Ltd",
-     "nav": 106.7,
+     "nav": 118.98,
      "pb": null,
-     "pe": 31.27,
-     "ronw": 5.44
+     "pe": 16.41,
+     "ronw": 5.29
     },
     {
-     "eps": 12.85,
-     "evEbitda": null,
-     "name": "Orient Technologies Ltd",
-     "nav": 79.17,
-     "pb": null,
-     "pe": 24.86,
-     "ronw": 19.98
-    },
-    {
-     "eps": 4.18,
+     "eps": 1.45,
      "evEbitda": null,
      "name": "Nelco Limited",
-     "nav": 56.05,
+     "nav": 56.46,
      "pb": null,
-     "pe": 212.5,
-     "ronw": 7.58
+     "pe": 494.83,
+     "ronw": 3.0
+    },
+    {
+     "eps": 1.0,
+     "evEbitda": null,
+     "name": "Orient Technologies Ltd",
+     "nav": 73.44,
+     "pb": null,
+     "pe": 196.52,
+     "ronw": 1.36
     }
    ]
   }
@@ -2673,7 +2673,7 @@
   }
  },
  "ujinpharma": {
-  "fetchedAt": "2026-12-17T08:48:22+05:30",
+  "fetchedAt": "2026-12-18T13:54:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2784,7 +2784,7 @@
   }
  },
  "veritasfinance": {
-  "fetchedAt": "2026-12-16T22:38:20+05:30",
+  "fetchedAt": "2026-12-18T13:54:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
