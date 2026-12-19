@@ -2048,6 +2048,12 @@
   "offer": {
    "retailPercent": 35.0
   },
+  "overview": {
+   "coreBusiness": "Sillverton Industries is a packaging solution company located in Muzaffarnagar, Uttar Pradesh. We have a diverse product portfolio to meet the varying needs of our customers. Engineered for strength and durability, our secondary packaging paper is ideal for corrugated boxes and industrial wraps. Specializing in high-performance base papers for flexible…",
+   "founded": null,
+   "founders": null,
+   "overviewSource": "Search"
+  },
   "prosCons": {
    "disclosed": {
     "proceeds": [
@@ -2289,6 +2295,12 @@
   "offer": {
    "retailPercent": 35.0
   },
+  "overview": {
+   "coreBusiness": "He founded our Company in 1992 and has been associated with our Company ever since. He holds a bachelor’s degree in commerce from C. S. J. M. University, Kanpur. Founded in 1992, we are one of the leading manufacturers, of certain specialty chemical intermediates such as MCA, Sulphonamides and NAPSA based on Aromatic Amines and Sulphonamides and Amino…",
+   "founded": "1992",
+   "founders": null,
+   "overviewSource": "Search"
+  },
   "prosCons": {
    "disclosed": {
     "proceeds": [
@@ -2373,7 +2385,7 @@
   }
  },
  "svatantramicrofin": {
-  "fetchedAt": "2026-12-19T15:55:38+05:30",
+  "fetchedAt": "2026-12-19T16:51:42+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2511,6 +2523,12 @@
   "offer": {
    "retailPercent": 35.0
   },
+  "overview": {
+   "coreBusiness": "Nov 10, 2026 · Swara Baby Products is a seed company based in Dhar (India), founded in 2002 by Ritum Jain and Rahul Bubna. It operates as a Manufacturer of baby diapers, adult diapers, and sanitary hygiene products. Learn about Swara Baby Products Limited, its group companies, leadership and values, and how the Group manufactures hygiene products from…",
+   "founded": "2002",
+   "founders": null,
+   "overviewSource": "Search"
+  },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/swara-baby-products-ipo-details/",
   "valuation": {
@@ -2581,6 +2599,12 @@
   },
   "offer": {
    "retailPercent": 10.0
+  },
+  "overview": {
+   "coreBusiness": "We are one of the few transformer manufacturers in India with the requisite capabilities and certifications to cater to all major high-growth end-user sectors, including Railways, Renewables, Metro, Industrials, and Discoms. Heartiest congratulations to TMC Transformers India Ltd. on its successful IPO and prestigious listing on NSE & BSE. This remarkable…",
+   "founded": "2009",
+   "founders": null,
+   "overviewSource": "Search"
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/tmc-transformers-ipo-details/",
@@ -2710,6 +2734,12 @@
   "offer": {
    "retailPercent": 35.0
   },
+  "overview": {
+   "coreBusiness": "Transline Technologies, founded in 2001, delivers AI video surveillance, HRMS & security solutions to 500+ clients across India with 450+ professionals. Transline Technologies delivers AI-powered video surveillance, analytics & security solutions for retail, government, banking & other industries across India. Mr. Arun Gupta founded Transline in 2001 with a…",
+   "founded": "2001",
+   "founders": null,
+   "overviewSource": "Search"
+  },
   "prosCons": {
    "disclosed": {
     "proceeds": [
@@ -2809,6 +2839,12 @@
   "offer": {
    "retailPercent": 10.0
   },
+  "overview": {
+   "coreBusiness": "Oct 17, 2026 · Explore the financials, shareholding structure, board members, legal insights, employee data, and much more in the complete profile of TRAVELSTACK TECH LIMITED. 4 days ago · Travelstack Tech Limited is an Indian travel technology company operating TravelPlus, a corporate travel management platform focused primarily on hotel bookings for…",
+   "founded": "2009",
+   "founders": null,
+   "overviewSource": "Search"
+  },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/travelstack-tech-ipo-details/",
   "valuation": {
@@ -2827,7 +2863,7 @@
   }
  },
  "ujinpharma": {
-  "fetchedAt": "2026-12-19T15:55:38+05:30",
+  "fetchedAt": "2026-12-19T16:51:42+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [

@@ -778,6 +778,7 @@
   {
    "allot": "2026-12-21",
    "close": "2026-12-18",
+   "coreBusiness": "Sillverton Industries is a packaging solution company located in Muzaffarnagar, Uttar Pradesh. We have a diverse product portfolio to meet the varying needs of our customers. Engineered for strength and durability, our secondary packaging paper is ideal for corrugated boxes and industrial wraps. Specializing in high-performance base papers for flexible…",
    "gmp": 10,
    "gmpSources": {
     "IPO Watch": 10,
@@ -791,6 +792,7 @@
    "low": 72,
    "name": "Sillverton Industries",
    "open": "2026-12-16",
+   "overviewSource": "Search",
    "size": 425,
    "sub": 7.66,
    "subNote": "From InvestorGain subscription",
@@ -845,6 +847,8 @@
   },
   {
    "close": "2026-12-24",
+   "coreBusiness": "He founded our Company in 1992 and has been associated with our Company ever since. He holds a bachelor’s degree in commerce from C. S. J. M. University, Kanpur. Founded in 1992, we are one of the leading manufacturers, of certain specialty chemical intermediates such as MCA, Sulphonamides and NAPSA based on Aromatic Amines and Sulphonamides and Amino…",
+   "founded": "1992",
    "gmp": 0,
    "gmpSources": {
     "IPO Watch": 0
@@ -856,6 +860,7 @@
    "low": 0,
    "name": "Supreet Chemicals",
    "open": "2026-12-22",
+   "overviewSource": "Search",
    "size": 400,
    "url": "https://ipowatch.in/supreet-chemicals-ipo-details/"
   },
@@ -898,6 +903,8 @@
    "close": "2026-12-04",
    "cmp": 87.91,
    "cmpAt": "2026-12-18",
+   "coreBusiness": "Nov 10, 2026 · Swara Baby Products is a seed company based in Dhar (India), founded in 2002 by Ritum Jain and Rahul Bubna. It operates as a Manufacturer of baby diapers, adult diapers, and sanitary hygiene products. Learn about Swara Baby Products Limited, its group companies, leadership and values, and how the Group manufactures hygiene products from…",
+   "founded": "2002",
    "gmp": 0,
    "gmpPreList": 0,
    "gmpSources": {
@@ -913,6 +920,7 @@
    "low": 105,
    "name": "Swara Baby Products",
    "open": "2026-12-02",
+   "overviewSource": "Search",
    "perf": {
     "w1": -20.8
    },
@@ -937,6 +945,8 @@
    "close": "2026-12-08",
    "cmp": 775.9,
    "cmpAt": "2026-12-18",
+   "coreBusiness": "We are one of the few transformer manufacturers in India with the requisite capabilities and certifications to cater to all major high-growth end-user sectors, including Railways, Renewables, Metro, Industrials, and Discoms. Heartiest congratulations to TMC Transformers India Ltd. on its successful IPO and prestigious listing on NSE & BSE. This remarkable…",
+   "founded": "2009",
    "gmp": 13,
    "gmpPreList": 13,
    "gmpSources": {
@@ -953,6 +963,7 @@
    "low": 611,
    "name": "TMC Transformers (India)",
    "open": "2026-12-04",
+   "overviewSource": "Search",
    "perf": {
     "w1": 20.86
    },
@@ -974,6 +985,8 @@
   },
   {
    "close": "2026-12-30",
+   "coreBusiness": "Transline Technologies, founded in 2001, delivers AI video surveillance, HRMS & security solutions to 500+ clients across India with 450+ professionals. Transline Technologies delivers AI-powered video surveillance, analytics & security solutions for retail, government, banking & other industries across India. Mr. Arun Gupta founded Transline in 2001 with a…",
+   "founded": "2001",
    "gmp": 0,
    "gmpSources": {
     "IPO Watch": 0
@@ -985,6 +998,7 @@
    "low": 280,
    "name": "Transline Technologies",
    "open": "2026-12-28",
+   "overviewSource": "Search",
    "url": "https://ipowatch.in/transline-technologies-ipo-details/"
   },
   {
@@ -992,6 +1006,8 @@
    "close": "2026-12-08",
    "cmp": 165.3,
    "cmpAt": "2026-12-18",
+   "coreBusiness": "Oct 17, 2026 · Explore the financials, shareholding structure, board members, legal insights, employee data, and much more in the complete profile of TRAVELSTACK TECH LIMITED. 4 days ago · Travelstack Tech Limited is an Indian travel technology company operating TravelPlus, a corporate travel management platform focused primarily on hotel bookings for…",
+   "founded": "2009",
    "gmp": 0,
    "gmpPreList": 0,
    "gmpSources": {
@@ -1008,6 +1024,7 @@
    "low": 166,
    "name": "Travelstack Tech",
    "open": "2026-12-04",
+   "overviewSource": "Search",
    "perf": {
     "w1": -5.54
    },
@@ -1092,5 +1109,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-19T16:26:49+05:30"
+ "updatedAt": "2026-12-19T16:51:42+05:30"
 }
