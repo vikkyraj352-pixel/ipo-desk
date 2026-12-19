@@ -438,7 +438,7 @@ def refresh_enrichment(prev, recs, now, fetch=http_get, allowed=lambda url: True
             status.append({"name": name, "ok": False, "count": 0, "error": f"{type(e).__name__}: {e}"[:160]})
 
     # Fetch company overview ONCE per IPO via overview_fetch.py (if available)
-    if fetch_overview_once is not None:
+    if fetch_overview_once is not None and fetch is http_get:
         ov_done = 0
         for r in recs:
             cur_entry = enriched.get(r["id"]) or {}
