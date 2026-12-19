@@ -1045,6 +1045,7 @@
   },
   {
    "close": "2026-12-21",
+   "coreBusiness": "Ujin Pharma Limited is engaged in the import and distribution of a diversified portfolio of specialty chemicals, solvents, acids, monomers, and pharmaceutical raw materials, catering to a broad range of industries across India. Ujin Pharma Ltd is a dynamic pharmaceutical and chemical trading company dedicated to the import, export, and distribution of a…",
    "gmp": 5,
    "gmpSources": {
     "IPO Watch": 5,
@@ -1057,6 +1058,7 @@
    "low": 153,
    "name": "Ujin Pharma",
    "open": "2026-12-17",
+   "overviewSource": "Search",
    "size": 293.02,
    "sub": 1.42,
    "subNote": "From InvestorGain subscription",
@@ -1075,6 +1077,8 @@
    "close": "2026-12-09",
    "cmp": 306.3,
    "cmpAt": "2026-12-18",
+   "coreBusiness": "D. Arulmany is the Founder and Managing Director & CEO of Veritas Finance. Arul has more than two decades of experience most of which is in the financial services industry. May 28, 2026 - …Cholamandalam DBS and has been credited with many new initiatives and has driven the company’s foray into Light Commercial Vehicles, Three Wheeler Finance among other…",
+   "founded": "2015",
    "gmp": 0,
    "gmpPreList": 0,
    "gmpSources": {
@@ -1093,6 +1097,7 @@
    "name": "Veritas Finance",
    "note": "Lender with working capital loans, home loans and used commercial vehicle loans.",
    "open": "2026-12-09",
+   "overviewSource": "Search",
    "priceSource": "Yahoo Finance (VERITASFIN.NS)",
    "size": 1183.57,
    "sub": 1.1,
@@ -1109,5 +1114,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-19T16:51:42+05:30"
+ "updatedAt": "2026-12-19T17:25:03+05:30"
 }

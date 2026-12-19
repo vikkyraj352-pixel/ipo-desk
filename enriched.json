@@ -1,6 +1,6 @@
 {
  "anjalilabtech": {
-  "fetchedAt": "2026-12-19T16:26:49+05:30",
+  "fetchedAt": "2026-12-19T17:25:03+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -90,7 +90,7 @@
   }
  },
  "applcontainers": {
-  "fetchedAt": "2026-12-19T16:26:49+05:30",
+  "fetchedAt": "2026-12-19T17:25:03+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -262,7 +262,7 @@
   }
  },
  "carlsbergindia": {
-  "fetchedAt": "2026-12-19T16:26:49+05:30",
+  "fetchedAt": "2026-12-19T17:25:03+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -641,7 +641,7 @@
   }
  },
  "hotelpolotowers": {
-  "fetchedAt": "2026-12-19T16:26:49+05:30",
+  "fetchedAt": "2026-12-19T17:25:03+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1672,7 +1672,7 @@
   }
  },
  "ndrinvittrust": {
-  "fetchedAt": "2026-12-19T16:26:49+05:30",
+  "fetchedAt": "2026-12-19T17:25:03+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1995,7 +1995,7 @@
   }
  },
  "sillvertonindustries": {
-  "fetchedAt": "2026-12-19T16:26:49+05:30",
+  "fetchedAt": "2026-12-19T17:25:03+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2916,6 +2916,12 @@
   "offer": {
    "retailPercent": 35.0
   },
+  "overview": {
+   "coreBusiness": "Ujin Pharma Limited is engaged in the import and distribution of a diversified portfolio of specialty chemicals, solvents, acids, monomers, and pharmaceutical raw materials, catering to a broad range of industries across India. Ujin Pharma Ltd is a dynamic pharmaceutical and chemical trading company dedicated to the import, export, and distribution of a…",
+   "founded": null,
+   "founders": null,
+   "overviewSource": "Search"
+  },
   "prosCons": {
    "disclosed": {
     "proceeds": [
@@ -3013,6 +3019,12 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "overview": {
+   "coreBusiness": "D. Arulmany is the Founder and Managing Director & CEO of Veritas Finance. Arul has more than two decades of experience most of which is in the financial services industry. May 28, 2026 - …Cholamandalam DBS and has been credited with many new initiatives and has driven the company’s foray into Light Commercial Vehicles, Three Wheeler Finance among other…",
+   "founded": "2015",
+   "founders": null,
+   "overviewSource": "Search"
   },
   "prosCons": {
    "disclosed": {
