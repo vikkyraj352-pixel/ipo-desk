@@ -140,6 +140,9 @@
    "close": "2026-11-20",
    "cmp": 226.65,
    "cmpAt": "2026-12-18",
+   "coreBusiness": "Crystal Crop Protection Limited Established in 1994, we are a crop solutions company with agrochemicals and seeds at the core of our offerings. Our diversified portfolio includes (i) products for crop protection such as herbicides, fungicides, insecticides and natural crop solutions such as bio-stimulants, bio-protectants, plant growth regulators, liquid…",
+   "founded": "1994",
+   "founders": "the visionary industrialist Nand Kishore Aggarwal with a focus on serving Indian agricult",
    "gmp": 16.5,
    "gmpSources": {
     "Nifty Trader": 16.5
@@ -153,6 +156,7 @@
    "low": 259,
    "name": "Crystal Crop Protection",
    "open": "2026-11-18",
+   "overviewSource": "Search",
    "perf": {
     "w1": -7.63
    },
@@ -326,6 +330,8 @@
    "close": "2026-12-09",
    "cmp": 29.12,
    "cmpAt": "2026-12-18",
+   "coreBusiness": "InCred Group is a diversified financial services firm headquartered in Mumbai, boasting a workforce of over 3500+ employees and 150 branches across India. The group comprises three distinct businesses - ‘InCred Finance’ which is a new-age lending-focused NBFC; ‘InCred Capital’ which is an integrated institutional, wealth and asset management platform and…",
+   "founded": "2016",
    "gmp": 0.5,
    "gmpPreList": 0.5,
    "gmpSources": {
@@ -344,6 +350,7 @@
    "name": "InCred Holdings",
    "note": "Fresh issue of ₹750 crore plus an offer for sale of ₹744.05 crore.",
    "open": "2026-12-09",
+   "overviewSource": "Search",
    "priceSource": "Yahoo Finance (INCREDIBLE.NS)",
    "size": 1494.05,
    "sub": 4.5,
@@ -365,6 +372,7 @@
    "close": "2026-12-08",
    "cmp": 487,
    "cmpAt": "2026-12-18",
+   "coreBusiness": "Its core business is developing, manufacturing, commercialising and selling medical devices and laboratory solutions, organised into two… July 28, 2025 - We operate across two business segments, Cardiovascular and Lab Solutions, with manufacturing facilities in India, Germany and… 2 weeks ago - Integris Medtech Limited is an India-based healthcare and…",
    "gmp": 13,
    "gmpPreList": 13,
    "gmpSources": {
@@ -381,6 +389,7 @@
    "low": 450,
    "name": "Integris Medtech",
    "open": "2026-12-04",
+   "overviewSource": "Search",
    "perf": {
     "w1": 2.96
    },
@@ -401,6 +410,8 @@
   },
   {
    "close": "2026-12-24",
+   "coreBusiness": "Krishna BuildSpace Ltd. is shaping India’s future through purpose-driven infrastructure. Every project is an effort to build value—empowering communities, embracing technology, and fostering sustainability. Our focus on innovation, quality, and meaningful partnerships helps us drive real progress and lasting transformation across sectors. Founded in 1995…",
+   "founded": "1995",
    "gmp": 0,
    "gmpSources": {
     "IPO Watch": 0
@@ -412,6 +423,7 @@
    "low": 0,
    "name": "Krishna Buildspace",
    "open": "2026-12-22",
+   "overviewSource": "Search",
    "size": 134.64,
    "url": "https://ipowatch.in/krishna-buildspace-ipo-details/"
   },
@@ -1039,5 +1051,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-19T14:30:57+05:30"
+ "updatedAt": "2026-12-19T14:56:07+05:30"
 }

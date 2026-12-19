@@ -381,6 +381,12 @@
    "high": 272.0,
    "low": 259.0
   },
+  "overview": {
+   "coreBusiness": "Crystal Crop Protection Limited Established in 1994, we are a crop solutions company with agrochemicals and seeds at the core of our offerings. Our diversified portfolio includes (i) products for crop protection such as herbicides, fungicides, insecticides and natural crop solutions such as bio-stimulants, bio-protectants, plant growth regulators, liquid…",
+   "founded": "1994",
+   "founders": "the visionary industrialist Nand Kishore Aggarwal with a focus on serving Indian agricult",
+   "overviewSource": "Search"
+  },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/crystal-crop-protection-ipo-details/"
  },
@@ -811,6 +817,12 @@
   "offer": {
    "retailPercent": 35.0
   },
+  "overview": {
+   "coreBusiness": "InCred Group is a diversified financial services firm headquartered in Mumbai, boasting a workforce of over 3500+ employees and 150 branches across India. The group comprises three distinct businesses - ‘InCred Finance’ which is a new-age lending-focused NBFC; ‘InCred Capital’ which is an integrated institutional, wealth and asset management platform and…",
+   "founded": "2016",
+   "founders": null,
+   "overviewSource": "Search"
+  },
   "prosCons": {
    "disclosed": {
     "proceeds": [
@@ -946,6 +958,12 @@
   "offer": {
    "retailPercent": 10.0
   },
+  "overview": {
+   "coreBusiness": "Its core business is developing, manufacturing, commercialising and selling medical devices and laboratory solutions, organised into two… July 28, 2025 - We operate across two business segments, Cardiovascular and Lab Solutions, with manufacturing facilities in India, Germany and… 2 weeks ago - Integris Medtech Limited is an India-based healthcare and…",
+   "founded": null,
+   "founders": null,
+   "overviewSource": "Search"
+  },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/integris-medtech-ipo-details/",
   "valuation": {
@@ -1028,6 +1046,12 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "overview": {
+   "coreBusiness": "Krishna BuildSpace Ltd. is shaping India’s future through purpose-driven infrastructure. Every project is an effort to build value—empowering communities, embracing technology, and fostering sustainability. Our focus on innovation, quality, and meaningful partnerships helps us drive real progress and lasting transformation across sectors. Founded in 1995…",
+   "founded": "1995",
+   "founders": null,
+   "overviewSource": "Search"
   },
   "prosCons": {
    "disclosed": {
@@ -2134,7 +2158,7 @@
   }
  },
  "supreetchemicals": {
-  "fetchedAt": "2026-12-18T14:11:33+05:30",
+  "fetchedAt": "2026-12-19T14:56:07+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2271,7 +2295,7 @@
   }
  },
  "svatantramicrofin": {
-  "fetchedAt": "2026-12-18T18:48:22+05:30",
+  "fetchedAt": "2026-12-19T14:56:07+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2549,7 +2573,7 @@
   }
  },
  "translinetechnologies": {
-  "fetchedAt": "2026-12-18T13:54:49+05:30",
+  "fetchedAt": "2026-12-19T14:56:07+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2719,7 +2743,7 @@
   }
  },
  "ujinpharma": {
-  "fetchedAt": "2026-12-18T18:48:22+05:30",
+  "fetchedAt": "2026-12-19T14:56:07+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
