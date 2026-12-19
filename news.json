@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19T20:44:33+05:30",
+ "fetchedAt": "2026-12-19T21:46:07+05:30",
  "items": [
   {
    "date": "2026-12-19T19:05+05:30",
@@ -317,6 +317,19 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONzJremFfZWl6ZnBKV0NLVlRRNWFjUDVvQzh1aTB2WktmZlN5U2VwTVNCOHV2dDRhOUVleWRBeU5fbnJUNHRTSUdaYXB2a1RSMlljRFl3MmdBVVBmMUN1SC1BS3JzNUZlVjFxR0NxelpqeFotdHFxdzRLYnhyb3pOOGtR?oc=5"
   },
   {
+   "date": "2026-12-19T03:52+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "ET Manufacturing",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "APPL Containers IPO gets 3.73 times subscription on Day 2",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1FGalA1bk90WjBmZm5qak9vUWl0SVVSNGh4OXdXOGxWY09OSUtCS0dOVWdUY0ltOFI2eUFVWE1KQ1RWMFFCZmlSX0FrdUZZUEp3TlVDSExHMEhQWUxJSzdMRURmT1ljNmRyd00tYm1nTjR3OS1XcnRhbHZLQTZveVRDR0lUMlJ6bVlTNUZpcC13dzNPdS1IdERFb0tZMk1CWUw4bnROUXQ3cmtod1dtZmVMRjFOS000Rk83bnRienhsQ2N2QW1IY2xNTUPSAdIBQVVfeXFMUHYxU19MX0NLVWpOUTNnRUtSdlZ6S1dja3laMlVfb3JUekZvNzVLMlNoOWFWWWd4TGZoSVhhdHR4Nk9Cc1RRanVjUXZzSmJKWXpKUXFGYWkxaklnOE85cHRLR2ctcFk1T1V2NXhrWWwzNzByNTNFZmFKRHFUTlVRLUVjalZUNTJYT2Jjdkh6aVNaeFBhY2FwR1hwQVJ1X2FMX3YzRUNDOWhtZmd2RXo4LUM0amxUc0l4SHZhdDBHczZDdFlJVzV6Y2hDbXM5ampGTHpB?oc=5"
+  },
+  {
    "date": "2026-12-18T23:34+05:30",
    "ids": [],
    "kind": "news",
@@ -561,19 +574,6 @@
    ],
    "title": "Carlsberg India IPO Fully Subscribed 2.32x on Day 2",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdkRyMWlUeVJPNmY1ZHNPVUhtZlZaRHdoejJkNXdmUVFtUGRlT2g3bzZmd3lYNTg1anp5YmRnOUNBT3NGQlJwUVFSTGthQW1hTEI5dmxFaFVJbFJvZWtXUVVyYklYZmd6dnVtWGh0bW50X0VmMDk1cV9JMlkyTXp0c2UySkZxQ01WN05WWnJmenFsMUpfUXpuakVqYVBuQUVucHozRktR0gGrAUFVX3lxTE84bWtwd3pvRlBHQm9FS2x0SElhQ1V3UVBXVXdkRWJudW1LSXlmb25kUkI5WnZjNDNVRTNHLVg4bkgwQ2ZvUXpSNjJ3S21aR0JRanFEWmJSeVlsWkJQMXRVcmlrUGR0S0lReUNKYnYwNU4zcWJWWUpOYjY2MFgyZm1rRUFlNFRudmdINGM0Nm95ajdDTDRTSWVTMVRQekhNTUxaOTQ3X29ITTlZbw?oc=5"
-  },
-  {
-   "date": "2026-12-18T18:15+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "The Week",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "APPL Containers IPO gets 3.73 times subscription on Day 2",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMl9lR1NCMFppYkRlSlp5X1FORmU2ajhPQjdFUHczaXNyY0xSdFZxdmVTMmU4aTIta3RFRTBjWlBNcVhLdVY5SVF6UnBMZ0R6MEZfTkdJYTg5TWpxdE9fSnNHSTNJQzlMZEVEaC1TQXpaOVRFYW9hU2hSZEFGb3AzQ0VpclQyMUlEamE2RE42dE1XTGEwRFNTbDI0X1pnLXFhazdMNTloN2pJNnU2MFJFZ2lkT2l4NWhqdnVLaHZERdIBvwFBVV95cUxPMl9lR1NCMFppYkRlSlp5X1FORmU2ajhPQjdFUHczaXNyY0xSdFZxdmVTMmU4aTIta3RFRTBjWlBNcVhLdVY5SVF6UnBMZ0R6MEZfTkdJYTg5TWpxdE9fSnNHSTNJQzlMZEVEaC1TQXpaOVRFYW9hU2hSZEFGb3AzQ0VpclQyMUlEamE2RE42dE1XTGEwRFNTbDI0X1pnLXFhazdMNTloN2pJNnU2MFJFZ2lkT2l4NWhqdnVLaHZERQ?oc=5"
   },
   {
    "date": "2026-12-18T18:15+05:30",
