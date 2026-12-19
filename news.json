@@ -1,6 +1,63 @@
 {
- "fetchedAt": "2026-12-19T17:25:03+05:30",
+ "fetchedAt": "2026-12-19T18:45:01+05:30",
  "items": [
+  {
+   "date": "2026-12-19T18:31+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "BusinessLine",
+   "tags": [
+    "DRHP/RHP"
+   ],
+   "title": "Battery Smart files DRHP for ₹1,650 crore IPO",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZmJ4TjhLRXZMR0tKUE9kUHlZV2NCZVoxaUFucEZWNi1aWFhmU3NLajdNdkRHVndqZ0dNNDZxLTkwRlFiR0dMMnltazc5WTRSVDZpaktBSUpGeERoYl9iVmVvOGwzLVZRNnJmNFp1MExYeVV2WnlpV05EaWxSQ2tMamhtQUxkMGlFNmxyN01wYXYyVUFzLUI0OFdidkZhZFc1b2l3ZTg5RkFxVmtMS3dWQVVsN0x3MDU3eWfSAcABQVVfeXFMTXRuUmNWV2RUekhqTDQ5eHgweXU0OUh6ci1xcHVWcktiUWRqYnFoQnNleHNDYm1JZ01wWm15UVp3Q2VxeTl4ZVhZdk5leHhBemFtLVVOWjNBZVUxVlBkS1MyVzFwMmF0elA3TklTX1hxcDBYSnpxdVZnUXFjNGFrN0NfWkVLa1diT2hOLVNYMEZLcmYzRTlaRzZEaTJwYXVuVWxWZGZnc09hWTYwMm1jd21QaDlReG5TSDFFdGN1Nkw2?oc=5"
+  },
+  {
+   "date": "2026-12-19T18:00+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Appl Containers IPO Subscription Status: Subscribed 3.73x",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOQ1FDb3NRaWNLQktfODZQTmZtUGQ4VlRTbUpSbjk0LVVhc3VuVExBdUNFVmd4ZElFWGx5QjNnTk9mTW9aVndWUGY0Q3A2YzJXQVN0VnRjTUIxekpzU3h1ZDVPOTh1dXdLYS05YQ?oc=5"
+  },
+  {
+   "date": "2026-12-19T17:57+05:30",
+   "ids": [
+    "anjalilabtech"
+   ],
+   "kind": "news",
+   "source": "BusinessLine",
+   "tags": [],
+   "title": "Anjali LabTech IPO: Wait For More Clarity",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY0R1WjFYaVV6bzI1bXdTbmg5S2RYMlFwV2d3Ym5KYjlvNW1EZGN6WkNvcmlTeW1qUWRrY0s2bjdjQTliNzhlb1A3TVFQX2FyWFl5YkVoQ0xOaW14Z3hXd1FYeFpTZG9WSWhlM1VROXdSNTI2ZS1WeHdXaUppUnE0TWl5VzFtWWdKWG9wY05XMEx0MHpKdmJGaDRiZlVCUTJuM050U2Q2NmtsRDNjNW11ckkxUzJ3Wjlfd0NDTk5PV1VodjBOSDdwaVpFVDZFZ0ZLeTkwVHRjZ9IB3gFBVV95cUxPUXZCU0dQbHhETzRxa1hHc29ObkxkcXMwSHc4Wno0M1BnY3VUdGUwdXZDb3Nqb0xyajhaTm04WUJfZUVpSGQwX0F4RnBwNWpIVDNjd3lJeWIybWw5dUVqTHUzWU1uTDJTU0pYZXYtOHZiOXhKdHBkbExzcUJieUtqLXlVY1MwelV4N1ZOa1BMTHlVaGE0R0ItZW9CV0tvbmtaMjh1SHI4eE1ucXBFV0YzWUgwczVoUUZsbm4xVFJ1TnBSY1ZGS0Y4YVJxdFRocXMwaEtEVXYzUTRmbG5NZkE?oc=5"
+  },
+  {
+   "date": "2026-12-19T17:30+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [],
+   "title": "Upcoming IPOs This Week: Mainboard & SME IPO List",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiTTJYbXRqUC1YeEpWd1Zka0NfWFZCZDN2Vl96bTR4MzFocTZ2dFVPVlIyM25HcnhnQWcwRjFYTzFpR05LQ1Y1NUViMFBNZmt6T0d3UG5ZQkppRGRFeGFpNTEwSQ?oc=5"
+  },
+  {
+   "date": "2026-12-19T17:28+05:30",
+   "ids": [
+    "translinetechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Transline Technologies IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5"
+  },
   {
    "date": "2026-12-19T17:08+05:30",
    "ids": [
@@ -59,19 +116,6 @@
    "tags": [],
    "title": "Sillverton Industries IPO Analysis: Apply or Avoid?",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yRThQUlNsT0xvSTNVUHFGcjd3YTBDQ24ybmZEdC1LX0RxTXFLeGZUbVl0anViMGd6bjNvcUdSTXZUZ2xzcGFieW8tVUNpbGROMUtUMHBpQnozMFBTckZzaDNpeUJoR2k4UjZUT21n?oc=5"
-  },
-  {
-   "date": "2026-12-19T14:58+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Appl Containers IPO Subscription Status: Subscribed 3.73x",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOQ1FDb3NRaWNLQktfODZQTmZtUGQ4VlRTbUpSbjk0LVVhc3VuVExBdUNFVmd4ZElFWGx5QjNnTk9mTW9aVndWUGY0Q3A2YzJXQVN0VnRjTUIxekpzU3h1ZDVPOTh1dXdLYS05YQ?oc=5"
   },
   {
    "date": "2026-12-19T14:56+05:30",
@@ -161,17 +205,6 @@
    ],
    "title": "Battery Smart Files DRHP With Sebi For Rs 1,650 Cr IPO",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWWIxSTVpUHFKUmgybXlFODBzRE9kV0FWSC1YSGV4aG1RUzR1WkFiQ3k4eGRuejh5di1hbGZidFNMM0EzTFBrTkdNNXZDS1ZzYmJvUFdjZU1DNVFodC1qSDVMdzN2V05uX0UzNUxQb3AxV0pjc0EzdHJvUzZkcWNYd0l2NWJuWFZoNjFlVnRVc1hBZU95OFBxVlB4dw?oc=5"
-  },
-  {
-   "date": "2026-12-19T12:17+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "ET Auto",
-   "tags": [
-    "DRHP/RHP"
-   ],
-   "title": "Battery Smart files DRHP for ₹1,650 crore IPO",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPblRaREVzalhzLXJuUXl1YUpWLV9IR3BvR0ZwY25tN0tTUXptS2xoR2NOQzhWZFVvQ05DZk91bUZQSEJtTGd1Z2w3Z0dnam9FZTJ0dl83QUtaMEdUdDFXRmkzMXZMejBUdk1zQk5TN2NzWnQ0aXNBNWxMTElIbEZScWxDS0VGc0E2V3N0d2JEOWVyT1czcnhVaXAxb1ZLR3ktR3BSX0R4VDdDaXQ0b0ZVU0h1c1d3UlnSAbwBQVVfeXFMT3h0alVFYXVicU1zOEJ1SHBpYW9WOVhRa0hEZl94RjNyeWw2WG5ncnJLT29Ed0huZ3hISVdYejZ1NTdsMXRGMWsxVjY3Yi1kcFVoTVk2RF9kSGNES1NzOUFaelVBUjhCdjB3NU1fejFEOHZLeWNLRWYteC1OQzBTRmI3RDhreTZTdHNpU2tjajIwZ3ZwaWt6dTJmOUxMVTg1QWw4Yk5wdW5EX0xTZlNyUHVaNG5HVGVjZDlfNEk?oc=5"
   },
   {
    "date": "2026-12-19T12:16+05:30",
@@ -654,19 +687,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRlg3dXMwb3paSzYtZjc1cWxCTUY5azZhT1J3cDBRZnAtbmxZTFpiOHZLUzhQSVdZU0w0OXhUS0JZVjkxdFhJMEhCdFh1N3FWa1hkWDNVOHdYbUwxdnpDR0NzYVVudzZELURnY2RzZDluVFo1S2NaTmlXWlUxT0s4Y0VkVXFSR09qN2lFVERvQVYyaUw5T2VraXBMYWRxelRTbHlONzQxeGFodUZYMkMxaXpGSHBWNDNXV28tdmxJOThXOFFlU3RqVjRsS2k0ck5jakJv?oc=5"
   },
   {
-   "date": "2026-12-18T17:15+05:30",
-   "ids": [
-    "translinetechnologies"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Transline Technologies IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5"
-  },
-  {
    "date": "2026-12-18T17:13+05:30",
    "ids": [
     "applcontainers"
@@ -925,19 +945,6 @@
    ],
    "title": "Carlsberg India’s IPO Hit Full Subscription Before The Close",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVh5aklIaDBXNTY2cHNYUW5YS2xDRExKdS1tZlB5RXBmYkRDUVdQQkFLYVVJbHA1Yk5jR3Aza2daWkljdFZnbHd6a3Q2Mk41dXJEdkxJdGJOWUQxUkZ4c1JDNDd0QVYydUMweUI2a1Y3YXJRYjctMi1mbzNtYlhjck1ZZEtxemU0SF9jT3lFWXBodw?oc=5"
-  },
-  {
-   "date": "2026-12-18T13:24+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Reuters",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Carlsberg India IPO fully subscribed as investors back premium beer push",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX1d2MmRDTUZiWnktWmsxRWY5SS1TdU1nUGk1a0tJYXlVMzN5TklKcnh2bW0yRXBkOU5WbzVMeE1ucXcwSFFJaHZJSGZwcXJCMFM4bDgwQ2NwTlRDcEl2R1B3Y3Z0dWlqSUdMZFdCU09JXzFoZHVHOEpWM1RoNkxmS2IzZEE0M0RBVGdKWU16OS1Za1NqWFNndGpWaU1lcDJadFFJNXdjNjFzQk1IcEItaE5aZDlqVllKSl9qZw?oc=5"
   },
   {
    "date": "2026-12-18T13:23+05:30",
@@ -1407,6 +1414,19 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUkFqR0FuUFlPYTRHREMteE55cnJPNW93VG1sbEFETFRSNl9SSnp1QU9ubHVCUklYckdtYnBydEFYRE91Yk5ReXp3Zkk0MUdOVnNTYVdNMjJOcW1sdFFaamprNVZ4LW4xZldocU1EcnlZdnpWWkxoV3FvMkItSGJQb1g3X1dhX25iWUQ1dVk2bzhCYXlrR3lBNTFGWkhTa0RkM0NFMGd5M0xKX0lVN3k0Um8zNFd3OEI5aElzUTluYUZLR2l4XzY0Vk1EZ2dENTgwcnc?oc=5"
   },
   {
+   "date": "2026-12-18T10:40+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Reuters",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Carlsberg India IPO fully subscribed as investors back premium beer push",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX1d2MmRDTUZiWnktWmsxRWY5SS1TdU1nUGk1a0tJYXlVMzN5TklKcnh2bW0yRXBkOU5WbzVMeE1ucXcwSFFJaHZJSGZwcXJCMFM4bDgwQ2NwTlRDcEl2R1B3Y3Z0dWlqSUdMZFdCU09JXzFoZHVHOEpWM1RoNkxmS2IzZEE0M0RBVGdKWU16OS1Za1NqWFNndGpWaU1lcDJadFFJNXdjNjFzQk1IcEItaE5aZDlqVllKSl9qZw?oc=5"
+  },
+  {
    "date": "2026-12-18T10:34+05:30",
    "ids": [
     "atombergtechnologies",
@@ -1684,12 +1704,12 @@
     "anjalilabtech"
    ],
    "kind": "news",
-   "source": "TradingView",
+   "source": "Moneycontrol.com",
    "tags": [
     "Subscription"
    ],
    "title": "Subscribe for Anjali Labtech Ltd IPO; Anand Rathi",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3M1cklDSXljZXFSdHpmOHpkSU5CMWFzLWd5VnNxVWN1M3hVUmZ5a1hXNUs2TE9nU0doNG9FbDZPMS1fbDFESkQxTzZXM0c3bW5KekowYndVMTJnbFV3UlVWRnpQTEdvRW9XT2pmbU1uRC0wMG45X1kyYnowRy10aldCSDI5ZE5OTlV4Z1VwMC1laHhFZkpLeHpsdVIycThleTNHbVJxTWN0VmtfLTV4Mw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2lDclY1ZDV2enNmS1k4NER0MUFxb1ZJYUFJUENMRDBEWTU4QVplTm1xc0s5YlBjNkxYbnl5WUV1WGx3SkRBR3pJcUJlTENIZmtLbGlDQjA5bWJLZnlFMEkxLVhfV21aS01COThhTlJ3bHZlZkEzb0xhRDJqa3pRdDFIUEFEYmdZaGNEYUxOc3FWLW9WZVFxMms0RTB3T2Z0OXdHUFhiRW82UXZpZlHSAbMBQVVfeXFMTUR0UHE1QVpicVN2NEpqNVVWUUFFTHl0cm9fYUl3emNxWGFiYkEzcEI2NnFiM2VldVFxME05YWpUTklOQjlIc3p3QmdkQ1pBY2RmekpETVlhbWd4ZlNhZFhRdERheE5wR1NOekJocW9TYnY3bk14NU5JY21OWVNwNV91elliNEZ4SmtpWlpBMWxXSlkycWVsOW5lWUx4UHFTdzdvNC14c0VhbmVzbGhUeDdaRUU?oc=5"
   },
   {
    "date": "2026-12-18T08:42+05:30",
@@ -1785,26 +1805,6 @@
    "tags": [],
    "title": "Lalbaba Engineering IPO Ends First Trading Day With 28% Gains",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UUnA4bDVNNGZUdHhkM243WHNWVFVmZ2xiN0w0SXJ0UXNESE9mT2VFLUJmb21HeVJadExsOE5LREcycTJZc1hxWHE3aG90RlVzX2l2Z18yNEdad3NhNUtaSW9CV0FZVW9YVlI0aWRvdFc?oc=5"
-  },
-  {
-   "date": "2026-12-18T06:54+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "CNBC TV18",
-   "tags": [],
-   "title": "Anjali LabTech IPO opens today; brokerages see growth potential despite rich valuation",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOLWlVQXNlbjE2S0dVd01xOHV4XzMxMlJQMmc2bjE5aDdDQVpPRWRSWWk2ZmotUEJzOWtrRXZ2aDQyYUVsMTU1S0puSmMwUVZwNnFIUXYwNEZSTEdndTZBNV80VmxHOTlGaHoxSXlHWlFERVZUMkdtN1ZrOFlwX2RUZWtNSy1wM0FSLTVlRWtoZ0VSMDhlX1FKWm8yaUQ3QU96NEpPNnlMZkN3RzlKLXplRU1ldjZxaktDQ1JXMUZvaDhIX0s5M093T05MZXFxNmpqb0N1dXJMajVuMzljX29vODFIVjd0T1VSN252VlJTd9IB9AFBVV95cUxOS1hYV1U4TWZQaTM0Yk5oalRzZHd3RWJKQ1E5dFdfNTZBMmVXYVJGNGlQYVRkdGwxdExXR2VDTURtQm1jcVdfTFNjbU1OVGl0RlgxOE5aZkVtNnlRQTZubDVhTG5iU2x3N1UzWF9nRnduWmxwRzctbENTRUlsdlQ2VThKdzRCVXljVWtFUTB6LWdEckgyVTQ2dFNjUFlkM3RaaXhqeDViV2M3SXZCeGRpeGE5SUU0SVlTdkF4ZHM5V3M3c1RMUVBNQkl4c2g3c2hEMlJhZzVaaTk3LXhLdVJHQVZDd01aOFg0ZVNhdWlYLTU5NjhC?oc=5"
-  },
-  {
-   "date": "2026-12-18T06:54+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "TradingView",
-   "tags": [],
-   "title": "News by CNBC TV18 on TradingView, 2026-12-18 — cnbctv:9a6409726094b:0",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1raVdOX0xrRjVWdnI3YmVTU1ViWTFwMzBQdmk1NnJOakpwNzEwVE9rQ1NIT21QQlhtTC1vVldKS1UwWGVidWtCQ1B3cFFZOG4xRXJfZXB3SHNwejRQeEF5eFJhMEo5dmM?oc=5"
   }
  ]
 }
