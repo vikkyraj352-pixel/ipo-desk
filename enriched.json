@@ -1172,6 +1172,12 @@
   "offer": {
    "retailPercent": 35.0
   },
+  "overview": {
+   "coreBusiness": "Established in 2006 and built on the legacy of the Lalbaba Group, the Company serves a diverse range of industries including railways, automotive, oil & gas, power, steel, and defence. 1 month ago - Lalbaba Engineering company profile: Railway Components and Industrial Engineering, Kolkata, founded 2006, 501–1,000 employees. 2 days ago - Lalbaba Engineering…",
+   "founded": "2006",
+   "founders": null,
+   "overviewSource": "Search"
+  },
   "prosCons": {
    "disclosed": {
     "proceeds": [
@@ -1694,6 +1700,12 @@
    "retailPercent": 10.0,
    "size": 750.0
   },
+  "overview": {
+   "coreBusiness": "May 12, 2026 - The trust’s business is centered around the acquisition, management, and operation of Grade-A and Grade-B warehousing facilities across… Founded: 2023 Specialties: INVIT , Infrastructure , Warehousing, and Industrial Naidu Reddy · NDR InvIT is an infrastructure investment trust that is licensed by the Securities and Exchange Board of India. 1…",
+   "founded": null,
+   "founders": null,
+   "overviewSource": "Search"
+  },
   "prosCons": {
    "disclosed": {
     "proceeds": [
@@ -1773,6 +1785,12 @@
   "offer": {
    "retailPercent": 10.0
   },
+  "overview": {
+   "coreBusiness": "OYO was founded by Ritesh Agarwal in May 2012 to facilitate budget-friendly hotel accommodation in India. 14 hours ago - Founded in 2012 by Ritesh Agarwal, OYO initially consisted mainly of budget hotels. As of January 2020, it has more than 43,000 properties and 1 million rooms across 800 cities in 80 countries. 4 days ago - Oravel Stays Limited was…",
+   "founded": "2012",
+   "founders": "Ritesh Agarwal in May 2012 to facilitate budget-friendly hotel accommodation in India",
+   "overviewSource": "Search"
+  },
   "prosCons": {
    "disclosed": {
     "proceeds": [
@@ -1828,6 +1846,15 @@
    ]
   }
  },
+ "oyomainboard": {
+  "fetchedAt": "2026-12-19T15:55:38+05:30",
+  "overview": {
+   "coreBusiness": "1 week ago - OYO is a series G company based in Gurugram (India), founded in 2012 by Ritesh Agarwal and Prashant Yadav. Ritesh Agarwal founded OYO in 2013 at age 19, initially under the name Oravel Stays, establishing it as a platform to aggregate and… July 28, 2026 - Ritesh Agarwal is the founder and Group CEO of PRISM, the parent company of OYO, the…",
+   "founded": "2012",
+   "founders": "teenage visionary Ritesh Agarwal in India, it quickly grew into a global hospitality tech",
+   "overviewSource": "Search"
+  }
+ },
  "sagardefenceengineering": {
   "fetchedAt": "2026-12-19T14:30:57+05:30",
   "financials": {
@@ -1881,6 +1908,12 @@
   },
   "offer": {
    "retailPercent": 10.0
+  },
+  "overview": {
+   "coreBusiness": "3 weeks ago - Sagar Defence Engineering is a series B company based in Pune (India), founded in 2015 by Nikunj Parashar and Mridul Babbar. Founded: 2015 Specialties: Unmanned Systems, Unmanned Surface Vehicles, Robotics, Drones, Unmanned Aerial Vehicles, UAV, USV, and UMSV Every milestone represents our commitment to advancing autonomous technology for…",
+   "founded": "2015",
+   "founders": null,
+   "overviewSource": "Search"
   },
   "prosCons": {
    "disclosed": {
@@ -2328,7 +2361,7 @@
   }
  },
  "svatantramicrofin": {
-  "fetchedAt": "2026-12-19T14:56:07+05:30",
+  "fetchedAt": "2026-12-19T15:55:38+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2776,7 +2809,7 @@
   }
  },
  "ujinpharma": {
-  "fetchedAt": "2026-12-19T14:56:07+05:30",
+  "fetchedAt": "2026-12-19T15:55:38+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
