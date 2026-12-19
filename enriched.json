@@ -1,6 +1,6 @@
 {
  "anjalilabtech": {
-  "fetchedAt": "2026-12-19T15:28:46+05:30",
+  "fetchedAt": "2026-12-19T16:26:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -90,7 +90,7 @@
   }
  },
  "applcontainers": {
-  "fetchedAt": "2026-12-19T15:28:46+05:30",
+  "fetchedAt": "2026-12-19T16:26:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -262,7 +262,7 @@
   }
  },
  "carlsbergindia": {
-  "fetchedAt": "2026-12-19T15:28:46+05:30",
+  "fetchedAt": "2026-12-19T16:26:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -641,7 +641,7 @@
   }
  },
  "hotelpolotowers": {
-  "fetchedAt": "2026-12-19T15:28:46+05:30",
+  "fetchedAt": "2026-12-19T16:26:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1618,6 +1618,12 @@
   "offer": {
    "retailPercent": 35.0
   },
+  "overview": {
+   "coreBusiness": "Our business operations broadly comprise the following segments: I. Industrial Operations and Maintenance (“O&M”) services, II. Metal Fabrication solutions, and III. Industrial Project Execution services. Monomark Engineering was Founded by Mr. Narendra Chordia in 1985 Leading Comprehensive Operation and Maintenance providers for process plants. Expertise…",
+   "founded": "2005",
+   "founders": "Mr",
+   "overviewSource": "Search"
+  },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/monomark-engineering-ipo-details/",
   "valuation": {
@@ -1666,7 +1672,7 @@
   }
  },
  "ndrinvittrust": {
-  "fetchedAt": "2026-12-19T15:28:46+05:30",
+  "fetchedAt": "2026-12-19T16:26:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1989,7 +1995,7 @@
   }
  },
  "sillvertonindustries": {
-  "fetchedAt": "2026-12-19T15:28:46+05:30",
+  "fetchedAt": "2026-12-19T16:26:49+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -2158,6 +2164,12 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "overview": {
+   "coreBusiness": "1 week ago - Its primary product segments include personal loans for consumption needs and purpose-driven financing at the point of purchase… …point-of-sale checkout financing to middle-income Indian borrowers across healthcare, education, insurance, travel, solar, and e-commerce. What industry is Social Worth Technologies in? Social Worth Technologies’s…",
+   "founded": null,
+   "founders": null,
+   "overviewSource": "Search"
   },
   "prosCons": {
    "disclosed": {
@@ -2408,6 +2420,12 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "overview": {
+   "coreBusiness": "4 days ago - Founded by Ananya Birla, who serves as its Chairperson and Non-Executive Director, the company began operations with an… 3 days ago - Svatantra Microfinance is a seed company based in Mumbai (India), founded in 2012 by Ananya Birla. 3 days ago - Its primary segments are microfinance loans—group loans through the joint liability group model and…",
+   "founded": "2012",
+   "founders": "Ananya Birla, who serves as its Chairperson and Non-Executive Director, the company began",
+   "overviewSource": "Search"
   },
   "prosCons": {
    "disclosed": {
