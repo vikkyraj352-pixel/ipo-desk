@@ -223,6 +223,8 @@
    "close": "2026-11-30",
    "cmp": 190.14,
    "cmpAt": "2026-12-18",
+   "coreBusiness": "3 days ago · The peers of Foodlink F&B Holdings (India) by revenue are Culinary Brands India Private Limited, Wow Momo Foods Private Limited, Sanwaria Sweets Private Limited, Speciality Restaurants Limited, Thalappakatti Hotels Private Limited and 5 more, all in the Consumer Services industry (Catering, Restaurants), with the same principal business…",
+   "founded": "2003",
    "gmp": 1,
    "gmpSources": {
     "Nifty Trader": 1
@@ -234,6 +236,7 @@
    "lot": 78,
    "name": "Foodlink F&B Holdings (India)",
    "open": "2026-11-26",
+   "overviewSource": "Search",
    "priceSource": "Yahoo Finance (FOODLINK.NS)",
    "size": 360.76,
    "sub": 3.1,
@@ -469,6 +472,8 @@
    "close": "2026-11-23",
    "cmp": 135.05,
    "cmpAt": "2026-12-18",
+   "coreBusiness": "Mahanadi Coalfields Limited (MCL) is a major coal-producing company in India and one of the eight subsidiaries of the state-owned Coal India Limited. It was carved out of South Eastern Coalfields Limited in 1992, with its headquarters located in Sambalpur. Mahanadi Coalfields Limited (MCL) is one of the major coal producing company of India. It is one of…",
+   "founded": "1973",
    "gmp": 0.4,
    "gmpSources": {
     "Nifty Trader": 0.4
@@ -482,6 +487,7 @@
    "low": 129,
    "name": "Mahanadi Coalfields",
    "open": "2026-11-19",
+   "overviewSource": "Search",
    "perf": {
     "w1": -0.59
    },
@@ -505,6 +511,9 @@
    "close": "2026-12-03",
    "cmp": 146.26,
    "cmpAt": "2026-12-18",
+   "coreBusiness": "Over 35 years of experience delivering high-quality products to leading tyre companies. 35+ · Total combined covered area of Matangi Group's manufacturing plants across locations. 190K MGI is one of the oldest Butyl rubber inner tube manufacturing companies in India established in 1997 with its plant at Malanpur near Gwalior (M.P.). 3 weeks ago - The…",
+   "founded": "1997",
+   "founders": "Pradip Gupta in 1985, and that it is now run by the second… 4 weeks ago - Incorporated on",
    "gmp": 12,
    "gmpPreList": 12,
    "gmpSources": {
@@ -521,6 +530,7 @@
    "name": "Matangi Rubber",
    "note": "Listing day. Listing price not captured in this snapshot.",
    "open": "2026-12-01",
+   "overviewSource": "Search",
    "perf": {
     "w1": -14.97
    },
@@ -544,6 +554,7 @@
    "close": "2026-12-08",
    "cmp": 242.99,
    "cmpAt": "2026-12-18",
+   "coreBusiness": "2 weeks ago - The company in question is Mehta Hitech Industries, an Ahmedabad business that makes laser cutters, CNC routers and digital… 2 weeks ago - operates in the CNC machinery, laser equipment and digital printing segments, catering to customers across multiple industries. Founded · 1989 Industry · Metalworking Machinery, not elsewhere classified 2…",
    "gmp": 24,
    "gmpPreList": 24,
    "gmpSources": {
@@ -561,6 +572,7 @@
    "low": 240,
    "name": "Mehta Hitech Industries",
    "open": "2026-12-08",
+   "overviewSource": "Search",
    "priceSource": "Yahoo Finance (MEHTAHITEC.NS)",
    "size": 153.5,
    "sub": 83.03,
@@ -581,6 +593,8 @@
    "close": "2026-12-08",
    "cmp": 227.5,
    "cmpAt": "2026-12-18",
+   "coreBusiness": "Design and Development Milestone group leads in lean manufacturing with a skilled engineering team using advanced design software to develop precision transmission components for multiple sectors. Milestone is a diversified group with interests in automotive component manufacturing, renewable energy generation and development of clean technologies. The…",
+   "founded": "1984",
    "gmp": 8,
    "gmpPreList": 8,
    "gmpSources": {
@@ -598,6 +612,7 @@
    "low": 222,
    "name": "Milestone Gears",
    "open": "2026-12-08",
+   "overviewSource": "Search",
    "priceSource": "Yahoo Finance (MILEGEARS.NS)",
    "size": 975,
    "sub": 1.06,
@@ -1051,5 +1066,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-19T14:56:07+05:30"
+ "updatedAt": "2026-12-19T15:28:46+05:30"
 }

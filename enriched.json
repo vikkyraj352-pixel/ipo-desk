@@ -1,6 +1,6 @@
 {
  "anjalilabtech": {
-  "fetchedAt": "2026-12-19T14:26:57+05:30",
+  "fetchedAt": "2026-12-19T15:28:46+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -90,7 +90,7 @@
   }
  },
  "applcontainers": {
-  "fetchedAt": "2026-12-19T14:26:57+05:30",
+  "fetchedAt": "2026-12-19T15:28:46+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -262,7 +262,7 @@
   }
  },
  "carlsbergindia": {
-  "fetchedAt": "2026-12-19T14:26:57+05:30",
+  "fetchedAt": "2026-12-19T15:28:46+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -542,6 +542,15 @@
    ]
   }
  },
+ "foodlinkfbholdings": {
+  "fetchedAt": "2026-12-19T15:28:46+05:30",
+  "overview": {
+   "coreBusiness": "3 days ago · The peers of Foodlink F&B Holdings (India) by revenue are Culinary Brands India Private Limited, Wow Momo Foods Private Limited, Sanwaria Sweets Private Limited, Speciality Restaurants Limited, Thalappakatti Hotels Private Limited and 5 more, all in the Consumer Services industry (Catering, Restaurants), with the same principal business…",
+   "founded": "2003",
+   "founders": null,
+   "overviewSource": "Search"
+  }
+ },
  "gujaratvictoryforging": {
   "fetchedAt": "2026-12-16T08:02:19+05:30",
   "financials": {
@@ -632,7 +641,7 @@
   }
  },
  "hotelpolotowers": {
-  "fetchedAt": "2026-12-19T14:26:57+05:30",
+  "fetchedAt": "2026-12-19T15:28:46+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1252,6 +1261,12 @@
    "high": 136.0,
    "low": 129.0
   },
+  "overview": {
+   "coreBusiness": "Mahanadi Coalfields Limited (MCL) is a major coal-producing company in India and one of the eight subsidiaries of the state-owned Coal India Limited. It was carved out of South Eastern Coalfields Limited in 1992, with its headquarters located in Sambalpur. Mahanadi Coalfields Limited (MCL) is one of the major coal producing company of India. It is one of…",
+   "founded": "1973",
+   "founders": null,
+   "overviewSource": "Search"
+  },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/mahanadi-coalfields-ipo-details/"
  },
@@ -1293,6 +1308,12 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "overview": {
+   "coreBusiness": "Over 35 years of experience delivering high-quality products to leading tyre companies. 35+ · Total combined covered area of Matangi Group's manufacturing plants across locations. 190K MGI is one of the oldest Butyl rubber inner tube manufacturing companies in India established in 1997 with its plant at Malanpur near Gwalior (M.P.). 3 weeks ago - The…",
+   "founded": "1997",
+   "founders": "Pradip Gupta in 1985, and that it is now run by the second… 4 weeks ago - Incorporated on",
+   "overviewSource": "Search"
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/matangi-rubber-ipo-details/",
@@ -1382,6 +1403,12 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "overview": {
+   "coreBusiness": "2 weeks ago - The company in question is Mehta Hitech Industries, an Ahmedabad business that makes laser cutters, CNC routers and digital… 2 weeks ago - operates in the CNC machinery, laser equipment and digital printing segments, catering to customers across multiple industries. Founded · 1989 Industry · Metalworking Machinery, not elsewhere classified 2…",
+   "founded": null,
+   "founders": null,
+   "overviewSource": "Search"
   },
   "prosCons": {
    "disclosed": {
@@ -1474,6 +1501,12 @@
   },
   "offer": {
    "retailPercent": 35.0
+  },
+  "overview": {
+   "coreBusiness": "Design and Development Milestone group leads in lean manufacturing with a skilled engineering team using advanced design software to develop precision transmission components for multiple sectors. Milestone is a diversified group with interests in automotive component manufacturing, renewable energy generation and development of clean technologies. The…",
+   "founded": "1984",
+   "founders": null,
+   "overviewSource": "Search"
   },
   "prosCons": {
    "disclosed": {
@@ -1627,7 +1660,7 @@
   }
  },
  "ndrinvittrust": {
-  "fetchedAt": "2026-12-19T14:30:57+05:30",
+  "fetchedAt": "2026-12-19T15:28:46+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -1923,7 +1956,7 @@
   }
  },
  "sillvertonindustries": {
-  "fetchedAt": "2026-12-19T14:30:57+05:30",
+  "fetchedAt": "2026-12-19T15:28:46+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
