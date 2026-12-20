@@ -1,20 +1,45 @@
 {
- "fetchedAt": "2026-12-19T21:46:07+05:30",
+ "fetchedAt": "2026-12-20T07:56:20+05:30",
  "items": [
   {
-   "date": "2026-12-19T19:05+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "TradingView",
-   "tags": [
-    "SEBI",
-    "DRHP/RHP"
+   "date": "2026-12-20T02:37+05:30",
+   "ids": [
+    "translinetechnologies"
    ],
-   "title": "Battery Smart files DRHP with SEBI for ₹1,650 Crore IPO",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjJiTDJwSkNmNkV0MUZYemZUZkxqS1pOZ1F6VTB6R1VodlVlTmozV0dVT3ZJUHlhZUJIaWdZZmpueWFTU2JpckZlSTBWXzdoLVB2QnVCU2Jaa29YTWRUYWczbm1henZITFdMRS10RmVUbS0zMVo2dkhuT3BhblBDSXlOeHNuYnFzT1BUNmlVUGlybWtYZXhsU3lSOVk0Q2NLMzNBemluR3pHUm56TmRCMQ?oc=5"
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Transline Technologies IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5"
   },
   {
-   "date": "2026-12-19T19:04+05:30",
+   "date": "2026-12-20T01:51+05:30",
+   "ids": [
+    "incredholdings"
+   ],
+   "kind": "news",
+   "source": "Value Research",
+   "tags": [],
+   "title": "InCred Holdings Ltd Share Price Today | InCred Holdings Live NSE/BSE",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81LWh0YmRnYzcwWnJZb3pKNEd4NXo0ZW41dEliYUpqLXl1am9OQURPeUlkcjF3S0QyalNkdXJwQXFBYWR3XzVqalRvQWRkMHByOXpDUE5kLWxxQW9kUnJHQ3BaQ2JMNzBlSUFvVzNBUmRmTWRLU3NqQlB3?oc=5"
+  },
+  {
+   "date": "2026-12-20T01:05+05:30",
+   "ids": [
+    "sagardefenceengineering"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5"
+  },
+  {
+   "date": "2026-12-20T00:22+05:30",
    "ids": [
     "krishnabuildspace"
    ],
@@ -27,17 +52,16 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRGg1ZTlLeXBKdEw0amVvanRPN1l1dG53MGE3dzZDNDROZmo4OXNNLUtlbmVDaTNxY3pfNDNMUDgyc2Nrd1RDMHdzcWdNMDRaQzF3am5oM1d0S05OS2JURA?oc=5"
   },
   {
-   "date": "2026-12-19T19:01+05:30",
-   "ids": [
-    "sagardefenceengineering"
-   ],
+   "date": "2026-12-19T19:05+05:30",
+   "ids": [],
    "kind": "news",
-   "source": "IPO Watch",
+   "source": "TradingView",
    "tags": [
-    "Allotment"
+    "SEBI",
+    "DRHP/RHP"
    ],
-   "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5"
+   "title": "Battery Smart files DRHP with SEBI for ₹1,650 Crore IPO",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjJiTDJwSkNmNkV0MUZYemZUZkxqS1pOZ1F6VTB6R1VodlVlTmozV0dVT3ZJUHlhZUJIaWdZZmpueWFTU2JpckZlSTBWXzdoLVB2QnVCU2Jaa29YTWRUYWczbm1henZITFdMRS10RmVUbS0zMVo2dkhuT3BhblBDSXlOeHNuYnFzT1BUNmlVUGlybWtYZXhsU3lSOVk0Q2NLMzNBemluR3pHUm56TmRCMQ?oc=5"
   },
   {
    "date": "2026-12-19T18:31+05:30",
@@ -75,6 +99,15 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY0R1WjFYaVV6bzI1bXdTbmg5S2RYMlFwV2d3Ym5KYjlvNW1EZGN6WkNvcmlTeW1qUWRrY0s2bjdjQTliNzhlb1A3TVFQX2FyWFl5YkVoQ0xOaW14Z3hXd1FYeFpTZG9WSWhlM1VROXdSNTI2ZS1WeHdXaUppUnE0TWl5VzFtWWdKWG9wY05XMEx0MHpKdmJGaDRiZlVCUTJuM050U2Q2NmtsRDNjNW11ckkxUzJ3Wjlfd0NDTk5PV1VodjBOSDdwaVpFVDZFZ0ZLeTkwVHRjZ9IB3gFBVV95cUxPUXZCU0dQbHhETzRxa1hHc29ObkxkcXMwSHc4Wno0M1BnY3VUdGUwdXZDb3Nqb0xyajhaTm04WUJfZUVpSGQwX0F4RnBwNWpIVDNjd3lJeWIybWw5dUVqTHUzWU1uTDJTU0pYZXYtOHZiOXhKdHBkbExzcUJieUtqLXlVY1MwelV4N1ZOa1BMTHlVaGE0R0ItZW9CV0tvbmtaMjh1SHI4eE1ucXBFV0YzWUgwczVoUUZsbm4xVFJ1TnBSY1ZGS0Y4YVJxdFRocXMwaEtEVXYzUTRmbG5NZkE?oc=5"
   },
   {
+   "date": "2026-12-19T17:44+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [],
+   "title": "Upcoming IPOs This Week: Mainboard & SME IPO List",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiTTJYbXRqUC1YeEpWd1Zka0NfWFZCZDN2Vl96bTR4MzFocTZ2dFVPVlIyM25HcnhnQWcwRjFYTzFpR05LQ1Y1NUViMFBNZmt6T0d3UG5ZQkppRGRFeGFpNTEwSQ?oc=5"
+  },
+  {
    "date": "2026-12-19T17:42+05:30",
    "ids": [
     "krishnabuildspace",
@@ -88,28 +121,6 @@
    ],
    "title": "Upcoming IPOs Next Week: Sagar Defence Engineering, Krishna Buildspace, Supreet Chemicals to open – Check dates, price bands and other details",
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxONEZaZDl2Ynh5eFVoRV9va0ZRS04xUGRVWGZVMEdBVDB0VmxyUll6bVFhUDBJWWx1ZXVNeVQtbmFBUVFZOXMwR2dveVZsb1J4dkFEWko3SnFZZ3c3TExvMm03TDlTcm9wZVZzcm1odHFOWlQxTzlJN2E1OFlsRGUyR0E4MDJhNVdNeUF4RDYtTkVXaXRFOFJQUVZsSU44ZllFZm1BTzlhdGtCeUwyeWoxR1l2dUQ5MW5rM2Q1c0w2NmhkLXZUVHlpRnVtbGV3QXE2S0FadTlFUVZEMG9uREpyaGNMVndiOE9yQVVoNmNFTEMyNXMyYVBlM243TmZZM2V6MGJEQ0M3cmdhSUlkTXVMNUthcDRERVHSAZwCQVVfeXFMTzhaSFZmV0lncnZEZ0toaGNWUjZ4UFd0WmVKMS1jRWFKM1NTbHpkVDlmeTlLMHcyR1ZMSGtKaV9aMTI5UXZJTmdUZk5RbkoxMlZIRmF6UDBoT01wYjZPMDFxZjhnVmJPQXNpQXJ4eHViRHVyM1MzN1JfSzNjZ3RUaVBDVUNLMVYyNUJrV0FDdlVLUnhqQUp5bmpmY0hZd1pYbGlRT3RIWnVnY3hrNnFmX0lHRjd0S2VzYjBVb3o1bnliWkFVWGFVeHE2VE5UZWZPRmI2dS1GN2g5Qi03UXI4aGZ4ckE3V3c4TGVGMlRPTmJRSm1YcFRoQ3BJc1ptaVJESTBBVDVQUGQ5OHI0SFNuNm56Z241OUZJTnlVVjY?oc=5"
-  },
-  {
-   "date": "2026-12-19T17:30+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [],
-   "title": "Upcoming IPOs This Week: Mainboard & SME IPO List",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiTTJYbXRqUC1YeEpWd1Zka0NfWFZCZDN2Vl96bTR4MzFocTZ2dFVPVlIyM25HcnhnQWcwRjFYTzFpR05LQ1Y1NUViMFBNZmt6T0d3UG5ZQkppRGRFeGFpNTEwSQ?oc=5"
-  },
-  {
-   "date": "2026-12-19T17:28+05:30",
-   "ids": [
-    "translinetechnologies"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Transline Technologies IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5"
   },
   {
    "date": "2026-12-19T16:57+05:30",
@@ -143,17 +154,6 @@
    "tags": [],
    "title": "Sillverton Industries IPO Analysis: Apply or Avoid?",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yRThQUlNsT0xvSTNVUHFGcjd3YTBDQ24ybmZEdC1LX0RxTXFLeGZUbVl0anViMGd6bjNvcUdSTXZUZ2xzcGFieW8tVUNpbGROMUtUMHBpQnozMFBTckZzaDNpeUJoR2k4UjZUT21n?oc=5"
-  },
-  {
-   "date": "2026-12-19T14:28+05:30",
-   "ids": [
-    "incredholdings"
-   ],
-   "kind": "news",
-   "source": "Value Research",
-   "tags": [],
-   "title": "InCred Holdings Ltd Share Price Today | InCred Holdings Live NSE/BSE",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81LWh0YmRnYzcwWnJZb3pKNEd4NXo0ZW41dEliYUpqLXl1am9OQURPeUlkcjF3S0QyalNkdXJwQXFBYWR3XzVqalRvQWRkMHByOXpDUE5kLWxxQW9kUnJHQ3BaQ2JMNzBlSUFvVzNBUmRmTWRLU3NqQlB3?oc=5"
   },
   {
    "date": "2026-12-19T13:42+05:30",
@@ -255,6 +255,19 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaWYyU0tWSHl6eEtDcldFN2JGU0pvVE1Wc1BTeDctSGZjcC0tZldPU3dsSU1PR3hMVmdwbU9TTkNEQ0xWaUM2bGZBUHRCOUJweF9lVDJrRkZ3TVYycnBXTlQyY0ZuV3p2ZjNDVDRSdEpKVWtqdmNmSHppdXVhVlRNZ180MUZlcTFTRlhTWlBJRkQ1RUpCUHpheWtydGdSSGFoX0ZFcTN4T2N1VFNnNkR6eEQzQ1BKV3R5SWxZOUMtbDBXTmhPT1ZWTEJRLS00X3PSAdQBQVVfeXFMTWpxM3B2VklTU1JOWmVzN2pWZXRQUWNncG52bnRRYjRTTnNnLXZVYjNHS2VMSWZGZDFMbGJmMW92R0tsc3pXekdfUk93d3l4b25kTUNrSWdWam83Y0ZRR01Ic1d2WmRFaE5sbE1zQ0VmR21wNEdwQzZUSER3NHdWNlFsemNfUzRGdGxraFhJeVV5NWVyUEcwUW5lVFZFa095cmhaSkg4Nl81ZUFfMU8zRy1xblo4ZW8zQXg1dTJGUGctUFdjQWNabU1pdHBmeHUwQnJjZU8?oc=5"
   },
   {
+   "date": "2026-12-19T11:20+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "BW Businessworld",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Atomberg Technologies IPO Subscribed 132 Times, NII And QIB Segments Lead Demand",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZFMyQ3ZpNlllR1BScThFX2p0U2NRTTQ0UmdsbEU3QnA4VEJzQU4yMjE4Tjg5SXQtNlRLemhJQ1g4RUxUc1BwS2ptZzRPRG1qb0VjUjY5aVJ2dXRlZ01SZ2d0SXUwNjFLM0pmOU9PZ3VKNkJ5bWhxdWNXdXBTMzEzYlcwUDliSkUwazQ4QThyMjZfeUE0VDRzRVdWa2tvc25pMWo1QTZkM2dmSXVScjJTbkF6VEhBOTBuQUQyaGh1aTg?oc=5"
+  },
+  {
    "date": "2026-12-19T11:09+05:30",
    "ids": [],
    "kind": "news",
@@ -315,30 +328,6 @@
    "tags": [],
    "title": "APPL Containers Share Price Today, APPL Containers Stock Price Live NSE/BSE Updates",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONzJremFfZWl6ZnBKV0NLVlRRNWFjUDVvQzh1aTB2WktmZlN5U2VwTVNCOHV2dDRhOUVleWRBeU5fbnJUNHRTSUdaYXB2a1RSMlljRFl3MmdBVVBmMUN1SC1BS3JzNUZlVjFxR0NxelpqeFotdHFxdzRLYnhyb3pOOGtR?oc=5"
-  },
-  {
-   "date": "2026-12-19T03:52+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "ET Manufacturing",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "APPL Containers IPO gets 3.73 times subscription on Day 2",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1FGalA1bk90WjBmZm5qak9vUWl0SVVSNGh4OXdXOGxWY09OSUtCS0dOVWdUY0ltOFI2eUFVWE1KQ1RWMFFCZmlSX0FrdUZZUEp3TlVDSExHMEhQWUxJSzdMRURmT1ljNmRyd00tYm1nTjR3OS1XcnRhbHZLQTZveVRDR0lUMlJ6bVlTNUZpcC13dzNPdS1IdERFb0tZMk1CWUw4bnROUXQ3cmtod1dtZmVMRjFOS000Rk83bnRienhsQ2N2QW1IY2xNTUPSAdIBQVVfeXFMUHYxU19MX0NLVWpOUTNnRUtSdlZ6S1dja3laMlVfb3JUekZvNzVLMlNoOWFWWWd4TGZoSVhhdHR4Nk9Cc1RRanVjUXZzSmJKWXpKUXFGYWkxaklnOE85cHRLR2ctcFk1T1V2NXhrWWwzNzByNTNFZmFKRHFUTlVRLUVjalZUNTJYT2Jjdkh6aVNaeFBhY2FwR1hwQVJ1X2FMX3YzRUNDOWhtZmd2RXo4LUM0amxUc0l4SHZhdDBHczZDdFlJVzV6Y2hDbXM5ampGTHpB?oc=5"
-  },
-  {
-   "date": "2026-12-18T23:34+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Alps Digital Devices IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBocjN4aTF4XzZ5Y05YTUl1Ym9rYWtKdGdmRWdEYUg4TlFoQU5zVzB1RnQtVFBNdWZTRGJMb29tRi1tV2RZeHdmOVhiZXZIby1PYWN0Y1FmNjNoRnNHOTEzdFpyQQ?oc=5"
   },
   {
    "date": "2026-12-18T22:02+05:30",
@@ -410,6 +399,19 @@
    ],
    "title": "Maharashtra Oil Extractions IPO Gets SEBI Nod for ₹370 Crore Fresh Issue and Promoter Stake Sale in India",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR2V3M1h5QWlOZ0lhTlVHaHNhTDF4LU9uclM4TDRpaUJIRXBKUnl6dTRLcV9ibEstNlhvUENQYXRqNTl3Wks1S2JCTHl5QmxaelozaDk5MEU3azhKTUtVUW9POGtBUk9VNy1oeFh4SXlTcjhfSTY0R0hMZ2NHbHUzcEtObHRVQVJLeHczLTNfOWlTQUQwdmpXWlo1UC1pUmMtVDdTR0ZFQlJ2NTQ5Vkk3dlJQQjA4MHd5QUJyWjNJVUhZbDNxcFlpby1pa19pUFJkOFNFOWFZd0xtZXM?oc=5"
+  },
+  {
+   "date": "2026-12-18T20:01+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "ET Manufacturing",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "APPL Containers IPO gets 3.73 times subscription on Day 2",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1FGalA1bk90WjBmZm5qak9vUWl0SVVSNGh4OXdXOGxWY09OSUtCS0dOVWdUY0ltOFI2eUFVWE1KQ1RWMFFCZmlSX0FrdUZZUEp3TlVDSExHMEhQWUxJSzdMRURmT1ljNmRyd00tYm1nTjR3OS1XcnRhbHZLQTZveVRDR0lUMlJ6bVlTNUZpcC13dzNPdS1IdERFb0tZMk1CWUw4bnROUXQ3cmtod1dtZmVMRjFOS000Rk83bnRienhsQ2N2QW1IY2xNTUPSAdIBQVVfeXFMUHYxU19MX0NLVWpOUTNnRUtSdlZ6S1dja3laMlVfb3JUekZvNzVLMlNoOWFWWWd4TGZoSVhhdHR4Nk9Cc1RRanVjUXZzSmJKWXpKUXFGYWkxaklnOE85cHRLR2ctcFk1T1V2NXhrWWwzNzByNTNFZmFKRHFUTlVRLUVjalZUNTJYT2Jjdkh6aVNaeFBhY2FwR1hwQVJ1X2FMX3YzRUNDOWhtZmd2RXo4LUM0amxUc0l4SHZhdDBHczZDdFlJVzV6Y2hDbXM5ampGTHpB?oc=5"
   },
   {
    "date": "2026-12-18T19:50+05:30",
@@ -486,7 +488,7 @@
     "Subscription"
    ],
    "title": "Hotel Polo Towers IPO subscribed 9 pc on Day 2",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQnlLTHBiZ2NYU2M0OUpkcDJxWU9QeUZOTmhmQWVxOFp3V3d3b3dHMlFmTEE0ZEY0a1B0cEloaHJxbVVaZXczUUdHN0hUSE9rRl95U0plMWU5MmdNUzIweTRDZjJSTzlVdmRXTzhEclVuSnJneEtsUkpONmphMlk2QlpraGd5NHVNaW5vSmNoLUhKOG5ZRFlnMjdYdFRpZ1VtYV94Q3BmazNRZ01fNFVQZdIBsAFBVV95cUxQQnlLTHBiZ2NYU2M0OUpkcDJxWU9QeUZOTmhmQWVxOFp3V3d3b3dHMlFmTEE0ZEY0a1B0cEloaHJxbVVaZXczUUdHN0hUSE9rRl95U0plMWU5MmdNUzIweTRDZjJSTzlVdmRXTzhEclVuSnJneEtsUkpONmphMlk2QlpraGd5NHVNaW5vSmNoLUhKOG5ZRFlnMjdYdFRpZ1VtYV94Q3BmazNRZ01fNFVQZQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFFwTVJ3YUN5amNNbFlMNUhSQ1lFam5XNjhtZ1l2Q1ZXWVNJajcyb1ozejI2WkdHb1UtQzRsei1qVVNtZTM2YzNPWnk4RkhlTDVMcm81OUdFVk9ES2Fienh2bUc2OHZYLXZaVkdNTnJQZy1QcHhIRkt4eGRLcVVDRWp5X0RXQUhWdHVHYnhJX0I3cWJrZ2VBSnlHTFJid2Q5NUxFbnVxdXltSFnSAbABQVVfeXFMUEJ5S0xwYmdjWFNjNDlKZHAycVlPUHlGTk5oZkFlcThad1d3d293RzJRZkxBNGRGNGtQdHBJaGhycW1VWmV3M1FHRzdIVEhPa0ZfeVNKZTFlOTJnTVMyMHk0Q2YyUk85VXZkV084RHJVbkpyZ3hLbFJKTjZqYTJZNkJaa2hneTR1TWlub0pjaC1ISjhuWURZZzI3WHRUaWdVbWFfeENwZmszUWdNXzRVUGU?oc=5"
   },
   {
    "date": "2026-12-18T19:06+05:30",
@@ -548,19 +550,6 @@
    ],
    "title": "Atomberg Technologies IPO Listing at 31% Premium; Shares Rally",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNEhCdjBqVndYeHJtbU42TGtEVm9lTkxXQUhSMnRMVHBVRzczU3NFMnBib29UX3pUNXhXdnhqWE13NGVobEtaNzFhdTFDSnh0czhPSHdSRTZPa3Q1SzY0T182dnQ4cXZRUG92SWYycEptWGU3OHFZa1JXSXRhUFJtNm1n?oc=5"
-  },
-  {
-   "date": "2026-12-18T18:33+05:30",
-   "ids": [
-    "ndrinvittrust"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "NDR InvIT Trust IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaTHFXMzNZeENLd3FlNlZ4dzZEX3RUWEh6MG9ZRFVMZ0s1VWo4Q1YwMVNRck00NkhZQkd2RXpiTEF4dlBUbk1KT2JiM0JXZk5qSlNRSWVNWGtZZG83?oc=5"
   },
   {
    "date": "2026-12-18T18:31+05:30",
@@ -963,6 +952,19 @@
   },
   {
    "date": "2026-12-18T13:30+05:30",
+   "ids": [
+    "ndrinvittrust"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "NDR InvIT Trust IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaTHFXMzNZeENLd3FlNlZ4dzZEX3RUWEh6MG9ZRFVMZ0s1VWo4Q1YwMVNRck00NkhZQkd2RXpiTEF4dlBUbk1KT2JiM0JXZk5qSlNRSWVNWGtZZG83?oc=5"
+  },
+  {
+   "date": "2026-12-18T13:30+05:30",
    "ids": [],
    "kind": "news",
    "source": "IPO Watch",
@@ -971,19 +973,6 @@
    ],
    "title": "Apar Advertisers IPO Date, Review, Price, Allotment Details",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5"
-  },
-  {
-   "date": "2026-12-18T13:24+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Reuters",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Carlsberg India IPO fully subscribed as investors back premium beer push",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX1d2MmRDTUZiWnktWmsxRWY5SS1TdU1nUGk1a0tJYXlVMzN5TklKcnh2bW0yRXBkOU5WbzVMeE1ucXcwSFFJaHZJSGZwcXJCMFM4bDgwQ2NwTlRDcEl2R1B3Y3Z0dWlqSUdMZFdCU09JXzFoZHVHOEpWM1RoNkxmS2IzZEE0M0RBVGdKWU16OS1Za1NqWFNndGpWaU1lcDJadFFJNXdjNjFzQk1IcEItaE5aZDlqVllKSl9qZw?oc=5"
   },
   {
    "date": "2026-12-18T13:23+05:30",
@@ -1464,6 +1453,19 @@
    "tags": [],
    "title": "Anjali Labtech IPO Opens: Should you bet on this lab-grown diamond player? Anil Singhvi weighs in",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUkFqR0FuUFlPYTRHREMteE55cnJPNW93VG1sbEFETFRSNl9SSnp1QU9ubHVCUklYckdtYnBydEFYRE91Yk5ReXp3Zkk0MUdOVnNTYVdNMjJOcW1sdFFaamprNVZ4LW4xZldocU1EcnlZdnpWWkxoV3FvMkItSGJQb1g3X1dhX25iWUQ1dVk2bzhCYXlrR3lBNTFGWkhTa0RkM0NFMGd5M0xKX0lVN3k0Um8zNFd3OEI5aElzUTluYUZLR2l4XzY0Vk1EZ2dENTgwcnc?oc=5"
+  },
+  {
+   "date": "2026-12-18T10:40+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Reuters",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Carlsberg India IPO fully subscribed as investors back premium beer push",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX1d2MmRDTUZiWnktWmsxRWY5SS1TdU1nUGk1a0tJYXlVMzN5TklKcnh2bW0yRXBkOU5WbzVMeE1ucXcwSFFJaHZJSGZwcXJCMFM4bDgwQ2NwTlRDcEl2R1B3Y3Z0dWlqSUdMZFdCU09JXzFoZHVHOEpWM1RoNkxmS2IzZEE0M0RBVGdKWU16OS1Za1NqWFNndGpWaU1lcDJadFFJNXdjNjFzQk1IcEItaE5aZDlqVllKSl9qZw?oc=5"
   },
   {
    "date": "2026-12-18T10:34+05:30",
