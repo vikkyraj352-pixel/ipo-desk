@@ -1,20 +1,8 @@
 {
- "fetchedAt": "2026-12-20T21:13:10+05:30",
+ "fetchedAt": "2026-12-20T22:59:32+05:30",
  "items": [
   {
-   "date": "2026-12-20T20:15+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "Dailyhunt",
-   "tags": [
-    "SEBI",
-    "DRHP/RHP"
-   ],
-   "title": "New IPO Alert: Battery Smart files DRHP with SEBI for ₹1,650 crore public offer",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNXBjOFV6ZUZzZ3dBU2ZRb09JWE8wUUlJMEY5T21GczFIdlhyMlZYV2p3U29ackRqbkRWN2F1SGdWSzZmclJUY2hfS21TaXVjcGxPcTRVTGtHY0J2Yjd1d01oZXpLWG9FTkh2cGFlZVV3WTNoVHB5c214MHc1RVBqemQ0cEJfNmY5S18zN0p5YnZIMkV4Z2FmZVhoUzNmM0R1UHJmTkNsNm9zaGJhZExTaXpwNUI0OHE5cFNRVDZHdDYweXgxRGVud1dEXzlabDFPWG85b0JUZjhHZldhMFpJd3F0b1B0VDlNMVl2eUdB?oc=5"
-  },
-  {
-   "date": "2026-12-20T19:35+05:30",
+   "date": "2026-12-20T22:38+05:30",
    "ids": [
     "sagardefenceengineering"
    ],
@@ -27,7 +15,7 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5"
   },
   {
-   "date": "2026-12-20T19:30+05:30",
+   "date": "2026-12-20T22:22+05:30",
    "ids": [
     "krishnabuildspace"
    ],
@@ -40,7 +28,7 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRGg1ZTlLeXBKdEw0amVvanRPN1l1dG53MGE3dzZDNDROZmo4OXNNLUtlbmVDaTNxY3pfNDNMUDgyc2Nrd1RDMHdzcWdNMDRaQzF3am5oM1d0S05OS2JURA?oc=5"
   },
   {
-   "date": "2026-12-20T19:05+05:30",
+   "date": "2026-12-20T22:10+05:30",
    "ids": [
     "translinetechnologies"
    ],
@@ -53,7 +41,18 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5"
   },
   {
-   "date": "2026-12-20T18:37+05:30",
+   "date": "2026-12-20T21:34+05:30",
+   "ids": [
+    "sillvertonindustries"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [],
+   "title": "Sillverton Industries IPO Analysis: Apply or Avoid?",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yRThQUlNsT0xvSTNVUHFGcjd3YTBDQ24ybmZEdC1LX0RxTXFLeGZUbVl0anViMGd6bjNvcUdSTXZUZ2xzcGFieW8tVUNpbGROMUtUMHBpQnozMFBTckZzaDNpeUJoR2k4UjZUT21n?oc=5"
+  },
+  {
+   "date": "2026-12-20T21:30+05:30",
    "ids": [
     "applcontainers"
    ],
@@ -64,6 +63,18 @@
    ],
    "title": "Appl Containers IPO Subscription Status: Subscribed 3.73x",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOQ1FDb3NRaWNLQktfODZQTmZtUGQ4VlRTbUpSbjk0LVVhc3VuVExBdUNFVmd4ZElFWGx5QjNnTk9mTW9aVndWUGY0Q3A2YzJXQVN0VnRjTUIxekpzU3h1ZDVPOTh1dXdLYS05YQ?oc=5"
+  },
+  {
+   "date": "2026-12-20T20:15+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Dailyhunt",
+   "tags": [
+    "SEBI",
+    "DRHP/RHP"
+   ],
+   "title": "New IPO Alert: Battery Smart files DRHP with SEBI for ₹1,650 crore public offer",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNXBjOFV6ZUZzZ3dBU2ZRb09JWE8wUUlJMEY5T21GczFIdlhyMlZYV2p3U29ackRqbkRWN2F1SGdWSzZmclJUY2hfS21TaXVjcGxPcTRVTGtHY0J2Yjd1d01oZXpLWG9FTkh2cGFlZVV3WTNoVHB5c214MHc1RVBqemQ0cEJfNmY5S18zN0p5YnZIMkV4Z2FmZVhoUzNmM0R1UHJmTkNsNm9zaGJhZExTaXpwNUI0OHE5cFNRVDZHdDYweXgxRGVud1dEXzlabDFPWG85b0JUZjhHZldhMFpJd3F0b1B0VDlNMVl2eUdB?oc=5"
   },
   {
    "date": "2026-12-20T17:00+05:30",
@@ -189,17 +200,6 @@
    "tags": [],
    "title": "IPOs this week: 9 issues worth Rs 10,500 crore to close; Carlsberg, Sagar Defence among key names",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbzdRd1N4ZC1mbG9BZjYwSWtSeGx5cFY4V2pfNFJ6NFh6V0RaTThIbzB0c0c2MllTLTJBTUFrTUxQZXdJR2JjN3Q5bUtsc2lQUmF1bm8wSTZab0EtaG5Cb1RMbTBUbENGSldFa21RRHpNWk1qNXlGb2t1Y0tqSldWVm9mSkUzU2FhVUVuSlhiSmlWS0Z5aVA1ZWl2TDQtcmplR3FZa3VXM0x1bGs2VnNIQkdmRzRKdThRWTFERk52RFlBazUydDlPRGc3MngyQjVCZkE1S0txT1ZSanBfbTA1VFZNbWtacFM0aXVXblo3OG90MmJMVFdoQdIB_gFBVV95cUxOQTlXQl81c1h4b3J0TnpVQ1hUOHg4cV9sS2VDVWh1dnpBNllxODZvSmxyOU1EdXZYeHZfaU5vNzlUM2hIb1dHZ2NYYzNScUtyaHVzendPRTZHM3dmZEhoRmUxMVZ0YkgtV2JpQmRpcjRzZlR5M1M2S3NEbV9yX29ld0hwRlA0OW1ycUZWblpXa2FaNGFFQ3FLRDE0eWNfdXJDdGo3cmZwRzJhSUY5NF8ydW1QVjNMdWJJQ1JjbTFPRTd2NlVSS2JNbjVEQ2V5bmgtemxIZ3U1U0djZHFPeU15Ny1DSVVvOVV2d3UwTERGVDJjZzkxSlNPWjdxdVQ2UQ?oc=5"
-  },
-  {
-   "date": "2026-12-20T10:23+05:30",
-   "ids": [
-    "sillvertonindustries"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [],
-   "title": "Sillverton Industries IPO Analysis: Apply or Avoid?",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yRThQUlNsT0xvSTNVUHFGcjd3YTBDQ24ybmZEdC1LX0RxTXFLeGZUbVl0anViMGd6bjNvcUdSTXZUZ2xzcGFieW8tVUNpbGROMUtUMHBpQnozMFBTckZzaDNpeUJoR2k4UjZUT21n?oc=5"
   },
   {
    "date": "2026-12-20T08:35+05:30",
