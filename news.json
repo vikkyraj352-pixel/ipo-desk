@@ -1,6 +1,96 @@
 {
- "fetchedAt": "2026-12-21T16:53:54+05:30",
+ "fetchedAt": "2026-12-21T18:30:34+05:30",
  "items": [
+  {
+   "date": "2026-12-21T18:10+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Venture Intelligence News",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Shipping container maker APPL’s IPO oversubscribed",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2hBU3dBYV8tZUk3WXlvLVVDUDhYbnVBWFZtLUxBZnREamNvX0JkLVZUYXZQRUJVY1JGdmNQLVJKS0p5RnQwR3dLTTVVTVlDMHlRT2I2VUxyS01UWi1pbnlQWXcxMUtpa18xUk15bzdfN3RBWl9PMWxhR1VCTVB0X1NYZG1qTmFTS25JMmQxeEJ6ckw2b0tTLV9qaGhJelRRd0RJREFhbWozRmZ3V2c?oc=5"
+  },
+  {
+   "date": "2026-12-21T17:56+05:30",
+   "ids": [
+    "anjalilabtech"
+   ],
+   "kind": "news",
+   "source": "Rediff MoneyWiz",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Anjali Labtech IPO Subscribed 15x on Day 2",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYU16QWVoYzhOZzVBN0dvRUFMZU9uUVpFVDR1cmo1cE9Yc2hndW5BQ1JaSGsxNUpLQ1lHUEVsMXF1RDY4Y0FvZW16U0RsYkVTSkFVek9CZUt6T0dLb1NSLXRxUi01QnF4Tk9HbVh1elpheDR2V21XZFNyZlR6SFBjdW5LbFFiMllrUDU5OTJ5RFhLU2xQY3ZBV3RB0gGfAUFVX3lxTE1WYjZZaF9oam5NUVRpdUl4ZFJPMFNIRXpXS1p5Z2FId0ZzbTZNYzJLZW1pVWdtSk9HMW5uRTZadkFRM1VXRTRPU0NiVUxpUVdVaDFNSm9hY3FUUF8zUXI2eWJsLWFTMUl5dUYzM2ZDcnRzc3BWcXlXdjVkNlUwMF9GUEhtTTlaY0dJVW5JQkZoUC1oZmg2Tmx6djM0cHFpYw?oc=5"
+  },
+  {
+   "date": "2026-12-21T17:39+05:30",
+   "ids": [
+    "hotelpolotowers"
+   ],
+   "kind": "news",
+   "source": "Dailyhunt",
+   "tags": [
+    "Subscription",
+    "Allotment"
+   ],
+   "title": "Hotel Polo Towers IPO subscribed 98% so far on Day 3: Check allotment date and steps",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUzZmNFlqMWxjMG9LWkhTdkpGZlZ5c19wbEdCZXZQVTYtdGxVbkFMQlFwWVk1d0txai1WWXVhMzU2OHp1Xzk3WVdqS0NhQ19idFJJT0pta1h5cE1fVEZXdWZ4OF80SVlNYmMtUGxPUUlKSEdwc0FlREZRVWUxVk5DYkJkb01JU0pIWUZjNzJkNHBWSjJ0REF3WFpjUk9lM3oycTBVVWVZNXJjcjhsM3pKeVMzRjVCQkNFdWZhaW1hVFBhd05Eb0xsOEJPc1Y1V3lBeVBSa2p6Ynl6NDFtVFJmMVBlMGh5LWJNamxiUGNpd0h5TjhH?oc=5"
+  },
+  {
+   "date": "2026-12-21T17:31+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Open Magazine",
+   "tags": [
+    "DRHP/RHP"
+   ],
+   "title": "Tuborg Strong Is Carlsberg India's ₹6,622-Crore Star. Its IPO Prospectus Reveals Why",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWN6bHNIcHRSNHFxQ2hhNHNqSGo1TWxMbmt0MGFaUFVKaUJtYzFIUEZrbnZFWTloMzVGQ29YREI1dVBKSjJtOGZvem1iWmVwdFBSejc4SE8ySDlqWXpnRnNlaXVHbE03bDVJaFp1NmV6dndjcFJfV3FlVzVJX2tFRE9qaVpOVU5tTGlmWkxqd3AyTHV6WmVZWWVtVEhUdXRGTFZFNzc5VHJpX1BJdjNtTUloaDM0ZDJf?oc=5"
+  },
+  {
+   "date": "2026-12-21T17:30+05:30",
+   "ids": [
+    "translinetechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Transline Technologies IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5"
+  },
+  {
+   "date": "2026-12-21T17:16+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Carlsberg India IPO subscribed 65x on last day of bidding; retail portion booked nearly 8 times",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZTc5UDdNZW9TdnEyY0p4NWM0Vk9PM0xKckFpbk1RdnZnQmh3THVmelF1b1pJbEhKYmMyQlF4YVV6YUJtVmFkSmVhOE1oaE9KTUpJZE5iQ3dOWnpuamk4djhUeHJrbUd4dVlCMVVSUEpESE9BMFNnX3oyWmNIdzdYTXNwV1Q0MG54WU9wbnZRNTBZUzk1UXVHNFltUlM2bTZ4MU53T0xfTG9fZmo3aWRJODZsNEkyakhONlpmYmdlTDAzb2FWQjB0aUhQNmZYakEyeHZ6MXRUaWhXd3JVbDVXWmF4eUk5S3hKQjA4TjMyMNIB9AFBVV95cUxOeWNkMEpyc212SWhSZXFlX2lYQUFkNnhGX0hCQnBoemlGOTE1QUtKeVZYaU5oOXNyWnVnRzA0ZGRZUTd3WmtJeGludEpSbFRvanR4YnNYeU12YkV5b1RZTlpKbzBjZUVhbWtUc2w5ZWFFZWhxMjI0LWJLS3diUzYzQ0xnRW53bDFPZGxuSTgtLXExX243S2NCRWctVE5LTFBVeHowbHJfNE1ZOXBRWEp0ekU1M0pKLTltMkJoLTNZQW9rbExSTVI2V05CSm9HSlpET1g2aE4yaE9yUUMydURDQVVTZGM4Y1V4MlctYVBPbmFWX2xs?oc=5"
+  },
+  {
+   "date": "2026-12-21T17:00+05:30",
+   "ids": [
+    "anjalilabtech"
+   ],
+   "kind": "news",
+   "source": "Kotak Neo",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Anjali LabTech IPO Allotment Status: Check Online on MUFG Intime, NSE,BSE for Live Updates",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUtfNU1kT1I0VzJjOWQyV0xSUkpPS3VHX1VEdEhQMWdpLVVJN0xwRl84aDhDNzI2VVU3REFMX1FqUjBHMkt6Z2lvcnlLS2NDRFNUT2g5dVVKYkpiTUYtY3h6MThFYkFmeTdzZXJVemw0YkJXNTRMTnd6UXBkUlowVEVRNG1SdjZXSk80?oc=5"
+  },
   {
    "date": "2026-12-21T16:48+05:30",
    "ids": [
@@ -13,20 +103,6 @@
    ],
    "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5"
-  },
-  {
-   "date": "2026-12-21T16:43+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "Upstox",
-   "tags": [
-    "Subscription",
-    "Announcement"
-   ],
-   "title": "Appl Containers Ltd IPO: Check Issue Date, Price Band, Lot Size, Subscription",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWc0xXTFJrd29yeGdzcWg5bG1hZEM3d0dqdE1PdThfX1RUdTB5ejVyQjljS3ZkQlh1S08xTmJZY1pldTZrNUdkNFdwWi1FcGVNbjl3c2M1NmY0emhodVR1Yw?oc=5"
   },
   {
    "date": "2026-12-21T16:30+05:30",
@@ -103,20 +179,6 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbUxBcmpOQUppS2xGSVhWdXRvLUVVQ0Ywb3NzOHkyRV82eHFLbnp3RHM5WGRHS0VqZkF3MDZaVEI1aTB3d2c0S181RmRmU3VySklkeV96c3JFVU5Yci04MnhxVU5kamZqR1QtbThvWGdrYlFnTmhSeHBpMGc3SnBjZ05Idm5UakIxM0QzZVk4ZUh3RmRFQnRCUA?oc=5"
   },
   {
-   "date": "2026-12-21T15:31+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "Upstox",
-   "tags": [
-    "Subscription",
-    "Allotment"
-   ],
-   "title": "APPL Containers IPO subscribed 7.81 times so far on Day 3: Check allotment date and steps",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM013b0NucXhvSTVZMFA4TEdGZ0duM1lBMndrMmFpVHM3TmR3NnEyeTl4WXJSX2tGVW02OTNsc296dUoxdnZQNTFfVHY0U2lZT0tXeVZEYi1QREFIOTdFbWgxLWdKMjdNV1N6S1JQeVlIc2FYUUROMEx1MDI4Z0NQdUtQa0RZLTBHLWRJRUo0eHdRY3pBY3BMcEZseWQwbDBwdW4tUW02M0JnRFJtS2Uta0ZMU3JhekJrd0ZBWFNIODAtcjZaUFJuTTQ0bzk?oc=5"
-  },
-  {
    "date": "2026-12-21T15:09+05:30",
    "ids": [
     "anjalilabtech"
@@ -139,19 +201,6 @@
    ],
    "title": "Sagar Defence, Supreet, Krishna IPOs: 3 mainboard issues worth Rs 3,944 cr open on Dec 22",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTnlUUUJTQUtHS2lSVmRqRG1hZzc4ckdGVnZyN0d2RElYYmctYVo4MUdZbUstUWE3SmZJRWE3YUVEQWZzZmo4TThqRVJfWWJLWE9ZZ2EzOGZUbTI0NEh6WC11dVVJbml1b2VJdUl3Z1kydDdlRUV4eTJ3STl5ZmVadk02ZFNnenh0NjFIZE1DaWEydzdQWElpSlRBZWRaUnZBeERZSmRMU0hmUEJkdENnREdyMDdpd1pWZFR6UTZCdWozSE5MVlQ1Y2stbm9iSlJtZG1qN0NHekFjTTjSAeIBQVVfeXFMUGI2cUdFaldLRFprRzdScE5GSGExUkt0RTJoNDZScnNGSFhRTW5HakxNYXdFSjZPSW1vb2VjWGNXeTNGblc0Q0tqY0Jna3RkLW5kNFoxU1VQVEFVTXVydm5CRGNkYVlrWU9nMjIxZzBMSl9XUDFIdlRmTzhMWGhUYmVCUFlPeXhWVFRncnNDeU5VdWNMcmNCZmE1dC1UUGppLVdvOVRROWcwZWl3eTVIQXpua2FNZjNJRm5RRmNYTTFfLXVUVUFsRDhOUkJMRndWNXk1amRRZjB0a3Z6YWpSa3RGUQ?oc=5"
-  },
-  {
-   "date": "2026-12-21T14:30+05:30",
-   "ids": [
-    "translinetechnologies"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Transline Technologies IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5"
   },
   {
    "date": "2026-12-21T14:29+05:30",
@@ -240,6 +289,20 @@
    "tags": [],
    "title": "Anjali Lab Tech IPO booked 8.5 times so far on Day 2. Check issue details and the company's next growth dr",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQNF84eURLV09qVzYtcHhURkZLMzBXRGJaeGZsUW9PM0hwMXZHNTNRUUtWZng3MHZ4VWJRQVBFOFFCSzQtdTNtRm9RVUpmeUdVa0x4RHdlXy11YWw4aEFBWU5mZkZrZjZmWXFxOGo0eE5ScHlfdzF1MFFoV1M2M2h6VDFXUnotN19WTUVjc0pPX3lsT2VxblZ3R0Vkd3h4TmZVTUx2NEZPdnZyaTJNcmN6ckFIel9ZZF93Nzc4MjZFUnNJYVhPTmNzcHZTRUI3OGlVOFVOenlEci14TXVZRnYxS3ZUNVF2MEhLbjU4cGNNS24tbzllcGZucDdHYWQ4RS02RmFsXzJKb0xNNVR00gGSAkFVX3lxTE9Ob0lFR181cjg2Uzd5ZzYwaHJWTHhtbno4Z0EzSEkxUVNiQzdhdUw3RUtUemxuYnVFTXktUHV2UE1nZ09xWXN0ckZ4Mm5IaGptT2VHTy1QMGxiaHNBcm5hRFMzV0lyancyelZmWF9PZkFZUG9WU29kZWt3TE9sSHp6OF9nQjNaNjBQand5ZFhHbE05UExuT0pqLUVGckZ6ZHhLSHhqcXc4NjdtRTdFWEFmNE9GOTNZNmh0aHI0Zy1heC13U0V2bFptZlg1WEpfWXhvNm1ESXB3NzdHdmxyWGZvaWxZeGtOSGxkSVE3RkFOSFF5NkU0S1Q1Q2cyVERCVWVhSk1TcXNJYnpEWWgwTktaSlE?oc=5"
+  },
+  {
+   "date": "2026-12-21T13:41+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "Upstox",
+   "tags": [
+    "Subscription",
+    "Announcement"
+   ],
+   "title": "Appl Containers Ltd IPO: Check Issue Date, Price Band, Lot Size, Subscription",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWc0xXTFJrd29yeGdzcWg5bG1hZEM3d0dqdE1PdThfX1RUdTB5ejVyQjljS3ZkQlh1S08xTmJZY1pldTZrNUdkNFdwWi1FcGVNbjl3c2M1NmY0emhodVR1Yw?oc=5"
   },
   {
    "date": "2026-12-21T13:37+05:30",
@@ -441,6 +504,19 @@
    "tags": [
     "Subscription"
    ],
+   "title": "Carlsberg India IPO subscribed 64 times so far on final day; retail portion booked 7 times",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSUx3dlNxZ3V6MklLMENnYzE4RUM5Tk8zY1VVcmE0WnlkbzVCZXpHakQxellQdjZUREJqM1RQYUxVaWlaYzVESURpYU11OW1nVDhXcXBGbkNZTllSX2tadVZBdU5iYWNWdUd4bnFOMG9RSWhYWElydG9nM3RKRmppN2lfazBtUGhKTHlVbXBPbUF3cENmcDNhM1kwbEt6eWVIUV9fa2huQlJFQk5NUVVZQWlfYzhmQjFTRmpoMDlSTHV1YndFUVBzT1lqZU95azNNOUU1SUNGY2FDRTkza0HSAeMBQVVfeXFMTW93Vlc4S1RvVE1GdDhFUi1NWmtpd2pwS0dSOGNQazlOT0t5R0tEV3JkVW04dGZFUE54cl84c2JwVTJTQ0pGcHRBNmQxTkdta0gyb2xQX2dRa1ZyWFVpSEdUeFhvb1ZnOGQxUVFRZXgtUV90QWhaOVRYQVJDd0ZvU0NZSnpTTnlVd1ViS0g2WUlMa3c3LWNiYzNaUThXMTRkTjBrTF9wSHZEN040MFllRVlRTHlVcFhzc3NGSnNldHFXeWlGeENqZ0R1LVgwcUtKUkJBTUVYWFhxOFF2TXBDc0hwem8?oc=5"
+  },
+  {
+   "date": "2026-12-21T11:25+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "CNBC TV18",
+   "tags": [
+    "Subscription"
+   ],
    "title": "Carlsberg India IPO subscribed 5.54 times so far on final day; NII portion booked 16.28 times",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSUx3dlNxZ3V6MklLMENnYzE4RUM5Tk8zY1VVcmE0WnlkbzVCZXpHakQxellQdjZUREJqM1RQYUxVaWlaYzVESURpYU11OW1nVDhXcXBGbkNZTllSX2tadVZBdU5iYWNWdUd4bnFOMG9RSWhYWElydG9nM3RKRmppN2lfazBtUGhKTHlVbXBPbUF3cENmcDNhM1kwbEt6eWVIUV9fa2huQlJFQk5NUVVZQWlfYzhmQjFTRmpoMDlSTHV1YndFUVBzT1lqZU95azNNOUU1SUNGY2FDRTkza0HSAeMBQVVfeXFMTW93Vlc4S1RvVE1GdDhFUi1NWmtpd2pwS0dSOGNQazlOT0t5R0tEV3JkVW04dGZFUE54cl84c2JwVTJTQ0pGcHRBNmQxTkdta0gyb2xQX2dRa1ZyWFVpSEdUeFhvb1ZnOGQxUVFRZXgtUV90QWhaOVRYQVJDd0ZvU0NZSnpTTnlVd1ViS0g2WUlMa3c3LWNiYzNaUThXMTRkTjBrTF9wSHZEN040MFllRVlRTHlVcFhzc3NGSnNldHFXeWlGeENqZ0R1LVgwcUtKUkJBTUVYWFhxOFF2TXBDc0hwem8?oc=5"
   },
@@ -495,6 +571,19 @@
    ],
    "title": "APPL Containers IPO Day 3: Subscription Status, Timeline & Key Issue Details",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmFjUUFwd0drQ2xQODJRZ0J0Y2VtNGNPMDVONnlqWDUzbG1OR0kzdWlCSlBkal9MRm1qcVBvNWNXdVJWc25qbmRBTG9lTkRVTExWc0ZwZThYa0lwcm5EOHA2Slo4ZFVuLVlNLXdvclUzVG4zZU5IdXMzbVZQRGtSMktsaWRkSHZYZlBlc0dfcnVJWDlkSDRpMGt6bExFRXc?oc=5"
+  },
+  {
+   "date": "2026-12-21T10:51+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Groww",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Carlsberg India IPO Day 3: Subscription Status, Timeline & Key Issue Details",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV2ZaNWVhZUtfdjhpZ3lpZkNVWXRiUmduT2E3cHVEdXdTMl9PaTI1S1ZZc01Fa1pDdF9RcXlFVDNvUkVwbmh3T3loOG8tOFJWTHkxVnl1dDhxa3hUVUpmN2pzanJGNVdVcnVKdjFhSkRPcjdBWC12LV9Qa3Bqd2RaUWVZOEJjSUcwSmxtOERibmxhUThZTTZEUTNaNTdVVjQ?oc=5"
   },
   {
    "date": "2026-12-21T10:51+05:30",
@@ -556,6 +645,20 @@
    "tags": [],
    "title": "IPO Calendar: Nine Issues Worth Nearly ₹10,500 Crore Set to Close This Week; Sagar Defence, Carlsberg in Focus",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdU96UGhtc1pTQ0UyaWZZQzY1QVVRem5acXRKV2FsRl9IYWlremZ3OHVjNmlsOExPSVlORnRJZk1ob3dRN1ZfbHNBakk4LXdIMGRLTXZhV1hfeFUxTEtrOEgyaHpySDBiNFNBREZWNW5ZeDI2RThodTVYUnNzSTZyemZmbzdXQ25oVGRhOUhCRnRWVndB?oc=5"
+  },
+  {
+   "date": "2026-12-21T09:50+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "Upstox",
+   "tags": [
+    "Subscription",
+    "Allotment"
+   ],
+   "title": "APPL Containers IPO subscribed 7.81 times so far on Day 3: Check allotment date and steps",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM013b0NucXhvSTVZMFA4TEdGZ0duM1lBMndrMmFpVHM3TmR3NnEyeTl4WXJSX2tGVW02OTNsc296dUoxdnZQNTFfVHY0U2lZT0tXeVZEYi1QREFIOTdFbWgxLWdKMjdNV1N6S1JQeVlIc2FYUUROMEx1MDI4Z0NQdUtQa0RZLTBHLWRJRUo0eHdRY3pBY3BMcEZseWQwbDBwdW4tUW02M0JnRFJtS2Uta0ZMU3JhekJrd0ZBWFNIODAtcjZaUFJuTTQ0bzk?oc=5"
   },
   {
    "date": "2026-12-21T09:50+05:30",
@@ -1696,107 +1799,6 @@
    ],
    "title": "Carlsberg India To Launch IPO On 17 December; Listing On 24 December",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdG9FQXlNRExlWHBiclMwMEZBTmhtMlhXWThVR1dJcnlPczZBOUJHWVhrZDZfMENUMXdxSlU0T0FueUg2cl9ISHV2eDhJOXRoLWkxVFVUR0FHcmRmTU5vaHc1bmMzV1VjUkN0Y2hxQnpqV3hwZ1Y3VmNybXc0aldpSzI0ZU9UYTZhUmZmZi1VMWJUU3REV1BxZDVuVEQ5OGFJbXlxTFlmemhyU3FmaWxvTF9uRHoxZEJ3aS04NVpsa0ZhQQ?oc=5"
-  },
-  {
-   "date": "2026-12-18T15:15+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "Kotak Neo",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Anjali LabTech IPO Subscription Status Day 1: ₹1,100 Crore Issue Fully Booked Within Hours of Opening; NII Bids Cross 3x",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlbk5rd242ajNrdXpJQ3FOLVpCanVmWkJuQS1jNUNqb185V2N1THFnWnkxY1pZNG0tZkluUWQwY2ViQ2JYbDJ2X2JDbUNIb0ZwVmhVNVc1NENJSUVtS3dYczNPTUJjd2xMSF9fTWJfUUdzclVFWnJLU3hzbG1KaXc?oc=5"
-  },
-  {
-   "date": "2026-12-18T15:00+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Carlsberg India IPO subscribed 2x by Day 2, NII portion booked 5x ; Should you bet on the beer major’s iss",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPLUNYUWVXSUN4Z1BJLVE3SDhZWFdIYl9GdHZtYS1sNVJKVmZ4QWgtdk1XbURUbzNXc2luVXRmdTFzdEhFNmZkU2VTZUxWNUlTSWVsR2JXZUZiMnYycTY5ZHVTalEyOHRWcG91cTRQTkF4OFY2cmplQTJFMjBqa0hDRHpwY19RNDRiT2F0NkNBQVVrT1F4OWJ3UjFkcW9OSTJkN29yVWtyUHVFM0NlVXdDelVXM0kxNmdoNi0tUklnd29VNVNXY29LLVFXUXlOSXRCWTFWeEZVcllmbk9MLVpvbFVTdWxmSXVFSDlqektkdGJHbWdHdTJFdGdwUTE0eVFBbnNkMk9R0gGLAkFVX3lxTFBDZElIQkpzejlIeENfdTY1eDRnTExnanJXZ0VXRkNlU0ZObERhbS1JWDV5alJRLUp5RUQydDdKNHFMZDlZSjVKbFAtRUJpWEFFZ0tBeVI3MnpsMGllcTI2bmNnb29wbnBIbDRjUFN4WjZ3cWowem5WMUxrSHhtbUZZSFNPcVI1RHJGZ3d3bjhIdWFOVFdFV3pza2NWUGlTT3cwNlJQS3FkVVRGTXRqeFlOeEhYSXVtTTJKckNMWEhpX082R0Z6RXdBODk0U3kwQXY2akN5b2F1RXRWRHEzYzlVVGNQUWFsSGtKQzR4QUFMaG5ydjJWcjZMdzllWHJQQjZvZmJ5Yzljdk13SQ?oc=5"
-  },
-  {
-   "date": "2026-12-18T15:00+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [],
-   "title": "Carlsberg India IPO booked 1.48 times by Day 2, NIIs lead demand; Should you bet on the beer major’s issue",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPLUNYUWVXSUN4Z1BJLVE3SDhZWFdIYl9GdHZtYS1sNVJKVmZ4QWgtdk1XbURUbzNXc2luVXRmdTFzdEhFNmZkU2VTZUxWNUlTSWVsR2JXZUZiMnYycTY5ZHVTalEyOHRWcG91cTRQTkF4OFY2cmplQTJFMjBqa0hDRHpwY19RNDRiT2F0NkNBQVVrT1F4OWJ3UjFkcW9OSTJkN29yVWtyUHVFM0NlVXdDelVXM0kxNmdoNi0tUklnd29VNVNXY29LLVFXUXlOSXRCWTFWeEZVcllmbk9MLVpvbFVTdWxmSXVFSDlqektkdGJHbWdHdTJFdGdwUTE0eVFBbnNkMk9R0gGLAkFVX3lxTFBDZElIQkpzejlIeENfdTY1eDRnTExnanJXZ0VXRkNlU0ZObERhbS1JWDV5alJRLUp5RUQydDdKNHFMZDlZSjVKbFAtRUJpWEFFZ0tBeVI3MnpsMGllcTI2bmNnb29wbnBIbDRjUFN4WjZ3cWowem5WMUxrSHhtbUZZSFNPcVI1RHJGZ3d3bjhIdWFOVFdFV3pza2NWUGlTT3cwNlJQS3FkVVRGTXRqeFlOeEhYSXVtTTJKckNMWEhpX082R0Z6RXdBODk0U3kwQXY2akN5b2F1RXRWRHEzYzlVVGNQUWFsSGtKQzR4QUFMaG5ydjJWcjZMdzllWHJQQjZvZmJ5Yzljdk13SQ?oc=5"
-  },
-  {
-   "date": "2026-12-18T14:51+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "Upstox",
-   "tags": [],
-   "title": "ATOMBERG TECHNOLOGIES LTD Share Price",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIakdja2x3clVZdUo2WGdXNGgwY1p5WW1XNk5vd0phanU2Mk9DZTJaY1hFb1BTYjQyNEllbVNuYUg5ZUFVd1BnejNrZGg2NlRsZUJZMHI5T2x1LVVPZlpTS290LWxTOWpIRDhQS2l3REhKQQ?oc=5"
-  },
-  {
-   "date": "2026-12-18T14:08+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Inshorts",
-   "tags": [
-    "Subscription",
-    "Announcement"
-   ],
-   "title": "Carlsberg India IPO fully subscribed | Price band fixed at ₹404-425 per equity share | Inshorts",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbE9oX29SNG9TYmZTWHlNOVVnMnNlR0VPc2tIamlZLUVFSmM0ZVAwZlBWT3JrYkFtMFFIaVVrVVZNMHI4TTNGVThpNjlHTGsxRkhhZ1BaNzZpYU9pNEtiOFZFcnVpRWNjWG1lR2hGSjFvT1BpV2JhTjB1YmFiNjg2ZlhKbXZ1ZzDSAYwBQVVfeXFMTXdIajE3cUs4ZDItS3pWWXBCeEZVeTRfVjBWYTBJYy1TNGd2TlRndFJKM3BaeUI3RzBEY1RxZlNxWkNIQTBzNm1QRXJoaTk2N3ZzeVBjdzZjUnpGckVYOXhzTGlfc1BaTmVYMHo2TDYwYzRHc3FtWk8tR1BaVDYtYXBKTzBKTzVMMGVTVV8?oc=5"
-  },
-  {
-   "date": "2026-12-18T14:08+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Appl Containers IPO Subscription Status: Subscribed 3.52x",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOQ1FDb3NRaWNLQktfODZQTmZtUGQ4VlRTbUpSbjk0LVVhc3VuVExBdUNFVmd4ZElFWGx5QjNnTk9mTW9aVndWUGY0Q3A2YzJXQVN0VnRjTUIxekpzU3h1ZDVPOTh1dXdLYS05YQ?oc=5"
-  },
-  {
-   "date": "2026-12-18T14:05+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "Dailyhunt",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Anjali Labtech IPO Day 1: Subscription Status, Timeline & Key Issue Details",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa1ZTZlZmcVFWQkJYcnJjcjAwSW1YNGhxOU0wazBtRk53ZjFUOUpZT2oyTHRsZnE0algzaEY3TXhraVVrcGdGZnpkenJ2Y2VLVE1XdXFrVEVkTE1XMWR0UVdaeUpyUk5vejJyNXRFYkhyV2xfQWdoYWxhWjFOdGpmbFE2VHdRLTlUb09rNS1ISEV6UkwydVVUMHFBRUJRSjZoblcyOUNLS3FCVjFzbjRsRGV0SGZBVk92S2FlYW43TktzZm10UWI0cHYzQ0ZCXzFtamoxUWU2d1pVZ1VIc0RBU1Z3bnA?oc=5"
-  },
-  {
-   "date": "2026-12-18T13:44+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Business Today",
-   "tags": [
-    "Listing"
-   ],
-   "title": "Carlsberg India IPO: Good Listing & Long-Term Bet? Sneha Poddar Decodes Valuation",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLXl1Rnk5WjdMajVqTEFhdUlUSnFocFkzcGpFNERxaGZIbXZVYzRybnRUdm5iakZnaUlSS2lETUdtcGdKM1VTREdXN0g1NEh1WEhmRzViZnBWM213SFVGei1CN2VHWjdtdFc2QVFsa1FFRGU4TDZLUlg5dlZ6QlFKenl6TlNJSlRJdUhmMWhUbnY3MHVHb2VEdmNWSFYwYmlDQ1JUa1JJQzJvcXMtVFFUbk1oMGJoYXBqQm1xRlhPbWRQRjFwS0k0MjZoR0NlbU5Hd0VxbExqeWVDcTdZdU1F0gHkAUFVX3lxTE5CbDYzX0pzQThiOWV0QVdxcG1HTzQxQ3BxRGJzNzdZZ1hCajg5aUV0dzBIMDk4Sk96YW1TWFBpZWpkZzJPbW43MmI2OTBkNXVOU0k0RWZ2YmxLNm5rNGVONktpbjFWMnhFdkpESHFxeXFrSlQxUTNSX1pHUVJhSGp1NzB3WlhnSEtVNzh2dXFFVmowS2NlVTdLclJrTDAtdTdyRkxlWWwzSkVNUFNZUTNHaGdzVUc1eTBwMFZPTEMxOGMzM3FtVjBIb19UbFVHOHcyWHFEVDdZSUY0RjV2MHQxZkg5Rg?oc=5"
   }
  ]
 }
