@@ -19,15 +19,15 @@
    "open": "2026-12-18",
    "overviewSource": "Search",
    "size": 1100,
-   "sub": 15.59,
+   "sub": 15.92,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "bnii": 42.14,
-    "nii": 50.56,
+    "bnii": 43.25,
+    "nii": 51.51,
     "qib": 0.23,
-    "retail": 11.79,
-    "shareholder": 50.56,
-    "snii": 50.56
+    "retail": 11.99,
+    "shareholder": 51.51,
+    "snii": 51.51
    },
    "url": "https://ipowatch.in/anjali-labtech-ipo-details/"
   },
@@ -49,15 +49,15 @@
    "open": "2026-12-17",
    "overviewSource": "Search",
    "size": 306.72,
-   "sub": 8.48,
+   "sub": 8.55,
    "subNote": "From InvestorGain subscription",
    "subs": {
     "bnii": 12.17,
-    "nii": 11.16,
+    "nii": 11.23,
     "qib": 12.43,
-    "retail": 4.78,
-    "shareholder": 11.16,
-    "snii": 11.18
+    "retail": 4.91,
+    "shareholder": 11.23,
+    "snii": 11.23
    },
    "url": "https://ipowatch.in/appl-containers-ipo-details/"
   },
@@ -123,15 +123,15 @@
    "open": "2026-12-17",
    "overviewSource": "Search",
    "size": 3672.8,
-   "sub": 64.6,
+   "sub": 64.75,
    "subNote": "From InvestorGain subscription",
    "subs": {
     "bnii": 53.71,
-    "nii": 32.11,
+    "nii": 32.29,
     "qib": 178,
-    "retail": 7.55,
-    "shareholder": 32.11,
-    "snii": 32.11
+    "retail": 7.84,
+    "shareholder": 32.29,
+    "snii": 32.29
    },
    "url": "https://ipowatch.in/carlsberg-india-ipo-details/"
   },
@@ -319,13 +319,13 @@
    "open": "2026-12-17",
    "overviewSource": "Search",
    "size": 418,
-   "sub": 1.11,
+   "sub": 1.12,
    "subNote": "From InvestorGain subscription",
    "subs": {
     "bnii": 2.18,
     "nii": 0.22,
     "qib": 2.14,
-    "retail": 0.34,
+    "retail": 0.36,
     "shareholder": 0.22,
     "snii": 0.22
    },
@@ -695,7 +695,7 @@
    "sub": 0.01,
    "subNote": "From InvestorGain subscription",
    "subs": {
-    "nii": 0.53,
+    "nii": 0.54,
     "qib": 0
    },
    "url": "https://ipowatch.in/ndr-invit-trust-ipo-details/"
@@ -1064,15 +1064,15 @@
    "open": "2026-12-17",
    "overviewSource": "Search",
    "size": 293.02,
-   "sub": 9.56,
+   "sub": 9.69,
    "subNote": "From InvestorGain subscription",
    "subs": {
     "bnii": 16.92,
-    "nii": 15.11,
+    "nii": 15.22,
     "qib": 14.38,
-    "retail": 3.9,
-    "shareholder": 15.11,
-    "snii": 15.14
+    "retail": 4.15,
+    "shareholder": 15.22,
+    "snii": 15.22
    },
    "url": "https://ipowatch.in/ujin-pharma-ipo-details/"
   },
@@ -1118,5 +1118,5 @@
    "url": "https://ipowatch.in/veritas-finance-ipo-details/"
   }
  ],
- "updatedAt": "2026-12-21T16:53:54+05:30"
+ "updatedAt": "2026-12-21T17:37:47+05:30"
 }
