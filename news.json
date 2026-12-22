@@ -1,6 +1,39 @@
 {
- "fetchedAt": "2026-12-22T20:45:19+05:30",
+ "fetchedAt": "2026-12-22T22:12:41+05:30",
  "items": [
+  {
+   "date": "2026-12-22T21:10+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Bharat Fast",
+   "tags": [],
+   "title": "Zerodha Enters Investment Banking With Acko IPO",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTnhETDdQSThibU5HUDZtTUhEREpGdmdsVE5xb3EyaV9IbHZuZkNGRVVQc2hxNVFuUDRXcFNUMVBVSU5vMl9tV0g1ZHZQdmFDRVI2aDhXMEYtZ2U4aTJaMU9IdTMxLWpFTU1mZGhpZnBfakhvQmZRaWpzT1V6TUNfTzZjc2sxT3E5Q0p1WWhTVEtwSEU?oc=5"
+  },
+  {
+   "date": "2026-12-22T21:01+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "The Hindu",
+   "tags": [
+    "SEBI"
+   ],
+   "title": "SEBI board removes additional disclosure framework for FPIs, eases SME IPO playbook",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUWNwOVd3QlZVX3RsZklaTzRvTjJsQ19DbGFkQVVCOVFiNDJ2QUJLZkFKemRCOHRhTXB0bEE2a1FZVDJFSGJraElwazNHTHpGS2MwVTR4UjRKNkVuWmVKWjR1YU1HcVJvMWtydjZiRWVfUkNDcndaRWwxNEMyb2lIR1M2WmJmdnd1Rk5vZWtJVE5DTUVDdFhaQUtRYXgtWXE5REgxeDNCYkk5WUNMclpkcTJLT0diY0dGbHVoYUJlN2VXTnJURlBDenZiazBHdi1pZ0JwMFdmUlo3ZUYw0gHjAUFVX3lxTE5veWtvb3N3MzBuUDhydGJrQVBZM0pjQ2NzMW93RDJxQ2Y3SW5NRWhpSGV3TTNwMXN6UmJETjExWGZZVjhfSW1rT3JuVVg0RzJaQ3JoOWV5WGg3ZnhJb2xuLXlyZHBjX3NBUENYU2pLS1diQ1NTczVRR3ZwSFJOVHdPSHVVTXhwVVBlenZKTXU0Mjcwa1BpX3VWMmJ4MzlSbjhSeGNHMzBHYjNjVkJsVUpfU2lubEZ6ZG9WZGQwU3NJWndjVHE3WGk4YVRaVDBoeWJ6TlhTS0FuX2RlbnNoSVFNeVdj?oc=5"
+  },
+  {
+   "date": "2026-12-22T20:25+05:30",
+   "ids": [
+    "ndrinvittrust"
+   ],
+   "kind": "news",
+   "source": "Rediff MoneyWiz",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "NDR InvIT Trust Public Offering Fully Subscribed 1.29x",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMHMyT1QzRUlDUnQyTmJtLTJSblMtQ2w4S0ExTG1YVnlFTlVtU3JpUmZrNUJ1SnRQX3UwT25scXBPbWFhdl9HQWdLYUk2aUpLamRlZUdPaHpwd21ndGdpTnRvblFhTzNWeDF0aHp5VWw1Ymh0UkRvcmxBME9kSXVuRXp3V3NsQ1pqbi1Ed2hBT3R5dUFhalJWM29UN1FTbFpSTG5ydEEyVWllQdIBrwFBVV95cUxORmI3OHhWVnh3emVlSXFBY09CdklwWXZWMGI1TDM3VzZmRHhVajZ3Q2ZicXc0clhYTWZaSF9uTVpYQ2NrNVBFOVRFYjczZldla05vY2pkWU1pejFBcGVRWTV0dXhiWUc2bGsyY2VPZy0xcmVDR1pIN3pPbFkyZEtKZEFmUU9QRF9qbTNFajlSaDlpWE9XOTlhbFphcnNHeG50dUZFd2VsT2dCNGFQVFhR?oc=5"
+  },
   {
    "date": "2026-12-22T20:18+05:30",
    "ids": [
@@ -104,6 +137,18 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTS1VOEQyT0N2NFdRU2dRVnhPczl5eHB2VHZ0TDV6YXlqN3FjcFZPeDVLcXV1V3lxMUxhWDF5MFktUnlZSl9TNWN2UUZEWlQtVmo5YzZlYmVhYnA3WkotQ0lYTzc4QQ?oc=5"
   },
   {
+   "date": "2026-12-22T18:45+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Zee Business",
+   "tags": [
+    "SEBI",
+    "DRHP/RHP"
+   ],
+   "title": "Acko files DRHP with SEBI: Rs 1,250-crore fresh issue, 1.9 crore shares in OFS",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNGhHZ1dVOURNTFRnZmtILVRMeDVYTTFaSWtGUUNYZ0J6RWw0M0lKQ2NESmpQd0VMZm9xZVNfQjhSVm1QejVqdjZjVmU2MnVraTRGc3NCOVpFVC10N2o4d2tUSzNaOUlxZm1LUXZOUUw5eUFXcFpDeXRDWnJ1SXQ3RmFWUFJpMElEX3JHYWxNY3J0V0xpU3Q4ZkhOa2FiOVlfdWVjMEU0Rkk2WjE1dWFJSVZwQ2VtOWhpZ2ZaZ2lR?oc=5"
+  },
+  {
    "date": "2026-12-22T18:44+05:30",
    "ids": [
     "hotelpolotowers",
@@ -183,6 +228,19 @@
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMXFUbzY0Q2JJTkxPT2tNWEZHNU9jWVFGV2M1UnpjLXZOeF9ZTjdYQXB1cHB5S1A3b3RhQnI5dXN3SldlTWpGZmtkaWxyb0MxR09qQ3llelh3OGtUcTR2dzducmJ0NWRHVGt1OGllc0c5dHI1MUVNbG9kcDRNd0hYRTVvaHZGSmZlVFVYeXA0eklaZGtlaUFGSGdrSmxjUjNqaUhnMHhUNFRrQVZJWTFXWmVSdW9OUzd0UGJOSXl0Rk9ZejdrV1VLRnFvVE4zTkVHQUtkSm12aEtoRS1uT0otZHZKWXNJYlVkS1J5RW4tUdIB9AFBVV95cUxNMEZHNllOVXhuYW9sMTVlT0xmak5kd3ZZc2o0c0UxZlZ1YUlLbWNVQ2hIdVNsa1VoNnk2c0dGdUV6dnZWWnprNjRha2xQWVBYSXJnbjN5V3JoSjdLQ3JFalZySHdhMmlpWW9kMkdNb1Eyc3p2bVpSeUpubFVxVEtoQTFkZGEyRTZCRG1WVzFtT3pNS1RnX1NsX2s4SkJIZ3IzQ3p6MzJaV0dDV1NrM29VYWU0Nm1kekRkbXR6cVBkdGtxTHFKTkVvWDl3TG1nU0gxbkZyRnhPM1lzTDlzbTNUSXJiRm4teDV0Z1VMeGRvS2ltRzk4?oc=5"
   },
   {
+   "date": "2026-12-22T17:33+05:30",
+   "ids": [
+    "anjalilabtech"
+   ],
+   "kind": "news",
+   "source": "HDFC Sky",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Anjali Labtech IPO Subscription Status Day 3: Issue Subscribed 108.62 Times",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zbDdhV3FLNUxzU1FfWVpZS0RPNjREMC1tMjdBVlF4dG4tWmxMT0EzV2lEQXdFX3d6SXRfRGVJYlFCeGJFdlQyY1c5OTV5NWtjSERWdVNqTllmWHZlbFp0UTZWR3k1OHppVUtKOE93Sl9qRjVsUnZocg?oc=5"
+  },
+  {
    "date": "2026-12-22T17:32+05:30",
    "ids": [
     "hotelpolotowers",
@@ -241,19 +299,6 @@
    ],
    "title": "Acko files draft papers with SEBI for IPO, plans to raise Rs 2,700-3,000 crore",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNejJySkh6NkkwYmlCZGxBcmJHcnl6cmo0M2xlOTRUQ0FXVXlJNmFFLVdELXdhME45NHB0MVlpYVVFZGNvRUhVWWIxX0Q0dUdlOGZodlJ6S3ZHNmoxOGd4YTdLWUItVnBwdHhqdHR6M2RKV2tUdHJhZW93enZYQ01QNTRXRjdZdjRhdkRzVW8wbXdiVjJKWDVnMWtzMHM4SXdham04WnNTeWNjRFh3R2RhQzU2Uk5RRV9ySFVEelk4aURUdnE5NnJ0bDJNVkpFcGxvcEZlUkZva03SAd4BQVVfeXFMTkdRQTJJTFBtaXNUeU9oM2preUI3b2dRejJ4TVV6c0JrcUdhMTJvUFhsbDkxX05UTjVEeVdnWkNwQTZNRExBVDhqYmhwSVBDLTFOek9Oak9yZzZ0TUY5cG5mcjJmaVdrOUpXSkc1bmlKVy1mMkdwY2Q2US1XOUJqWWpZUUJ6aXNXYmJWX0FYXy1oSGtRZlR2SFBWZ3pOWUt3RUNHRi1qMnh6ZHVHX0toaDZNSTE3SzF4dFR4SWNCcFhWWlNpMXd3R3lNY2YzVXltUkN5c3owTy1wcXFwZkR3?oc=5"
-  },
-  {
-   "date": "2026-12-22T15:47+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Kotak Neo",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Carlsberg IPO Subscription Status Day 3: ₹3,673 Crore Issue Oversubscribed as NII Bids Near 10 Times on Final Day",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WSEdfdEZpSUljTjg4WU5XcXJvdmtiRGNRMW5tYmItUllXVnhGRXg4OGJiVzBYVkdINU14c2pIU2Z3clhPa2Y1WFkzZG9VX3MyZzQ2LTZUUW14amhMLU5RMWVHZEUyZDhTRVBXWktydzh6dy0xYjhITg?oc=5"
   },
   {
    "date": "2026-12-22T15:40+05:30",
@@ -719,6 +764,19 @@
    "kind": "news",
    "source": "HDFC Sky",
    "tags": [
+    "Allotment"
+   ],
+   "title": "Hotel Polo Towers IPO Result 2026: Check Allotment Status Online",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sV2prZXFTZG81SC1mMkRpalJhSE4tSXZmNHExdmVMQlJxOHhaTHdZTnZkTHRnVTg5akhCQlUzX0pJdmdNTGNaYlkxZUUycEZvR3VRR01pb2dEUnY0RE81T1BCdWR2VTctamxGZ0F0MlphNlZCdUZv?oc=5"
+  },
+  {
+   "date": "2026-12-22T10:23+05:30",
+   "ids": [
+    "hotelpolotowers"
+   ],
+   "kind": "news",
+   "source": "HDFC Sky",
+   "tags": [
     "Subscription",
     "Allotment",
     "Listing"
@@ -789,6 +847,17 @@
    ],
    "title": "Anjali Labtech IPO Day 3 Subscription 22 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDhZcnl1Z2VObUNMN1ROTDNyZU5XZElaaGRJWWIzNTFSdjZsRDNOLTBnaEJici1IUWdpcHE1ZHl3VTZ6QUcyWkdnTG5HSENOMC1xMFBTZWs1aVVxLUdrLXdfcTZucldrdm5lN0pVUW5kekNzV1lxX0ppQ1FETDFheC1KeXQ5S3MwclpmUGdOWmJnTXY1RjdVZ2JpdldYMkNo?oc=5"
+  },
+  {
+   "date": "2026-12-22T10:16+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Univest",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "NDR InvIT IPO Day 3 Subscription 22 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHRraXZ3bngwa2ZkVEI4cjlwQmVLMEVCNUJfTnRVMG5XVWFUU1dLS3NPYi1CdjNxVDRMNDlCWGFrYWc3eDJ6WUZtS3JvbWQyZXJUWXZWZ3dpbS01MnpqTDlaT2VDTHU5YTdOYXFwejE1OXZ4b2ZBRjBPQlpmQng4ZFl1MWVsWkI3TUFrRFd2ZEdKaTg2WnZiX093?oc=5"
   },
   {
    "date": "2026-12-22T10:06+05:30",
@@ -941,23 +1010,23 @@
    "date": "2026-12-22T09:25+05:30",
    "ids": [],
    "kind": "news",
-   "source": "Dailyhunt",
-   "tags": [
-    "DRHP/RHP"
-   ],
-   "title": "Acko files DRHP for Rs 1,250 Cr fresh issue; Amazon, Lightspeed among OFS sellers",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNa2xUZmFyeHZ1NldDcnVMRGQ1b3dXRHI3eUxuall1dU93QjE1OHZOUWtoLVUxcnRrZ3RYRzVNbkxmaldSSExieVRuRTNzTlBkT18tdmZTWlFHeGxwd2R5T2ZsbVNWVlhkNG5VZXhNVUkwRXlKSXFmajNNZU1QZHhfTk9kNzJya0I0Vi10Tm01enE3cHltZUc4SjdjZ2E2X2RZdWd1RVhLdjZuaGo1WVYzQUY4R2VETnFDRlI3RUFTMXRNZWc0b21Rb1NuQW5HWG1vUzE2WjNKclg2VF82SlRRdVpDTWVyeEVKbGVaZnE2Rjd5M2FzS2F4S01UcFVxdWR5?oc=5"
-  },
-  {
-   "date": "2026-12-22T09:25+05:30",
-   "ids": [],
-   "kind": "news",
    "source": "TechnoSports Media Group",
    "tags": [
     "DRHP/RHP"
    ],
    "title": "Acko Files DRHP for ₹1,250-Crore IPO, 1.9-Crore Share OFS",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUUkhEZEFPWW1JazVJbG0weU9GUE9vLTdfelR0ODVnU2RQX1cwUURtcXJnTmlhUjNLX2JDUTB6eUdoLXdRalRDMFEwTUVmWWxvV1p4a0Q1MFRVUjl3NlFwM29WMXZXUVBmT0pWU3ZaUGV3ckh4?oc=5"
+  },
+  {
+   "date": "2026-12-22T09:22+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Entrackr",
+   "tags": [
+    "DRHP/RHP"
+   ],
+   "title": "Acko files DRHP for Rs 1,250 Cr fresh issue; Amazon, Lightspeed among OFS sellers",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNazJONjVQbzVSNTA5SlNPUTQyRGNGRGVJYjZTeGYzRzkyTjQxQlBtTFFScXN0VHlFaW9adDFwSDhwYmM4b0U5NFJuUjdPazd4SzRiR3k5SU5ROTBYQnNQQ0F2Y2VVM0UtcGduVFB3eUtYQ0xiT0xvckY5S0xvQnZ0dEpYVEFSZFhJck04akRoVnZtb3VqNExSbkQxT1ZOX08weU9TNF81T0N1Q194cjZrc2NEONIBswFBVV95cUxNazJONjVQbzVSNTA5SlNPUTQyRGNGRGVJYjZTeGYzRzkyTjQxQlBtTFFScXN0VHlFaW9adDFwSDhwYmM4b0U5NFJuUjdPazd4SzRiR3k5SU5ROTBYQnNQQ0F2Y2VVM0UtcGduVFB3eUtYQ0xiT0xvckY5S0xvQnZ0dEpYVEFSZFhJck04akRoVnZtb3VqNExSbkQxT1ZOX08weU9TNF81T0N1Q194cjZrc2NEOA?oc=5"
   },
   {
    "date": "2026-12-22T09:19+05:30",
@@ -970,7 +1039,7 @@
     "Allotment"
    ],
    "title": "Transline Technologies IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPSVlCdGhHQWFONnpQZHpLZFh1VGJOVHo2SzE1akRyZFEzTXZZME9tZmV0VV9peWJWVXZXS01PNmNGMDdUT3ZBbnJDSGVuTzBJRFF4ZHI2Y0ZDc3NWRlVhNw?oc=5"
   },
   {
    "date": "2026-12-22T09:18+05:30",
@@ -1798,71 +1867,6 @@
    ],
    "title": "Hotel Polo Towers IPO subscribed 63% so far on Day 3: Check allotment date and steps",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGRreXhDOWR3OEhTTzE4TVBncHM0OFJoWXNlSjROMndXZXFiSlRNenhuNHM3N2NURGxXdFZ0dU44NkVPWUUxcXhXVHp4RkswMEd6SmRvTGlfeVdnU1lSTllLdk5oaFlPVGpvVDdhQnJoSHFENnM3MGxLamNxdnd3SHp4bmZ5cTQ0SjBfTUhCVkVEWWlZbW5Jb2xyd0ZGOVFSYTdDWUVyejAzZ3BDTkhHQlZhamZtNTJFQU5oemFzbUdKQnpfT2UyR2lTUHQwd3lPdzlVSg?oc=5"
-  },
-  {
-   "date": "2026-12-21T14:20+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "ETV Bharat",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "IPO Alert! 3 Mainboard & 3 SME Category IPOs Available For Subscription This Week: Details",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQUXo1NmpUT2tna1o3UmF4NHV4S3F2M3RMUlBVbFd6dWRWYTJrVDdmSWFBRWp0Wm9iUThySFJ5TDlFc2k3UmFYWXZHSjBrVHp4UlpCMV8wYW9aSjhFSWZPRVhSM0NJNDJ5VWhDSXZNU1JobVJlV3VSOXRHYS1Dbzgwcms1VEJ2cWdjbkdsMlF3V0Q0WDRrZkJzQVFXUG80amIzcUhVSlhrb1ZJdTJHaVlZODRpMi1XdzRpNkQtaEwxQlZpUWlLYXJnOHlOQWZjYlFUdElFU2psb2xKbXNUMk9WbERYU2RNbmxZQUxtYzMyMTNqeTU1ZVVqM2hXSklPbUZldVMzSjE4V1BoV2xNYk9wcEZna3BmTVdl0gGeAkFVX3lxTFByd2drMjVENWF4MDQwb3d1M3BoYS1tTnpxOS1zVnU1eEt6ejdtSGdTQ1pMdlZOUWQ1bjNYaERnc0VwQUlTUU9YcHQwNFNyUHJjbmJHdzlMbDRSd3pQRUhaVXY4XzdUSW5TcDRGQnFSNVlVMEVPY0J2QzJTelA5OE9Fdk1KNmMwS2RhSi04YnJqV05zS2szejZLWU1QSVhneWlKYTMtODJ6aXFZWVJUWGRiNzZscmZqWU9KZFBldXowWV95aHVLcGI5M0NWNWhJZllOUTRXNUtUcFRpV2EwaENpUGRuWjFqUXo4dWpUUnRXMlhScDJMSmo5eDFJUkxqZnBFaWpQV1l3TFdKUEJqdXV1WUZxWDlQa2RscFRYQUE?oc=5"
-  },
-  {
-   "date": "2026-12-21T14:19+05:30",
-   "ids": [
-    "krishnabuildspace",
-    "supreetchemicals"
-   ],
-   "kind": "news",
-   "source": "Goodreturns",
-   "tags": [],
-   "title": "Supreet Chemicals vs Krishna Buildspace vs Sagar Defence IPO: Compare 3 Mainboard IPOs That Open Tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZHR5REk3VU5wU3FvMDdfSGFqVV9KbGhPRkJEckViRkV2RXd3UzlUSVVBd1ZoUEZFbXhYdGotdEU2clNfcE9CVlFvZXRoQ1lNb0l1MVdvdWxKaUs1Mi1JM2xlb1RTSGJjNUFrQUw4U1VvSGxoTVdNT1p2QzdwRUtqYVhBZTEyOVpwaE44NXlPSFdLdGY4S2RJaVNSR0NFeUpITmh2bUFoNGk4Vk55QzVQZEZEd0ZNcER2NTBtUmlGTUx0OFdEV0hwR0hSSkhoOEdHTjh5aVBUTDk1aEdT?oc=5"
-  },
-  {
-   "date": "2026-12-21T14:17+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Alps Digital Devices IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBocjN4aTF4XzZ5Y05YTUl1Ym9rYWtKdGdmRWdEYUg4TlFoQU5zVzB1RnQtVFBNdWZTRGJMb29tRi1tV2RZeHdmOVhiZXZIby1PYWN0Y1FmNjNoRnNHOTEzdFpyQQ?oc=5"
-  },
-  {
-   "date": "2026-12-21T14:14+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Open Magazine",
-   "tags": [],
-   "title": "Carlsberg India IPO | Why the world's beer giants are falling in love with a country that barely drinks beer",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa0FNc05XcHZDWGlzdGNQbjlpdTV2NW5FV2dYbGowX0x4QV9WcTliOHJvUUJBMDltZGJSYVlKVmYwbi1pRzJDaWtZY1hOZHEzeGF4TDdhOWdtWWIxV293Z1k5REJGYVZlRFJzX2ZNblRSRThHQ0F4cEp4VU5WMWdoRTlWSzQzbkVINVM5UGhqTThHbnlBaFRZZ0czTkQtSmMtdVEydFpNamhMX0pNU1Y0dUs3MEtuNlpsQ2cwYjBjaC1ESVZNZHZkdENQRzB2c3RNUXZIYkVJLXJJZw?oc=5"
-  },
-  {
-   "date": "2026-12-21T13:47+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "Kotak Neo",
-   "tags": [],
-   "title": "Atomberg Technologies Shares Rally From ₹127 IPO Price to a 46% Gain Within Just Two Trading Sessions",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYmwzR0toeHdVUEFuSmJlWlBxWUF1QWhWdHVSUkxsX0tSSzNLNzR6QllWUDZXb0Z1dUhqeTVndDNyT1VvQ1pUMnh5Z3BFWDZ1TjNObjY0ZU1BR3JWX3JzQzVJR2RrcjhaT2c0OEJRd1R6MTNocmV6QTl5cHBlT2dvNHVENDZHVHNsUlJVM1YwLV9sZ2lXV0V1RXJza3ZoZUFYTkp6aWtSNElpdmJUak4tR2lFMUE4UnVjS3c3OHowYk9DT2RTVGl5QmcycUFEMXpZUm1CQ1VPbnhxV3NUTmVj?oc=5"
-  },
-  {
-   "date": "2026-12-21T13:46+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [],
-   "title": "Anjali Lab Tech IPO booked 8.5 times so far on Day 2. Check issue details and the company's next growth dr",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQNF84eURLV09qVzYtcHhURkZLMzBXRGJaeGZsUW9PM0hwMXZHNTNRUUtWZng3MHZ4VWJRQVBFOFFCSzQtdTNtRm9RVUpmeUdVa0x4RHdlXy11YWw4aEFBWU5mZkZrZjZmWXFxOGo0eE5ScHlfdzF1MFFoV1M2M2h6VDFXUnotN19WTUVjc0pPX3lsT2VxblZ3R0Vkd3h4TmZVTUx2NEZPdnZyaTJNcmN6ckFIel9ZZF93Nzc4MjZFUnNJYVhPTmNzcHZTRUI3OGlVOFVOenlEci14TXVZRnYxS3ZUNVF2MEhLbjU4cGNNS24tbzllcGZucDdHYWQ4RS02RmFsXzJKb0xNNVR00gGSAkFVX3lxTE9Ob0lFR181cjg2Uzd5ZzYwaHJWTHhtbno4Z0EzSEkxUVNiQzdhdUw3RUtUemxuYnVFTXktUHV2UE1nZ09xWXN0ckZ4Mm5IaGptT2VHTy1QMGxiaHNBcm5hRFMzV0lyancyelZmWF9PZkFZUG9WU29kZWt3TE9sSHp6OF9nQjNaNjBQand5ZFhHbE05UExuT0pqLUVGckZ6ZHhLSHhqcXc4NjdtRTdFWEFmNE9GOTNZNmh0aHI0Zy1heC13U0V2bFptZlg1WEpfWXhvNm1ESXB3NzdHdmxyWGZvaWxZeGtOSGxkSVE3RkFOSFF5NkU0S1Q1Q2cyVERCVWVhSk1TcXNJYnpEWWgwTktaSlE?oc=5"
   }
  ]
 }
