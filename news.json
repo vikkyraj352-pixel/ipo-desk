@@ -1,6 +1,56 @@
 {
- "fetchedAt": "2026-12-23T13:20:46+05:30",
+ "fetchedAt": "2026-12-23T15:02:57+05:30",
  "items": [
+  {
+   "date": "2026-12-23T15:01+05:30",
+   "ids": [
+    "anjalilabtech"
+   ],
+   "kind": "news",
+   "source": "Kotak Neo",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Anjali LabTech IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Live Updates",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNnhtNjdDQnY5NE1hRjgyN3EzV1hmdWM3RHkzTmFQbEoyQXdoWE9Cd1ExbTE4Zmo3WnBzLW5BSzdhaTVSQnhwcy1rcTJpVmt1a3Zhc3d3Q01zWHpDVWxWV2tXZG9OVi1ZYW9RZG9tRFJldFBpbENiVF9aMUdKQVBkc1lQWWthc0w2MWE2Vw?oc=5"
+  },
+  {
+   "date": "2026-12-23T14:36+05:30",
+   "ids": [
+    "krishnabuildspace"
+   ],
+   "kind": "news",
+   "source": "Flickonclick",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Krishna Buildspace IPO Day 2: QIB Quota Full, Issue 0.85x Booked, GMP Holds at Rs 10",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OYldneVl6ZUpQZVZnVFZjOVZhMElWT1RHNmFPYXhuYkZMUm5qUldXNVZUcDN0eHliQUxyano3b1pVQVVwemhZakdld1BOVFdLM0VTOFF2bEZlTmZzRmdaMC1ZZjlEdmNZS09kaDFqUEs0blZ5eGtWQUJPZXhSV00?oc=5"
+  },
+  {
+   "date": "2026-12-23T14:31+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5"
+  },
+  {
+   "date": "2026-12-23T13:49+05:30",
+   "ids": [
+    "krishnabuildspace"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Krishna Buildspace IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRGg1ZTlLeXBKdEw0amVvanRPN1l1dG53MGE3dzZDNDROZmo4OXNNLUtlbmVDaTNxY3pfNDNMUDgyc2Nrd1RDMHdzcWdNMDRaQzF3am5oM1d0S05OS2JURA?oc=5"
+  },
   {
    "date": "2026-12-23T13:19+05:30",
    "ids": [
@@ -39,19 +89,6 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvYzBTdFVCSVdiOVpNaFp2YVd1Y0ItNWJ4WExkdHFkSHNpUEZkQk1QS29vcjZPN2g4ZTBlWU9ZODl2UXJSWm42VGlWTjVBWTdRVmNoUFhMTnZwTlhhUl9j?oc=5"
   },
   {
-   "date": "2026-12-23T12:03+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "Kotak Neo",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Anjali LabTech IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNnhtNjdDQnY5NE1hRjgyN3EzV1hmdWM3RHkzTmFQbEoyQXdoWE9Cd1ExbTE4Zmo3WnBzLW5BSzdhaTVSQnhwcy1rcTJpVmt1a3Zhc3d3Q01zWHpDVWxWV2tXZG9OVi1ZYW9RZG9tRFJldFBpbENiVF9aMUdKQVBkc1lQWWthc0w2MWE2Vw?oc=5"
-  },
-  {
    "date": "2026-12-23T11:41+05:30",
    "ids": [
     "krishnabuildspace"
@@ -63,6 +100,30 @@
    ],
    "title": "Krishna Buildspace IPO Day 2: Subscribed 0.66x; Retail leads at 0.75x",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR0NZdWVENDlaQXhYTUV0R0dONlBqek53VmVWTzYwVkljVnJLQTRfS0NkZURsUXlNLUxuenpLRllBa3FFRERzSHBGV1JqTW5mTlFETUY5cWoxT3ZoaVpQSzdkNHRsZEc3dFptM1VtcGozZVpzS3drTkZyTllwZmVjQUlhTjFXUGlhelVnam5FaXRGM0xybGtueXVnTzNfM3ZCWVZNSDdrMTVmRnZMYnJfQ1NMTmo5MUk4Z1hFQU93bER6YjhMaUJGWUdKNFhSQXl0MEQ1bA?oc=5"
+  },
+  {
+   "date": "2026-12-23T11:34+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "ETLegalWorld",
+   "tags": [],
+   "title": "CAM advises Atomberg Technologies on ₹1,329 crore IPO",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQajN3d2NnQ0g5LVZrNUQwOW5YSXY1RXotUW1zZm41LXZWMmdnQmt2ZUV3UHBfYXZZWXFmUnA2RFJBanBhWF93TGJkQ2t6QUhSTGVhdFdrSVpGdUZ3V19PM2VVVHpsSlNZT19ScFVtODJ5ZmltM25kMEcxb2RuaThVYURTV1lyQ0ViczVBemwzSlk5cjhLX2xXcUtTZUdNX1BBQm80WGxrZElQbHQ3QVo4aGdvVGh5MG5SaXhZRzFlY3VLeWUzdmlZ0gHMAUFVX3lxTFA4aFRDOFdTWS1uMTI5UE9aYjFLbkdua0RXTDFIcjhBcUdXN2V2eE42UWsybE1VQ2J5aE5KanpicnZjdkdnOHh6Q3Z3ZzBuMDhQWHhPNXNvZnd1SWVDVWJzbE9zRTFWWmxzb0pHMmgxWi1pcllYbmdvVWlHbEMxUmh3NVI1ZHVZMlZGZXNlZEV5YURsWkVnYzJCUDh2YzZpLWwzNkxfVDR2U0dkbmN0bEVnWlEzYldTdDlpdVVVcldKcXRlV29qc0M2OWtSYQ?oc=5"
+  },
+  {
+   "date": "2026-12-23T11:31+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [
+    "Listing"
+   ],
+   "title": "Carlsberg India leads five IPOs into December 24 listing",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzUyQnh0ZGc5RmZXU3RJZU9wckotN0RmMG9HTjZVLXhhZjNQVjl0dUFicW42QWFTYV95STV2UEFMckxxZ1VUYmVickVDVWphUlZ1TjUwY2NrTXFxNEc5cVpRN3dLVzVhX2s3bXFjakROV3o0NU1GT0diNDNVWXVDSm9Vcmh2UXlvcmFHaXpXMjQ?oc=5"
   },
   {
    "date": "2026-12-23T11:25+05:30",
@@ -100,19 +161,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIamFnQ3FKMkxvd2tmQU51OHIzRmRmS0JqYWp0TUJNWVRvRjZEcU12WkZEVUpkb0ZQWWZub3EzNHJkb3dpdmpQc0MyTzd0cU1oQ2tibWQyYjNkSnVETzZMb2Q4UVg?oc=5"
   },
   {
-   "date": "2026-12-23T10:48+05:30",
-   "ids": [
-    "krishnabuildspace"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Krishna Buildspace IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRGg1ZTlLeXBKdEw0amVvanRPN1l1dG53MGE3dzZDNDROZmo4OXNNLUtlbmVDaTNxY3pfNDNMUDgyc2Nrd1RDMHdzcWdNMDRaQzF3am5oM1d0S05OS2JURA?oc=5"
-  },
-  {
    "date": "2026-12-23T10:39+05:30",
    "ids": [
     "anjalilabtech"
@@ -139,17 +187,6 @@
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY1hJMWFQb0RLeEZjSE53bVp1aFpDNC1XaGNKcUFHc01qVmJEV2c5ZGdzUjFzSS1mN0YwNzNKaG5hUzlrLVZOWWFDNDdzODNjWjlDQjJZdzVVazZhd1VuXzVhY0VwaWRmcGxkUVMtSmEwN1lxSEprQllnVXBSNm83ek1nOVVTcUQxUE11VFJTdWxVeU9GZVp0UWFMbC1kR1VaYk9vY3A3ZGxDOTZMSTlEWFM0OUxuWllfN1FJdzQ2bmRsb1ZBVkpzc1otTU5qbVNpSkkwSkNCS2FEWXFURUhTTFBDT25Od9IB6wFBVV95cUxOa1l0YkFNTXRrNnZNRFNtdndMaFFDbGFoaGhKaExFd0pvQXVhdGpDLXNYdXZLWlBDd25XLS1mUllTbF96dlNlSm5ydXl1bVE4T19YbGtvOTR4TmlGRkRreU8ySHVOLXdSZk45VkJfWTQzbFVrekJwbHI4MFc1WUR2LVRoN3ZBODhHdTkwdlRVckZoelVBSEROTUkxdEQ1dVV5eW5vanRUcWJJdWFRSWJEM0tOcWZJT1o4VWpRbDQwTm96OE14Q25TaEYzbjBVcFNvNkNfRk9aNWd6TU1RbEo2RGpaWHlQNlRVeUdB?oc=5"
   },
   {
-   "date": "2026-12-23T09:56+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "ETLegalWorld",
-   "tags": [],
-   "title": "CAM advises Atomberg Technologies on ₹1,329 crore IPO",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGhUQzhXU1ktbjEyOVBPWmIxS25HbmtEV0wxSHI4QXFHVzdldnhONlFrMmxNVUNieWhOSmp6YnJ2Y3ZHZzh4ekN2d2cwbjA4UFh4TzVzb2Z3dUllQ1Vic2xPc0UxVlpsc29KRzJoMVotaXJZWG5nb1VpR2xDMVJodzVSNWR1WTJWRmVzZWRFeWFEbFpFZ2MyQlA4dmM2aS1sMzZMX1Q0dlNHZG5jdGxFZ1pRM2JXU3Q5aXVVVXJXSnF0ZVdvanNDNjlrUmHSAcwBQVVfeXFMUDhoVEM4V1NZLW4xMjlQT1piMUtuR25rRFdMMUhyOEFxR1c3ZXZ4TjZRazJsTVVDYnloTkpqemJydmN2R2c4eHpDdndnMG4wOFBYeE81c29md3VJZUNVYnNsT3NFMVZabHNvSkcyaDFaLWlyWVhuZ29VaUdsQzFSaHc1UjVkdVkyVkZlc2VkRXlhRGxaRWdjMkJQOHZjNmktbDM2TF9UNHZTR2RuY3RsRWdaUTNiV1N0OWl1VVVyV0pxdGVXb2pzQzY5a1Jh?oc=5"
-  },
-  {
    "date": "2026-12-23T09:55+05:30",
    "ids": [
     "oravelstays"
@@ -172,6 +209,15 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVGt2MUxwa0R2UjZLRExocVZ1Q2J3MTVTVzdYajA4MGpUd09sSlE3bHgxWTNjR1Y0b1lvT2dBcmxLMUhIRElPM2NsSzdrT200enlSTTR1QlBORW54bDA5RkdleUZwTVFtWm45Z244QTIyWG5DVXREMjhfWHljYXNsN2JpWWRGZw?oc=5"
   },
   {
+   "date": "2026-12-23T09:16+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [],
+   "title": "PRISM initiates Rs 2,500 crore IPO-funded loan prepayment",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ0FsNnBKUHlCUXhUR1pIdmpnS0Z1cTNmc3VzcFp2YlluZXZ3TXJEMER3OW5hUktDUlNldnJLZndzb1A0OTdSQzlobWNxS01zVXY2aVp3eG9nZVdjb0xQcGN0TkNmOTVKS01jbms2YjZRR3dkRlhTQ0YtZ1liZ1J4dWdRdTVDaVRCRnVvMXVabjZ0SE81Nmo4?oc=5"
+  },
+  {
    "date": "2026-12-23T09:13+05:30",
    "ids": [
     "krishnabuildspace"
@@ -183,17 +229,6 @@
    ],
    "title": "Krishna Buildspace IPO Day 2 Subscription 23 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0ZqZERKUm04azdZTXRUY3dpSS1jVXNHMXRBT2VMWnRpZUFhQ0l1NFAzX182X3hjSE13SmNNYnMtUDc5ek04c2xSZ2lwVHJLZlF0NDUwaE9pTGRObXFjWXplaVp1cVd3MUw3TlVlU3QzcEZXb3pVcVhmZXlvcUp4bkdvZm1BNHBXckJCZlNUS3pnZW9fS203cHBadEVPcU9YTmFLX193?oc=5"
-  },
-  {
-   "date": "2026-12-23T08:28+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5"
   },
   {
    "date": "2026-12-23T08:05+05:30",
@@ -869,6 +904,15 @@
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOcm05alp5VEluUm1kYXRic0k2c29uS3RINGRGSEY4MnhtNzFOYzZlZ0s0TGdVSno5MmQ3bE1qMlVTQ2I2QU9SV052SjY5QWZMTjFCLXptcU83OFh5SWUzQ2lmTndmRVhrWmIzNFdJYW8tTTRGYTdMVDh6N3pYdnhZdmN6cUhHeXFlblMzVHczYmRTc05NaGJMSTBmbzl4dmdBb0IxWl9EMU9NLXhSWUk3dk5ET3ZaXzJSRlhhR0dqemt0cmp3M1UtRDU4U3NMY3NoSU5sZE04aXZhUTdqeDlaOWJtZENFaXd4MnNBMlAwSTB3MkNQZXdzVmxYWWQtNjJ3MmpDdVpqRDUxbVI1N2EwY0JkbElKaFFp?oc=5"
   },
   {
+   "date": "2026-12-22T13:17+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [],
+   "title": "Atomberg stocks jump 8%, trade 45% above IPO price. Key factors to track",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTZyb255bFVqbTJJS3I1ZkRndDdvVXlyc3hfcEJPbmNZbWliajIyT2NZOUpybXBORS1CdFN1TFE3SmRPd0ZfVHREOHdldWV0NnRqdTg0bHFQZGFxRzNST1F6VUZIVzZETWdZVEFLNjBTQ0lqVWVJMURqVFF3blBrQU9QQm9kZDdFUnV1bXhSS0hnUGZtN081eEV4Zk5aSmZfSjRMeEgxT0M2cWxRcEU2WW05REd2b28wU3FObk9razI4eThDdnQ3czRzM0ZST3JKX0F1aHplX2Vod9IB3wFBVV95cUxNM09ZNUFqeVBnQjYwZXAzQmtHMHg3WVV2MldMMjNWNzJVLVpDWURuX3VCNVY2ZWwzSFhncktkUmRNa3ctN0hWdGhMU1BmVXE3M2lRNlo3UU5LUlUxV3U2YUZ3MVpLMjU1NUtvVUFYb0V3bExmMzhXbjROdGk2MG9oS0Q4S1gtVGlrQVplYVZOUmNpcU15TXRpRW1UR2lWcTBJTHJDUl85aUhNZWE3S1dab1A4WHZteFlIZjJPTXFVX0RtZDNNa1NDeUo2bUxnaFN5YXpWeWVYLU53WXdhVVln?oc=5"
+  },
+  {
    "date": "2026-12-22T13:02+05:30",
    "ids": [
     "atombergtechnologies"
@@ -925,6 +969,19 @@
    ],
    "title": "Acko IPO DRHP: ₹1,250 cr fresh issue, 1.9 cr OFS; Amazon, Lightspeed to trim stake",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVlFxaHJMSEtyTi1KMWpWNEY4SkZOWWNXelZ4Z0FzbnBWZG5XRUFyd1drOVZpQXlTWUpXZjk4ZE1IMDdjYjJUSzNONk9mUGVuQVByeEpmdi1Cc2NWczFVcTVvWXVhWEFCX3JzTEpVVDVqUFZiMWxaeklpY1VuNlJUa2FEa21KWjlqWXJkVHVsXzZmNnJrSjRHNHFZcXQzNFFSZWc3Y0t2Sm9IaWc4NVpMazE2WjA4OUIwb29Mbjc5RlRTUTNGU3QzcWJXZV9PQlXSAdYBQVVfeXFMTjF6alNTSGN5eWo5eDFsT0lyRkhkWENjRmVJd1FzdzlLMVc0cE9pLXd6NzFvT3ljYkszaEtWUDJpSEV3ZFJRb2xmMDFERHlfQTFvandWLXdfWFB4aXYzS3hBMURqU2haY2R4ZndxbXJrMVlENEdhXzFJc1dVWWlobUVGbnJia3ZzWFZHdzNvUG9wYmhvd0pnVmZhU0dWZnRrMFp1RzMwaXMxZmVuVnpMT0lwbFpSSmpId196SUhyNTVINmp4UjNQUWlSbjg4QmFlUWNqRlhsQQ?oc=5"
+  },
+  {
+   "date": "2026-12-22T12:20+05:30",
+   "ids": [
+    "oravelstays"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Oravel Stays IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZHZ2OTBHZmxJY29wVERsZ0JrLTBGUEpDWEZwWWlSZzBfb3ZLZ0ZBOHpMT212aDhtN1BPaTZmbnNKLXJYVXNUeDFIRUlFb0N3bXI3V0dmRXBxeVd6WkkxTUVFQzlTTExCOG9iRWcwVVlvMXVRTEo5NjRnaFhWVDJOMHcxWTlKT0dxbktKTHpEd2NBZXhNdW9iZTBOenZNaTRx?oc=5"
   },
   {
    "date": "2026-12-22T12:11+05:30",
@@ -1164,7 +1221,7 @@
     "carlsbergindia"
    ],
    "kind": "news",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "tags": [],
    "title": "Pernod, Carlsberg Take India IPO Route as Alcohol Market Surges",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdndLaHNCOU9LU3I4WVk2c1lqb3hQZG9iRUczaDduaUtQRGNfM2cwMVdCTVNQcmVQSk01VWpRR2xSblVWRTNSeXUxNUNCS0RvQndWX2dsS2JxWG5vVEZfVDFGUUpkUUxNTXNPc015Z01QVjc5VHRXZXc5bkJfWTFKSUpmSTFaaTcxSU4yQWJ6eGVOS0IyTHF2aEQyQU1jVERWUGpWcGJmWmJmTzlQVy1hZndCVQ?oc=5"
@@ -1795,70 +1852,6 @@
    ],
    "title": "Mehta Hitech Industries Shares List At 12.5% Premium After IPO Sees 51 Times Subscription",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYUp5YlNzWkI3ZFBFX1pXNl9ncXNNQkQwT2RqVFZuQUNsYXN5M1k5ZFpySlRjR29ZRFN1TXc2ZUFub1dVSEozUGwzb0tBVENhakVySTQxb3lqNWlMTDFsTWdaNVEzNDlycTlFbFBBM2gxMnU2MWpSeWpmZXN3aElIM3MyN3ZIdGFtaE4wb2NpQVc0Ny1aUDRWLWRlMGZxeFhUU09ZRExHMmFSazJQWFZFWC1CWFMzbVVjaldCbkFDdnFxV3ZsaWxjOTR2dG1CMXlEMjZLMWM2OFVtR1JyaFE?oc=5"
-  },
-  {
-   "date": "2026-12-21T22:21+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "TradingView",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Anjali LabTech Sets Rs 539 Upper Price Band For Rs 1,100 Cr IPO; Issue Opens 18 Dec",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR0hIZkh4UUxtUV82M2VyUmtHMTJyM0JnSzFjNXVjQ0lHcUJ6RGwwNXV3WFFBVHdlXzhBUmxwcTg2bXB2Y0hCNG45Y3BTSHpRM1ktUUc0T0g1U0Q3UGtGZDhXOThMX0Q5WW9mQ0tsOElOeTNqLWEzZW1XQmduZU1xS1NXS1ctbS03dkp6blpkX0dQTHNvVmhoTlFyMGREZmV1QTNyYTY4ZFdxS2NUbDB1WTNJbkZrZTMwTzNldVZwSjdyOVM5eE1DbnEwLVdsWHM4VGxRYWhn?oc=5"
-  },
-  {
-   "date": "2026-12-21T22:21+05:30",
-   "ids": [
-    "milestonegears"
-   ],
-   "kind": "news",
-   "source": "TradingView",
-   "tags": [],
-   "title": "Milestone Gears Shares List At 2.5% Premium After IPO Gets Muted Response",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWTdRU204dC1DajdnZ1YxcFpzcXBDV04tc3Z2djNnQzVYdlFtWVpMR0JsUUgtdXlWUVV0QTFTaDJFQXRFczgtZHY1M0Jncm9waGhxM2tVSzVsQkFLWDVTaXNUcVFLSkc0b1lDRFByd0dHWmxXQ0pNblgxZDRQTWVpRG5EcGxmSTFfVlo5blBNcEFYdUViM1dicnNFTmFldGZMWmxGcGpocjdpLTBVYXJxYXNWUHdjY0xUUUV4eUdqTlZYdnhsc3BFMg?oc=5"
-  },
-  {
-   "date": "2026-12-21T21:47+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Livemint",
-   "tags": [
-    "Allotment",
-    "Listing"
-   ],
-   "title": "Carlsberg India's ₹3,672-crore IPO has its allotment on 22 Dec — listing date, FY26 revenue, profit and key details",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNY3BMSm5TV3VoNTQ0YzNXM2g3blNKQm1mOW96VGl5Rlg5U2FQZmxPcXprNDlIaEFidW1jd3JnWF80TVAwZUp2aGh4MTZneUlQTFcxbUtqXzg0LThjRzNPMnEyWXJ0Y2J2WWstLWc3WlBxbkVqUmgxcktMZnNVY1o1Y1k3SnFfamJ3bnZGMDhKOF9vWFNibHZKbEhLcl8xU1VuR05TZ2d1UFRycHV3Vmw1Yjh4T3FOcnJTT1NsMFdMN1hNM3VTbnpLZURWSkw0bGEtcEl4c0MwSlNkcnpfN1pVbzNpcG8wOU5XNWhOaWEzaGs5VnVPbXRNQVVXUjnSAYICQVVfeXFMTWZJQk8zT3RwT2JtOVl4SmMwWVBmRkI0QXdsb0pPelVpX2tJSFJ1d2FzQ0pJV2swYmF6UzRlYVk0ekNSTnlxRHNGbWlYUGxKR0JrOGxmSFNaR3NxUWFuVVVVdldLOTk4U3VPUmRuRmJYTEEyVDVHWTR0dk1pdGZPZFZPelZjQkJhaDBKNjNDRjFiMXhtTVNKLWY3VnF6bFFjSFRsYi1KRjhzZGpQV0Zja3UtR1NQWXBJcUlBRGkwWHNWSzlHRlowZjQydWZnYm9NWFJlanFPVHJLaGFRazRzZHUyVzE5VVctczZlRGxhRmE1UW51czdzclRnTTUtcmJkUE1B?oc=5"
-  },
-  {
-   "date": "2026-12-21T21:28+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Inshorts",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Carlsberg India IPO subscribed 65 times on final day of bidding | The IPO comprises entirely an offer-for-sale | Inshorts",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR2NpLTJhejdXcWZXTWRCcFgwSUlPbmF1VmhnMzFOMVFpVmNQdjdBQTB3VDBXME5FdlUtNjRnZGl5N3kzeU5oWHdvNFhjNkhJNW4xR0FWbDFFeWtjZ3MtTVBSNnJQV0hMSUwzYnZ6bEZDQ1ZKZkRvQkVqSTlNLVlwb29meGNFN0ZHWkRDbE15WURzT3hiX3ZIYXo2X09GQ1ZVZVRRZnJPUmQzZ9IBrwFBVV95cUxONzUwbl9hQk1yRDBiX2x4czZkbnlZZnNHQ3JmVm9meXJ6VlJuS2U5RlpJUFZWdWt2Skl0aEtXVXBGODhITUFZOHk0MFBlRUQ1RDEwWU5GLTY0M3BOTDREbU96MXFtM1VIX0tEb3JvV2pyeUJDN1NaS3RaZnJjb2loUjR0MTdocHNQTTlBRHlQU2NzdE5QeGJicGRMa3QwaF9JX081dm5YeHFuQnRCeUNV?oc=5"
-  },
-  {
-   "date": "2026-12-21T21:23+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "ET Manufacturing",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Carlsberg India IPO subscribed nearly 65 times on final day",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3IxR0hhZkxqZHNselpYV1hRSVlYS045TjBldEtoRF9HbU5oRjl0QTMyV1FiR3Q1Rk5OSC1fcXBMb1d1QngxNHlmbzhZbHhxRm5BTjNOUnNWT0pQQ2drd1JQc1Ffak9xdmg5ZWlYYkdUQ044a0M2b3dEUE5QS05Gd20wa1pVemc1NUo0NjlzMUVBaFJqcmFJS1F0aTNyLTZUdy1PbDdDbGNkT2hqLWRFZ19XQ0dOaDF1MEpXNFFlQXVXUlNtV1VMNUhacHlMdVBzSTNDM095c9IB3AFBVV95cUxPdXZ4OHd6VS0zd2J1OXJpZkxqMUh3b3V5S05LZzBFM2VuTmlTZV90blYwSl9objJvQjBES1JnbXdyLTVWSkZpeF92c2lGSzJoRThORGNFalNsOGZIM0ZmWnBTTWswUjRESmRPbnpGT3pUTjRZbmh0WVd2NzVHbEhDZGZBUUNuQ3VKd1JWbWpDUW1FZHNnbmlfZXdRaGxZellEbGlZZnVabzZIbXNIVDFRRUtsaWJTSHM0Q2NaVS13MTdjcjFubGcxMWFHV29uV0R6V2xDRmZHcV9tY2RZ?oc=5"
   }
  ]
 }
