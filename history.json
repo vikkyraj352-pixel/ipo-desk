@@ -3254,6 +3254,18 @@
      "shareholder": 0.65,
      "snii": 0.65
     }
+   ],
+   [
+    "2026-12-23T17:17+05:30",
+    1.01,
+    {
+     "bnii": 0.56,
+     "nii": 0.7,
+     "qib": 1,
+     "retail": 1.18,
+     "shareholder": 0.7,
+     "snii": 0.7
+    }
    ]
   ],
   "lalbabaengineering": [
@@ -4044,6 +4056,19 @@
      "shareholder": 0.42,
      "snii": 0.42
     }
+   ],
+   [
+    "2026-12-23T17:17+05:30",
+    0.27,
+    {
+     "bnii": 0.25,
+     "employee": 2.52,
+     "nii": 0.44,
+     "qib": 0,
+     "retail": 1.01,
+     "shareholder": 0.44,
+     "snii": 0.44
+    }
    ]
   ],
   "sillvertonindustries": [
@@ -4648,6 +4673,18 @@
      "retail": 1.95,
      "shareholder": 2.71,
      "snii": 2.71
+    }
+   ],
+   [
+    "2026-12-23T17:17+05:30",
+    2.59,
+    {
+     "bnii": 5.55,
+     "nii": 2.86,
+     "qib": 2.03,
+     "retail": 2.03,
+     "shareholder": 2.86,
+     "snii": 2.86
     }
    ]
   ],
@@ -5372,5 +5409,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-23T16:38:56+05:30"
+ "updatedAt": "2026-12-23T17:17:28+05:30"
 }
