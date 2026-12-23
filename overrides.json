@@ -28,11 +28,13 @@
   },
   "svatantramicrofin": {
     "open": "2026-12-16",
-    "close": "2026-12-18"
+    "close": "2026-12-18",
+    "symbol": "SVATANTRA.BO"
   },
   "sillvertonindustries": {
     "open": "2026-12-16",
-    "close": "2026-12-18"
+    "close": "2026-12-18",
+    "symbol": "SILLVERTON.NS"
   },
   "atombergtechnologies": {
     "open": "2026-12-11",
