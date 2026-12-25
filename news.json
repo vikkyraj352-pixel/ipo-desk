@@ -1,6 +1,15 @@
 {
- "fetchedAt": "2026-12-25T08:09:00+05:30",
+ "fetchedAt": "2026-12-25T09:55:04+05:30",
  "items": [
+  {
+   "date": "2026-12-25T08:07+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "TradingView",
+   "tags": [],
+   "title": "News by CNBC TV18 on TradingView, 2026-12-25 — cnbctv:37a9c6454094b:0",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Jd0dpLWtrRGE3clJPeTh3N1oxQUtaQ0JxWmZReXlHMkZIcFpjSzBZWmp1ZXNmUnI2VHFJdGJQT3kwQkhmOF9nU1hzNnZzZEE0UHN0ZDZ3d0hoOHRkYzdweDdBSTNMZHM?oc=5"
+  },
   {
    "date": "2026-12-25T02:18+05:30",
    "ids": [
@@ -68,6 +77,19 @@
    ],
    "title": "Quest Global files DRHP with SEBI for Rs 10,766 crore IPO",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUVPdF84ZjJId0dFVzdxYnZ1WWE5QzhDUTFWYkNScF85dDhtUzlVclBEc1Jaakthc2V2TlJwV2hkVnBSZFFmcG5aN1RiTFFpN0JJTDlWeUUxeDRIZGptdFdKN25vVTJPUHFsWm9HVWp4VlV0SFJEdXdnOVkzSHBibkNsT1dHTWItd3lORE94QUcwUFVkV1dlNUxkYUNHMzV0N3Y3NQ?oc=5"
+  },
+  {
+   "date": "2026-12-24T20:25+05:30",
+   "ids": [
+    "sagardefenceengineering"
+   ],
+   "kind": "news",
+   "source": "scanx.trade",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Sagar Defence Engineering IPO Day 3: Subscribed 1.74x; QIB surges to 1.40x; Retail hits 2.80x",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTFoaGxrRXM4dV8xVW9iNEg4Z0RYb2FuV0NoMzk5QUxBc2IwT18zWkU5Wm1VZFlJQ3lIMXNTa1dLNVhkOHFsU0lZMUhDb21td2FLZ1R3TGZQX2JMRlBYUEx5R1lUTVVZYjJtUWd5N2hRcUp5djhLc05rOUFKTjlGcmFTWFVza1ZZeExNOERaQjg0RC1pSm5COW9SMnp4Z2JSaU9fQk9nSTVIVVlDbGFRZ3daUkZ3bVZmMnVaZTEzLUl5cnpXcFdhVzhrYkVWRTdNQTNqZG5TRWk?oc=5"
   },
   {
    "date": "2026-12-24T20:20+05:30",
@@ -1075,10 +1097,12 @@
     "carlsbergindia"
    ],
    "kind": "news",
-   "source": "PRESS Insider",
-   "tags": [],
-   "title": "Carlsberg India shares open 20% above issue price in market debut",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NZ2VXTGhUSUNlWUVKYzh1MnppS1ZUbnlIam4xcFkwQXZPdlBIYzZsM0tjdk4taVU1ZG0tRU5jS3Q0TFg5STVkd0VIRGN6UnhXdjNqa2I0SU1ob0pLbFV4WDFLUjAtQ2FsQzFJOXhBRQ?oc=5"
+   "source": "The Financial Express",
+   "tags": [
+    "Listing"
+   ],
+   "title": "Carlsberg India makes strong debut; lists at 20% premium at Rs 510 on BSE",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeWIyOHlWN25ZaGoyQUc1Y2R6ZEVfem5mMEpidk9sWUl0bEVXQ2RKWFFpaGdCeVo2cUxBNFlzSFlnYjNrd0pKQU1xc05NbUg2a2NBUXBFaS01d1NqOVdUcHVCSFFLUkhaRmVPdTZrNkRhS1hmdkk4S3NaaVVTSDQ0MExHdVUzMllRS1lXRDdhQzltaDJ3MnhpOFVQNkpmUWc5dmhLQTBxdkJLMnlQem4yeUw0eG1TdFUwSkRxVVM5dW5TYm45cERNaNIBzwFBVV95cUxQaFUwcXFZc0NnMnpwT1pianJtSjRGcDFrSW5oZlE5U3J3TXlLME9lbmxILURYR1FiWjJlNDBOT1FJUHJJMjMxZ2dKMFRZbVY1cTJFbXNSU1NMTTB3MmhpWVdEMWVDaGg0Wl9aWkZWR1RKdEJVYlQzT0RvX0tQbEZxazhPdTZ5RWtZWVJNMEFoT1JHM1l2Ti1zbG5jY293cDFOaG1yRWF6RTBsVDI5dlE4VjlYUDRudnZyV1NaeWhsVmZXcWVuZDFBanFlaF9UdGM?oc=5"
   },
   {
    "date": "2026-12-24T10:00+05:30",
@@ -1086,12 +1110,10 @@
     "carlsbergindia"
    ],
    "kind": "news",
-   "source": "The Financial Express",
-   "tags": [
-    "Listing"
-   ],
-   "title": "Carlsberg India makes strong debut; lists at 20% premium at Rs 510 on BSE",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeWIyOHlWN25ZaGoyQUc1Y2R6ZEVfem5mMEpidk9sWUl0bEVXQ2RKWFFpaGdCeVo2cUxBNFlzSFlnYjNrd0pKQU1xc05NbUg2a2NBUXBFaS01d1NqOVdUcHVCSFFLUkhaRmVPdTZrNkRhS1hmdkk4S3NaaVVTSDQ0MExHdVUzMllRS1lXRDdhQzltaDJ3MnhpOFVQNkpmUWc5dmhLQTBxdkJLMnlQem4yeUw0eG1TdFUwSkRxVVM5dW5TYm45cERNaNIBzwFBVV95cUxQaFUwcXFZc0NnMnpwT1pianJtSjRGcDFrSW5oZlE5U3J3TXlLME9lbmxILURYR1FiWjJlNDBOT1FJUHJJMjMxZ2dKMFRZbVY1cTJFbXNSU1NMTTB3MmhpWVdEMWVDaGg0Wl9aWkZWR1RKdEJVYlQzT0RvX0tQbEZxazhPdTZ5RWtZWVJNMEFoT1JHM1l2Ti1zbG5jY293cDFOaG1yRWF6RTBsVDI5dlE4VjlYUDRudnZyV1NaeWhsVmZXcWVuZDFBanFlaF9UdGM?oc=5"
+   "source": "PRESS Insider",
+   "tags": [],
+   "title": "Carlsberg India shares open 20% above issue price in market debut",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NZ2VXTGhUSUNlWUVKYzh1MnppS1ZUbnlIam4xcFkwQXZPdlBIYzZsM0tjdk4taVU1ZG0tRU5jS3Q0TFg5STVkd0VIRGN6UnhXdjNqa2I0SU1ob0pLbFV4WDFLUjAtQ2FsQzFJOXhBRQ?oc=5"
   },
   {
    "date": "2026-12-24T10:00+05:30",
@@ -1784,30 +1806,6 @@
    ],
    "title": "Sagar Defence IPO prospects are good, but valuations are stretched, says Elara. Should you subscribe?",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYTB6bDk4TnpfOHNrdFZHcmRQcWV4eENCbTd0cjF4SEdUOFRjLU50UGpJWnVFQ2t0aEt3NVQ4THg3dE12LU9qT3ZKT2JkdVJITEZFVUF0OFJMODU3VGJ5R3FET0Z3ZjZrM2lNc0dLd18tb1k5STJSX2FPZFFPdG9DTGZ5a2dXdEZzdlFrSlo5bHVQYTk1M2diS0c0MUJ1X1B2SkRQWV9GYU4tTjNxN285UlpoTGVBLUFrU05hTVVWaW0xN0xuWThSZTBMblYzWTN2Z2l2M01jbVpxTWtvU05PenBGcll5bnhUemdaN2hlS2VLRnRJckRWdXJjaEpzQdIBgwJBVV95cUxOT3lFbU1FeGd3YS1nd0FlbFlpUjF2WHRjYm10NXEzR2ZsdUg5SlEzeEpBTEJiandaUnhZaWVqQXplclZRb1doTWUtOHc0UktrQTNnc2R3MXdvMndFWl92Wi1JdHVleHYzbHEyU2oyZWdpUzdZcE40RnZNQ0xMRXhTWjJkQlVJUV9TejQtYjVzU2J5MW5TZWxSeFVlaV9YcXhxbEExWlVHVVJBSEsxSnVMZzlyd3Q4ZkV4R3JKTlpHQk1PWDdLck1xQjlDVjdwal9EMDd6VmxoZlFacU9jN3RpM3JyOHRJaGhvb2d2SExaOUtxX1RzenlERXJfczN0M2RONFM0?oc=5"
-  },
-  {
-   "date": "2026-12-23T14:39+05:30",
-   "ids": [
-    "oravelstays"
-   ],
-   "kind": "news",
-   "source": "Howl.link",
-   "tags": [],
-   "title": "Oravel Stays Notifies Lenders of ₹2,500 Crore Prepayment from IPO Proceeds | EquityBulls",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lTnJ6M0dEVGpCYTdpWGtHOXVoakgtajBRSVhEcExOXzRKTmVOSnpVMTZrUk01cHc1Zi1R?oc=5"
-  },
-  {
-   "date": "2026-12-23T14:30+05:30",
-   "ids": [
-    "krishnabuildspace"
-   ],
-   "kind": "news",
-   "source": "Flickonclick",
-   "tags": [
-    "GMP"
-   ],
-   "title": "Krishna Buildspace IPO Day 2: QIB Quota Full, Issue 0.85x Booked, GMP Holds at Rs 10",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OYldneVl6ZUpQZVZnVFZjOVZhMElWT1RHNmFPYXhuYkZMUm5qUldXNVZUcDN0eHliQUxyano3b1pVQVVwemhZakdld1BOVFdLM0VTOFF2bEZlTmZzRmdaMC1ZZjlEdmNZS09kaDFqUEs0blZ5eGtWQUJPZXhSV00?oc=5"
   }
  ]
 }
