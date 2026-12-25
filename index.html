@@ -849,7 +849,7 @@ let watch = new Set();
 try { watch = new Set(JSON.parse(localStorage.getItem('ipo-desk-watch') || '[]')); } catch (e) {}
 const saveWatch = () => { try { localStorage.setItem('ipo-desk-watch', JSON.stringify([...watch])); } catch (e) {} };
 let calScrolled = false;
-const GMP_PRIORITY = ['IPO Watch', 'Nifty Trader'];
+const GMP_PRIORITY = ['IPOGyani', 'IPO Watch', 'Nifty Trader'];
 
 function normalize(r) {
   const src = r.gmpSources && typeof r.gmpSources === 'object' ? r.gmpSources : {};
