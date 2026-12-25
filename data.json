@@ -4,14 +4,16 @@
       "allot": "2026-12-23",
       "close": "2026-12-22",
       "coreBusiness": "4 days ago - In addition to gemstone and jewelry production, Anjali Labtech manufactures specialized diamond wafers used in semiconductors… 1 day ago - Anjali LabTech designs and manufactures microwave plasma chemical vapour deposition machines and sells them to diamond growers… 1 day ago - Anjali Labtech Limited is one of India's leading vertically…",
-      "gmp": null,
-      "gmpSources": {},
+      "gmp": 264.5,
+      "gmpSources": {
+        "IPOGyani": 264.5
+      },
       "high": 539,
       "id": "anjalilabtech",
       "lastSeen": "2026-12-25",
       "list": "2026-12-28",
       "lot": 27,
-      "low": 539,
+      "low": 512,
       "name": "Anjali Labtech",
       "open": "2026-12-18",
       "overviewSource": "Search",
@@ -411,13 +413,15 @@
       "close": "2026-12-24",
       "coreBusiness": "Krishna BuildSpace Ltd. is shaping India’s future through purpose-driven infrastructure. Every project is an effort to build value—empowering communities, embracing technology, and fostering sustainability. Our focus on innovation, quality, and meaningful partnerships helps us drive real progress and lasting transformation across sectors. Founded in 1995…",
       "founded": "1995",
-      "gmp": null,
-      "gmpSources": {},
-      "high": 0,
+      "gmp": 3,
+      "gmpSources": {
+        "IPOGyani": 3
+      },
+      "high": 136,
       "id": "krishnabuildspace",
       "lastSeen": "2026-12-25",
       "lot": 110,
-      "low": 0,
+      "low": 129,
       "name": "Krishna Buildspace",
       "open": "2026-12-22",
       "overviewSource": "Search",
@@ -679,13 +683,15 @@
     {
       "close": "2026-12-22",
       "coreBusiness": "May 12, 2026 - The trust’s business is centered around the acquisition, management, and operation of Grade-A and Grade-B warehousing facilities across… Founded: 2023 Specialties: INVIT , Infrastructure , Warehousing, and Industrial Naidu Reddy · NDR InvIT is an infrastructure investment trust that is licensed by the Securities and Exchange Board of India. 1…",
-      "gmp": null,
-      "gmpSources": {},
+      "gmp": 0,
+      "gmpSources": {
+        "IPOGyani": 0
+      },
       "high": 145,
       "id": "ndrinvittrust",
       "lastSeen": "2026-12-25",
       "lot": 103,
-      "low": 145,
+      "low": 144,
       "name": "NDR InvIT Trust",
       "open": "2026-12-18",
       "overviewSource": "Search",
@@ -739,6 +745,23 @@
       "url": "https://ipowatch.in/oravel-stays-ipo-details/"
     },
     {
+      "close": "2026-12-30",
+      "coreBusiness": "July 23, 2026 - Late Shri Laxmi Chand Talera Founder, Oswal Cables …City of Jaipur, Oswal Cables is a premier manufacturer of ACSR, AAC, AAAC conductors, LT XLPE/PVC cables, and distribution transformers. February 25, 2026 - The company specializes in aluminum conductors (AAC, ACSR), aerial bunched cables and transformers for critical energy infrastructure.…",
+      "gmp": 5.47,
+      "gmpSources": {
+        "IPOGyani": 5.47
+      },
+      "high": 106,
+      "id": "oswalcables",
+      "lastSeen": "2026-12-25",
+      "lot": 141,
+      "low": 100,
+      "name": "Oswal Cables",
+      "open": "2026-12-28",
+      "overviewSource": "Search",
+      "size": 435
+    },
+    {
       "coreBusiness": "1 week ago - OYO is a series G company based in Gurugram (India), founded in 2012 by Ritesh Agarwal and Prashant Yadav. Ritesh Agarwal founded OYO in 2013 at age 19, initially under the name Oravel Stays, establishing it as a platform to aggregate and… July 28, 2026 - Ritesh Agarwal is the founder and Group CEO of PRISM, the parent company of OYO, the…",
       "founded": "2012",
       "founders": "teenage visionary Ritesh Agarwal in India, it quickly grew into a global hospitality tech",
@@ -753,17 +776,19 @@
       "close": "2026-12-24",
       "coreBusiness": "3 weeks ago - Sagar Defence Engineering is a series B company based in Pune (India), founded in 2015 by Nikunj Parashar and Mridul Babbar. Founded: 2015 Specialties: Unmanned Systems, Unmanned Surface Vehicles, Robotics, Drones, Unmanned Aerial Vehicles, UAV, USV, and UMSV Every milestone represents our commitment to advancing autonomous technology for…",
       "founded": "2015",
-      "gmp": null,
-      "gmpSources": {},
+      "gmp": 0.45,
+      "gmpSources": {
+        "IPOGyani": 0.45
+      },
       "high": 98,
       "id": "sagardefenceengineering",
       "lastSeen": "2026-12-25",
-      "lot": 152,
-      "low": 98,
+      "lot": 153,
+      "low": 93,
       "name": "Sagar Defence Engineering",
       "open": "2026-12-22",
       "overviewSource": "Search",
-      "size": 3412,
+      "size": 3409.29,
       "sub": 1.84,
       "subNote": "From InvestorGain subscription",
       "subs": {
@@ -776,6 +801,24 @@
         "snii": 2.63
       },
       "url": "https://ipowatch.in/sagar-defence-engineering-ipo-details/"
+    },
+    {
+      "close": "2026-12-30",
+      "coreBusiness": "We operate on a business-to-business (“B2B”) model and are primarily engaged in the export of rice to international markets. 2 days ago - Incorporated in 2014, Shriram Food Industry Limited is a business-to-business company that processes and exports non-basmati rice, selling… September 30, 2026 - It is registered at Registrar of Companies, ROC Mumbai.…",
+      "founded": "2014",
+      "gmp": 0,
+      "gmpSources": {
+        "IPOGyani": 0
+      },
+      "high": 57,
+      "id": "shriramfoodindustry",
+      "lastSeen": "2026-12-25",
+      "lot": 260,
+      "low": 52,
+      "name": "Shriram Food Industry",
+      "open": "2026-12-28",
+      "overviewSource": "Search",
+      "size": 150.43
     },
     {
       "allot": "2026-12-21",
@@ -858,13 +901,15 @@
       "close": "2026-12-24",
       "coreBusiness": "He founded our Company in 1992 and has been associated with our Company ever since. He holds a bachelor’s degree in commerce from C. S. J. M. University, Kanpur. Founded in 1992, we are one of the leading manufacturers, of certain specialty chemical intermediates such as MCA, Sulphonamides and NAPSA based on Aromatic Amines and Sulphonamides and Amino…",
       "founded": "1992",
-      "gmp": null,
-      "gmpSources": {},
-      "high": 0,
+      "gmp": 6,
+      "gmpSources": {
+        "IPOGyani": 6
+      },
+      "high": 142,
       "id": "supreetchemicals",
       "lastSeen": "2026-12-25",
       "lot": 105,
-      "low": 0,
+      "low": 134,
       "name": "Supreet Chemicals",
       "open": "2026-12-22",
       "overviewSource": "Search",
@@ -1008,13 +1053,15 @@
       "close": "2026-12-30",
       "coreBusiness": "Transline Technologies, founded in 2001, delivers AI video surveillance, HRMS & security solutions to 500+ clients across India with 450+ professionals. Transline Technologies delivers AI-powered video surveillance, analytics & security solutions for retail, government, banking & other industries across India. Mr. Arun Gupta founded Transline in 2001 with a…",
       "founded": "2001",
-      "gmp": null,
-      "gmpSources": {},
-      "high": 280,
+      "gmp": 16,
+      "gmpSources": {
+        "IPOGyani": 16
+      },
+      "high": 265,
       "id": "translinetechnologies",
-      "lastSeen": "2026-12-17",
-      "lot": 53,
-      "low": 280,
+      "lastSeen": "2026-12-25",
+      "lot": 56,
+      "low": 252,
       "name": "Transline Technologies",
       "open": "2026-12-28",
       "overviewSource": "Search",
@@ -1131,5 +1178,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-25T17:00:27+05:30"
+  "updatedAt": "2026-12-25T17:06:26+05:30"
 }
