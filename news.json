@@ -1,8 +1,44 @@
 {
- "fetchedAt": "2026-12-25T15:28:29+05:30",
+ "fetchedAt": "2026-12-25T16:43:02+05:30",
  "items": [
   {
-   "date": "2026-12-25T15:16+05:30",
+   "date": "2026-12-25T16:25+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "TaxGuru",
+   "tags": [
+    "Listing"
+   ],
+   "title": "APPL Containers IPO After Listing: Who Received the Proceeds and What the Cash Flows Show",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdDBBcHFrbFVEdHhOZjdzRTE2c0RJMGRVYTh1b3hTeGZ6dHk4OFlETHkyUHZwQlRENFVwNDFfUHBCR3M3aFJETXhnLXJZYXAzSzZIcHdaMmZKS1dnQlRIUHBOclpyTy1xRVNnMTZ6c2RFVm5IaS1OMzRVdTY0T1ZQYV9uTUdPYnp5bDJGb0ttWnV0LW56M2hIQThiLWVHdw?oc=5"
+  },
+  {
+   "date": "2026-12-25T16:23+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [
+    "DRHP/RHP"
+   ],
+   "title": "EQT-backed Straive files DRHP for Rs 3,000 crore IPO",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeGFWWXZfSkpfbVBIRzhJc1pXTEZ2UjB4MDIzMnhlaVdSWHZCSHFhM0otTkpSdTVmQmtDOHczbl8xLVROamozbW0zMGlyb3RpekFjWDZFbVprcXVwMl9iLXdtLXdNMU9aX05Eb2oxdVB1cm5BR2ZBazN4Um9TalZVWm84VnB5ZTI0eFMtQ2xIU1A1S04ySUFtYnkyZFdNUUNLSHJkNlNDN05VdUNkemZ2UEYwa2t4VUs0VHQ0d1NhN1HSAcYBQVVfeXFMUGo5cDZWNTNfT2dab3h5bHFlWTY1aW9od2NGRUpxcV9CakZza2JEcy1VVzZfZVpsWURFcDRUTzQ0cWU5Y0Y3ci1Nd2lfQklnMThwVVRzQUVVTElCZmRCT2JVSFZVU1dvanJFYmpGMzh3M3JEUW8zdUxhX3FvRE9KOEI0aDgzeHA3U203NWxoNFBMU0x1S0trUlFaWG9KNmFpdU1oRTQxbzR0Zk5kWEVRWEJnNkJ2d3lLcTlrdjBwVThGSlRxcWJR?oc=5"
+  },
+  {
+   "date": "2026-12-25T16:08+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [
+    "SEBI",
+    "DRHP/RHP"
+   ],
+   "title": "EQT-backed Straive files DRHP with Sebi for Rs 3,000 crore IPO; issue to be entirely OFS",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT3B3WWwyNjk5RkdnaXdXOVpJRkJXSWZEajQ4TjNjMXVDTzcxVWo5MzB5ODBBVmlrUlg2TUo1ZDI1RUw3QW8xY0hCSzN3TXkzS0luY2FmOTNDNlVqSm1jUWx5VWJDTkZnQkNsMWV3cFhCMGF3TkFkRHQzS29MWjMtR0VWN01MdXIyRUgyQ3R3YjlkRFMtbDQ2WWlqaXhQZ0U1NTB1cm1ENjVNa0UtRjBoaGFxLVF1OU41eGUzTHQtTzFVV2NxTEJkdW5ITkEtZHVscE9pbHV4VUYtd2xuWEUyMjJRUVoyV0xXQjdVZVZwQdIB9AFBVV95cUxPR3pSVVBXcjVZQzBtTVpWa21iNTNmV0g0NTE2T21RZ2xXbHZDaVNKMk4zcE5RT04xQ0VIZmxTVlNrbEhBa2N2aEZwY1VXMk5MbVNDUHZ4RVd5U1NWZWZIODVxSTdoSjJkOTVUWWFKU2FiS0otQ1dsV0ppTWJYY2NiNHlSZGdRQ1I3TWJER3QxazNEMXZpNU9HRDl1Y1dXMnJkNG5EUVZLcXkwUnBYSW1qaWxqdkZBajFNQmhPbDVZLUJBUGpKYWFmUnI0cHFQM3BvRk5iRjBUUVVSb3hlSGdZV2Vrc0RoTGk1TEhWWVU1MDBMQ25u?oc=5"
+  },
+  {
+   "date": "2026-12-25T15:26+05:30",
    "ids": [],
    "kind": "news",
    "source": "YourStory.com",
@@ -1756,45 +1792,6 @@
    ],
    "title": "Krishna Buildspace IPO Allotment Status: Check Online on MUFG Intime India, NSE & BSE for Live Updates",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWhoQzd2Z3pqT3E3YVFvUm84ZE5rM3lfV2pNYjhyRWNBM3kyNS1KZUozcGlqZ0FJMUQxdmZhLXVGVFdsT2dRZ1RWUDB5a09QM3dwbVJrWXdrS3JzbjQtMTJHOExNNmxXNndHX19VdF9hXzlZdi1NdkdEWGdkSVZlN3VRY1NNUUJ6Ql9Qd2U5bHYyUQ?oc=5"
-  },
-  {
-   "date": "2026-12-23T17:00+05:30",
-   "ids": [
-    "sagardefenceengineering"
-   ],
-   "kind": "news",
-   "source": "Kotak Neo",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Sagar Defence Engineering IPO Allotment Status: Check Online on -, BSE for Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSUZvZTUtWlFIZ3g4aXpOZ3V3QTVoRTNXeDljM0dKeVRyazRnaTN4UmdZRDlWUW5LN1lOUmxIZkxOR0xGZ05hX0QzRW5DUkg4cGxSUzJiMzhiNi1pdFh2ZEl0bUNBVlgyVXJpSTNCbHJudXJ4Yk10anEzVmdaNHpiUTJzMkNxeVo0UXFMNHY3aGpGS2E5Z2NfazFn?oc=5"
-  },
-  {
-   "date": "2026-12-23T16:41+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [
-    "Listing"
-   ],
-   "title": "Carlsberg India IPO: HDFC Securities initiates with 'Buy' for 41% upside ahead of listing",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOd2NhOU5hSkZhNnJqX2R6X2FraWZFNDh2Q2FQbkxyVlVqZ1Azbm5CS2hYNnRBSTlVRm00RHcwVmxvRzc0dC1mTHZCNlJFYjQ0R3lYU1ZlOGdlWmNaVm8tUmxDWWFuTXk1SHhlZWhHdC1XR1kyMlI4UUJfZktuN2xFQ2xwNDQ1cmZsd3NDdHltNGFRNldkTDlTd0tMYmVhZ0VDLU1lSTBqTWNOSXAwVmVidHFEWjRTWWZXZFVIQ1M2NXJIakJFXzlHSnR3bldZYlJxcHNMdEtnR1Brb0h4ZktnM2M0eHNKVDRNVW14Q0g1YXdXcWM1NDdkdmZZVGxxbC1BRTdHU0pudlfSAY4CQVVfeXFMTjZDcnBMX1FFX0tDYUFTRXJHNmcxZ0t5Q2ZmbDRHMmpUaWJwdDJybklMS01TNFBnTWJNVnRXQ1R1YzFoalFRbDVQUm02TDIyTjlrTmtwNEU1WG8wT19yTEhXNFBiSVNRbW1hVkV3Mzhzc3B2cnBUTElFSXVPSDdVNmpxQkRNTHNnMjZpajFpMFQ2dmJuX0dPM0NzY2tLeEdIM0FDeWZLNnduZS1NZklrQnA4cUJRU2x2NW5ib28yUkNqUXFNV0pfWG12bDR1SXRzNHQtZWc1blcyZDFmRHNSalFKZGI0ZVB1N3F3Y0w1YS1wTDRuQU1DbURfdnRfNDBtZnI5dm1RRTl2SW9qOFl3?oc=5"
-  },
-  {
-   "date": "2026-12-23T16:41+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [
-    "Listing"
-   ],
-   "title": "HDFC Securities bets big on Carlsberg India ahead of listing; initiates coverage with Buy, pegs 41% upside",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOd2NhOU5hSkZhNnJqX2R6X2FraWZFNDh2Q2FQbkxyVlVqZ1Azbm5CS2hYNnRBSTlVRm00RHcwVmxvRzc0dC1mTHZCNlJFYjQ0R3lYU1ZlOGdlWmNaVm8tUmxDWWFuTXk1SHhlZWhHdC1XR1kyMlI4UUJfZktuN2xFQ2xwNDQ1cmZsd3NDdHltNGFRNldkTDlTd0tMYmVhZ0VDLU1lSTBqTWNOSXAwVmVidHFEWjRTWWZXZFVIQ1M2NXJIakJFXzlHSnR3bldZYlJxcHNMdEtnR1Brb0h4ZktnM2M0eHNKVDRNVW14Q0g1YXdXcWM1NDdkdmZZVGxxbC1BRTdHU0pudlfSAY4CQVVfeXFMTjZDcnBMX1FFX0tDYUFTRXJHNmcxZ0t5Q2ZmbDRHMmpUaWJwdDJybklMS01TNFBnTWJNVnRXQ1R1YzFoalFRbDVQUm02TDIyTjlrTmtwNEU1WG8wT19yTEhXNFBiSVNRbW1hVkV3Mzhzc3B2cnBUTElFSXVPSDdVNmpxQkRNTHNnMjZpajFpMFQ2dmJuX0dPM0NzY2tLeEdIM0FDeWZLNnduZS1NZklrQnA4cUJRU2x2NW5ib28yUkNqUXFNV0pfWG12bDR1SXRzNHQtZWc1blcyZDFmRHNSalFKZGI0ZVB1N3F3Y0w1YS1wTDRuQU1DbURfdnRfNDBtZnI5dm1RRTl2SW9qOFl3?oc=5"
   }
  ]
 }
