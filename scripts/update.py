@@ -643,6 +643,8 @@ def main(argv=None):
     prev = load_json(a.data, {"ipos": []})
     batches, status = [], []
     for s in SOURCES:
+        if a.from_dir and s["kind"] == "ipogyani" and not (Path(a.from_dir) / "ipogyani.html").exists():
+            continue
         entry = {"name": s["name"], "ok": False, "count": 0, "optional": bool(s.get("optional"))}
         try:
             rows = PARSERS[s["kind"]](get_pages(s, a.from_dir), today)
