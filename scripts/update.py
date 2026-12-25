@@ -140,6 +140,7 @@ def parse_short_range(text, today):
 
 def clean_name(text):
     s = re.sub(r"\s+", " ", text or "").strip()
+    s = re.sub(r"\s+logo$", "", s, flags=re.I).strip()
     return re.sub(r"\s+IPO$", "", s, flags=re.I).strip()
 
 
@@ -211,6 +212,78 @@ def idx(headers, includes, excludes=()):
 
 
 # ---------------------------------------------------------------- source parsers
+def _parse_ipogyani_card(card, today):
+    txt = re.sub(r"\s+", " ", card.get_text(" ", strip=True))
+    if "Mainboard" not in txt or is_sme(txt):
+        return None
+    if "Price Band" not in txt or "GMP" not in txt:
+        return None
+
+    # Prefer heading or logo alt text for the company name
+    name = None
+    for tag in card.find_all(["h2", "h3", "h4"]):
+        cand = clean_name(tag.get_text(" ", strip=True))
+        if cand and len(cand) <= 80 and "GMP" not in cand and "Price Band" not in cand:
+            name = cand
+            break
+    if not name:
+        img = card.find("img", alt=True)
+        if img and img["alt"].strip():
+            name = clean_name(img["alt"])
+    if not name:
+        name_m = re.match(r"^(.+?)(?:\s+logo\b|\s+\d{1,2}\s+[A-Za-z]{3}\s*[-–]|\s+Mainboard\b)", txt, re.I)
+        if name_m:
+            name = clean_name(name_m.group(1))
+    if not name or len(name) > 80:
+        return None
+
+    key = norm_key(name)
+    opn, cls = parse_short_range(txt, today)
+
+    band_m = re.search(
+        r"Price Band\s*(?:Rs\.?|₹)?\s*([\d,]+(?:\.\d+)?)(?:\s*[-–]\s*(?:Rs\.?|₹)?\s*([\d,]+(?:\.\d+)?))?",
+        txt, re.I,
+    )
+    low = float(band_m.group(1).replace(",", "")) if band_m else None
+    high = float(band_m.group(2).replace(",", "")) if (band_m and band_m.group(2)) else low
+
+    lot_m = re.search(r"Lot:\s*([\d,]+)", txt, re.I)
+    lot = int(lot_m.group(1).replace(",", "")) if lot_m else None
+
+    size_m = re.search(r"Issue Size\s*(?:Rs\.?|₹)?\s*([\d,]+(?:\.\d+)?)\s*Cr", txt, re.I)
+    size = float(size_m.group(1).replace(",", "")) if size_m else None
+
+    sub_m = re.search(r"Subscription\s*([\d,]+(?:\.\d+)?)x", txt, re.I)
+    sub = float(sub_m.group(1).replace(",", "")) if sub_m else None
+
+    # Flexible GMP regex: "GMP: +5.2% +Rs 5.47", "GMP: 0% Rs 0", "GMP: -2% -₹5", etc.
+    gmp_m = re.search(r"GMP\s*:?\s*[-+]?[\d.]+\s*%\s*([-+]?)\s*(?:Rs\.?|₹)\s*([\d,]+(?:\.\d+)?)", txt, re.I)
+    gmp_val = None
+    if gmp_m:
+        gmp_val = float(gmp_m.group(2).replace(",", ""))
+        if gmp_m.group(1) == "-":
+            gmp_val = -abs(gmp_val)
+
+    href = None
+    for a in card.find_all("a", href=True):
+        if "View Analysis" in a.get_text(" ", strip=True) or "/ipo/" in a["href"]:
+            href = urllib.parse.urljoin("https://ipogyani.com", a["href"])
+            break
+
+    rec = {
+        "name": name, "key": key,
+        "open": opn, "close": cls,
+        "low": low, "high": high,
+        "lot": lot, "size": size,
+        "url": href,
+    }
+    if sub is not None:
+        rec["sub"] = sub
+    if gmp_val is not None:
+        rec["gmpSource"] = ("IPOGyani", gmp_val)
+    return rec
+
+
 def parse_ipogyani(pages, today):
     """IPOGyani homepage: card layout for active/upcoming mainboard IPOs + table for recently listed."""
     out = []
@@ -219,71 +292,27 @@ def parse_ipogyani(pages, today):
     for html in pages:
         soup = BeautifulSoup(html, "html.parser")
 
-        # 1. Active & Upcoming IPO cards (containers holding "Price Band" + "GMP:")
-        for card in soup.find_all(["div", "article", "section", "li"]):
-            txt = re.sub(r"\s+", " ", card.get_text(" ", strip=True))
-            if "Price Band" not in txt or "GMP:" not in txt or len(txt) > 900:
-                continue
-            if txt.count("Price Band") > 1:
-                continue
-            if "Mainboard" not in txt or is_sme(txt):
-                continue
-
-            name_m = re.match(r"^(.+?)(?:\s+logo\b|\s+\d{1,2}\s+[A-Za-z]{3}\s*[-–]|\s+Mainboard\b)", txt, re.I)
-            if not name_m:
-                continue
-            name = clean_name(name_m.group(1))
-            if not name or len(name) > 80:
-                continue
-
-            key = norm_key(name)
-            opn, cls = parse_short_range(txt, today)
-
-            band_m = re.search(
-                r"Price Band\s*(?:Rs\.?|₹)?\s*([\d,]+(?:\.\d+)?)(?:\s*[-–]\s*(?:Rs\.?|₹)?\s*([\d,]+(?:\.\d+)?))?",
-                txt, re.I,
-            )
-            low = float(band_m.group(1).replace(",", "")) if band_m else None
-            high = float(band_m.group(2).replace(",", "")) if (band_m and band_m.group(2)) else low
-
-            lot_m = re.search(r"Lot:\s*([\d,]+)", txt, re.I)
-            lot = int(lot_m.group(1).replace(",", "")) if lot_m else None
-
-            size_m = re.search(r"Issue Size\s*(?:Rs\.?|₹)?\s*([\d,]+(?:\.\d+)?)\s*Cr", txt, re.I)
-            size = float(size_m.group(1).replace(",", "")) if size_m else None
-
-            sub_m = re.search(r"Subscription\s*([\d,]+(?:\.\d+)?)x", txt, re.I)
-            sub = float(sub_m.group(1).replace(",", "")) if sub_m else None
-
-            # GMP format on IPOGyani: "GMP:+49.1%+Rs 264.5" or "GMP:0%Rs 0" or "GMP:-2%-Rs 5"
-            gmp_m = re.search(r"GMP:\s*[-+]?[\d.]+%\s*([-+]?)\s*(?:Rs\.?|₹)\s*([\d,]+(?:\.\d+)?)", txt, re.I)
-            gmp_val = None
-            if gmp_m:
-                gmp_val = float(gmp_m.group(2).replace(",", ""))
-                if gmp_m.group(1) == "-":
-                    gmp_val = -abs(gmp_val)
-
-            href = None
-            for a in card.find_all("a", href=True):
-                if "View Analysis" in a.get_text(" ", strip=True) or "/ipo/" in a["href"]:
-                    href = urllib.parse.urljoin("https://ipogyani.com", a["href"])
+        # 1. Anchor on every "View Analysis" link/button and walk up to its card container
+        anchors = [
+            a for a in soup.find_all("a", href=True)
+            if "view analysis" in a.get_text(" ", strip=True).lower() or "/ipo/" in a["href"]
+        ]
+        for a in anchors:
+            card = a
+            for _ in range(8):
+                parent = card.parent
+                if parent is None:
                     break
-
-            rec = {
-                "name": name, "key": key,
-                "open": opn, "close": cls,
-                "low": low, "high": high,
-                "lot": lot, "size": size,
-                "url": href,
-            }
-            if sub is not None:
-                rec["sub"] = sub
-            if gmp_val is not None:
-                rec["gmpSource"] = ("IPOGyani", gmp_val)
-
-            if key not in seen_keys:
+                ptxt = parent.get_text(" ", strip=True)
+                if ptxt.count("Price Band") > 1:
+                    break
+                card = parent
+                if "Price Band" in ptxt and "GMP" in ptxt:
+                    break
+            rec = _parse_ipogyani_card(card, today)
+            if rec and rec["key"] not in seen_keys:
                 out.append(rec)
-                seen_keys.add(key)
+                seen_keys.add(rec["key"])
 
         # 2. Recently Listed IPOs table (captures issue price & actual listing price)
         for t in extract_tables(html):
