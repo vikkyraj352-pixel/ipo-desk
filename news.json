@@ -1,6 +1,17 @@
 {
- "fetchedAt": "2026-12-25T09:55:04+05:30",
+ "fetchedAt": "2026-12-25T10:51:04+05:30",
  "items": [
+  {
+   "date": "2026-12-25T10:46+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5"
+  },
   {
    "date": "2026-12-25T08:07+05:30",
    "ids": [],
@@ -22,17 +33,6 @@
    ],
    "title": "Sagar Defence Engineering IPO Fully Subscribed On Final Day Of Bidding",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU05uYzREZGI0bUlBTEZqZkk1TUVMMWtkcW5KVm5IRmtPanVCVlQtVkVKdmpnSzJBbWQ5WUs3a0lqeUNtb2hWcVNGV0pRWEVCM3JGaFRvdW9CV2JRajhoeGZjaGRTWlcwTEJia0RGSVFYNGRGYVNSOFh3VnBnR21TZkhQX1ZOdUpKdWEwRlRoT2hxUGxhTm5ZMVZSZDA2QVJJaS05d05FV1pjQWNFdW1qS1B5ci0?oc=5"
-  },
-  {
-   "date": "2026-12-24T23:30+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5"
   },
   {
    "date": "2026-12-24T22:37+05:30",
@@ -275,17 +275,6 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmk5TGFlb0xqLXppMzhhWmJ5ZlpqSU1rU3hqWG5yRjFvR1R0eGVPb2hJM0w4bWJPRmVKU2FRNm9PZWs2ZDk3MlBJY3R1UzhKUndMZ0lWYWhOVXg2eFJRSDJsaFdyRmFiRkdzMzkzY2dXS0MzOE5pbTRsME9nSVhJeElNVF9lTzEtOUNDdVlmM3lLbGJfekltOGRZSjJuV3UzTERpNmo3aVM1cFlyVnVXRHJYdnUtSk5yQXloN2tJR3M3YjRlT2N5anVZONIB0gFBVV95cUxOQUlpd2F4UVJGdl9pczd2Tzl4WVVvejBCcEFDaWl5dW5RQkU0OGJsVllqQzlrLTY5THNVZ19wSlhuSlNnd080TXVVeTFrNHMyRGRZS1k4TDRCOVczUVFkTmFTTG1EUExTcVBPeHAzQ29GNDlTRDBLQkxQM2tsNWF5RW1Lbzl3bTlSSFpHR29adXlLbVBNMUx5dVZKeHJFRGJOR3FncE1tWDZhczY4UUhrOW9EQnBfQzd3SEpMMm5LdWhOX2xleXVTZWphVUNrZHdTc1E?oc=5"
   },
   {
-   "date": "2026-12-24T16:23+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Reuters",
-   "tags": [],
-   "title": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0t0UjFEV01rZGpIV0J4Zjg0QW0zZnpBTTA5WElvQ2I0ajNkd1M4Y19VR1hvbU5XUkFlUks3c0pNUGZjbWtQWkxKZ2JKa0U1TWNqajZkd09CUFoyXzFHV0VkcWh4QlRCamZEVW5seFNOOWFXV1dBT1owUzhaeDU1MmYwYldpMVN1WkVialYxOTJsb1FJZEZYR2lfMjZDRUdLTHhoZDA3NWN0RU5QSDI3UnJaMFU1YU5rVVFMSTE2VQ?oc=5"
-  },
-  {
    "date": "2026-12-24T16:18+05:30",
    "ids": [
     "carlsbergindia"
@@ -448,6 +437,19 @@
    ],
    "title": "Sagar Defence IPO sails through on final day amid Sebi scrutiny of fund managers",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYWtGVTNrUTByNGVVYjlBOEJ3aDhSd0JSdmZ5T0V1RXVMdUNoVzQ4WFhiTUJVU3hydWxJWTRjdE9jQ2pJTHN5MURweHJOTTdST0hpMEhMZXdrVDJjVks4azBJdmJHc1ZGNEJKcUdzXzBnSkVISXhMTEJmX3EzSkptT2wzQ1l2Zkc1ck1YZU41T1FKRFUzejhFdG0zSHN6RjFyc2dBOVU2ZGhWMVBDZ3JjN2U3d0hNVHZKV1RIUkJSU1VEZVVzMk9N0gHUAUFVX3lxTFBSdWJGcm9yeWthMnR3Zjg3S1o5cHZ3ODVWSWkzRnhTaWlwTE9oWHBKS2NiVFNlNjdfVFNEZTd6Y1dDaEVfdEtHZ0xzS3A5Z2RTT2RJRnhGcWE5c3R1R2J1ak5sOWFuMHBCSnBRZVZZZUN4bVdCT094VFk0RHZ5SVBmenhuYXRCVGR3dXdCcXlBMXpPV2lPRVRZX1ZCdTZRWnVDX2FyWkliOHVkX0dtNnBDc1NGd0NCS2RUXzFMR0lFWWlEMHd0ZG8zUHFTUGVxeEdnU2Zo?oc=5"
+  },
+  {
+   "date": "2026-12-24T13:44+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "Alice Blue",
+   "tags": [
+    "Listing"
+   ],
+   "title": "APPL Containers share listing price opens at 5.62% premium on BSE",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdDVNOU5Oc0g0R2VjUHRvWUsxMGdDSThyc2ZrQWpzZ3ExYkVmZUlCLXJaWjFfaTFFZmF4RjFCeE1fODRRWHpGRDhyYUlSR2NwRUxabnBmSldQZjN3UUpCTHZ5OFF3WUpUaHEyTDh2ajRpMnFVZWNCVXltcDltWWpZUWNnUVRVbmFDRFE2TVJpYnF5WXAzX1dxZ1lKeGVRdw?oc=5"
   },
   {
    "date": "2026-12-24T13:39+05:30",
@@ -1180,6 +1182,17 @@
    ],
    "kind": "news",
    "source": "Reuters",
+   "tags": [],
+   "title": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0t0UjFEV01rZGpIV0J4Zjg0QW0zZnpBTTA5WElvQ2I0ajNkd1M4Y19VR1hvbU5XUkFlUks3c0pNUGZjbWtQWkxKZ2JKa0U1TWNqajZkd09CUFoyXzFHV0VkcWh4QlRCamZEVW5seFNOOWFXV1dBT1owUzhaeDU1MmYwYldpMVN1WkVialYxOTJsb1FJZEZYR2lfMjZDRUdLTHhoZDA3NWN0RU5QSDI3UnJaMFU1YU5rVVFMSTE2VQ?oc=5"
+  },
+  {
+   "date": "2026-12-24T09:45+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Reuters",
    "tags": [
     "Listing"
    ],
@@ -1795,17 +1808,6 @@
    ],
    "title": "Carlsberg India IPO: HDFC Securities sees over 40% upside ahead of listing; check target",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPX2plekU3bzBWUDloelZXNW1jRUpIOGFYeXc5Y2p3MHVseG9pOXhUQXpFTUk5THRVV1gxQmJEcmNpNnR0X0JWSUVmdUxtQWQyemhDZGVYa0xxWFRMc2lEQ2lkTmFSV2ppS3RQZTZoVUlLaloxMEpnOE9sTkg0Z0YtdVF2QzZKYlQxb095UDlrVjNDZUNpTVhaUjEwMkdOOGJaWGw1UXJvbTlfc3ZLeS04OUN2aDBqeFo0VnFhSUMzTGVybmVhVnpfVERfcHc3aVR4VjdsRXRwclo3ZHlfUmFPUWt0YXZxaUVfOVF5ZHRvODY4N2t2OEHSAfsBQVVfeXFMTlg1cUd5Sk5ZYVJhZ2dtOHhRQU1jNU9STE1pVzV5VURpSHAwWFE0WDVKSV9HUW5aQ3BYdUhyVG9GV0RjTVlEUUxmYVR4bVcza3RGcWd1VlhNdUpBejRvU3RZSDBfX1dsRVVmWnBpenpzRWxHSW5xUEVHYzVtamxFU3hMU3pzZkxJTWpSX2xCRnZGdXZsS2lUalJubHZjUHNuWThKUXU3dVRWbWhxR2ZhLWZpdW0zNVBJaDdEM3haTFZTVmZpdTU3X1dWeHdSNkxLLTluQnlSUlFweVNQd3ExckFpYmxSbnd4blA2Xy1MT1dtR0FsUUpycU9qclk?oc=5"
-  },
-  {
-   "date": "2026-12-23T15:04+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Sagar Defence IPO prospects are good, but valuations are stretched, says Elara. Should you subscribe?",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYTB6bDk4TnpfOHNrdFZHcmRQcWV4eENCbTd0cjF4SEdUOFRjLU50UGpJWnVFQ2t0aEt3NVQ4THg3dE12LU9qT3ZKT2JkdVJITEZFVUF0OFJMODU3VGJ5R3FET0Z3ZjZrM2lNc0dLd18tb1k5STJSX2FPZFFPdG9DTGZ5a2dXdEZzdlFrSlo5bHVQYTk1M2diS0c0MUJ1X1B2SkRQWV9GYU4tTjNxN285UlpoTGVBLUFrU05hTVVWaW0xN0xuWThSZTBMblYzWTN2Z2l2M01jbVpxTWtvU05PenBGcll5bnhUemdaN2hlS2VLRnRJckRWdXJjaEpzQdIBgwJBVV95cUxOT3lFbU1FeGd3YS1nd0FlbFlpUjF2WHRjYm10NXEzR2ZsdUg5SlEzeEpBTEJiandaUnhZaWVqQXplclZRb1doTWUtOHc0UktrQTNnc2R3MXdvMndFWl92Wi1JdHVleHYzbHEyU2oyZWdpUzdZcE40RnZNQ0xMRXhTWjJkQlVJUV9TejQtYjVzU2J5MW5TZWxSeFVlaV9YcXhxbEExWlVHVVJBSEsxSnVMZzlyd3Q4ZkV4R3JKTlpHQk1PWDdLck1xQjlDVjdwal9EMDd6VmxoZlFacU9jN3RpM3JyOHRJaGhvb2d2SExaOUtxX1RzenlERXJfczN0M2RONFM0?oc=5"
   }
  ]
 }
