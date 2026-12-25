@@ -4,9 +4,9 @@
       "allot": "2026-12-23",
       "close": "2026-12-22",
       "coreBusiness": "4 days ago - In addition to gemstone and jewelry production, Anjali Labtech manufactures specialized diamond wafers used in semiconductors… 1 day ago - Anjali LabTech designs and manufactures microwave plasma chemical vapour deposition machines and sells them to diamond growers… 1 day ago - Anjali Labtech Limited is one of India's leading vertically…",
-      "gmp": 264.5,
+      "gmp": 264,
       "gmpSources": {
-        "IPOGyani": 264.5
+        "IPOGyani": 264
       },
       "high": 539,
       "id": "anjalilabtech",
@@ -413,9 +413,9 @@
       "close": "2026-12-24",
       "coreBusiness": "Krishna BuildSpace Ltd. is shaping India’s future through purpose-driven infrastructure. Every project is an effort to build value—empowering communities, embracing technology, and fostering sustainability. Our focus on innovation, quality, and meaningful partnerships helps us drive real progress and lasting transformation across sectors. Founded in 1995…",
       "founded": "1995",
-      "gmp": 3,
+      "gmp": 4.5,
       "gmpSources": {
-        "IPOGyani": 3
+        "IPOGyani": 4.5
       },
       "high": 136,
       "id": "krishnabuildspace",
@@ -747,9 +747,9 @@
     {
       "close": "2026-12-30",
       "coreBusiness": "July 23, 2026 - Late Shri Laxmi Chand Talera Founder, Oswal Cables …City of Jaipur, Oswal Cables is a premier manufacturer of ACSR, AAC, AAAC conductors, LT XLPE/PVC cables, and distribution transformers. February 25, 2026 - The company specializes in aluminum conductors (AAC, ACSR), aerial bunched cables and transformers for critical energy infrastructure.…",
-      "gmp": 5.47,
+      "gmp": 4.94,
       "gmpSources": {
-        "IPOGyani": 5.47
+        "IPOGyani": 4.94
       },
       "high": 106,
       "id": "oswalcables",
@@ -776,9 +776,9 @@
       "close": "2026-12-24",
       "coreBusiness": "3 weeks ago - Sagar Defence Engineering is a series B company based in Pune (India), founded in 2015 by Nikunj Parashar and Mridul Babbar. Founded: 2015 Specialties: Unmanned Systems, Unmanned Surface Vehicles, Robotics, Drones, Unmanned Aerial Vehicles, UAV, USV, and UMSV Every milestone represents our commitment to advancing autonomous technology for…",
       "founded": "2015",
-      "gmp": 0.45,
+      "gmp": 1.73,
       "gmpSources": {
-        "IPOGyani": 0.45
+        "IPOGyani": 1.73
       },
       "high": 98,
       "id": "sagardefenceengineering",
@@ -901,9 +901,9 @@
       "close": "2026-12-24",
       "coreBusiness": "He founded our Company in 1992 and has been associated with our Company ever since. He holds a bachelor’s degree in commerce from C. S. J. M. University, Kanpur. Founded in 1992, we are one of the leading manufacturers, of certain specialty chemical intermediates such as MCA, Sulphonamides and NAPSA based on Aromatic Amines and Sulphonamides and Amino…",
       "founded": "1992",
-      "gmp": 6,
+      "gmp": 10.5,
       "gmpSources": {
-        "IPOGyani": 6
+        "IPOGyani": 10.5
       },
       "high": 142,
       "id": "supreetchemicals",
@@ -1053,9 +1053,9 @@
       "close": "2026-12-30",
       "coreBusiness": "Transline Technologies, founded in 2001, delivers AI video surveillance, HRMS & security solutions to 500+ clients across India with 450+ professionals. Transline Technologies delivers AI-powered video surveillance, analytics & security solutions for retail, government, banking & other industries across India. Mr. Arun Gupta founded Transline in 2001 with a…",
       "founded": "2001",
-      "gmp": 16,
+      "gmp": 14,
       "gmpSources": {
-        "IPOGyani": 16
+        "IPOGyani": 14
       },
       "high": 265,
       "id": "translinetechnologies",
@@ -1178,5 +1178,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-25T21:46:46+05:30"
+  "updatedAt": "2026-12-25T22:26:44+05:30"
 }
