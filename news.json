@@ -1,6 +1,41 @@
 {
- "fetchedAt": "2026-12-25T16:43:02+05:30",
+ "fetchedAt": "2026-12-25T18:05:23+05:30",
  "items": [
+  {
+   "date": "2026-12-25T17:44+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Urban Acres",
+   "tags": [
+    "SEBI"
+   ],
+   "title": "Vertis Infrastructure Trust files SEBI IPO papers",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJR3kzTy02VnhGMkdDcDl5b0tUcHdQcFVkM3NhajlLTnQ4bk4wTWRSSWxfZENHSzBjc1cwVDJ2SlczMWsxemlCbzQ4T2RWVkZWMHlxUmZfS1o2bmhDdGYyR1VRbm5KWUsxaWJSN21ja1NmMnNhenBxc3VB?oc=5"
+  },
+  {
+   "date": "2026-12-25T17:11+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Oswal Cables IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
+  },
+  {
+   "date": "2026-12-25T16:47+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5"
+  },
   {
    "date": "2026-12-25T16:25+05:30",
    "ids": [
@@ -38,6 +73,19 @@
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT3B3WWwyNjk5RkdnaXdXOVpJRkJXSWZEajQ4TjNjMXVDTzcxVWo5MzB5ODBBVmlrUlg2TUo1ZDI1RUw3QW8xY0hCSzN3TXkzS0luY2FmOTNDNlVqSm1jUWx5VWJDTkZnQkNsMWV3cFhCMGF3TkFkRHQzS29MWjMtR0VWN01MdXIyRUgyQ3R3YjlkRFMtbDQ2WWlqaXhQZ0U1NTB1cm1ENjVNa0UtRjBoaGFxLVF1OU41eGUzTHQtTzFVV2NxTEJkdW5ITkEtZHVscE9pbHV4VUYtd2xuWEUyMjJRUVoyV0xXQjdVZVZwQdIB9AFBVV95cUxPR3pSVVBXcjVZQzBtTVpWa21iNTNmV0g0NTE2T21RZ2xXbHZDaVNKMk4zcE5RT04xQ0VIZmxTVlNrbEhBa2N2aEZwY1VXMk5MbVNDUHZ4RVd5U1NWZWZIODVxSTdoSjJkOTVUWWFKU2FiS0otQ1dsV0ppTWJYY2NiNHlSZGdRQ1I3TWJER3QxazNEMXZpNU9HRDl1Y1dXMnJkNG5EUVZLcXkwUnBYSW1qaWxqdkZBajFNQmhPbDVZLUJBUGpKYWFmUnI0cHFQM3BvRk5iRjBUUVVSb3hlSGdZV2Vrc0RoTGk1TEhWWVU1MDBMQ25u?oc=5"
   },
   {
+   "date": "2026-12-25T15:51+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "APPL Containers IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbFk5ZEhCQ3Y3TVNKLU5ONnZDaXBJZUl4MUtsWXRBTWZrSEFickF1eHVZYkdFeVdKN2YzTy1KenF6SXpVcDZxMGJocWNGREZ3d0xDUkQzM05JQmtTZ2lfbkhtcmFmWUdsdlgwaThUaUQyNTNoNnlUMVpsMUc5b0dUeW85QXlKVzhFTmViM1BlYnZJZC1Zel9QeWJsbXpNWUItd2ZJRjhmUQ?oc=5"
+  },
+  {
    "date": "2026-12-25T15:26+05:30",
    "ids": [],
    "kind": "news",
@@ -45,17 +93,6 @@
    "tags": [],
    "title": "Straive files draft papers for Rs 3,000-cr IPO; entire issue to be OFS by EQT",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUGF2VUFhQkoyN1FzVWMweUhBM3dzNjc4cWpqVnQ5b2VrMlFMdmtNRlVnY0F6TXJXYjg3VEZNZ2xXNDRfMTV1R1g4ME1DS1dHMG1OYlN0UmxHSEV4T1BfZGFCS1hBSzFaUzRmQnVlR00yVXlQN3hBLUN2QTVKdUZWWnFCWXlQcy00Z3NrT0lYTXh2NWI1ejNWeWwzQUljWU5uWlNKVklwdzE?oc=5"
-  },
-  {
-   "date": "2026-12-25T13:46+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5"
   },
   {
    "date": "2026-12-25T13:32+05:30",
@@ -81,17 +118,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU3Z5UkVLcUcyUGc0bE1tc0QxWi1pUDgtb0ZaWFFRT0s2STQ4VHBWUFBYdHJqenVPaEtiNDdCSW15TlJRVTJIRUlfMlFDT29oSzJjYjVhN2RVZFlhbENsTzBlNXNLMFJhZ2R2RUNtUTl6SDhJVEJodWN6ZUxYSTAyUXpWSFY4aWZsMTN2QUsyYk5jOWtqT0cyX3hDVlJRY0g2?oc=5"
   },
   {
-   "date": "2026-12-25T11:08+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Oswal Cables IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
-  },
-  {
    "date": "2026-12-25T08:07+05:30",
    "ids": [],
    "kind": "news",
@@ -99,19 +125,6 @@
    "tags": [],
    "title": "News by CNBC TV18 on TradingView, 2026-12-25 — cnbctv:37a9c6454094b:0",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Jd0dpLWtrRGE3clJPeTh3N1oxQUtaQ0JxWmZReXlHMkZIcFpjSzBZWmp1ZXNmUnI2VHFJdGJQT3kwQkhmOF9nU1hzNnZzZEE0UHN0ZDZ3d0hoOHRkYzdweDdBSTNMZHM?oc=5"
-  },
-  {
-   "date": "2026-12-25T05:37+05:30",
-   "ids": [
-    "oravelstays"
-   ],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Oravel Stays IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZHZ2OTBHZmxJY29wVERsZ0JrLTBGUEpDWEZwWWlSZzBfb3ZLZ0ZBOHpMT212aDhtN1BPaTZmbnNKLXJYVXNUeDFIRUlFb0N3bXI3V0dmRXBxeVd6WkkxTUVFQzlTTExCOG9iRWcwVVlvMXVRTEo5NjRnaFhWVDJOMHcxWTlKT0dxbktKTHpEd2NBZXhNdW9iZTBOenZNaTRx?oc=5"
   },
   {
    "date": "2026-12-25T02:18+05:30",
@@ -125,6 +138,17 @@
    ],
    "title": "Sagar Defence Engineering IPO Fully Subscribed On Final Day Of Bidding",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU05uYzREZGI0bUlBTEZqZkk1TUVMMWtkcW5KVm5IRmtPanVCVlQtVkVKdmpnSzJBbWQ5WUs3a0lqeUNtb2hWcVNGV0pRWEVCM3JGaFRvdW9CV2JRajhoeGZjaGRTWlcwTEJia0RGSVFYNGRGYVNSOFh3VnBnR21TZkhQX1ZOdUpKdWEwRlRoT2hxUGxhTm5ZMVZSZDA2QVJJaS05d05FV1pjQWNFdW1qS1B5ci0?oc=5"
+  },
+  {
+   "date": "2026-12-24T22:50+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [],
+   "title": "Oswal Cables raises Rs 130.5 crore from Carnelian, Bandhan MF, Aditya Birla Sun Life AMC ahead of IPO",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZVZDbVkycTVOWHNqTU9EQTMwLWFXRFI1X0RQRTBHNjJTT2ZKV3JuWXlYM0ZlamRuelJFc3ZUSm1kUC1VSHFGcTVxdHJtR0F2QnJTSWdBbW1QY1ZDZ0FkY2V4M2dYVlowOFh3TDJrMGM5WHdiVzNrVS1Pa1E0ZWZkcnFfUXE4NnJZakVxbWxqQUNfOGxTSGs3UVh2bzBBc2tVbExmOG5LejlhcTlHSkI3QjEzYXlJNWZPTHVwdl9FTkl0a21HT010UzRTenRBSFNLaFFxSTFkc1RxblVTSVo4YzJYV0JRQXZIdkRsYnlTV09Ud9IB9wFBVV95cUxPdUJGMVd0M1hPT2ZjYzJEdVJzT1pFRVNQWUVMTm5NcTU3bHd6MTdiLU9oa2VpczJSVGlmdXI1b2xOYzJWN0hWX19jVVpqbnF6bmdOR3VLRjJmekFVdm1USUxQUi1ianJiUzJaVVBUNmFnb0h2QlBmY0g5b0JrZ0xTVE4xUi1oVnRHUXJSUVFzUEt6c29WUS0zRDlLc1ZNSGh6QllXblpVMHJ6TTBqSFF5cHhuQzkxUkdpbnFnRlViOWwxM3liV2hsTXIyd2RtSXRPbmNZcWpxeWEyRm1LcTVwa3lEbXhScFZ0UzlHZ1BJZTV2Q3M4VUE4?oc=5"
   },
   {
    "date": "2026-12-24T22:37+05:30",
@@ -208,6 +232,30 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN3dsa2hrRzRzdXhSa3RqZ3F0QlV0emNKTmlYYUNHUFBQOU1SVDJrSnJxUUtSeTJUMWd1dGY2OERmRGRsQnZFNmltYm5fZEtSdnpIa01Db3ZvTHlNcWdOXzZPYTJxTTR3LXlnT0JKckZoQnpINi1DemVMU0NQYnJFRTlPMktNVGtuVEJTTFlCc0hPUnBZUk9HR1FoY2Y1WU9uTFRON20wZ9IBrAFBVV95cUxQWTlWOF9oU01BVHNwM1ZpNEVhSGJtWE1xdG55N1RQVHF0R3d5Vk1YeTdGbWt4R3FUbm1HeEwxbnFjampVdU53WGotMXBGOUdiOVhEcjI5RXRJM3N0b3hWaG0xRzVwRi15ajFxNmk5eU92LTJHLUNvZ0t3TUJOU3FBNGRGeUlraEZLLUQxSXJKeUtrckI2QnpqUmM0NXdPdmdSN1ZjaGs3dTl4MktT?oc=5"
   },
   {
+   "date": "2026-12-24T20:13+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [],
+   "title": "Vikas Khemani-backed Carnelian picks up stake worth Rs 35 crore in IPO-bound Oswal Cables",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUVMwSVFBQ0pLVG01SXVTdXVma0dMUzJIQUZIUElibWpsQ3JlY1dFeS1tZnZGQnk3bmdvWE1lNGZsT0lxWWZ5eV9fQ1o2NUFhX3RkdW5sNjRTWEcxUkd2ZVNxQV92Mm1oNGxfdWhJaFpDaFJuQWREVWJjMmRyeFZNQXpYMm1JQ29zTXhIbXZjUHpFenlRWnV2aTVPVkpSeHVGdmhhR0RqMWVPdzZkc2Y5bW1UanhFMTVvMXRNcUI3eXVsYUFEb3kzSVNhOUR1ZjdvRTMxaGFSb0FfS3VCQ2VMMzhraC1SZDhEaFVyTjBpNWhMZXPSAfgBQVVfeXFMTnJZR2VKdjgyRGFYR1g4S09DMy1pWjdpdm52N3Nqam1UbmRHM0FjY256ZmJNWXZvdUNwMDZlX1BxTl9CekNpUVJEaVJmYlU4b2N6U0tJdy12NHhMU012dFhDQmplMTRYdE90WWY2b0F6Zl84eE5WRWlwaE5MV1RtLVV0Rm53a1h4Y3o4RFhvWGY4bWRQVTk2eWRQTHlJeUJ5dnhXWUtOUnhZeWI5bGVmaEZfNVlfbFN1Y1hPd3FUSjBvUUNMU1Bmb2FvVVhEY291N25lcUxxaW5TcVgwWko5ZUhKUjJJbTlES3JoT1kwZHhQaE81eTZOeW4?oc=5"
+  },
+  {
+   "date": "2026-12-24T20:08+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "Dealroom",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Oswal Cables raises $14M from anchors ahead of $23B IPO",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZDY5NUtXdTQtckdab21fcWlEa3dPTUxoal9lSEpqczJmR0t2TFJaQlVWaVdWeHRjb1VSMGVYYTZCbFJKRnNhRDhsS2FLNFBpc2k2em43bm8wcUxxTEh6VEVsQUtDa0FWd0FVb1BzM21JblU4ZVZpNkJBZ0NDa1liT0RvOTJBNElHeTNVdVh3WHo?oc=5"
+  },
+  {
    "date": "2026-12-24T20:05+05:30",
    "ids": [],
    "kind": "news",
@@ -272,6 +320,19 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLWZMTW9VVzVFeUtFejBtQlZYZmp6alQzZFFmMk5veTBIOWNDNmxQd0dacnNjcGxjYXhrd1JIZDJ2OHU5Z3hJSjJNWDFFZjlXOEttUnUwUHFESHdPUkd2Rmo5WHJjMklEU1NPSVQ1MXRXd2xoeW9DaWNXSjFCOXJvNFcwUVFQUGFJTERNOWFWbUFuOWM4ZmlLQUx0RFp2bERjUnp3elpTMjdDZkFKdUIyT29nNGJ4WW40SDZ0VXdrTE9XdWs0UWZ2SNIBzgFBVV95cUxNb1hXX1oxVVNWTDJ6MTNUVWphczhQNzc5dTEwUHExazlYSXZ4bWlJMXl1X3NqQmEyTVE0V202RDdQUENlODJRc1RtaFNKcDlLMGZxRlN5ejV1QzQ2UlJNakl1M1ZjTFkyS3V4elE5MGQtaWtHVEVqSS0tcm1WTll5MnV0aEVvMGRqd1lnN0ZwZ0F3ek5VNjM5SWlTWml3Y084M3NkSnh6YlZTM2NLeERiQ0F3OWJKeHROWkhJSU5WcmlaaW5RQm9VLXFmSXFsZw?oc=5"
   },
   {
+   "date": "2026-12-24T17:48+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "Kotak Neo",
+   "tags": [
+    "Listing"
+   ],
+   "title": "Oswal Cables IPO Gains Pre-Listing Attention as a ₹35 Crore Investment Comes Ahead of Its ₹435 Crore Public Issue",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQkJPLWdzdll1b0N3ZjU2MFFOYlA1ek44NVpXdTVFUFpIb0EyaFRSWGpSZ0gyNjIwYWdCaG1BNlJIbEpsSDA4emZpbWRrUUVKYThMVDJjRGVncDR4bHY0YWxpcmtNUDcyNlVzd1dEUW1RT3o2a3N5MVUtSjFUYVJUVU5CdDNHeHJoLTZ4dUxsd2VXVXpsUkZqSlBYMUdqTk5qWE8xUFpnSHptTHZLOEFyXzkzRmlNMXpGcGVZcGNheHFORVlIMGxSbVByTlk1OTQtbEdQdTlVdVdqZ3hLOEFJeQ?oc=5"
+  },
+  {
    "date": "2026-12-24T17:38+05:30",
    "ids": [],
    "kind": "news",
@@ -318,6 +379,20 @@
    ],
    "title": "Sagar Defence Engineering IPO Subscription Status Day 3: Issue Subscribed 1.84 Times",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTFpkS204LXZjNk5qelgtWXgxc2pwZGZPcE9QMWU5LW5qSzNrTUtuWkRSRFZGblBoamxucHJ5Z2VYVUt1cU9WZFNxSzBwSkNwUkJKOXNiVE5vbEltejl2bi15eW85UmRkbDNtVlJvblBzWXpKUGQzRTNoZW1rY2YzeWxfN05PT2s?oc=5"
+  },
+  {
+   "date": "2026-12-24T16:58+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "Univest",
+   "tags": [
+    "GMP",
+    "Announcement"
+   ],
+   "title": "Oswal Cables IPO Price Band Rs 100-106: Dates, Lot Size, GMP, Review",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYzd4TXZQUFhLVFh6M0tKQlZiU19RcnRFTjN2Q0x6WWVGRlF0anU3aWFpNlNNa3ZhUXhtb3hadUR6R0l1Sl9mRGdJdG1TVjQtZjNacmRfSVBVZW1QSlpPSGR4TjNOQU5lMHo3RXhQb05vY2c2WFJZQXhNVTRlcWhrNGdxeUxwWTZza2dlOGZCeW9DeXRSN0NMWnJySmNNU3lVc21sWlBsbEFheUJoNmFseWdGZWJWcG90QUtNdEFrcHlva3F4SWlORlNXcGgxcWVvanhQQXJETG04NkZOZ19iLVRFaw?oc=5"
   },
   {
    "date": "2026-12-24T16:43+05:30",
@@ -433,6 +508,17 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTC1oa0FZUkxjVC1RUFpTVmJTRll1dllXNVBveVlxdGdfNHlzMk43U0t6QVZrSTRBS0ZkdTBULXFFRzVSUzgyMHNSVEZUcHlDMTl5eVpfQjE2UXJIVHFuOEd5RTJ4dmltTkViYzg2Z0NnQTNtNHZpUFZMemJzVTdPSWZEVW1Ea3R6dnVHYnJwb1pYRzZGWUhWRGc4SnhzeklFN3c0T0NhQnJCbmhXNkt2anhOdHFZZnpqNDRVQVBYaDRCWmF1d1ZIZGF1UEM4QlBnS0ZB0gHYAUFVX3lxTE1XWTlRbGdCa0NiMU5WUFNxSmVqZ0NQX0NBUGpPdmtsSHhmbnlxdUpJMTRsMDRUWV9zblUtTVNzdW9VMDhPOXgxX1ladWNMLUJjdFlqYjh5bTJBM29ycmd4a0dfaE1vWkdHTHY4Rk5tTmhNVDd6M0h5ZXkwdFo4eXR6dmpycDM5ZXQ5anJFT1VaNmpyRjY3X3FZVGFIc3QwbndpNFl1dVc5M1RwcU1MNjVZWnRldTNUdW9aSWhma19DdEY5WTdVUEstRFdYNUNtSTNzQ1BqeUM4cw?oc=5"
   },
   {
+   "date": "2026-12-24T15:27+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "FlipItMoney",
+   "tags": [],
+   "title": "Carnelian invests Rs 35 crore in Oswal Cables before upcoming IPO",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeG01T3RWZVpnRGktVFlldXNuV3IyMmFBRm1RZzRxX19YZU9xbl81X0ZsNE1zM1U1OE5SR2p1ZHdwYlZ3WmtTa3BKdWdvNUJOWTUzd2RJeDNOVEI2QUFhcG5WR0hBUmNveG1fZUlMSGJRZEFvZmZYNDdaTXZaMGpHdENqcEYwV19uc2RRckRYb1ZfUFEwSmpV?oc=5"
+  },
+  {
    "date": "2026-12-24T15:09+05:30",
    "ids": [
     "carlsbergindia"
@@ -496,6 +582,17 @@
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZzdORjNJMWtxMjF5RE82U2ItVmhUbGlwMVo3cW84ZjYySlRLd255ZnRhbk5EamJib0NpRU52NklUNExzbHJoWUFZeER4d3A1LU1CUk44X3F5am9BSGowQnRfd1k2VzZfUVhHczYzdjA2Z1ZWTVlxNVlENUJ4bmh4SklKNm95UFRiT1dQY0VHV2JzVC1CZklET1ZReEFEd2Y2U2d3UXoyeFpnRHpPM3JCSEV2MzlTTnNHMUtjZlNMOHRzb3NzWFVaWE90dGQ3UTRyOUd3SlE2LXEycUROSnltTWgtczFFY0MxWnZPRnNXOWdHQQ?oc=5"
   },
   {
+   "date": "2026-12-24T14:35+05:30",
+   "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Reuters",
+   "tags": [],
+   "title": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0t0UjFEV01rZGpIV0J4Zjg0QW0zZnpBTTA5WElvQ2I0ajNkd1M4Y19VR1hvbU5XUkFlUks3c0pNUGZjbWtQWkxKZ2JKa0U1TWNqajZkd09CUFoyXzFHV0VkcWh4QlRCamZEVW5seFNOOWFXV1dBT1owUzhaeDU1MmYwYldpMVN1WkVialYxOTJsb1FJZEZYR2lfMjZDRUdLTHhoZDA3NWN0RU5QSDI3UnJaMFU1YU5rVVFMSTE2VQ?oc=5"
+  },
+  {
    "date": "2026-12-24T14:23+05:30",
    "ids": [
     "sagardefenceengineering"
@@ -508,6 +605,30 @@
    ],
    "title": "Sagar Defence Engineering IPO subscribed 1.31 times so far on Day 3; check allotment date and steps",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaEdpWnJoeVRJbHoyaENrX0xGV283UUFScnN6dkR3eU40SklNWWh4LUoxMFloY0s0d2xoc000bUtxOWNQWlRLWGJQbTV3cXcySzhzMFBKcXd6RWhXcURxRFVHQlNDS0hhM2owbUxSelFiRjZVMnRtUEt6a0FuckNoMU1BMktERWVzNU9vM2hGeHpST0ptVHBFcEl2TnRRa3lNc2YtT2RqUWppcFZqTWZudkdORWlFc01WSWxDLUdKTFFnM1d3U19PdnAyaDRqMF9URFQ2YjBqTUgxWGMwWk43R0d4V01oeTVkdWc?oc=5"
+  },
+  {
+   "date": "2026-12-24T14:18+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "NewsBytes",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Oswal Cables IPO gets Anand Rathi's 'Subscribe - Long Term'",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTVXb1NWSzJwVE01a3dUOWtRWXFKSlhtNXJCMkZldVUtM2dJMzQxZjdza0h0Y1NWeDcyWlBwRnhGSVJZNnpEWE5BT1haU25sUnRueGJES2hOc3M4Z3JLTXptb0Q5MERmeXBnb0VSQjVaenEtOFRWaDNNYzdHbjJWbEU1b0h1Q1N0OEktOHBqTGR3ckxyTkhlemY0TkZaWnNiSVI5ZQ?oc=5"
+  },
+  {
+   "date": "2026-12-24T14:15+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "The Week",
+   "tags": [],
+   "title": "Carnelian picks up stake worth Rs 35 cr in Oswal Cables ahead of IPO",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUjI1SzVNWnNxODdHYlE5VkRRdTUzZEN4bTdrVFU0cTVHTjhDbkVkZ1JlTTZRZGhXWmtnXy1TYnQ3eVMwNWZvc2xqN05ReS1pQS1wUTNvcHJPMXdFbU1VejBVdWVLTlVjdTFGdWV2OHI0bG9fSFlWazRJc1puQUFBcjlFTFJOSDlnTW9GYk01YjR2ZzduWm9mTXVYZDYzeUZaMm1SLVVVNFBtYlNvZ0lybzVsdmNtSVdNRTlJb3RfMnhXczlkenBuQdIBzgFBVV95cUxQT3FFZmtHTzhhWkkyejNIYTBQTjJSRTFvQzBqNDR6NU5TeU1fQUU5NG45cXV2bjFUeXliLXVxdHZoZ1ZRdEFtSFNjeDdqcFd6WEF4MHJyY1FUVGNCTzJFNGNZb0otNl9YQ2RJQjdENUxhdHBlSWtGM1hYdlVwaUs2U2lvWmhpaXF3LThPQzNhNFlDMHVXQjFiQXNLcFEycFB1dlhkQmgyZmFVUWlIMnd6eTEzM3hmQjdZTElwWGRxZ0dXVG5SNW50NFd3MHFqZw?oc=5"
   },
   {
    "date": "2026-12-24T14:05+05:30",
@@ -539,6 +660,19 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYWtGVTNrUTByNGVVYjlBOEJ3aDhSd0JSdmZ5T0V1RXVMdUNoVzQ4WFhiTUJVU3hydWxJWTRjdE9jQ2pJTHN5MURweHJOTTdST0hpMEhMZXdrVDJjVks4azBJdmJHc1ZGNEJKcUdzXzBnSkVISXhMTEJmX3EzSkptT2wzQ1l2Zkc1ck1YZU41T1FKRFUzejhFdG0zSHN6RjFyc2dBOVU2ZGhWMVBDZ3JjN2U3d0hNVHZKV1RIUkJSU1VEZVVzMk9N0gHUAUFVX3lxTFBSdWJGcm9yeWthMnR3Zjg3S1o5cHZ3ODVWSWkzRnhTaWlwTE9oWHBKS2NiVFNlNjdfVFNEZTd6Y1dDaEVfdEtHZ0xzS3A5Z2RTT2RJRnhGcWE5c3R1R2J1ak5sOWFuMHBCSnBRZVZZZUN4bVdCT094VFk0RHZ5SVBmenhuYXRCVGR3dXdCcXlBMXpPV2lPRVRZX1ZCdTZRWnVDX2FyWkliOHVkX0dtNnBDc1NGd0NCS2RUXzFMR0lFWWlEMHd0ZG8zUHFTUGVxeEdnU2Zo?oc=5"
   },
   {
+   "date": "2026-12-24T13:48+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Subscribe for Oswal Cables Ltd IPO; Anand Rathi",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGY1UE1tcU5DZjJmMXdCbG0wN0ZTUEtzbThBakZUVXB1N1IwQ0FjQVExUGptOUN4RzhXczdja1FaX015MGVxeERKTlNMbk8zVnJaVHJUNnVlNEM5VHo4clRKZzZyTTZPa0M2Nk5BQUY2QXp2WGZlN0djb1pwcm8xVTBja09OMnNEVFR1VEczYzIwUHV4YjJMN2Z6VENrR2lxNUNEcVdTSlJvQ0NZSmxOTdIBsAFBVV95cUxNbGY1UE1tcU5DZjJmMXdCbG0wN0ZTUEtzbThBakZUVXB1N1IwQ0FjQVExUGptOUN4RzhXczdja1FaX015MGVxeERKTlNMbk8zVnJaVHJUNnVlNEM5VHo4clRKZzZyTTZPa0M2Nk5BQUY2QXp2WGZlN0djb1pwcm8xVTBja09OMnNEVFR1VEczYzIwUHV4YjJMN2Z6VENrR2lxNUNEcVdTSlJvQ0NZSmxOTQ?oc=5"
+  },
+  {
    "date": "2026-12-24T13:44+05:30",
    "ids": [
     "applcontainers"
@@ -561,6 +695,17 @@
    "tags": [],
    "title": "Carlsberg India set to debut with $398 million IPO",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFoycDdUYkVmVVdnc1NEa3hBZzIwWGR1Q2xKVnY2RGpHVDU5LUwyS1FEeU4zRkFadDl1RVBPeGdqTWlHQ0JYNmVSbmJGUU5RUE90dEpGdGNGOEVSTjduT1U0NXEzLVVGSkw4T1RNYkZQVDhmZ3NJTUxxbG13SzBva1N2OHF1NlBiOVlQN9IBkgFBVV95cUxQbVFpal9ud0tOLUFRLTIwUXZKTWwtWEFBQk4yWGtnWmxmNm5UOVBYZDU4cDR5d2dsT3A0RnYwQ2xIcmFQMkttbnplUEx6MTB3dnh5NHpxSnlJOF8ySTFqVEhIM19SVmgtQk9qQ05BY18wYjk0MklDUllvNmhIMDhtUTZuMFdyZ0hGaDNWNHhfckRiUQ?oc=5"
+  },
+  {
+   "date": "2026-12-24T13:32+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [],
+   "title": "Vikas Khemani-backed Carnelian invests Rs 35 crore in Oswal Cables ahead of IPO",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR1BlcHlOYmtHS2libTZPbHlkU2RoZkhscWlTdDY4NlBZczFaZVJiSHVYWHNpa2Z6SEdZSG1JY2lCSGlCVWhEUnRGOGQyTDZVRHo5b0o2YWxIeXRGZVBtc1k5QWFaanNIQnRrS1NrWkw0TGZvdzRYUGhnM2xnYVYxcGZDM25Vc04td1c2dzBaZWtyc1JESHM5MmM3LWZGNWRnN0h0djFGZ1AwTmE3eEZCemhIRU1uM0tHR3ZzaWtNYkRRMXRuVVZzeUE0dE9KVXJRMW0zalpFa9IB3AFBVV95cUxNTEVLbzZnYVJCNjNvNlBRSGUzaEozRXlDNFF4dWtlcTJ4MVNEUVhuTWpETEh4UGoyWUdSd2tGbExINVVkQTc0bjdQaUtNaUNnalZNWmFrMTA4d0FxYVJQcWxvYUxVZXpISElvc2d0eGRaNUZuZldGajktUzkwZVY5QzB5d2s5QWVuN0RObWdkcVYwNDVER1NNNjJsMmlEVnk5Tko1YnRoZ3RQNmptYk5Oc3FrYlBkOVVCWUVHT2hTcDU3d1FzbzNxU0d5djVtT1NoR25wWW05V3RZcTB1?oc=5"
   },
   {
    "date": "2026-12-24T13:11+05:30",
@@ -657,6 +802,17 @@
    ],
    "title": "APPL Containers IPO Listing Today: Share Price, Listing Price",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xd0I0TDI4X08wbUZGUHoya3g3ellza3ZlVXNOU25sdGp6Tks3M2dVWWk4N054YlVUM3lRVXlCSmkwbEZtTHlBT1R0aDM4LTdMOHZ5UXhIS2t6MUl4RTBBUzQ5eGg?oc=5"
+  },
+  {
+   "date": "2026-12-24T11:59+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "HDFC Sky",
+   "tags": [],
+   "title": "All You Need to Know About Oswal Cables IPO",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSGh1bFVBMGdPd1VPdkFvdXpKYVRSakFFTEpYamhES0NKWG5MR0VtMnpsVnVRNkJrTFNJR0lPcFNPR2lXdUlVcERUbl9CLUZqU0RBczRHY216SkxzcERMcXZacXlaTnp4eUJfTHU2LUgzVG44aE13WWFrQVBKUDRsVGpvbw?oc=5"
   },
   {
    "date": "2026-12-24T11:49+05:30",
@@ -840,19 +996,6 @@
    "tags": [],
    "title": "Four IPOs list today: Carlsberg India jumps 20%, Ujin Pharma and APPL Containers gain, Hotel Polo falls 10%",
    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYmVfMTRKcEp2LUdiRjl6andNMGNpU3Zwa2xQNFVVVGJiLV9iSTUxOXdYZ3VMbS1RYmdoNVlPNDRCd2lLYkVYRDIydDVTSzNaRzc3aDFkN2ZQS3liaDJKUHBtUzJQN1Bibk5qQ0tfUFBnbHQ3QmlxaHVPb0ZaNW9KRTNFbWhIeW5UV1pROS1FdDZ1M3FDUC16OEFEZHNDVWlxUURzcW5WaFE2M2lBcm84MkVMSk9GQVJLRm5SYXEwRGdSaFJ4MWtReVJ2MFhfelpGZ09YTGVqeXNsMVJEdzZnZnRCQXU3VjVLTDZ6QTJMOF9vQnhTWDRCcVJTVUtlYVdwVzl1RWVBTXc1cWxKQnfSAZQCQVVfeXFMT2phY3JpWkdzb2ZrTWVOU0pHVHJsdk5MamNnS01TaEM1TUVMWG0zaGpCOHBxbzV3dG5oa19TbEpkM2dKSFJ4U3NKM1NUOVExdlBQY1h1QlNQYmN0UzZEbTFBRUtDNFRpZ0VYaFMzVE9qbjVnMk5EWE9PYi10UkJTTGNqOUNSSUtwRGdUTmEydTVGT3FCaTBOMldrLVltZWxXQWdUWm9HR1ltaEo5QnJ4VzRIVTh3UlJYd3F2VHRxWTNVRE1hZmRhaWJNYkdVU2dqemRyMWxTYTBiYXhXT3IzWEtUVHItQmk3Ymo0SlVPNWtRbGQyNFdHcTR2YVZ2Z01VSW9TUF9CUnpSemEwX1hVS1NxVVVW?oc=5"
-  },
-  {
-   "date": "2026-12-24T10:50+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "APPL Containers IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbFk5ZEhCQ3Y3TVNKLU5ONnZDaXBJZUl4MUtsWXRBTWZrSEFickF1eHVZYkdFeVdKN2YzTy1KenF6SXpVcDZxMGJocWNGREZ3d0xDUkQzM05JQmtTZ2lfbkhtcmFmWUdsdlgwaThUaUQyNTNoNnlUMVpsMUc5b0dUeW85QXlKVzhFTmViM1BlYnZJZC1Zel9QeWJsbXpNWUItd2ZJRjhmUQ?oc=5"
   },
   {
    "date": "2026-12-24T10:48+05:30",
@@ -1273,17 +1416,6 @@
    ],
    "kind": "news",
    "source": "Reuters",
-   "tags": [],
-   "title": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0t0UjFEV01rZGpIV0J4Zjg0QW0zZnpBTTA5WElvQ2I0ajNkd1M4Y19VR1hvbU5XUkFlUks3c0pNUGZjbWtQWkxKZ2JKa0U1TWNqajZkd09CUFoyXzFHV0VkcWh4QlRCamZEVW5seFNOOWFXV1dBT1owUzhaeDU1MmYwYldpMVN1WkVialYxOTJsb1FJZEZYR2lfMjZDRUdLTHhoZDA3NWN0RU5QSDI3UnJaMFU1YU5rVVFMSTE2VQ?oc=5"
-  },
-  {
-   "date": "2026-12-24T09:45+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Reuters",
    "tags": [
     "Listing"
    ],
@@ -1480,7 +1612,9 @@
   },
   {
    "date": "2026-12-24T07:32+05:30",
-   "ids": [],
+   "ids": [
+    "shriramfoodindustry"
+   ],
    "kind": "news",
    "source": "IPO Watch",
    "tags": [
@@ -1499,6 +1633,19 @@
    "tags": [],
    "title": "Sagar Defence Engineering IPO sees 0.27x bids as QIBs stay absent",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYlJ4dDBzMDVNYV93elllTWN0TG13UjlIVFpJZHJUeTV5eHY5d0xzS3Nqc1QyNVozelhEeENFMElhMy12VGVJemxNeEVjTjBSMk9NeElQYnV6ZklXXzNnY3JIUlpxYkZrRmx5ZG85eU4zN2E2T3VOeXEtd1d1bWQyVUhfOA?oc=5"
+  },
+  {
+   "date": "2026-12-24T06:37+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Cables & Conductors Manufacturer, Oswal Cables Limited Initial Public Offer to open on December 28, 2026",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjVQSFZ3YkJpS0FTMEFrTXpKclJhX1pzZDlOUW45c0w3blpuV01NeE50bzFFdnRqYkVwMDV2VGpfVGhtNms5b3FfbGROTWhnMVQyRUF4VGM2bnllZlJPOW1rTTZuV3JQeWREU0NoaG1sY1lXM3k4QUw2Mnc1YVBPaw?oc=5"
   },
   {
    "date": "2026-12-24T04:19+05:30",
@@ -1527,6 +1674,43 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZndodDdVckxkMWZQQWs1V0R4YlRCWWNiQlhrSGdqdDBZZ0ptWk5xNmFFM2kxNVVNX3pBOEdiZTVTMHFHMjk4aXNGMmE1aE9yVDdsN0tsQ3BrQnJfUnhaMGN5a1hKNk4wb0RlZV9BSHBjSXNUM3NCZUxSVFVYWDNQMW8ydGVBYWVmSUtr?oc=5"
   },
   {
+   "date": "2026-12-24T00:55+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "Business Remedies",
+   "tags": [],
+   "title": "Cable और Conductor निर्माता Oswal Cables का IPO 28 दिसंबर 2026 को खुलेगा",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZFhfNXVnTjlhQzYybVFRQXpyTzVOeFlUOW9GaGZDekMxRi1tTUtPMnRuRkFlQzV3eU55MnYyMmstVV9kZVRUcWV6S3BSb2d5aVJCaktJWlBLSXdNbHlPYS1Wd3FMYnRhQ3NrN0JqWlJ1dUQ5TTZEam5yV0xlUTBNYm02RHVFS0ljRDF3U0Uzc3U1WnVndDdHQ1NsM05zZ1dUUnNQZTFqMHlqR0h0Umk4YVptN2dOdGZrR3MxdQ?oc=5"
+  },
+  {
+   "date": "2026-12-24T00:21+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "Value Research",
+   "tags": [
+    "GMP"
+   ],
+   "title": "Oswal Cables Ltd IPO - Date, Price, GMP, Details",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sQ2J4R09YemNnZUM3bzg0aEZtZGJUeExHbnRfUWh1WXdGaVN2SF9EM3RwUXc3eW1Yak54TWZzcDlpUWRyVzRVcTdBbkxkMENkX3hzR0hQNlNFZGtQQ1MxY082RmJBbkRvb2dQalhsX1IzZw?oc=5"
+  },
+  {
+   "date": "2026-12-24T00:15+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "Energetica India Magazine",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Oswal Cables to Raise INR 435 Crore Through IPO to Fund Expansion",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU0ZvbTlTZk1WRjdXODM3SFhKWmFmWVZYalVnY3pURTU4RkdwQk1yN0Zmal9qaTg4WFZ3dm1JN0dvSTU2a3VHOXFadGpyQ19QUnhPanlNSUZ4bTV4MnVvaUc1bmlBb19PY1dTWEFkbk1WaWJxYXIxV1prUUgwcHB0TWx4aFdZMGZ5dGNqRDk3R3A3ZW8zSmlqNmpiNDVqX3Zx?oc=5"
+  },
+  {
    "date": "2026-12-24T00:02+05:30",
    "ids": [],
    "kind": "news",
@@ -1534,19 +1718,6 @@
    "tags": [],
    "title": "Amid conflict-of-interest worries, Sagar Defence IPO off to a slow start",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHlmT3F5a3YwSlFtMXl2RjNPRUhOcTVqam9fS1Q5Skg4MURyQVpRY2E3RnBpU25PeXRVMGtSTXFnMlkzQ2JuQVIxd29UXzV4MmdqSjdLcHA2cThUdWV6Y3R1b045YkdZVXU2ZDNIWjZNQjZLOHpEOXpDU1JzT2Vfa2w1dU0wNkZ0Um1WalFYSFJxcW5UemxEa0toNlpLSXM1Nm9mTExqUEhKUmhlVkpNOVFTS211cFFPQjh0M3g0Tk9ROVBpcGVEVEdieG54WWpaY0JB0gHYAUFVX3lxTE4wYkFLWlVtM3UzMTJOWlp0amdHZHVGVUtRQWZTNFdUQ1MxV3QzZXRVTV8zRF9tWlhZODZrREFvZVBibVpWQUxkTklOMEhjOXlJZnBxT3R2YjJFekFUdDRRTzlkaXhULWYwN3hRTWdibVdVQm5xM1lBN0dnOTZGZFlqM1IzOE1JVzR4MU45SDNzYVFOOWFFWkxuZXJLUGdidGdodnRqSF80dkhIXzhWaHJ5YmlWdm9JdlI0VFh2Y2tNcEg1c25DMWg2YzFWTnZtSndiUTZrV09zYw?oc=5"
-  },
-  {
-   "date": "2026-12-24T00:00+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "PropNewsTime",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Surat-based Anjali Labtech IPO closes with 103.27 times subscription",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOXkwUnZVR0VtOV9fQ3RvNG5pQ19PUWZXY1BBVnEzU1laa00zaHFZTXlSd1lXV1BoR011UFZERDNndExYMVljTnJ1OHJ4UGJuQjd0cHNnalFYOXFCb1NXMFBVSHRSdVdNY2pQVG1lMnJVcnZWUU1hLWNndUN5bDYyUGdiMkx2c1o2TEtGczltZldlWHVibGJ6dU9OckhoMXlBcF9LQkdlSkpyX3ZXbWNDaGF6Y0ZlX3lINlF2Zw?oc=5"
   },
   {
    "date": "2026-12-24T00:00+05:30",
@@ -1573,6 +1744,19 @@
    ],
    "title": "Hotel Polo Towers IPO sails through on last day; subscribed 1.09 times",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSGVFYldZUThlX2xvWVpBWGdQZnNDSEY2SVUtMTRlNnFzMl93SmppS2RPQXdBOFpIQTBHRHEzSWZZZzA3dzZoWVlHbkNOZlBfWm1sRHpRUVNybTZzZkdrUEM5QzBfZkRRMGFSb3lXXzEyMGJzX08zZTdXV3NBT1hHVDBvWjFueHFTWW81VDRnaS1NVVRaNHV6QnB0bmJjcURBWDI3UnhoM09RbnpsY01JN2Qwdzhock9XbWgxMHBn?oc=5"
+  },
+  {
+   "date": "2026-12-24T00:00+05:30",
+   "ids": [
+    "anjalilabtech"
+   ],
+   "kind": "news",
+   "source": "PropNewsTime",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Surat-based Anjali Labtech IPO closes with 103.27 times subscription",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOXkwUnZVR0VtOV9fQ3RvNG5pQ19PUWZXY1BBVnEzU1laa00zaHFZTXlSd1lXV1BoR011UFZERDNndExYMVljTnJ1OHJ4UGJuQjd0cHNnalFYOXFCb1NXMFBVSHRSdVdNY2pQVG1lMnJVcnZWUU1hLWNndUN5bDYyUGdiMkx2c1o2TEtGczltZldlWHVibGJ6dU9OckhoMXlBcF9LQkdlSkpyX3ZXbWNDaGF6Y0ZlX3lINlF2Zw?oc=5"
   },
   {
    "date": "2026-12-24T00:00+05:30",
@@ -1611,187 +1795,6 @@
    ],
    "title": "Anjali Labtech IPO allotment: How to check status online on BSE, NSE, MUFG Intime",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGVSNUEtcVBSektVTTVlYTlydG1teHZVQTVGRExTbkZvTVBDOFAzWGFKUkJCZDRwYWMwQUxxNnpYZjItOHRQU0xPeDNTdHFQWG9DOFdCUVh5MGdId3BzNTYtSkJhWnlVZzFXN0ZiUUpJSkVzVUJ4RjUydTIwdGNObHRKUm01RUUtQlR5bUxoWWM1d29udko4d19QSG5sRkZBRGZqQXVqUWU?oc=5"
-  },
-  {
-   "date": "2026-12-23T20:56+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "APPL Containers Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OcWh0Z0N4RnQxV3JJWElOWERzUUFYazV6LTZJQjhmbml2T041T2JaMGNtblY4aTE0bHNoTDNCS3BCbHhCR0JoNlhydTZNcXBPUzRtWUdjZjh5QU5OYmVlWmlMeTFKai1CSl9Jdkc1OVV6S3BMdkdmYw?oc=5"
-  },
-  {
-   "date": "2026-12-23T20:45+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [],
-   "title": "Atomberg’s B2B engineering arm raises Rs 82 crore from Mirae Asset, Jungle Ventures",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV3p2dU85UkRhbndQVzVxTFc3U3NxZFRxWlVCa0lLbGUwRVNSaFZXTnRIN1c3ZnVjc2ozRkhXRkVfR0w5Q1FZak1hLXFOWjl1THByal9nWGNfYXNDZTBKT3ZNMHV5VVpQSml5RWVQTy1nMlVRcHdoUzVPeXVGZlBFWjdNS1ZIcl9laDIxVDZZc09ub0MwMEZYY29Ca21BVkdvSFZDQWJ2RUZNeU94bUl0SmpOR1JTX0hOY0U5dEJpdnptd3FmRkpIa2JPX1U3OG1tWDJuNXNibDZEempWRGpVOHVWRdIB6AFBVV95cUxOZU9GbFVaWGd3OEdLbDgtSWpzel8wMzNYX2ZBYVpReUMxUkZibDRqWmFQYlpNQlh0enN1Y2ttNWgzdElnZHlVejlJRnY0LTMwOGtIUVNHa21LbV9OeWQ5OVlRRXhFT3dpamUxNjU2X0pDSVpBSFFxN1VOeUhVTnUzUDJkR0ozQTJSYjZnNHJzVmp1SUtnUnNFcUhOSUREVjE0a08yaDNFRS11bkxVSnIxdkdXVDFfaW40TS01Y3E0LWxNeFJ3ejBFcFk2bWF3UFdFMXp6QndZa1NUUnVnZXdLSmlzeUFrR0xZ?oc=5"
-  },
-  {
-   "date": "2026-12-23T20:00+05:30",
-   "ids": [
-    "atombergtechnologies"
-   ],
-   "kind": "news",
-   "source": "SCC Online",
-   "tags": [],
-   "title": "Cyril Amarchand Mangaldas advises Atomberg Technologies Limited on its INR 13,293.58 million IPO",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkNDVGROV3QzSW1mbE9TU1kxbUpGeVEzRWpjbE0xa3NOeWFpcDRMWXQzc2FWWUlNX3I5N19Ec3h5QWR6b0hmbW5QamZUVmNJWi1NaXRfd0xuSVYwSUNGTERxNzVmWWJza0NpLTktTjAyQUozZk9tWDN2TTM1aGxuaWhlN1puSS1LOVI5N01tWkZGMVpYMEdzTEs5UnFNWmxxYk54N1dXUHdLQTg?oc=5"
-  },
-  {
-   "date": "2026-12-23T19:31+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "NDTV",
-   "tags": [],
-   "title": "Sagar Defence IPO: Company Eyes Major Expansion In Indigenous Defence Technology",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVE5kVzBZMFFaNjJxdkYxNGI5V1M1ZmNoX205VGQ3enh5NHl5OGw1SWl2T2VqME5uU2IxUVdMcTV6Qm4yaXR5SzNBc3E0MVY5WUtuWEE5a0pjbGctRTdONHpfbUU5anVNUktvUGo3eHdnS2xSUXk2YzJnaUppdUEtVE1ieGltVFhFWXZJRDZjRFNidnZ2dFpjNjBlMUxaQTBIVDZnV2FSRDdaQXpUTWhoQ0I2aEZQcDFSR1ZuQUstNHXSAcgBQVVfeXFMTkRsbTFNcHoxQUY0WGhWbDVGZmJteHY1X3VTX3hTbk1vQ18wdGRBaDRoTlM2V3daME56a0MxZzJPbFFxcU9lckhwd2pFQzNVYWUxb1JWV2xJNTRWS2xQbHNURldLMlgxVXpWTnFFSGZjNGx2Q0lxX1pKX0hiako5cl9YOTE0VjB6d2Q1czJ5UUc2a0tlSVA5bnJKb3lUVGdIcW9Pb2NmRm1paFItX2dFV1RfLThrSlZLb1RUalpqN2xGUlhHeEtfS0w?oc=5"
-  },
-  {
-   "date": "2026-12-23T19:27+05:30",
-   "ids": [
-    "krishnabuildspace",
-    "supreetchemicals"
-   ],
-   "kind": "news",
-   "source": "The Financial Express",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Supreet Chemicals IPO subscribed 1.91x; Krishna Buildspace, Sagar Defence see muted demand",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWm5lX1hzVWRTS1FCZmY0MS0wV0dJUDhUMnhaWmppS1FUU1kxLWs3UThyN1QxamdRem0zVTRSR1ZGYVRaVmRyZG8zYVNtbkZ2SWNTblg2aVBHa2J6RGI0Ym5NM0xSdGI2Q1c0YThkX0JsSThLVURfb0lfVTI0ZldJMXFidGxhMXlKcnpSeEMyclc0MUl6RVpxVG5lZnp0NmIzTGlKeFNJVW0tZjROeFdLeTI4ZkxpMkg0VEF4c0tHbUNjVC1vRUR4Y1J4a1pMRzFuYUc5TWY2bC15aHUtTEtJ0gHmAUFVX3lxTE96UEZjd19mWHBjQ1hRSTVFVDRyOWZpeFBqTmtFVEFaWEFhU1lPSVJBX0Y3WkNGV01fRmNCOW5pbk1HbzlYdWRJUmtNMkExS0ZMM0pEVVcwWFFpZl96NUdlMWVsXzBka0NiLWxJa21WLTR4eGlRLWxVZ2xWT3dQV1FyV1FwZDZCa1RMcjFZVWdoMlRrWjBxUFd1U29jRHI3bzhBTGJqdFk4ZUdwaFVsQUdzdGE5RGpIbnpETk14UEdXcjUwbDlRSVF4V1FnTG1pVzFWanhpc0MzQ3JVazJYRHI2c3A2dzV3?oc=5"
-  },
-  {
-   "date": "2026-12-23T18:48+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "Zee Business",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Anjali Labtech IPO allotment: How to check status online on NSE, BSE | Step-by-step guide",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUDNPY3FGakRTRXYtOGVQeW5wLTZFdGpJaXZBanNRT21VZzBUb1R3ZEZRYUt3dVdLOWlkczh0VFBRU2xuOEJ0aUhmR3ZYd09GWnZPZFo3bXk2bUFBS3BkQzlQS1R1aXdzNTlKNzY3QUU0UkRhbjdRRk5aYmhURnJmWTB4SGlhTFBwa1NqMHhrVnpEX3lWWlQteXVHdXEycHRtNDR1YmJSd2NERUpYMFNNTXVXeHNWZVBZdDMyT29RajQtcTJQM29RN3ptOVQ?oc=5"
-  },
-  {
-   "date": "2026-12-23T18:46+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "Magzter",
-   "tags": [
-    "SEBI"
-   ],
-   "title": "Sebi examining MF managers' investments in Sagar Defence IPO | Business Standard - newspaper",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT18zU1dxSDY5SDBrcmJ2WUpTYWQwRC1feEs5MjBHTXY2UWVYUEs1MlRkM2stSWhUQmxMUWhwbGxMTkJmMkgtc0huMW9DTUJEUHh1SjJnWHhkNHoxQnB6SUY5MDVtNG1BbkZkT0Z1TXdqWHVOY25GUFhBVDhZOEJ3MG96NkdKSW1wLUhEdWtMRFlUOS12WkJRZ2lOUm9CYXhRZWdlM18xd0NESzJzOHhwYTlLaW1FRHlNSUNN?oc=5"
-  },
-  {
-   "date": "2026-12-23T18:26+05:30",
-   "ids": [
-    "krishnabuildspace"
-   ],
-   "kind": "news",
-   "source": "Rediff MoneyWiz",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Krishna Buildspace IPO Fully Subscribed on Day 2",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2owQnZJckpIWjNKLVJsWDFiUGhmSGtzS01JSDdFcjE4SWxpOXJJQlBubmxZZFdsVFBUTkpoei00ZG1uY1FKbTJEVGtsTlhJdXd0Z2cxeHJRMHMwbWlhamJVSVRaUkNHOUhZQWxuWG9uYmViWU1tQ3ZRTEE0R2xYSlczZ1djaW9CcUJyTXJOTENqa0FjQ19pY3hDSlFJQmk3NnfSAacBQVVfeXFMTktvZ2dvNEM1aTk4Rm9nbWNTWGhZOTBTb1dUU1dPZ2JFc19mN09hVDdMUG9aUFZOT1JVdi1WQzlhd2RVTHpqRFAxSnJZMV90bmg0OTJ0RTNlSlhNcFY2aWZyYlpHd1ViNXNyR0xrQVRtbWQ3eUZJb09GcWNaNVI2czNsN2dYRllteHUzTGFGTGlmYmVlUndOeXVhcWZ1QVFob1BMWGVnMzg?oc=5"
-  },
-  {
-   "date": "2026-12-23T18:08+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "The Financial Express",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Anjali Labtech IPO allotment: Check status online on BSE, NSE and MUFG Intime",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTmdoSENoMW1iallDVHpOUkZyWXExcmcxSjNCbHNOS3BWTXlKOEh3bm9QOWRkNFgwdWdRMW84OXJtdldGVDQ3TjE0cXBuNlg1Vk9MYjY2eWJWWTd3LWplNjZGb1dKdmsxVUc3dXY1dk1YX2szbElfYi1KOGlrY2M3M3I3U21JMmMxaHB5eVRPbEFMTG94NlRuQmIzNm1uSjhKTUtEc1J5SjFLV1pFSEpuY24zdkswTU8xd01tbXE4NHZEdXZnaVdUeXgyOTNiQdIB1AFBVV95cUxQTTFxOG9oWVQtTFNiYTZ0RkNrV2lhSlc0VzhMaDlJMkVyQjZveUhvc2ZOSElDZWthVV9PcmRSQnRZb01JV2F4ck1pT3ZIdzR3elJWTFJxLVV2YWM3RkdVZ0RtYlJyeEVGSkgzaWRFNzFHLTdvTVk1WmdmejRud2FFdEYzVFlxal81endmWGtjMU1nb1hqT21rd3hxcU5McDhjQldLQ0JkSTh1eVdGdGdCZ1lLWkw0Mmh6WXg5N19MVjRTVlVTVC1yVm5SXzJ5S3FPZmU0aQ?oc=5"
-  },
-  {
-   "date": "2026-12-23T18:06+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [],
-   "title": "Carlsberg to list tomorrow: Brokerage sees 41% upside from IPO price; here's how you should trade",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaHVqNzJPUlFjZmNiLXFza2JCc0hiaV94MWI0YzVJdDlvdzhsSmFCUDRPMG1pR1o5eDhBX3V5aC1kNjFjU0VIVzB5M0lxT2lSNkN5ZTBOd0JMZHB4eWdmXy1MQ01sdE0zcEp5TmFOQXdORjJhVTFaeFdUVkFKQnZVa2w4TVVaa0RSMWxyTDE4clNyOHRCUTRTSmVKVC1CZ0E1Y01JS2pWbkNjY0M4eVB1dEVrMmNCbVZERjM1N2p2RjFWMkViZWxCS2RvSkUzdFoyVDZFT2xOaXZEaWVBN3ZETGJHQWtxNmJzVERB0gHwAUFVX3lxTFBpeUZBVHJudTlMMGNyMVQteHd1VzNBRUZzdDI2bEp0b1FXdExJVzJ6SjM4dmc5SzRVcGtFc01YVFdHc3RkUTY4NG9ldFhCdXp4YkdlY2I5TFhnaktONkJvYWtwMWtHYXNPbmdyQnpacmZKeFI2OHJmcXZhV3RhWjQ0bkxmdkVoVEphQmhiX3pWdjhpNW5Vc3A3VFl6WVFDemZST3lZZ1JPUmFveUE2cHkwMEJzNkRkZVBpd2NNZFVEb0xPLUZ6Qi1yNW9LS2dMMFh0Szc1V0hvWV91emhyUWpNMnhXLTdIVk9lWnNvNkpwNA?oc=5"
-  },
-  {
-   "date": "2026-12-23T17:31+05:30",
-   "ids": [
-    "krishnabuildspace"
-   ],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Krishna Buildspace IPO fully subscribed on Day 2; retail investors lead demand",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaDNfT0tHOEtuekJiS3p5MGZtOXNRVF9jZ1Vsc201TEZIMEFuZnZvNkExc01scmdQZE82TTJQWEkzNkprRmZBdDVFYkdwY0tjSEVETlJRMlpqd29qWTNoTmtySU1PNWlJd2VLQXVtTlJWdGxVWXp3WWUyZ0ltbm5OVjF0ckpVemNURURUN21takNSeGFibjJRWGJieGN5VFFZM0xyNTBHUHBiLWxOZFpkSWM4dmV0Y3A2T1M0XzNjdkRvTVVXV1EwWjBVU2FEa3d1QjhxNg?oc=5"
-  },
-  {
-   "date": "2026-12-23T17:26+05:30",
-   "ids": [
-    "krishnabuildspace"
-   ],
-   "kind": "news",
-   "source": "HDFC Sky",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Krishna Buildspace IPO Subscription Status Day 2: Issue Subscribed 1.01 Times",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxcURLRWFXbVRKa1NyMlljVjVsMHZ4YjM1U3F3YjlfakhVZ0ZhMzY4U2JYd2FMMVNJeHRHTGpHY01jVVhCSGhpOGRFMHRmeTB0MW1tVUtJNnNhcWFGTV8xNWEweTdvQXdWM1JxdERLMko2R3R4STRIaDZrTDdZUQ?oc=5"
-  },
-  {
-   "date": "2026-12-23T17:23+05:30",
-   "ids": [
-    "sagardefenceengineering"
-   ],
-   "kind": "news",
-   "source": "HDFC Sky",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Sagar Defence Engineering IPO Subscription Status Day 2: Issue Subscribed 0.27 Times",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVm5UaXlBbVhuYXRqRVpXN0xfSEJFLVZNSzFFUlBLWGZDUm1GVF9qOWFQTDdvdlNVaGxNbkd1dF9sMGdCQWRCQ1F6YjJ3bHBQT1ZHZTBqUjJhT3hLT0lGeDk2Z2l6WjdiVWFpTjFPRms5N0NsUnZZT1MyQjdmSlVKWWlXeDhJWlU?oc=5"
-  },
-  {
-   "date": "2026-12-23T17:14+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "Business Today",
-   "tags": [
-    "SEBI",
-    "Subscription"
-   ],
-   "title": "Sagar Defence IPO: Should Investors Subscribe Amid SEBI's Conflict Of Interest Probe?",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS1FLUjVxdHI1U1c1Rmg1SUJFSk5XNU03MXNlaGtyZ2lDVDlCR3NsRVdpRm9rdHdJSzdIVk5Tbk04R3lwdDhhTzM1cE5IUDhYN1J3MFc0dXp6enpsZzFzU1RjN2JUTXVHaXpKUkdHWUJyOXdPTlNzeWVIaktsTUlQaGNXOWh6OTBNVHl5d0tfMWdGbUY3emFCWkJibDNfQUk3WGJHN3pEaEJXQWdmakktZ2RkSlFkV2RiWEEyVWxGM2FhZlNSLTUzODRRQW9CZU00YV91UE1UMjBJSW9EQUNYa2hBWGVlcjhtcmfSAe8BQVVfeXFMTUJYTWd4X2J6OTBmYmRfX3UzcHlsM1RZZEJPdVVxSGF5QXdXTVU2bHNLd0lHMGNfMGdLWWxEdkVVR1JPV3JiWWY2M19reHM4RTJ2R1JnemlTWTVGWmxGbzN2eVRYOVhwV0Z2QXlPZVVoTnlqQjVXUnN5aWY0Um5sQjhCYm9GX0F1NDctcVAwWVlGVWhaRmhqRFVScGtVenFIV2JpX2hjSnpadTJnTm5nOWlINTE2Uy05MzlReGNFT3RudUpwUEJYd3RPcVpFMERSaS1GSHpna2JnY1hhVjJBN3V3czg2WXZqam05SVFqbmM?oc=5"
-  },
-  {
-   "date": "2026-12-23T17:00+05:30",
-   "ids": [
-    "krishnabuildspace"
-   ],
-   "kind": "news",
-   "source": "Kotak Neo",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Krishna Buildspace IPO Allotment Status: Check Online on MUFG Intime India, NSE & BSE for Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWhoQzd2Z3pqT3E3YVFvUm84ZE5rM3lfV2pNYjhyRWNBM3kyNS1KZUozcGlqZ0FJMUQxdmZhLXVGVFdsT2dRZ1RWUDB5a09QM3dwbVJrWXdrS3JzbjQtMTJHOExNNmxXNndHX19VdF9hXzlZdi1NdkdEWGdkSVZlN3VRY1NNUUJ6Ql9Qd2U5bHYyUQ?oc=5"
   }
  ]
 }
