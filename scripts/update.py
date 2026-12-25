@@ -3,7 +3,7 @@
 
 Run locally:   python scripts/update.py
 Offline test:  python scripts/update.py --from-dir DIR --data /tmp/data.json --status-out /tmp/status.json
-               (DIR holds nifty.html, ipowatch.html, subs.html saved from the rendered pages)
+               (DIR holds ipogyani.html, nifty.html, ipowatch.html, subs.html saved from the rendered pages)
 
 Design rules:
 - Every source is optional. A failing source is reported in status.json and the
@@ -37,14 +37,15 @@ IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 
 # Order matters: sources that create records come first, subscription last.
 SOURCES = [
+    {"name": "IPOGyani", "kind": "ipogyani", "url": "https://ipogyani.com/", "pages": 1},
     {"name": "Nifty Trader", "kind": "nifty", "url": "https://www.niftytrader.in/ipo/gmp/mainboard", "pages": 2},
     {"name": "IPO Watch", "kind": "ipowatch", "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/", "pages": 2},
     {"name": "IPO Watch subscription", "kind": "subs", "url": "https://ipowatch.in/ipo-subscription-status-today/", "pages": 1, "optional": True},
     {"name": "Chittorgarh subscription", "kind": "subs", "url": "https://www.chittorgarh.com/report/ipo-subscription-status-live-bidding-data-bse-nse/21/", "pages": 1, "optional": True},
     {"name": "InvestorGain subscription", "kind": "subs", "url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/", "pages": 1, "optional": True},
 ]
-GMP_PRIORITY = ["IPO Watch", "Nifty Trader"]
-DETAIL_FIELDS = ("open", "close", "allot", "list", "low", "high", "lot", "size", "url")
+GMP_PRIORITY = ["IPOGyani", "IPO Watch", "Nifty Trader"]
+DETAIL_FIELDS = ("open", "close", "allot", "list", "low", "high", "lot", "size", "url", "listingPrice", "listPrice")
 MON = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
 
 
@@ -209,7 +210,110 @@ def idx(headers, includes, excludes=()):
     return None
 
 
-# ---------------------------------------------------------------- source parsers (ORIGINAL STRICT MATCHING)
+# ---------------------------------------------------------------- source parsers
+def parse_ipogyani(pages, today):
+    """IPOGyani homepage: card layout for active/upcoming mainboard IPOs + table for recently listed."""
+    out = []
+    seen_keys = set()
+
+    for html in pages:
+        soup = BeautifulSoup(html, "html.parser")
+
+        # 1. Active & Upcoming IPO cards (containers holding "Price Band" + "GMP:")
+        for card in soup.find_all(["div", "article", "section", "li"]):
+            txt = re.sub(r"\s+", " ", card.get_text(" ", strip=True))
+            if "Price Band" not in txt or "GMP:" not in txt or len(txt) > 900:
+                continue
+            # Skip wrapper elements that contain multiple cards
+            if txt.count("Price Band") > 1:
+                continue
+            if "Mainboard" not in txt or is_sme(txt):
+                continue
+
+            # Company name: text before "logo" or before the first date range / "Mainboard"
+            name_m = re.match(r"^(.+?)(?:\s+logo\b|\s+\d{1,2}\s+[A-Za-z]{3}\s*[-–]|\s+Mainboard\b)", txt, re.I)
+            if not name_m:
+                continue
+            name = clean_name(name_m.group(1))
+            if not name or len(name) > 80:
+                continue
+
+            key = norm_key(name)
+            opn, cls = parse_short_range(txt, today)
+
+            band_m = re.search(
+                r"Price Band\s*(?:Rs\.?|₹)?\s*([\d,]+(?:\.\d+)?)(?:\s*[-–]\s*(?:Rs\.?|₹)?\s*([\d,]+(?:\.\d+)?))?",
+                txt, re.I,
+            )
+            low = float(band_m.group(1).replace(",", "")) if band_m else None
+            high = float(band_m.group(2).replace(",", "")) if (band_m and band_m.group(2)) else low
+
+            lot_m = re.search(r"Lot:\s*([\d,]+)", txt, re.I)
+            lot = int(lot_m.group(1).replace(",", "")) if lot_m else None
+
+            size_m = re.search(r"Issue Size\s*(?:Rs\.?|₹)?\s*([\d,]+(?:\.\d+)?)\s*Cr", txt, re.I)
+            size = float(size_m.group(1).replace(",", "")) if size_m else None
+
+            sub_m = re.search(r"Subscription\s*([\d,]+(?:\.\d+)?)x", txt, re.I)
+            sub = float(sub_m.group(1).replace(",", "")) if sub_m else None
+
+            # GMP format on IPOGyani: "GMP:+49.1%+Rs 264.5" or "GMP:0%Rs 0" or "GMP:-2%-Rs 5"
+            gmp_m = re.search(r"GMP:\s*[-+]?[\d.]+%\s*([-+]?)\s*(?:Rs\.?|₹)\s*([\d,]+(?:\.\d+)?)", txt, re.I)
+            gmp_val = None
+            if gmp_m:
+                gmp_val = float(gmp_m.group(2).replace(",", ""))
+                if gmp_m.group(1) == "-":
+                    gmp_val = -abs(gmp_val)
+
+            href = None
+            for a in card.find_all("a", href=True):
+                if "View Analysis" in a.get_text(" ", strip=True) or "/ipo/" in a["href"]:
+                    href = urllib.parse.urljoin("https://ipogyani.com", a["href"])
+                    break
+
+            rec = {
+                "name": name, "key": key,
+                "open": opn, "close": cls,
+                "low": low, "high": high,
+                "lot": lot, "size": size,
+                "url": href,
+            }
+            if sub is not None:
+                rec["sub"] = sub
+            if gmp_val is not None:
+                rec["gmpSource"] = ("IPOGyani", gmp_val)
+
+            if key not in seen_keys:
+                out.append(rec)
+                seen_keys.add(key)
+
+        # 2. Recently Listed IPOs table (captures issue price & actual listing price)
+        for t in extract_tables(html):
+            h = t["headers"]
+            ni = idx(h, ("ipo name", "company"))
+            li = idx(h, ("list price",))
+            ii = idx(h, ("issue price",))
+            if None in (ni, li, ii):
+                continue
+            for r in t["rows"]:
+                raw_name = clean_name(r[ni]["text"])
+                # Remove leading 2-letter avatar initials (e.g., "UP Ujin Pharma")
+                raw_name = re.sub(r"^[A-Z]{2}\s+", "", raw_name).strip()
+                if not raw_name or is_sme(raw_name):
+                    continue
+                ip = num(r[ii]["text"])
+                lp = num(r[li]["text"])
+                if lp is not None:
+                    out.append({
+                        "name": raw_name,
+                        "key": norm_key(raw_name),
+                        "high": ip,
+                        "listingPrice": lp,
+                        "listPrice": lp,
+                    })
+    return out
+
+
 def parse_nifty(pages, today):
     """Nifty Trader mainboard GMP table: details plus GMP, no price band."""
     out = []
@@ -318,7 +422,7 @@ def parse_subs(pages, today):
     return out
 
 
-PARSERS = {"nifty": parse_nifty, "ipowatch": parse_ipowatch, "subs": parse_subs}
+PARSERS = {"ipogyani": parse_ipogyani, "nifty": parse_nifty, "ipowatch": parse_ipowatch, "subs": parse_subs}
 
 
 # ---------------------------------------------------------------- fetching
@@ -336,8 +440,8 @@ def robots_ok(url):
     return rp.can_fetch(UA, url)
 
 
-def fetch_rendered(url, pages=1):
-    """Load the page in headless Chromium (the tables are filled in by JavaScript)."""
+def fetch_rendered(url, pages=1, wait_selector="table tbody tr"):
+    """Load the page in headless Chromium (tables/cards are filled in by JavaScript)."""
     from playwright.sync_api import sync_playwright  # imported late so tests do not need it
 
     out = []
@@ -345,7 +449,10 @@ def fetch_rendered(url, pages=1):
         browser = p.chromium.launch()
         page = browser.new_context(user_agent=BROWSER_UA).new_page()
         page.goto(url, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_selector("table tbody tr", timeout=30000)
+        try:
+            page.wait_for_selector(wait_selector, timeout=30000)
+        except Exception:
+            pass
         page.wait_for_timeout(1500)
         out.append(page.content())
         for _ in range(pages - 1):
@@ -367,7 +474,8 @@ def get_pages(src, from_dir):
         return [path.read_text(encoding="utf-8")]
     if not robots_ok(src["url"]):
         raise PermissionError("robots.txt disallows this page")
-    return fetch_rendered(src["url"], src.get("pages", 1))
+    wait_sel = "text=Price Band" if src["kind"] == "ipogyani" else "table tbody tr"
+    return fetch_rendered(src["url"], src.get("pages", 1), wait_selector=wait_sel)
 
 
 # ---------------------------------------------------------------- merging
@@ -443,14 +551,14 @@ def apply_overrides(recs, overrides):
 def update_listing_gains(recs, today):
     """Compute and store listingGain (₹) and listingGainPct (%) on or after listing day.
 
-    Uses `listingPrice` (from refresh_prices or overrides.json) vs upper issue price
-    (`high` or `low`). If not yet listed or prices are missing, leaves existing values intact.
+    Uses `listingPrice` / `listPrice` (from IPOGyani, refresh_prices, or overrides.json) vs
+    upper issue price (`high` or `low`). If not yet listed or prices are missing, leaves existing values intact.
     """
     changed = False
     today_iso = today.isoformat()
     for r in recs:
         list_date = r.get("list")
-        lp = r.get("listingPrice")
+        lp = r.get("listingPrice") if r.get("listingPrice") is not None else r.get("listPrice")
         issue_price = r.get("high") or r.get("low") or r.get("issuePrice")
         if not list_date or list_date > today_iso:
             continue
@@ -527,7 +635,7 @@ def main(argv=None):
     ap.add_argument("--news", default=str(ROOT / "news.json"))
     ap.add_argument("--enriched", default=str(ROOT / "enriched.json"))
     ap.add_argument("--root", default=str(ROOT), help="folder that holds details/ (index is rebuilt there)")
-    ap.add_argument("--from-dir", help="read nifty.html, ipowatch.html, subs.html from this folder instead of the web")
+    ap.add_argument("--from-dir", help="read ipogyani.html, nifty.html, ipowatch.html, subs.html from this folder instead of the web")
     a = ap.parse_args(argv)
 
     now = dt.datetime.now(IST)
