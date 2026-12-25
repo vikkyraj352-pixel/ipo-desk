@@ -37,7 +37,7 @@ IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 
 # Order matters: sources that create records come first, subscription last.
 SOURCES = [
-    {"name": "IPOGyani", "kind": "ipogyani", "url": "https://ipogyani.com/", "pages": 1},
+    {"name": "IPOGyani", "kind": "ipogyani", "url": "https://ipogyani.com/", "pages": 1, "optional": True},
     {"name": "Nifty Trader", "kind": "nifty", "url": "https://www.niftytrader.in/ipo/gmp/mainboard", "pages": 2},
     {"name": "IPO Watch", "kind": "ipowatch", "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/", "pages": 2},
     {"name": "IPO Watch subscription", "kind": "subs", "url": "https://ipowatch.in/ipo-subscription-status-today/", "pages": 1, "optional": True},
