@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Refresh data.json with mainboard IPO details and GMP from public pages.
+"""Refresh data.json with mainboard IPO details and GMP strictly from IPOGyani.
 
 Run locally:   python scripts/update.py
 Offline test:  python scripts/update.py --from-dir DIR --data /tmp/data.json --status-out /tmp/status.json
                (DIR holds ipogyani.html, nifty.html, ipowatch.html, subs.html saved from the rendered pages)
 
 Design rules:
+- GMP is taken EXCLUSIVELY from IPOGyani. Any other source's GMP is ignored and stripped.
 - Every source is optional. A failing source is reported in status.json and the
   previous values are kept; nothing is overwritten with blanks.
 - robots.txt is checked before each page is loaded. A disallowed page is skipped.
@@ -44,7 +45,7 @@ SOURCES = [
     {"name": "Chittorgarh subscription", "kind": "subs", "url": "https://www.chittorgarh.com/report/ipo-subscription-status-live-bidding-data-bse-nse/21/", "pages": 1, "optional": True},
     {"name": "InvestorGain subscription", "kind": "subs", "url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/", "pages": 1, "optional": True},
 ]
-GMP_PRIORITY = ["IPOGyani", "IPO Watch", "Nifty Trader"]
+GMP_PRIORITY = ["IPOGyani"]
 DETAIL_FIELDS = ("open", "close", "allot", "list", "low", "high", "lot", "size", "url", "listingPrice", "listPrice")
 MON = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
 
@@ -134,7 +135,6 @@ def parse_short_range(text, today):
         a, b = (infer_date(d, m, today) for d, m in parts[:2])
         if a and b:
             return a.isoformat(), b.isoformat()
-    # Pattern C: Single date only -> return None for close rather than duplicating open == close!
     return None, None
 
 
@@ -224,13 +224,11 @@ def parse_ipogyani(pages, today):
             txt = re.sub(r"\s+", " ", card.get_text(" ", strip=True))
             if "Price Band" not in txt or "GMP:" not in txt or len(txt) > 900:
                 continue
-            # Skip wrapper elements that contain multiple cards
             if txt.count("Price Band") > 1:
                 continue
             if "Mainboard" not in txt or is_sme(txt):
                 continue
 
-            # Company name: text before "logo" or before the first date range / "Mainboard"
             name_m = re.match(r"^(.+?)(?:\s+logo\b|\s+\d{1,2}\s+[A-Za-z]{3}\s*[-–]|\s+Mainboard\b)", txt, re.I)
             if not name_m:
                 continue
@@ -297,7 +295,6 @@ def parse_ipogyani(pages, today):
                 continue
             for r in t["rows"]:
                 raw_name = clean_name(r[ni]["text"])
-                # Remove leading 2-letter avatar initials (e.g., "UP Ujin Pharma")
                 raw_name = re.sub(r"^[A-Z]{2}\s+", "", raw_name).strip()
                 if not raw_name or is_sme(raw_name):
                     continue
@@ -315,7 +312,7 @@ def parse_ipogyani(pages, today):
 
 
 def parse_nifty(pages, today):
-    """Nifty Trader mainboard GMP table: details plus GMP, no price band."""
+    """Nifty Trader mainboard table: details only (GMP ignored)."""
     out = []
     for html in pages:
         for t in extract_tables(html):
@@ -323,7 +320,7 @@ def parse_nifty(pages, today):
             ci, li, oi = idx(h, ("company",)), idx(h, ("lot",)), idx(h, ("open",))
             if None in (ci, li, oi):
                 continue
-            gi, si = idx(h, ("gmp",)), idx(h, ("issue size", "issue price", "size"))
+            si = idx(h, ("issue size", "issue price", "size"))
             xi, ai, ei = idx(h, ("close",)), idx(h, ("allot",)), idx(h, ("listing",), ("est",))
 
             def cell(r, i):
@@ -341,28 +338,25 @@ def parse_nifty(pages, today):
                     if c2:
                         opn = opn or o2
                         cls = c2
-                rec = {
+                out.append({
                     "name": name, "key": norm_key(name),
                     "open": opn, "close": cls,
                     "allot": parse_full_date(cell(r, ai)), "list": parse_full_date(cell(r, ei)),
                     "lot": to_int(cell(r, li)),
                     "size": num(size_txt) if "cr" in size_txt.lower() else None,
-                }
-                if gi is not None:
-                    rec["gmpSource"] = ("Nifty Trader", parse_gmp(cell(r, gi)))
-                out.append(rec)
+                })
     return out
 
 
 def parse_ipowatch(pages, today):
-    """IPO Watch GMP table: price band, GMP, dates without a year, link to details."""
+    """IPO Watch table: price band, dates without a year, link to details (GMP ignored)."""
     out = []
     for html in pages:
         for t in extract_tables(html):
             h = t["headers"]
             ni, ti = idx(h, ("ipo name",)), idx(h, ("type",))
-            gi, bi, di = idx(h, ("ipo gmp", "gmp")), idx(h, ("price band",)), idx(h, ("date",), ("updated",))
-            if None in (ni, ti, gi, bi, di):
+            bi, di = idx(h, ("price band",)), idx(h, ("date",), ("updated",))
+            if None in (ni, ti, bi, di):
                 continue
             for r in t["rows"]:
                 if "mainboard" not in r[ti]["text"].lower():
@@ -376,7 +370,6 @@ def parse_ipowatch(pages, today):
                 out.append({
                     "name": name, "key": norm_key(name), "low": low, "high": high, "open": opn, "close": cls,
                     "url": urllib.parse.urljoin("https://ipowatch.in", href) if href else None,
-                    "gmpSource": ("IPO Watch", parse_gmp(r[gi]["text"])),
                 })
     return out
 
@@ -480,10 +473,8 @@ def get_pages(src, from_dir):
 
 # ---------------------------------------------------------------- merging
 def pick_gmp(quotes):
-    for name in GMP_PRIORITY:
-        if name in quotes:
-            return quotes[name]
-    return next(iter(quotes.values())) if quotes else None
+    """Return GMP strictly from IPOGyani."""
+    return quotes.get("IPOGyani")
 
 
 def merge(existing, batches, today):
@@ -506,12 +497,13 @@ def merge(existing, batches, today):
                 cur.pop("datesEst", None)
             if "gmpSource" in r:
                 s, v = r["gmpSource"]
-                q = dict(cur.get("gmpSources") or {})
-                if v is None:
-                    q.pop(s, None)
-                else:
-                    q[s] = v
-                cur["gmpSources"] = q
+                if s == "IPOGyani":
+                    q = dict(cur.get("gmpSources") or {})
+                    if v is None:
+                        q.pop("IPOGyani", None)
+                    else:
+                        q["IPOGyani"] = v
+                    cur["gmpSources"] = q
             if r.get("sub") is not None or r.get("subs"):
                 if r.get("sub") is not None:
                     cur["sub"] = r["sub"]
@@ -523,7 +515,10 @@ def merge(existing, batches, today):
     for k in seen:
         recs[k]["lastSeen"] = today.isoformat()
     for cur in recs.values():
-        cur["gmp"] = pick_gmp(cur.get("gmpSources") or {})
+        # Strip any legacy non-IPOGyani GMP quotes
+        q = {k: v for k, v in (cur.get("gmpSources") or {}).items() if k == "IPOGyani"}
+        cur["gmpSources"] = q
+        cur["gmp"] = pick_gmp(q)
     return list(recs.values())
 
 
@@ -549,11 +544,7 @@ def apply_overrides(recs, overrides):
 
 
 def update_listing_gains(recs, today):
-    """Compute and store listingGain (₹) and listingGainPct (%) on or after listing day.
-
-    Uses `listingPrice` / `listPrice` (from IPOGyani, refresh_prices, or overrides.json) vs
-    upper issue price (`high` or `low`). If not yet listed or prices are missing, leaves existing values intact.
-    """
+    """Compute and store listingGain (₹) and listingGainPct (%) on or after listing day."""
     changed = False
     today_iso = today.isoformat()
     for r in recs:
