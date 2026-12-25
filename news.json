@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-25T12:54:39+05:30",
+ "fetchedAt": "2026-12-25T14:02:16+05:30",
  "items": [
   {
-   "date": "2026-12-25T12:32+05:30",
+   "date": "2026-12-25T13:46+05:30",
    "ids": [],
    "kind": "news",
    "source": "IPO Watch",
@@ -13,6 +13,29 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5"
   },
   {
+   "date": "2026-12-25T13:32+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "CNBC TV18",
+   "tags": [
+    "SEBI",
+    "DRHP/RHP"
+   ],
+   "title": "EQT-backed Straive files DRHP with Sebi for ₹3,000 crore IPO entirely through offer for sale",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYjZTZzFabU1wNk9qSm1UT0pIUTNNM0k1VTNNUXdVRklUUVprLTJ1LUh0TEQzOU1pOEdEV1k4Y0FYd3I4MXMwOE15cFJiLXhZSFlOeXFQUmljRHZ6S0hsUjEtekNXVmNGdl9QTFNYNHk1M0VtS1pOLWc0RHdJaVpDMHNOX0hlUFBlZ3dpYkdoZ281cWFMb1lVaEgtWFd5UWlUczFmRHhndk9HaHFHY0tLTnRB0gGyAUFVX3lxTFBiNlNnMVptTXA2T2pKbVRPSkhRM00zSTVVM01Rd1VGSVRRWmstMnUtSHRMRDM5TWk4R0RXWThjQVh3cjgxczA4TXlwUmIteFlIWU55cVBSaWNEdnpLSGxSMS16Q1dWY0Z2X1BMU1g0eTUzRW1LWk4tZzREd0lpWkMwc05fSGVQUGVnd2liR2hnbzVxYUxvWVVoSC1YV3lRaVRzMWZEeGd2T0docUdjS0tOdEE?oc=5"
+  },
+  {
+   "date": "2026-12-25T11:08+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Oswal Cables IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
+  },
+  {
    "date": "2026-12-25T08:07+05:30",
    "ids": [],
    "kind": "news",
@@ -20,19 +43,6 @@
    "tags": [],
    "title": "News by CNBC TV18 on TradingView, 2026-12-25 — cnbctv:37a9c6454094b:0",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Jd0dpLWtrRGE3clJPeTh3N1oxQUtaQ0JxWmZReXlHMkZIcFpjSzBZWmp1ZXNmUnI2VHFJdGJQT3kwQkhmOF9nU1hzNnZzZEE0UHN0ZDZ3d0hoOHRkYzdweDdBSTNMZHM?oc=5"
-  },
-  {
-   "date": "2026-12-25T05:37+05:30",
-   "ids": [
-    "oravelstays"
-   ],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Oravel Stays IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZHZ2OTBHZmxJY29wVERsZ0JrLTBGUEpDWEZwWWlSZzBfb3ZLZ0ZBOHpMT212aDhtN1BPaTZmbnNKLXJYVXNUeDFIRUlFb0N3bXI3V0dmRXBxeVd6WkkxTUVFQzlTTExCOG9iRWcwVVlvMXVRTEo5NjRnaFhWVDJOMHcxWTlKT0dxbktKTHpEd2NBZXhNdW9iZTBOenZNaTRx?oc=5"
   },
   {
    "date": "2026-12-25T02:18+05:30",
@@ -299,6 +309,17 @@
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMzlPVndWNThqcjJUZUhkS2tUcDdkM21nU1I2djNsYjVYMmtSaXZ3bEVGc0lRRjRVek44YzlmRGFnNzZ5Z1RQM3Ezd09GS0p5QWlMejJTcXVEOUg0bkFoM1R5cnZwOWNjbzZrQVNseDVqLU1yakhKVEQwOEVGZ19Oa1pSYS1ONFFiZUdIX1NJQWl5ZDQyT0wtZ0w4aHpsazRwQnNVd1V6Y0c2S1dDd1EzNktuYVBraHJJNEZNbVlBbnRSdjJKOHo3TE4zTm9NUm5jVGJtaTRKdWl1RWhOQ2R3dVg2Tkp6RURiczJ6UF9zUEVvV1NxYmZ5eFdWYkdGQW000gGGAkFVX3lxTE94UlNpTXNveDFvdlVPeXMycW9qSm9JV3hQbkhxVDk1ckJpYU5GMWVSeDNOLWYxdkFrZG01WDhYYXJVa0VwZ19uQU9ESlpqZno0eVhxQU43TmxmUHU5N3hTNHZHM2gtenpTandlV2NsTjNNXy1zcmxFYm5YcXhGdmRIMGpJRlVGZkNvYmprVU1XWnU1MmNza1ljaFVkSm1PMjJsTkpxbUg2MHNlbXBRRVlUNHlTVUR0ZlpFNWZpZXpfOFFid1I5T0NaQWFuTkt4TFRxT3FOb1dDZE12RWRzUmVQVzRYdDFuR3E1aF9HREVSejJYMTJ6V25uNWZpSnpKcEw5VkxlbFE?oc=5"
   },
   {
+   "date": "2026-12-24T15:59+05:30",
+   "ids": [
+    "atombergtechnologies"
+   ],
+   "kind": "news",
+   "source": "CNBC TV18",
+   "tags": [],
+   "title": "Atomberg Technologies Ltd. Share Price Today - Atomberg Technologies Ltd. Stock Price Live NSE/BSE",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzZ1OTdsa3YzLWlYR0l6RjduSDEtalVLOEd6YlgzdS1QRnQ2X09PaWtkaUYxZFduVTl5Q00tNFJvM0w4NE4yckdiUUt6QjNpNUxQYVhRS0pQNlN0SXNVbnctcVpZTTBzdzdMS1cxazVlNUdqS2JPUWNITjBjYUltUzN1LWJvMEU4b3QtaA?oc=5"
+  },
+  {
    "date": "2026-12-24T15:56+05:30",
    "ids": [
     "krishnabuildspace"
@@ -473,7 +494,7 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFoycDdUYkVmVVdnc1NEa3hBZzIwWGR1Q2xKVnY2RGpHVDU5LUwyS1FEeU4zRkFadDl1RVBPeGdqTWlHQ0JYNmVSbmJGUU5RUE90dEpGdGNGOEVSTjduT1U0NXEzLVVGSkw4T1RNYkZQVDhmZ3NJTUxxbG13SzBva1N2OHF1NlBiOVlQN9IBkgFBVV95cUxQbVFpal9ud0tOLUFRLTIwUXZKTWwtWEFBQk4yWGtnWmxmNm5UOVBYZDU4cDR5d2dsT3A0RnYwQ2xIcmFQMkttbnplUEx6MTB3dnh5NHpxSnlJOF8ySTFqVEhIM19SVmgtQk9qQ05BY18wYjk0MklDUllvNmhIMDhtUTZuMFdyZ0hGaDNWNHhfckRiUQ?oc=5"
   },
   {
-   "date": "2026-12-24T13:17+05:30",
+   "date": "2026-12-24T13:11+05:30",
    "ids": [
     "sagardefenceengineering"
    ],
@@ -1060,17 +1081,6 @@
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVldpMHlpMGowalE1Q1ctb29VeklhX0QyOXNCN01ndVJkcFRhWWVkUmVVR2tlR2JSVl8wTWh1cEJBQVJteENBd2pqVV9xZHdhVWRORVNjUHBlWTdDdTZlOElNdS1uUzhrTWU2azZvUVVpSXRkd1Q3Qkx2WnlTYU1IeHUybFRKXzFFTW5oTFRkLTcxLTQzMnI0U2QxdDhYemFRNzFfcDQ0c1VsdzJTd1BjbHhZbk5nTklKUUl2aHNkLTVGamFwdWtmT3Z3M3NKb2VER2lSeEoxeGhVQdIB3wFBVV95cUxNTV9oQlVlXzBNd2tSUWVqSzlscHR3NG5HdHk3R3cyQlhsZGl4Um0xNVZ3WUZYZkVtUVNUWlhfb195VmRpeXFxY3lpS3BqMFJBRHZnUkVkQVc5RDQzdTY4NG53REF2REFOWXgyajFXQjh4bjl5bmhkTGFCSThjdlpmeV96MF9tbmdUbE9MVWx2V0VJT0M5amFzVU1JazNHdWs0NS1pbWpsSDRuTGhIX1htTG9scnU0eURfSU42bGlINGVJaFpJX2JWLUtURGN1VjdnbkZBcGxEN1B3UGJTMHY0?oc=5"
   },
   {
-   "date": "2026-12-24T10:03+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Oswal Cables IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
-  },
-  {
    "date": "2026-12-24T10:02+05:30",
    "ids": [
     "hotelpolotowers"
@@ -1560,6 +1570,15 @@
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OcWh0Z0N4RnQxV3JJWElOWERzUUFYazV6LTZJQjhmbml2T041T2JaMGNtblY4aTE0bHNoTDNCS3BCbHhCR0JoNlhydTZNcXBPUzRtWUdjZjh5QU5OYmVlWmlMeTFKai1CSl9Jdkc1OVV6S3BMdkdmYw?oc=5"
   },
   {
+   "date": "2026-12-23T20:45+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [],
+   "title": "Atomberg’s B2B engineering arm raises Rs 82 crore from Mirae Asset, Jungle Ventures",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV3p2dU85UkRhbndQVzVxTFc3U3NxZFRxWlVCa0lLbGUwRVNSaFZXTnRIN1c3ZnVjc2ozRkhXRkVfR0w5Q1FZak1hLXFOWjl1THByal9nWGNfYXNDZTBKT3ZNMHV5VVpQSml5RWVQTy1nMlVRcHdoUzVPeXVGZlBFWjdNS1ZIcl9laDIxVDZZc09ub0MwMEZYY29Ca21BVkdvSFZDQWJ2RUZNeU94bUl0SmpOR1JTX0hOY0U5dEJpdnptd3FmRkpIa2JPX1U3OG1tWDJuNXNibDZEempWRGpVOHVWRdIB6AFBVV95cUxOZU9GbFVaWGd3OEdLbDgtSWpzel8wMzNYX2ZBYVpReUMxUkZibDRqWmFQYlpNQlh0enN1Y2ttNWgzdElnZHlVejlJRnY0LTMwOGtIUVNHa21LbV9OeWQ5OVlRRXhFT3dpamUxNjU2X0pDSVpBSFFxN1VOeUhVTnUzUDJkR0ozQTJSYjZnNHJzVmp1SUtnUnNFcUhOSUREVjE0a08yaDNFRS11bkxVSnIxdkdXVDFfaW40TS01Y3E0LWxNeFJ3ejBFcFk2bWF3UFdFMXp6QndZa1NUUnVnZXdLSmlzeUFrR0xZ?oc=5"
+  },
+  {
    "date": "2026-12-23T20:00+05:30",
    "ids": [
     "atombergtechnologies"
@@ -1783,30 +1802,6 @@
    ],
    "title": "Supreet Chemicals and Krishna Buildspace IPOs Day 2: Check subscription status and other key details about",
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPanZpVXhhRHJ3aVh2SkhaTjFBempKb3VmT3dfTTBkVnRNbENWZlJrNlg2bGFwMHNfV05uc1pVUFZvOFNkUnpaTVZyWmdTVEpYTWFXT2t5eHktZW5COUd4NWNaTXR3bTlsb2J3bC1HY2RKLU9pdWhjTlFJd1k3cGxQeXRQc0FaX3RuckVsQ3NhN3hxamFJem9HSG84MGZHU0ItNXM5Vzk0cTVwWE1HMW0yclpORzZrZEtaaHkybXY5anlqbHdaZDV1VHYxdG5WTWczc20yYTljbFVLS0FzdG02TnRLLXQyYXBEYmlXYUY2S0tVcExTM2JjcnBJT1JJRUVfVVBpU21kR2lqUWp3X25PeldfdzZSMUXSAZwCQVVfeXFMTk1OdTU2ZldrbnRaWWRuWFFLX0lXb2dqZzBmWS1FS1k5WlJYNlZZWjFLV3NfLWZUVHRXcUEzd3phbHdEVS1QV3RTSUVjRGpjaEE4NTUwNVBabTNaQXhWZDJRbmw2RVlpdGhjd2JiLUlGcGFCQ1FfZG9XMEdQd2pvZjViQWJROWFGZTZGeHk3UUl6Q0V2QTFHd2RMSGwtTklLcHM1cFEzWjRoMEx3Qm9JX2hSaEp4cGl3RXF0Z2gxVmMzbWhVUGJqTThLczlMRnVzdUVLVFF0Tk1nLTNpNHlOdl9wUEFWaEk5WFYwc0k5NmJLNEtzWmc0ek1rOE9Eemc5X2JqXzlQOS11WkIzVVpBZU9DYlFfX3Bja1lqUHA?oc=5"
-  },
-  {
-   "date": "2026-12-23T16:13+05:30",
-   "ids": [
-    "krishnabuildspace"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Krishna Buildspace IPO Subscription Status: Subscribed 0.94x",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qTklxNURJMUM3bmk1NTAzLXhBMmI0UzdMZlpTQ2dxdE5TSmsxRXA4c2NsdDE4aktDa09LclRsWUMwcWtlT0hyZ0pIaHA4RllnOW1CLTNkSm9IMHBuQS11M0drQ2V6aWpTMWlDM3NjREc?oc=5"
-  },
-  {
-   "date": "2026-12-23T15:54+05:30",
-   "ids": [
-    "lalbabaengineering"
-   ],
-   "kind": "news",
-   "source": "CNBC TV18",
-   "tags": [],
-   "title": "Lalbaba Engineering Ltd. Share Price Today - Lalbaba Engineering Ltd. Stock Price Live NSE/BSE",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT1M1YmF2dHR2b0EyZzJlMkNFdHpQUXFsQWVQdlFEOFZFLTNnUHZnM3VCLXQwRVEtMXUxZXhRRVplX2c1TS0yNHZXVkZ0RnpVY20tMi1HbjV6WUJSZ0Jadm1GRm5NTm8tRTczTWhieXhibDNiLW5KLVFFNW9odk5fZFFlaXZvbzZqY3c?oc=5"
   }
  ]
 }
