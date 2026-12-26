@@ -13,7 +13,7 @@
       "lastSeen": "2026-12-26",
       "list": "2026-12-28",
       "lot": 27,
-      "low": 512,
+      "low": 539,
       "name": "Anjali Labtech",
       "open": "2026-12-18",
       "overviewSource": "Search",
@@ -421,7 +421,7 @@
       "id": "krishnabuildspace",
       "lastSeen": "2026-12-26",
       "lot": 110,
-      "low": 129,
+      "low": 136,
       "name": "Krishna Buildspace",
       "open": "2026-12-22",
       "overviewSource": "Search",
@@ -691,7 +691,7 @@
       "id": "ndrinvittrust",
       "lastSeen": "2026-12-26",
       "lot": 103,
-      "low": 144,
+      "low": 145,
       "name": "NDR InvIT Trust",
       "open": "2026-12-18",
       "overviewSource": "Search",
@@ -784,7 +784,7 @@
       "id": "sagardefenceengineering",
       "lastSeen": "2026-12-26",
       "lot": 153,
-      "low": 93,
+      "low": 98,
       "name": "Sagar Defence Engineering",
       "open": "2026-12-22",
       "overviewSource": "Search",
@@ -909,7 +909,7 @@
       "id": "supreetchemicals",
       "lastSeen": "2026-12-26",
       "lot": 105,
-      "low": 134,
+      "low": 142,
       "name": "Supreet Chemicals",
       "open": "2026-12-22",
       "overviewSource": "Search",
@@ -1061,7 +1061,7 @@
       "id": "translinetechnologies",
       "lastSeen": "2026-12-26",
       "lot": 56,
-      "low": 252,
+      "low": 265,
       "name": "Transline Technologies",
       "open": "2026-12-28",
       "overviewSource": "Search",
@@ -1178,5 +1178,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-26T10:18:16+05:30"
+  "updatedAt": "2026-12-26T10:56:50+05:30"
 }
