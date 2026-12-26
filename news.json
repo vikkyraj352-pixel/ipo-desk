@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-26T17:15:23+05:30",
+ "fetchedAt": "2026-12-26T18:33:41+05:30",
  "items": [
   {
-   "date": "2026-12-26T17:03+05:30",
+   "date": "2026-12-26T17:20+05:30",
    "ids": [
     "oswalcables"
    ],
@@ -15,18 +15,7 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
   },
   {
-   "date": "2026-12-26T16:28+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5"
-  },
-  {
-   "date": "2026-12-26T14:14+05:30",
+   "date": "2026-12-26T17:17+05:30",
    "ids": [
     "shriramfoodindustry"
    ],
@@ -37,6 +26,28 @@
    ],
    "title": "Shriram Food Industry IPO Date, Review, Price, Allotment Details",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pTEtickxqRlZhdGgxb1pCZVFva2hoLTJHY0FKelNwYkU1R3lLcGp5dFd6LUF4ZzdGRUFVck5aZ2ZDSmhiVS1rejN1Q2FpYk52dENkQks4TkZqTFFfWmFFSDlGQzE?oc=5"
+  },
+  {
+   "date": "2026-12-26T16:38+05:30",
+   "ids": [
+    "anjalilabtech"
+   ],
+   "kind": "news",
+   "source": "NiftyTrader",
+   "tags": [],
+   "title": "Upcoming IPOs Next Week: ₹1,015 Crore in Mainboard Issues; Sagar Defence, Anjali LabTech Listings in Focus",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PTFhFQU9aeEhrNXpxMUwzblFLR1ZGanBIOC1LVHVwOUllc2ZfZHdIOWM0VGVkYS01bF81eEp1Z08zZW5yVVY2blZkYm5wSDNTbEJUc2NOY2E2NDlibzM5ZFY2elRaRU9fRmhveFM4ZUhiTnAtRXFMVnBxSQ?oc=5"
+  },
+  {
+   "date": "2026-12-26T16:28+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5"
   },
   {
    "date": "2026-12-26T14:10+05:30",
@@ -831,6 +842,17 @@
   {
    "date": "2026-12-24T15:08+05:30",
    "ids": [
+    "hotelpolotowers"
+   ],
+   "kind": "news",
+   "source": "ET Now",
+   "tags": [],
+   "title": "Hotel Polo Towers Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 24 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRzZQbUdsa01PZGxkZFh0V3U4c1I2QkxIS1cyRXFxTmVsVjE5MkxaU0xYWFVDeXVsLURkSEdqOEU5Nl9xMTRVQU1TaHJPNFROemJ3bndoVVd3dlY0Q1ZyM1dCU1Q0bUtwU1g5NWZmS0swYkxXYjRzM0NKa0JVVUQ3R3pvck82UQ?oc=5"
+  },
+  {
+   "date": "2026-12-24T15:08+05:30",
+   "ids": [
     "krishnabuildspace",
     "supreetchemicals"
    ],
@@ -1041,6 +1063,19 @@
    ],
    "title": "Carlsberg India IPO Date, Review, Price, Allotment Details",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5"
+  },
+  {
+   "date": "2026-12-24T13:30+05:30",
+   "ids": [
+    "applcontainers"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Appl Containers IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5"
   },
   {
    "date": "2026-12-24T13:30+05:30",
@@ -1646,6 +1681,17 @@
   {
    "date": "2026-12-24T10:16+05:30",
    "ids": [
+    "carlsbergindia"
+   ],
+   "kind": "news",
+   "source": "Kotak Neo",
+   "tags": [],
+   "title": "Carlsberg India Shares List at a Premium on Stock Exchanges After Strong Demand During Bidding Period",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOckdiR3VpWWIzV3kxTlp4T2pTMEZNT2NPSmtNZnlsMTBNVmZDakx6WnhfUVVReVVhN21RWjNnNkxGbmdxOWM3MDlCSGE2Sk9WSWRMNHgwNmNCVGhqSFZNdjZoSThxVVdoS1VSdGc3dFltUk11WTlDeTc5elR6V01HWHhoOXlQT0ZtZWRYQW1wZTJtSHhxSlJsQ1Z5Y0JnZTVGbGtsYXl1MUVKNU9OSVhsd3BKMzdWR19YQjBndHJKN1dPaklHVU41akdHcnNSM0h6Z29B?oc=5"
+  },
+  {
+   "date": "2026-12-24T10:16+05:30",
+   "ids": [
     "hotelpolotowers"
    ],
    "kind": "news",
@@ -1655,17 +1701,6 @@
    ],
    "title": "Hotel Polo Towers shares debut weakly, listing 10.5% below IPO price",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVFdvNUoyV3R2RG1Da3VLTWhILWlWNE5ORHdIamlYWFZDeU1TcHVueE5FUjRnVlhJUWFVSmhURkx3cVFNakFEUHVESjhZZWsyX3k4YkVUT3JfSjVLMzF5UkxWM21tOWMtRTlnRHpORl9QbnB0M1JtTTJ2VzVEc2o0cWU5SHA3NDZ1SzlRcTMzUjdvbG5oTGlZ?oc=5"
-  },
-  {
-   "date": "2026-12-24T10:16+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Kotak Neo",
-   "tags": [],
-   "title": "Carlsberg India Shares List at a Premium on Stock Exchanges After Strong Demand During Bidding Period",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOckdiR3VpWWIzV3kxTlp4T2pTMEZNT2NPSmtNZnlsMTBNVmZDakx6WnhfUVVReVVhN21RWjNnNkxGbmdxOWM3MDlCSGE2Sk9WSWRMNHgwNmNCVGhqSFZNdjZoSThxVVdoS1VSdGc3dFltUk11WTlDeTc5elR6V01HWHhoOXlQT0ZtZWRYQW1wZTJtSHhxSlJsQ1Z5Y0JnZTVGbGtsYXl1MUVKNU9OSVhsd3BKMzdWR19YQjBndHJKN1dPaklHVU41akdHcnNSM0h6Z29B?oc=5"
   },
   {
    "date": "2026-12-24T10:15+05:30",
@@ -1725,47 +1760,6 @@
    "tags": [],
    "title": "Carlsberg India shares debut at 20% premium, valued at ₹29,382 crore",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM0VES2xGSG15ZEI1ZWI1dVhLVkQ2ZVZOOEZaVjRZbUVrS3ZZN05LbDRyZEdScjZGdGs0YnpDdDZ6a1hxMUxXYmFORnV0a3dJaFk2SkZVWS0yb0NRcHRwNjN4MmVlaXFhT1pRbFlZeDBCbV96R3Ayalo5LTRTdXZjQXRsUTluMVJuU2RlWlNaWThjOXZGV1RMaEdCOVA5YVBMaV9PLUZZaXhCZ0l5czlNc0x30gG_AUFVX3lxTFBPZ3hGMW5UcHZhbkxqZWQtTjBNc0M3NHFWNnM1M2tEV3BKMlZoWWdaZlo2XzV1SjR0Mmd6bnNBZHN1dFBfVUh5SzBKMWgzbW5UZDhTWElmNGdfdmp2aUlodTQtWmRnck51MnY1UE5WdS1Ed19Sd0oydE15YlZVR2xTaFNub043MDhJZ09YZnpzNEZJZDlia3QwZHZnVTM5Umd1UzlyNDNTWkJWalRBOVkxSEtJWjM1cjktdXpXaDcw?oc=5"
-  },
-  {
-   "date": "2026-12-24T10:04+05:30",
-   "ids": [
-    "applcontainers",
-    "hotelpolotowers",
-    "ujinpharma"
-   ],
-   "kind": "news",
-   "source": "NDTV Profit",
-   "tags": [
-    "Listing"
-   ],
-   "title": "IPO Listing Today: Ujin Pharma, APPL Containers Gain, Hotel Polo Towers Falls On D-Street Debut",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdlg0TWEwZUl0ekJyOXJ5NEpvS2FqRXBZaTNzODZIc0ZZV1Z6OFEwZ3BIbEpxUXZfWWhrRXJaVk1QVXBRLUVsSlFDQU45UTlBd0RlOEJTUlc1SVJoR0Fwc0lfUEptUEF3RXFPeWVoQjBqM0drN3VSU0RuZE4zTUNCSVZhQlRHbkxjc2p5UW00N2NzV1ZnT244LXRHSW8yU1pZRXZZOThuS1hXMDBTRnM4Yk5OSkpCNlVJMUJSRkp2M0tqMkpuekEwNnVteW9oYzFOdHfSAdoBQVVfeXFMUE5NNlJaS08wdVc2NzNkYy1qS2lSVlRWZWNtQUZoemhiNEZJVThLRkx1NlBtS0xGSEFnSER4MTZpcTI0cjQyOERVZVF5djVlRjNzLV9qZUJjel9tS2RzUWhwblhUbDNfRWVqYzdMTzRhWkk0OHg1bDQ5OF90Z1NPbFA1TXg3a1hHVFlGWTJhSFVBN2wtMVFXX1RndW8xRktNSk1BSmVCTFN2bzZqY1BONlk2VTh1cmpOcE9vM0w3UkUzZ00yam9RWUxQOG04aXc4M3B2aWZuOVhmUmc?oc=5"
-  },
-  {
-   "date": "2026-12-24T10:04+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "Listing"
-   ],
-   "title": "Carlsberg shares clock strong 20% listing premium; how should investors trade?",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVldpMHlpMGowalE1Q1ctb29VeklhX0QyOXNCN01ndVJkcFRhWWVkUmVVR2tlR2JSVl8wTWh1cEJBQVJteENBd2pqVV9xZHdhVWRORVNjUHBlWTdDdTZlOElNdS1uUzhrTWU2azZvUVVpSXRkd1Q3Qkx2WnlTYU1IeHUybFRKXzFFTW5oTFRkLTcxLTQzMnI0U2QxdDhYemFRNzFfcDQ0c1VsdzJTd1BjbHhZbk5nTklKUUl2aHNkLTVGamFwdWtmT3Z3M3NKb2VER2lSeEoxeGhVQdIB3wFBVV95cUxNTV9oQlVlXzBNd2tSUWVqSzlscHR3NG5HdHk3R3cyQlhsZGl4Um0xNVZ3WUZYZkVtUVNUWlhfb195VmRpeXFxY3lpS3BqMFJBRHZnUkVkQVc5RDQzdTY4NG53REF2REFOWXgyajFXQjh4bjl5bmhkTGFCSThjdlpmeV96MF9tbmdUbE9MVWx2V0VJT0M5amFzVU1JazNHdWs0NS1pbWpsSDRuTGhIX1htTG9scnU0eURfSU42bGlINGVJaFpJX2JWLUtURGN1VjdnbkZBcGxEN1B3UGJTMHY0?oc=5"
-  },
-  {
-   "date": "2026-12-24T10:02+05:30",
-   "ids": [
-    "hotelpolotowers"
-   ],
-   "kind": "news",
-   "source": "CNBC TV18",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Hotel Polo Towers shares list at discount of over 10% after retail portion remains undersubscribed",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQS3ZFNHg0ZHhrYzJoYjJfamxjVW9DYW9YUEVaMmpOellTdGpNa2Ytb0JGSFRxcHA5QzFjdGhrdWFFWTlxN0FxVWZoNUt4UWhxeDJsdnZjOXJGQ21mNmlzN3pHLWp1S0VjR1hnRjc5VWpFanhWSldpbFdOM2RaNFpmNFdwUXNpRlo5OGlDcXhnTXZWNnNnWHkzbTYxSzZpTzRFMEtURFlNX0t0MUlIT3lpZ0dFRVJjTXVfXzE2MlVXMzVNcHQyQVgtN1ZtOE9nbjNIbFNZZzVSc1ZRTmk0akFhb3htZjFGZTNyU2xpOW5xUENld3NUdTdZeW53VnhUbHZBRXfSAYcCQVVfeXFMUE04NmFjdXdvYVM3LXhSZXlHYm4zNWJfUVlvTFAwSlRsQXZzcnN4SU1TYlF6NEVid0JKVVFzaFJVVDlPWWFMSHJtNm50VGx5WXVNemxLV0JiUmxTVGgyclIwNFg2N0ZGR1dncTVKMUFnNGdDd0JPVmVPLUExbjZIejE5a3oxaHhFZFJtZ0k5bW9TTG9PZnpvbHFmWmlLUzlBd25FQXJaRmlPdkFOc2NKV0w5SVV4eDd6TmdOUW5oMjNrdVZmdDlHcS1TMEo3V1Zwd0xQX3BaOU9HWk5pa201RUpZUXBwRzY4VEo4Szd5S0tvbFVKcFlTa1I1Yks0RlRtOWdoSG81NXc?oc=5"
   }
  ]
 }
