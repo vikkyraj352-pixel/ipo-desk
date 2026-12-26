@@ -776,9 +776,9 @@
       "close": "2026-12-24",
       "coreBusiness": "3 weeks ago - Sagar Defence Engineering is a series B company based in Pune (India), founded in 2015 by Nikunj Parashar and Mridul Babbar. Founded: 2015 Specialties: Unmanned Systems, Unmanned Surface Vehicles, Robotics, Drones, Unmanned Aerial Vehicles, UAV, USV, and UMSV Every milestone represents our commitment to advancing autonomous technology for…",
       "founded": "2015",
-      "gmp": 0.45,
+      "gmp": 0.25,
       "gmpSources": {
-        "IPOGyani": 0.45
+        "IPOGyani": 0.25
       },
       "high": 98,
       "id": "sagardefenceengineering",
@@ -1053,9 +1053,9 @@
       "close": "2026-12-30",
       "coreBusiness": "Transline Technologies, founded in 2001, delivers AI video surveillance, HRMS & security solutions to 500+ clients across India with 450+ professionals. Transline Technologies delivers AI-powered video surveillance, analytics & security solutions for retail, government, banking & other industries across India. Mr. Arun Gupta founded Transline in 2001 with a…",
       "founded": "2001",
-      "gmp": 16,
+      "gmp": 14.5,
       "gmpSources": {
-        "IPOGyani": 16
+        "IPOGyani": 14.5
       },
       "high": 265,
       "id": "translinetechnologies",
@@ -1178,5 +1178,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-26T15:09:58+05:30"
+  "updatedAt": "2026-12-26T15:43:39+05:30"
 }
