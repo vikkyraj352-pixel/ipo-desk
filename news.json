@@ -1,6 +1,30 @@
 {
- "fetchedAt": "2026-12-26T08:04:18+05:30",
+ "fetchedAt": "2026-12-26T09:33:48+05:30",
  "items": [
+  {
+   "date": "2026-12-26T09:25+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "ETLegalWorld",
+   "tags": [
+    "SEBI"
+   ],
+   "title": "Vertis Infrastructure Trust files draft papers with Sebi for public InvIT IPO",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSEF2VEctUWJwbDgzRm1qRFRoQmdmSktfRlBRdXBvR0xyX0RFMTBHcWJtdGpYRHB6UTlMUG51WVoyUFV2c0pkeHBtYnlacUR5UHF1UEFiSGx6MzlSWXdHR2tKSmFKcDNVSkhXaDlDSzdyaUlvYTR6ck5jcHl4dURYTTRzaTlXQzFwNGlNSU5fOXRCVXVLLWRjZEZHeVNOTXRwcXFzd2x1bU1ObkZVeDdmUlA1RURvUTRkMDNuVUVrY2dBSm9RNUZkNkEtNmUyd2tVT1E4cU0tc2ZST1IxNDE40gHkAUFVX3lxTE9IeUVxREJPQU1ZZ1JHbzk1eWFDT1dGVFZkeS1lNHNhR1FnaXR5N2NYN1FjMjlBSVF5cWQ0TnY0NXFsS2JCRERjbG1hSUVabTlLTEhRbVRfcHpRMmxDMGszaGtaUWdLa0puRVdaTFQ3VzM0WDNkX2M1S0NvMk1HYTBRUkZEcmFjeUlsU21ocDJKUkxIWWh3TGh1YV94LVRYaUFhVXNaYXpxYWtwQTZLT0RadExXeTdkNG9iR2ZqR2t1NWFOc1hBS3E5aWhsSTZIaTVzb3NOSG00VElWc1FqbFNiYzNzRg?oc=5"
+  },
+  {
+   "date": "2026-12-26T08:01+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Oswal Cables IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
+  },
   {
    "date": "2026-12-26T07:39+05:30",
    "ids": [
@@ -24,17 +48,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5"
   },
   {
-   "date": "2026-12-25T23:16+05:30",
-   "ids": [
-    "oswalcables"
-   ],
+   "date": "2026-12-26T00:06+05:30",
+   "ids": [],
    "kind": "news",
-   "source": "IPO Watch",
+   "source": "https://www.fintechbiznews.com/",
    "tags": [
-    "Allotment"
+    "SEBI",
+    "DRHP/RHP"
    ],
-   "title": "Oswal Cables IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
+   "title": "Pragyawan Technologies Files DRHP With SEBI",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTERMWWFXLThWX0hMZ3RkbHVXZ3QxQk1qOWFlUk9DVWlud254X0pTQUN4LWt5cGhfWVV6eXg1QWNOSnl6T2wzYlpydm1PS0xTV2RUSEVHQmxkYzhmZEVjSFF5OXB3cGJJRHV4MHotZ0pmaHNXZG9pTmlhMU04U0tvQldwakdTbERxNlNNTDg4WkxaVC03Y0FZekZB?oc=5"
   },
   {
    "date": "2026-12-25T23:08+05:30",
@@ -48,6 +71,15 @@
    ],
    "title": "Shriram Food Industry IPO Date, Review, Price, Allotment Details",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pTEtickxqRlZhdGgxb1pCZVFva2hoLTJHY0FKelNwYkU1R3lLcGp5dFd6LUF4ZzdGRUFVck5aZ2ZDSmhiVS1rejN1Q2FpYk52dENkQks4TkZqTFFfWmFFSDlGQzE?oc=5"
+  },
+  {
+   "date": "2026-12-25T21:40+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "BW Businessworld",
+   "tags": [],
+   "title": "₹16 to ₹97 In Three Months: Sagar Defence Pre-IPO Rally",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUVhvQU5lU0draFBoUXI3NXBCSXZLMjBSU3pmT3ZWOWRJQmU1aVpKY2pTVjBvQ1VXc25NcTJKM0sxbDc3TUY3YW9YZU9RRExyVEhvZERPWU9JZzIxNmlvYmlPcHlFYld0T1ZEanlVOTFDcGtWMm10UGdtd3lWY3ZtNjZPZ3hXUXpHd1N6LW5XWnIwa1BkLUZvUnV3NWI?oc=5"
   },
   {
    "date": "2026-12-25T21:27+05:30",
@@ -272,15 +304,6 @@
    "tags": [],
    "title": "Oswal Cables raises Rs 130.5 crore from Carnelian, Bandhan MF, Aditya Birla Sun Life AMC ahead of IPO",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZVZDbVkycTVOWHNqTU9EQTMwLWFXRFI1X0RQRTBHNjJTT2ZKV3JuWXlYM0ZlamRuelJFc3ZUSm1kUC1VSHFGcTVxdHJtR0F2QnJTSWdBbW1QY1ZDZ0FkY2V4M2dYVlowOFh3TDJrMGM5WHdiVzNrVS1Pa1E0ZWZkcnFfUXE4NnJZakVxbWxqQUNfOGxTSGs3UVh2bzBBc2tVbExmOG5LejlhcTlHSkI3QjEzYXlJNWZPTHVwdl9FTkl0a21HT010UzRTenRBSFNLaFFxSTFkc1RxblVTSVo4YzJYV0JRQXZIdkRsYnlTV09Ud9IB9wFBVV95cUxPdUJGMVd0M1hPT2ZjYzJEdVJzT1pFRVNQWUVMTm5NcTU3bHd6MTdiLU9oa2VpczJSVGlmdXI1b2xOYzJWN0hWX19jVVpqbnF6bmdOR3VLRjJmekFVdm1USUxQUi1ianJiUzJaVVBUNmFnb0h2QlBmY0g5b0JrZ0xTVE4xUi1oVnRHUXJSUVFzUEt6c29WUS0zRDlLc1ZNSGh6QllXblpVMHJ6TTBqSFF5cHhuQzkxUkdpbnFnRlViOWwxM3liV2hsTXIyd2RtSXRPbmNZcWpxeWEyRm1LcTVwa3lEbXhScFZ0UzlHZ1BJZTV2Q3M4VUE4?oc=5"
-  },
-  {
-   "date": "2026-12-24T22:37+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "BW Businessworld",
-   "tags": [],
-   "title": "₹16 to ₹97 In Three Months: Sagar Defence Pre-IPO Rally",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUVhvQU5lU0draFBoUXI3NXBCSXZLMjBSU3pmT3ZWOWRJQmU1aVpKY2pTVjBvQ1VXc25NcTJKM0sxbDc3TUY3YW9YZU9RRExyVEhvZERPWU9JZzIxNmlvYmlPcHlFYld0T1ZEanlVOTFDcGtWMm10UGdtd3lWY3ZtNjZPZ3hXUXpHd1N6LW5XWnIwa1BkLUZvUnV3NWI?oc=5"
   },
   {
    "date": "2026-12-24T21:31+05:30",
@@ -538,6 +561,15 @@
    "tags": [],
    "title": "APPL Containers shares list 19% higher after ₹307 crore IPO",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVkR6ejlKOEgyaW9DX0dtc1pFMkd4dEkzRGN0MHUzcEluQnhoYUtZUzc0b2xfMDN3YS1aLWM2WEhGNUY2dElIaE4tUkszLVkyVERXeGR4aDZUb184ZkdlR2VDelF4RlFvZ1ltMXVIamdxcXdiemo1Ym1pOXhjV0tHVkZqUWtrMTJ3c2dnQnltMWJ5YUxYNDE3Q3g0X2lqS0NGRExBdUN5emRYSFk?oc=5"
+  },
+  {
+   "date": "2026-12-24T16:29+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Livemint",
+   "tags": [],
+   "title": "Sagar Defence IPO managers: A case of running with the hare and hunting with hounds?",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUljUFprdC0ycE8wWXgzSGIzUHZSWWowQnVVLW5PV19oeXlPNWRYMWpZeFZTUUlDZ095Rm85RWU1OGhjS0xDcndlem5GSUdPbmI4Y1ZrUFAwbV9xeFplOUFYNEk3ZXk3QW5SSzh4YkdXLVB0OF9NQWtTMWdlZzh6VE54dFB4RUlDaEZNeFdaOFI0WExBeWhFWGtYSS1XVzl0RGFiYWN5R0lZdlpiSHhCM0NnMDJsUThDTE1SRlZIMNIBxAFBVV95cUxORW82ckZXZ3RwdTBLMFZCNkJiZnA4aGpzMXpHVDM5MVJtNVRrSFp6bFE3UTZFQ3dkckFMOVlrMGh6V0cxR21DbFNtLWE3Y05EUlVCellQR0FKUHBGcWdZdHh0WnVfQ3dkbWZINEt2cm9vVy1VN2RSa01TWG9JRDg2VEcySGI4czhaN1MwWHQwU0h3Y0U0R3FDSnlrWmlpbnJoa0xHZ1lKT08ydHBuOFRqYTBWelFUbW9QZ1VqMjVVa3RCR1Ru?oc=5"
   },
   {
    "date": "2026-12-24T16:25+05:30",
@@ -1748,45 +1780,6 @@
    ],
    "title": "IPO Listing Today: Carlsberg India, Hotel Polo Towers, Ujin Pharma and APPL Containers Set For D-Street Debut",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMjBYaFlYNHVnTjBDMlUtUHgxeGsxdmZXRG5EYmRXTTVmaFZOZllPUmpxU0JPWVdfNHZlQkM5OXNMRmlMVHJyTXZ1M1lFTk4wclV4aC1oamg5Q0ZhSGJOSXdVdGVpdUpSaWxzN3RMdFFEVWd4d1JHcHdrVHljdzRCZUZuMi1oQWRfSURYdHNoMmZlUTI5WmR2SUFUaGN3eEg0d2JKVTE0TlAxQVkzeS1qT25rS2tTU3ZLQjYzb1kyTklpM0xNMjZYZUIwOTdxenAyLV9ZSk8yeVN1TEh3V0ZiTkJEN0zSAewBQVVfeXFMTXlUM3JKTkVmTUhJYlptWk5DWVdQTHlteEVkZXR5ZjhlZGJKMGRtV1IwWUh5a3BCMUVBWk83Z1lCM241RGRvQzloTGRGS3d6S3lfMWNYaTFCemVUa2t6TWNIQVBWWkxtRVFpLUtkM2gxd2p5cDJYQzZUS3o5OEp5cER3Uk1uU2lFZWJuQ2hnNzZNbWROQy0wTVZ1VlJhZ0FneDN6ZVc0cndNczFTbzFvQnFObVN2c0Y0Sjh5SS1xaWJUTUhhMFduNjFld2pCTFFVMEdDbUMweXFnY0d0Q3FOa0l3VW9vLXd1dW11WlI?oc=5"
-  },
-  {
-   "date": "2026-12-24T08:13+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "NewsBytes",
-   "tags": [
-    "Subscription",
-    "Listing"
-   ],
-   "title": "APLL Containers lists today after ₹306.7 crore oversubscribed IPO",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM3RocmppQzdVTUx6SXJXTkdTVVVwN3FfX1duX0tNLUtWNHNhS0UyWVg2aTAtVkxyVmFqbUlTRnZZX29vekNRYkN4eUp0SzlUMlVuMWc2eWp6VEduc3o1YW4tdWg1SG1XV2RHVEtsZHNVOHRyUERfSXNuOE8yU0J2V3dncGF6NnZpa2phUVUzZkdwZlBwdkpqdmx1ek9qWEo3NVNxaWtteU1HLURxY2tVWTQycw?oc=5"
-  },
-  {
-   "date": "2026-12-24T08:05+05:30",
-   "ids": [
-    "carlsbergindia"
-   ],
-   "kind": "news",
-   "source": "Business Today",
-   "tags": [
-    "Listing"
-   ],
-   "title": "Carlsberg India IPO listing today: Share price targets by five brokerages",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUzF0WVE3MllrbjV6N1Y4NHVBbUUzZXNGbXp0MEVyWmQ3OXNkeHQtTVFaVDBJOWpIcUNQSXkzeVZTMzlOOHhTZ0pYY1pXa3FzZnZtaVlCaFZCQWFLV0VWLXJPQmJMSGtOcVQ2YVNnUVlhekNnb2ZrT1BodlR6VmptT0VvWThsbDdKcC1lOVpjQmxoN2kxMGVQNVdoMjc1amUwQ1prZExkT216SVRLWmUtaXotLW5vVXpFWUR1OTdyMUxlY1ZBYjhpSmRNQ0JSYUxZb3JLd0tLSUFyaEIxOEJrRzI5b9IB6AFBVV95cUxPUWxGLXlEc3c4UVhod1QxRjVqVTh5OXlwUnk0R3c1Z2tWNVg3Q1UzdkR5NEhkMm9WOXR2UUJmSVQyMXNjc3lEc1QwUUoybTZDU1ZMRlA3Mk5zdmFqZFByN0JqM3M2NG1IWUFPSDZub25YSUtoUmZQQ2h1TVA0dU5FMjJ6T1g1RVdkdXE4RE0tVTN0eUV2eDVza3VqSWg4OHI3NnFGVXJxeTB0cmpmNVAxdF84Vlo5Y3l4bjhNSER3RkROUFk1aDJFc1hpWEZQV3p3MW9nNFpYWE9UeDlIdENlanJxcHdzRUpE?oc=5"
-  },
-  {
-   "date": "2026-12-24T07:53+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [
-    "Subscription",
-    "Listing"
-   ],
-   "title": "APPL Containers IPO listing today: Shares to make stock market debut after 8.5x subscription",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcmxBWkJFQVJnb2xnWnQtTmZwVG85dkNyYk9zc2RFZEl0M3FndXhINWU1azhPdmpBMXVvRFlKMkFfLUI0MGlsa05BUGs5Z1FRMkV1Yml4ckdWbW40RjlqVjVzczJkWDRGM3FTUGNsZEd5NFhsSTdwM2V2THhXQUllbnlBZ3RlbFg5bFBfZlpZM2NKNTBYdGhEaF9JTjNxNmF5WjBseHY2N2VUbjlQOC1UYmM3OGxiQ0VfMmlNMENLdjVEZ2cybF9EVzdrblp5TVVIZUh0Y2V3bTcxbXJGcjdyOXFCb2dBZmVmUTlNS0NTWkpsNzdCcWtIZ9IB_gFBVV95cUxPdTNOME5Hb1J0TXY3dk9LU0oxa2hFeHA3Vi1PNllxeUYxVTBBUS1uY01BNXRISGhFQzNBMVRmR3lZMEFteDJmUFlkdkwtNWFXMnUyNU1hMEpoUS1jY1kxWXItQ252Rm1Lc0ZFV1FpTUFiZjJuRDZKMjJEaWktZW01RkZDMTVRMXc5QkFZZFA0RmxoYjZhbVZ1bkczYjUwTm5uVndSR291eW9ycjZJX08yS09OVnJINkY0d1NEQ3dqRTV1a0J5Y1M0akFPaXI5QVNsUi1vQ3JoaF8ycF9STnNNem5HdmVZS3NBUkJsSVpaYUttdUNIcmhjUkh3NHl2UQ?oc=5"
   }
  ]
 }
