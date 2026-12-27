@@ -140,7 +140,7 @@
     {
       "allot": "2026-12-08",
       "close": "2026-12-07",
-      "cmp": 1107.0,
+      "cmp": 1107,
       "cmpAt": "2026-12-24",
       "coreBusiness": "Meet Encube Ethicals founder Mehul Shah and go through his inspiring journey as he revolutionized dermatology and skincare. Coined by our Founder, Mehul Shah, PACO is at the heart of our organization, a cultural flag, and a constant guiding philosophy. 2 weeks ago - Core Business Model: Founded in 1998, Encube Ethicals operates across three primary…",
       "founded": "1998",
@@ -481,7 +481,7 @@
     {
       "allot": "2026-12-04",
       "close": "2026-12-03",
-      "cmp": 148.0,
+      "cmp": 148,
       "cmpAt": "2026-12-24",
       "coreBusiness": "Over 35 years of experience delivering high-quality products to leading tyre companies. 35+ · Total combined covered area of Matangi Group's manufacturing plants across locations. 190K MGI is one of the oldest Butyl rubber inner tube manufacturing companies in India established in 1997 with its plant at Malanpur near Gwalior (M.P.). 3 weeks ago - The…",
       "founded": "1997",
@@ -1031,7 +1031,7 @@
     {
       "allot": "2026-12-09",
       "close": "2026-12-08",
-      "cmp": 147.0,
+      "cmp": 147,
       "cmpAt": "2026-12-24",
       "coreBusiness": "Oct 17, 2026 · Explore the financials, shareholding structure, board members, legal insights, employee data, and much more in the complete profile of TRAVELSTACK TECH LIMITED. 4 days ago · Travelstack Tech Limited is an Indian travel technology company operating TravelPlus, a corporate travel management platform focused primarily on hotel bookings for…",
       "founded": "2009",
@@ -1051,7 +1051,7 @@
       "open": "2026-12-04",
       "overviewSource": "Search",
       "perf": {
-        "w1": -16.0
+        "w1": -16
       },
       "priceSource": "Yahoo Finance (TRAVELPLUS.NS)",
       "size": 662.65,
@@ -1138,5 +1138,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-27T08:05:57+05:30"
+  "updatedAt": "2026-12-27T08:53:41+05:30"
 }
