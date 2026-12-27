@@ -1,19 +1,8 @@
 {
- "fetchedAt": "2026-12-27T12:59:14+05:30",
+ "fetchedAt": "2026-12-27T14:26:03+05:30",
  "items": [
   {
-   "date": "2026-12-27T12:02+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "Kotak Neo",
-   "tags": [
-    "Announcement"
-   ],
-   "title": "Three IPOs Worth ₹1,015 Crore to Open on 28 December as 2026 Primary Market Enters Its Final Week",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSGJQOU5HOEJXRl92Z3NvUWJ5T0VkcWFPeXBXT0RpdEZCNk1NZ2N6Q2lmd3NONHdvZ0Flb1NDd0xfZVZ4WHF2SDNRRksyYkdFV0xMY2FCYVpPaUtsUnZ2T0RGc091R0VVZWYwcFBNOGotbUhBem1ydVNQdjg5c29JTDJOaU1lZzhVaVBtaGExbFk0SHB5MXlCSGZtZWEtZy1GLXBnMFhKLUtiekZFRGhYMnFSd1V5dnFPaFRfYTZKRVIxSzRfbHY0ZDdMOUdyMUk?oc=5"
-  },
-  {
-   "date": "2026-12-27T10:58+05:30",
+   "date": "2026-12-27T13:58+05:30",
    "ids": [
     "oswalcables"
    ],
@@ -26,7 +15,20 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
   },
   {
-   "date": "2026-12-27T10:45+05:30",
+   "date": "2026-12-27T13:50+05:30",
+   "ids": [
+    "translinetechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Transline Technologies IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5"
+  },
+  {
+   "date": "2026-12-27T13:48+05:30",
    "ids": [],
    "kind": "news",
    "source": "IPO Watch",
@@ -35,6 +37,32 @@
    ],
    "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5"
+  },
+  {
+   "date": "2026-12-27T12:05+05:30",
+   "ids": [
+    "oswalcables",
+    "translinetechnologies"
+   ],
+   "kind": "news",
+   "source": "ET Now",
+   "tags": [
+    "Subscription",
+    "Announcement"
+   ],
+   "title": "Upcoming IPOs this week, Dec 28: Transline Technologies, Shriram Food Industries, Oswal Cables to open for subscription; check price bands, issue sizes and key details",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQM0dVZDdTRV96VjRabjE3T0hwMk4yei1MdGk5TDJCeVJYY3dQeldGbHcxSGI1cmljalgzdmJGUVlUUWFjWktlVTBlMnJibVVOWFRyV1VvVnRuWHpzQzZrNldNa2xELTlNTXhjLWtRSUJvQlRfaDNDczdqZnVtd3Qwb21vRjNvV2F0c2JPU0dvckxJLXdpaThWUE9DM1FISG9Gd21xazJONEpTdG9LaXJnTHhHbXhEaFR6MkRGNjRNa2VsMnkzSl9pQ201YldjUS16a2VoblF2X1U5Q0poT1YtZGE3U1NOM0xoc2FaWXdQYzJvdE42emdjZjVGV28xZXdld1VGRGpqQS1lZ0pNbUd1S090d3RsRmo0WUtCU1l2X1hsQ0cybV9hMGY0LWNKZWpyVG9zdTJB0gG7AkFVX3lxTE1NcUxHSE95QldGbFpIbE85RzlhcmVTZHpDdy04ZGFvQzAzcUdlTzFWX2ZpUlhQaHNlYVZJaWlMakRaVmluNWdWR28xM1Z1NmVjTVE2VDNweENtVk5ySWlVTXluWkRCa0YxWVdWU0tBX19hSEdwZnBrNVRmdWd3eGRvMzM1N3RnMTVaYjNGTmpXSU9jZFhrLWNnOTNFTmVDdDJrM083eDJHRU9NZnRJemExUVVHUXhENkxJR3ZRM3ZIejV1RER2YzR6NVFRVXZBMllfVENNZWZVNDA2T25pYWl3MDVUbjc4Rk9VVVpjTTVxdVRlSzJNa1ktcGdDdHA2bXQxZGVSeENIcHAydWc5aWJzdVZFSkVZU0dqTmhJbHZTbXdIVEhLQ09lbU9qU0lvNnp6bUtaWHloUVZlbw?oc=5"
+  },
+  {
+   "date": "2026-12-27T12:02+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Kotak Neo",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Three IPOs Worth ₹1,015 Crore to Open on 28 December as 2026 Primary Market Enters Its Final Week",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSGJQOU5HOEJXRl92Z3NvUWJ5T0VkcWFPeXBXT0RpdEZCNk1NZ2N6Q2lmd3NONHdvZ0Flb1NDd0xfZVZ4WHF2SDNRRksyYkdFV0xMY2FCYVpPaUtsUnZ2T0RGc091R0VVZWYwcFBNOGotbUhBem1ydVNQdjg5c29JTDJOaU1lZzhVaVBtaGExbFk0SHB5MXlCSGZtZWEtZy1GLXBnMFhKLUtiekZFRGhYMnFSd1V5dnFPaFRfYTZKRVIxSzRfbHY0ZDdMOUdyMUk?oc=5"
   },
   {
    "date": "2026-12-27T10:30+05:30",
@@ -1730,30 +1758,6 @@
    ],
    "title": "Krishna Buildspace IPO Day 3: 1.23x Booked, GMP At Rs 10",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pMURQbDVWcElubUxqN2FtWXdoSXR3NXhubk9RancxOTNjZ0hoY2xnV3U1MjJOb1JaZFVyLUJkM2hYbm5DUFViczlfdUVZZHdoWVRPT3hzSEhGODN4MFJIZ1NZbmV0NnBCaXNhZjlwNnY4Vl9aYzREcEE0aWM?oc=5"
-  },
-  {
-   "date": "2026-12-24T10:29+05:30",
-   "ids": [
-    "applcontainers"
-   ],
-   "kind": "news",
-   "source": "Kotak Neo",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "APPL Containers’ Shares List at Over 5% Premium to the Issue Price After 8.55x Subscription During Bidding",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV0N1ODFLdWF5XzFMRUVZbGdITTVjT29OelFMdmhFV2dKdVVvaW9Ga3JIMmFJaS1iLXVmTUdTQVlzWnpPdXBpZzdtcUVJWDdJa3VpY013QVZzUmNReXQwSGNzTXY1a0pwZnZ2VGRJbTF0NzA1RUtmNWRiZTk5ZEdaY3NGWDhrWDVBeFI0RjlybUNZQzBiTjdnc05ob0lZQWtWdm1CWkFpRVctUk02MXRMZzhGcDIzUmZlbk9XMmJCa3k0SnJhQklsSUxTUWZUYm1Ed2lsQ1lfVDRzQ2Q3RTRqNExXWQ?oc=5"
-  },
-  {
-   "date": "2026-12-24T10:29+05:30",
-   "ids": [
-    "shriramfoodindustry"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [],
-   "title": "Shriram Food Industry IPO Review by Dilip Davda",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mX1VMR2NiSnlpMTdNcmZBZ0FLa0VVSzJmZmV2WVlTZFRtSjZEbmdubmtXMkpPV0FHZ0N4ZktJd1hEdFU4dGRDc005bm9NMlc1X2EzaU80Ym9hODN2dTNzNVBUOXVqZUg0RFluVkNaaUxMOE9MeGhR?oc=5"
   }
  ]
 }
