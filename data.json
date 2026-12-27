@@ -4,9 +4,9 @@
       "allot": "2026-12-23",
       "close": "2026-12-22",
       "coreBusiness": "4 days ago - In addition to gemstone and jewelry production, Anjali Labtech manufactures specialized diamond wafers used in semiconductors… 1 day ago - Anjali LabTech designs and manufactures microwave plasma chemical vapour deposition machines and sells them to diamond growers… 1 day ago - Anjali Labtech Limited is one of India's leading vertically…",
-      "gmp": 264.5,
+      "gmp": 263,
       "gmpSources": {
-        "IPOGyani": 264.5
+        "IPOGyani": 263
       },
       "high": 539,
       "id": "anjalilabtech",
@@ -736,9 +736,9 @@
       "close": "2026-12-24",
       "coreBusiness": "3 weeks ago - Sagar Defence Engineering is a series B company based in Pune (India), founded in 2015 by Nikunj Parashar and Mridul Babbar. Founded: 2015 Specialties: Unmanned Systems, Unmanned Surface Vehicles, Robotics, Drones, Unmanned Aerial Vehicles, UAV, USV, and UMSV Every milestone represents our commitment to advancing autonomous technology for…",
       "founded": "2015",
-      "gmp": 0.25,
+      "gmp": 0,
       "gmpSources": {
-        "IPOGyani": 0.25
+        "IPOGyani": 0
       },
       "high": 98,
       "id": "sagardefenceengineering",
@@ -1013,9 +1013,9 @@
       "close": "2026-12-30",
       "coreBusiness": "Transline Technologies, founded in 2001, delivers AI video surveillance, HRMS & security solutions to 500+ clients across India with 450+ professionals. Transline Technologies delivers AI-powered video surveillance, analytics & security solutions for retail, government, banking & other industries across India. Mr. Arun Gupta founded Transline in 2001 with a…",
       "founded": "2001",
-      "gmp": 14.5,
+      "gmp": 14.25,
       "gmpSources": {
-        "IPOGyani": 14.5
+        "IPOGyani": 14.25
       },
       "high": 265,
       "id": "translinetechnologies",
@@ -1138,5 +1138,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-27T11:15:01+05:30"
+  "updatedAt": "2026-12-27T11:51:24+05:30"
 }
