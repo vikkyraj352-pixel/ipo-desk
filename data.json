@@ -10,8 +10,8 @@
       "low": 0,
       "name": "Altius Telecom Infrastructure Trust InvIT",
       "overviewSource": "Search",
-      "url": "https://ipowatch.in/altius-telecom-infrastructure-trust-invit-ipo-details/",
-      "size": 500.0
+      "size": 500,
+      "url": "https://ipowatch.in/altius-telecom-infrastructure-trust-invit-ipo-details/"
     },
     {
       "allot": "2026-12-23",
@@ -31,6 +31,7 @@
       "listPrice": 807.4,
       "listingGain": 268.4,
       "listingGainPct": 49.8,
+      "listingPrice": 807.4,
       "lot": 27,
       "low": 512,
       "name": "Anjali Labtech",
@@ -144,8 +145,8 @@
       "low": 0,
       "name": "Battery Smart",
       "overviewSource": "Search",
-      "url": "https://ipowatch.in/battery-smart-ipo-details/",
-      "size": 1650.0
+      "size": 1650,
+      "url": "https://ipowatch.in/battery-smart-ipo-details/"
     },
     {
       "allot": "2026-12-22",
@@ -738,7 +739,7 @@
         "bnii": 0.37,
         "nii": 0.5,
         "qib": 0.04,
-        "retail": 0.54,
+        "retail": 0.55,
         "shareholder": 0.5,
         "snii": 0.5
       },
@@ -802,14 +803,14 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 150.43,
-      "sub": 2.69,
+      "sub": 2.71,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 11.15,
-        "employee": 1.21,
+        "employee": 1.22,
         "nii": 1.04,
         "qib": 15.27,
-        "retail": 0.43,
+        "retail": 0.44,
         "shareholder": 1.04,
         "snii": 1.04
       },
@@ -1061,7 +1062,7 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 429.07,
-      "sub": 1.55,
+      "sub": 1.56,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 6.92,
@@ -1183,5 +1184,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-28T17:02:35+05:30"
+  "updatedAt": "2026-12-28T17:54:29+05:30"
 }
