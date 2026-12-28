@@ -125,8 +125,8 @@
     "open": "2026-11-18",
     "overviewSource": "Search",
     "perf": {
-      "w1": -7.63,
-      "m1": -25.51
+      "m1": -25.51,
+      "w1": -7.63
     },
     "priceSource": "Yahoo Finance (CRYSTALCP.BO)",
     "size": 455.49,
@@ -146,7 +146,7 @@
   "encubeethicals": {
     "allot": "2026-12-08",
     "close": "2026-12-07",
-    "cmp": 1096.0,
+    "cmp": 1096,
     "cmpAt": "2026-12-28",
     "coreBusiness": "Meet Encube Ethicals founder Mehul Shah and go through his inspiring journey as he revolutionized dermatology and skincare. Coined by our Founder, Mehul Shah, PACO is at the heart of our organization, a cultural flag, and a constant guiding philosophy. 2 weeks ago - Core Business Model: Founded in 1998, Encube Ethicals operates across three primary…",
     "founded": "1998",
@@ -402,8 +402,8 @@
     "open": "2026-11-19",
     "overviewSource": "Search",
     "perf": {
-      "w1": -0.59,
-      "m1": -4.67
+      "m1": -4.67,
+      "w1": -0.59
     },
     "priceSource": "Yahoo Finance (MAHACOAL.BO)",
     "size": 8981.12,

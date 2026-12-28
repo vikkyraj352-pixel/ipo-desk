@@ -1357,6 +1357,13 @@
     {
      "IPOGyani": 1
     }
+   ],
+   [
+    "2026-12-28T17:02+05:30",
+    0.5,
+    {
+     "IPOGyani": 0.5
+    }
    ]
   ],
   "shriramfoodindustry": [
@@ -4453,6 +4460,18 @@
      "shareholder": 0.46,
      "snii": 0.48
     }
+   ],
+   [
+    "2026-12-28T17:02+05:30",
+    0.33,
+    {
+     "bnii": 0.37,
+     "nii": 0.5,
+     "qib": 0.04,
+     "retail": 0.54,
+     "shareholder": 0.5,
+     "snii": 0.5
+    }
    ]
   ],
   "sagardefenceengineering": [
@@ -4885,6 +4904,19 @@
      "retail": 0.41,
      "shareholder": 0.95,
      "snii": 0.96
+    }
+   ],
+   [
+    "2026-12-28T17:02+05:30",
+    2.69,
+    {
+     "bnii": 11.15,
+     "employee": 1.21,
+     "nii": 1.04,
+     "qib": 15.27,
+     "retail": 0.43,
+     "shareholder": 1.04,
+     "snii": 1.04
     }
    ]
   ],
@@ -6039,6 +6071,18 @@
      "shareholder": 0.99,
      "snii": 1
     }
+   ],
+   [
+    "2026-12-28T17:02+05:30",
+    1.55,
+    {
+     "bnii": 6.92,
+     "nii": 1.14,
+     "qib": 0.66,
+     "retail": 0.59,
+     "shareholder": 1.14,
+     "snii": 1.14
+    }
    ]
   ],
   "travelstacktech": [
@@ -6413,5 +6457,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-28T16:18:41+05:30"
+ "updatedAt": "2026-12-28T17:02:35+05:30"
 }
