@@ -1,6 +1,54 @@
 {
- "fetchedAt": "2026-12-28T20:46:49+05:30",
+ "fetchedAt": "2026-12-28T22:24:09+05:30",
  "items": [
+  {
+   "date": "2026-12-28T22:03+05:30",
+   "ids": [
+    "hotelpolotowers"
+   ],
+   "kind": "news",
+   "source": "BusinessLine",
+   "tags": [],
+   "title": "Hotel Polo Towers stock ends debut day 10% below IPO price",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVXRjZldpQkZLbmlXQTNPYnVaOFpqdEdfUmNnekhQUE1rU3VSbkE1V01jeDZkaEFDNHI0MVhfT2xfUmd6eG9FOWc1VU50SHdLTUV2emJ1NFJVUTMtcmlUTWRkSmVLcFJqZ1gtMFBEUFpreFdJMjBXZlJvTWxoZnZ1Uk9Kb2VESEk5RURfcGhrNnAxQUdYdFo3Vms2RnhWMmlZd25HWmE3S0xQcXVBZl9aTEZIVVl4UnBkYnAycTg4di14a1hXWUlsODJBMNIB0gFBVV95cUxPWVNMekdhem5McE5MUnItOUdSSk90MVlSdXJiVGJtT1ZydGlXVDg4UjdMaTFBYTlCNlFIM1JnaFR1ZFRJeUJBQ0JVYUdCWFhsUG5PTDdCNTRPZ0pEMkRpemVLTW1McEVsaW9LaGdXV0ZwU0JLdk9jVm1pT0dsR2xCUnQxclVFWmxyRmZ3V0NvR1UtanlJLXp2QmhQX0ljUU9SUk9meE9acmp3THA3Zm9Oc2tva1MweVRHVHRTbEszaXpXQktvLU1ldjdvSWJpZUEtM2c?oc=5"
+  },
+  {
+   "date": "2026-12-28T21:59+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Oswal Cables IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
+  },
+  {
+   "date": "2026-12-28T21:56+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "NewsDrum",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Shriram Food, Transline, Oswal Cables IPO Day 1 Subscription",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOEFhcTRkYjd4bTNTNlZCNkl5U0Q1c3BWODEyVHdBeEE2eThfZkxCbGtiTGVJQ3pIdjRqaFBDM08ydlg5T1RrQkstb0d4enN6WGFlVXpQWllkSEhNUjdWRVlucjBpc2pJVk1xYjZsazR5V2ljdWFWdGdsS2J0eHNIUzEyeHZ1WG1QU1NTcDZHZnhuX21jUnE4c3NzTldCd3E0SFVKc2FCOEhHbHZiWHZn0gGvAUFVX3lxTE84QWFxNGRiN3htM1M2VkI2SXlTRDVzcFY4MTJUd0F4QTZ5OF9mTEJsa2JMZUlDekh2NGpoUEMzTzJ2WDlPVGtCSy1vR3h6c3pYYWVVelBaWWRISE1SN1ZFWW5yMGlzaklWTXFiNmxrNHlXaWN1YVZ0Z2xLYnR4c0hTMTJ4dnVYbVBTU1NwNkdmeG5fbWNScThzc3NOV0J3cTRIVUpzYUI4SEdsdmJYdmc?oc=5"
+  },
+  {
+   "date": "2026-12-28T21:36+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [],
+   "title": "Oswal Cables IPO Analysis: Apply or Avoid?",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pYnJKeVFXSnphQkZLRHF6VEJTakdGdEhZYVI2NFZHZU94QlMyOFA2Rk8wSDdtQ0hlcG5tZlQtQTdLbnUwMlZHTkZONndzcG9ZMmxHNFZhaEQyY2lxOXNrRURn?oc=5"
+  },
   {
    "date": "2026-12-28T20:30+05:30",
    "ids": [
@@ -15,7 +63,7 @@
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOSWdHbVRrWTZLa01lTU45eUF1Vno4cUI1WncxSTBURGdrdEhuXy14UndNZjNFc3JhRG9BVm52NVdYNnl2QW9RYzFBRTB2YmRMQ3R4VVkwb3kzVkZ5VFYxUnFSZ2lIZktNNlRqa2M3Rjk3UUpjTGxPcVB6R054bVJtOW1YQnlja0xoejVFY1k2aHJyMUlTYTVHLWhBYzRNQkFCMzZoWU1udGJWZFVMTDl1VWV1R0ZKck51Y05VcXVkSFdyX1E0QnJmbldXb3dsUzFLbmhMeElrR0lua0txMkdCVkxobE5pVmIzM2psZ2JjNzNoQ0RqRVhmS1NsUlh1MGEyMGRkd01TNTV0dTdubzZrUlVTUkd6SHJ5czAwcVd5bkI?oc=5"
   },
   {
-   "date": "2026-12-28T19:43+05:30",
+   "date": "2026-12-28T18:15+05:30",
    "ids": [
     "oswalcables"
    ],
@@ -26,19 +74,6 @@
    ],
    "title": "Oswal Cables IPO Subscription Status: Day 1 Booked 0.42x",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yUEpxMkt3ZUhTTkxEbGNFNm96ZUllY18tREpGb2xIbG9VTWVuR05JeWlpVnRXTFI5Zmk4bWptRTBxMGU2NTNET1dpSkh1bWVlblFFM3hIOXpCOWtfS0tpeG8xc2E0MEE1aDZ2bl9ZNVB1OWc?oc=5"
-  },
-  {
-   "date": "2026-12-28T18:50+05:30",
-   "ids": [
-    "oswalcables"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Oswal Cables IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
   },
   {
    "date": "2026-12-28T18:14+05:30",
@@ -1752,17 +1787,6 @@
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkU5OUotVTRwWTA1UGRlZ1JoNjU2bmRvWXY2SmNFc3FZNkpQYXNfUjJjYnZfc3BzYm5nZzNFWVFoY3o1SGtvU0VIQWlGLWpBR0lONjFodUVEV2pSV3VQUW9hak9nQUVXZlJPdFh3cXREU1p4THZnajdiOU9FYmFYQTRsSUU5ZjdpaUlUNmFUUHd2dnViSXhCX1M3RnNRNThxQnhMRkpPVFItT1V0bHhZaTdsdFJmbHNkRFp5V0xnbjY3NVhuNExUdTZDdG5lZDFUZUNyLUZsQ1k5UHd3TE8tQl9GNk1OVkxUNXFTQmlTUUfSAfYBQVVfeXFMTU5NSlZFQzQxZVhuOGVjWUxxQmVncWo2UUtJRTlYekJDcDFSWGczWmdfQnJCN2F3el9PX2VGWW5MeVZrcmZWQ2tFZ1pxVF9GOTdqcks5NlB2VlB3ZjBlNy1EMl9YZXhZaHota2R4UVVNNDhKcEdHRkZ4dFNOdDAxMUp0b3JrSkJkTjhQbzJCdDVoSlh6NkZ3Qlk2ek54bFJienNPUFEyUjVLLXNpNHhQQ1ozTXN1cEFkemR4SFAwaGcxVUwtRE93SnNMLWlqdlJtVlNtOVFQR3c4dk5VOFNuOXIzX3N2bURJODZPU19OYW1QYzFOa3JR?oc=5"
   },
   {
-   "date": "2026-12-26T10:06+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Osia Hyper Retail IPO Subscription Status: Subscribed 1.12x",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YTUZNSi1VaVlOelZTYm9ySE81NnNLS01vZndwVnJTUmZxVE5nOUhRcUw0ZzZuYVgtMktVbDdKSjNvdkFEZFU5MHpSTGt3cm5tT0JSZkpuLVhXaDdoc3ZaQnk3NDRlMHJHS2IwM09tZw?oc=5"
-  },
-  {
    "date": "2026-12-26T09:25+05:30",
    "ids": [],
    "kind": "news",
@@ -1783,29 +1807,6 @@
    "tags": [],
    "title": "Nagpur-Based Rice Exporter Shriram Food Industry to Launch Rs 150 Crore IPO on December 28",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUp5dzVmNTNvNzBlSC1mWDZuOTgtU3dpU0JRZTQyNDNNcXlnTnZ2dE1YdWNYQVEwOGhxd2UtZV91S2MyTmpCazhDT0JaQVhLOHVqTDBVSGF2WGE0a1VnR3E1azJ4Njdya0xXUm1fUHRHM2VXdjBwMFRTSTcwaHVEN3hXQzJjbk9jOF9qTmMwTnFVeEdwWlFBZmhTeUJSVHRHUWFVSnhTUXpPVFFOZGZ6RlhhaWhhNVIzWUZ6THF2b0Z5Z1VJS0U1eVh1UnhSZUHSAdQBQVVfeXFMTkQ0Z3FaWk5Tem5hSXotcUQ1OG1tNW5zcGlTeC1IbkE4Z2RicXZHWkQxWGx4bXltcVhseWd3c1NoS2pyYlNPaUR1OHFPLWtESkFJRUNDQzJtVWUxZC1XRkU0RTB5MVFPRzMzNWRvWmRPN3hYQmZfSTk3NGdHRS05TFg2UElEejhJRE5vc1BwUDdwT2swZHFRYkNEOVVhQmE4YXgxQ2VMOEYtdjZkUW9SVjNDNndMaTk0QWlwanV1UHhVcHBUQzJLTC1vWFFtTk15eXRHSC0?oc=5"
-  },
-  {
-   "date": "2026-12-26T07:39+05:30",
-   "ids": [
-    "sillvertonindustries"
-   ],
-   "kind": "news",
-   "source": "Value Research",
-   "tags": [],
-   "title": "Sillverton Industries Ltd Share Price Today | Sillverton Live NSE/BSE",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjBLWGJMSnZndzE1YmdsdWlERW5ocjBiaUhCeGM4RlpndVhuVU9iUlJfSms1WEpJa0FjbTdGY3lpZXpQcURzLXNxenlOeUZkVDVBMWhrbVc1M3JENWFSdW9YbWJaTDl1RXZBLVRDbUN2cWMybG51RE9FMm95MXNmMHNR?oc=5"
-  },
-  {
-   "date": "2026-12-26T00:06+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "https://www.fintechbiznews.com/",
-   "tags": [
-    "SEBI",
-    "DRHP/RHP"
-   ],
-   "title": "Pragyawan Technologies Files DRHP With SEBI",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTERMWWFXLThWX0hMZ3RkbHVXZ3QxQk1qOWFlUk9DVWlud254X0pTQUN4LWt5cGhfWVV6eXg1QWNOSnl6T2wzYlpydm1PS0xTV2RUSEVHQmxkYzhmZEVjSFF5OXB3cGJJRHV4MHotZ0pmaHNXZG9pTmlhMU04U0tvQldwakdTbERxNlNNTDg4WkxaVC03Y0FZekZB?oc=5"
   }
  ]
 }
