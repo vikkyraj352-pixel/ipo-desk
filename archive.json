@@ -66,7 +66,7 @@
   "carlsbergindia": {
     "allot": "2026-12-22",
     "close": "2026-12-21",
-    "cmp": 512.75,
+    "cmp": 508.65,
     "cmpAt": "2026-12-28",
     "coreBusiness": "5 days ago - headquartered in Gurgaon, India is a foreign direct investment company formed to brew and market Carlsberg beer in India. 1 day ago - Its core business is brewing, marketing and distributing internationally recognised beer brands across India and across price tiers. 5 days ago - The company operates through a network of seven owned breweries…",
     "gmp": 101,
@@ -104,7 +104,7 @@
   "crystalcropprotection": {
     "allot": "2026-11-23",
     "close": "2026-11-20",
-    "cmp": 201.5,
+    "cmp": 201.0,
     "cmpAt": "2026-12-28",
     "coreBusiness": "Crystal Crop Protection Limited Established in 1994, we are a crop solutions company with agrochemicals and seeds at the core of our offerings. Our diversified portfolio includes (i) products for crop protection such as herbicides, fungicides, insecticides and natural crop solutions such as bio-stimulants, bio-protectants, plant growth regulators, liquid…",
     "founded": "1994",
@@ -126,7 +126,7 @@
     "overviewSource": "Search",
     "perf": {
       "w1": -7.63,
-      "m1": -25.92
+      "m1": -26.1
     },
     "priceSource": "Yahoo Finance (CRYSTALCP.BO)",
     "size": 455.49,
@@ -146,7 +146,7 @@
   "encubeethicals": {
     "allot": "2026-12-08",
     "close": "2026-12-07",
-    "cmp": 1090.85,
+    "cmp": 1082.4,
     "cmpAt": "2026-12-28",
     "coreBusiness": "Meet Encube Ethicals founder Mehul Shah and go through his inspiring journey as he revolutionized dermatology and skincare. Coined by our Founder, Mehul Shah, PACO is at the heart of our organization, a cultural flag, and a constant guiding philosophy. 2 weeks ago - Core Business Model: Founded in 1998, Encube Ethicals operates across three primary…",
     "founded": "1998",
@@ -157,16 +157,16 @@
     "id": "encubeethicals",
     "lastSeen": "2026-12-28",
     "list": "2026-12-10",
-    "listPrice": 1110.0,
-    "listingGain": 383,
-    "listingGainPct": 58.3,
+    "listPrice": 1110,
+    "listingGain": 453,
+    "listingGainPct": 68.95,
     "lot": 22,
     "low": 625,
     "name": "Encube Ethicals",
     "open": "2026-12-03",
     "overviewSource": "Search",
     "perf": {
-      "w1": 66.04
+      "w1": 64.75
     },
     "priceSource": "Yahoo Finance (ENCUBE.NS)",
     "size": 2830.79,
@@ -187,7 +187,7 @@
   "foodlinkfbholdings": {
     "allot": "2026-12-01",
     "close": "2026-11-30",
-    "cmp": 169.66,
+    "cmp": 170.57,
     "cmpAt": "2026-12-28",
     "coreBusiness": "3 days ago · The peers of Foodlink F&B Holdings (India) by revenue are Culinary Brands India Private Limited, Wow Momo Foods Private Limited, Sanwaria Sweets Private Limited, Speciality Restaurants Limited, Thalappakatti Hotels Private Limited and 5 more, all in the Consumer Services industry (Catering, Restaurants), with the same principal business…",
     "founded": "2003",
@@ -219,7 +219,7 @@
   "gujaratvictoryforging": {
     "allot": "2026-12-10",
     "close": "2026-12-07",
-    "cmp": 171.57,
+    "cmp": 172.51,
     "cmpAt": "2026-12-28",
     "coreBusiness": "1 day ago · It caters to power infrastructure, electric vehicles and automotive, construction and real estate, renewable energy, and energy storage industries. The company was incorporated in 1990 and is based in Vadodara, India. Apr 13, 2026 · Founded in 1990 and headquartered in Gujarat, Gujarat Victory Forgings has built a steady presence in the…",
     "founded": "1990",
@@ -231,16 +231,16 @@
     "id": "gujaratvictoryforging",
     "lastSeen": "2026-12-28",
     "list": "2026-12-14",
-    "listPrice": 173.0,
-    "listingGain": 18.25,
-    "listingGainPct": 12.01,
+    "listPrice": 173,
+    "listingGain": 21,
+    "listingGainPct": 13.82,
     "lot": 98,
     "low": 152,
     "name": "Gujarat Victory Forging",
     "open": "2026-12-07",
     "overviewSource": "Search",
     "perf": {
-      "w1": 12.87
+      "w1": 13.49
     },
     "priceSource": "Yahoo Finance (GUJVICTORY.NS)",
     "size": 281.2,
@@ -302,7 +302,7 @@
   "integrismedtech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 580.7,
+    "cmp": 571.45,
     "cmpAt": "2026-12-28",
     "coreBusiness": "Its core business is developing, manufacturing, commercialising and selling medical devices and laboratory solutions, organised into two… July 28, 2025 - We operate across two business segments, Cardiovascular and Lab Solutions, with manufacturing facilities in India, Germany and… 2 weeks ago - Integris Medtech Limited is an India-based healthcare and…",
     "gmp": 13,
@@ -313,15 +313,15 @@
     "lastSeen": "2026-12-28",
     "list": "2026-12-11",
     "listPrice": 562.9,
-    "listingGain": 62.1,
-    "listingGainPct": 13.13,
+    "listingGain": 89.9,
+    "listingGainPct": 19.01,
     "lot": 31,
     "low": 450,
     "name": "Integris Medtech",
     "open": "2026-12-04",
     "overviewSource": "Search",
     "perf": {
-      "w1": 22.77
+      "w1": 20.81
     },
     "priceSource": "Yahoo Finance (INTEGRIS.NS)",
     "size": 1112.6,
@@ -341,7 +341,7 @@
   "lalbabaengineering": {
     "allot": "2026-12-15",
     "close": "2026-12-10",
-    "cmp": 562.8,
+    "cmp": 572.0,
     "cmpAt": "2026-12-28",
     "coreBusiness": "Established in 2006 and built on the legacy of the Lalbaba Group, the Company serves a diverse range of industries including railways, automotive, oil & gas, power, steel, and defence. 1 month ago - Lalbaba Engineering company profile: Railway Components and Industrial Engineering, Kolkata, founded 2006, 501–1,000 employees. 2 days ago - Lalbaba Engineering…",
     "founded": "2006",
@@ -353,8 +353,8 @@
     "lastSeen": "2026-12-28",
     "list": "2026-12-17",
     "listPrice": 561.85,
-    "listingGain": 111.9,
-    "listingGainPct": 26.52,
+    "listingGain": 139.85,
+    "listingGainPct": 33.14,
     "lot": 35,
     "low": 422,
     "name": "Lalbaba Engineering",
@@ -362,7 +362,7 @@
     "open": "2026-12-10",
     "overviewSource": "Search",
     "perf": {
-      "w1": 33.36
+      "w1": 35.55
     },
     "priceSource": "Yahoo Finance (LALBABA.NS)",
     "size": 967,
@@ -382,7 +382,7 @@
   "mahanadicoalfields": {
     "allot": "2026-11-25",
     "close": "2026-11-23",
-    "cmp": 129.9,
+    "cmp": 129.95,
     "cmpAt": "2026-12-28",
     "coreBusiness": "Mahanadi Coalfields Limited (MCL) is a major coal-producing company in India and one of the eight subsidiaries of the state-owned Coal India Limited. It was carved out of South Eastern Coalfields Limited in 1992, with its headquarters located in Sambalpur. Mahanadi Coalfields Limited (MCL) is one of the major coal producing company of India. It is one of…",
     "founded": "1973",
@@ -403,7 +403,7 @@
     "overviewSource": "Search",
     "perf": {
       "w1": -0.59,
-      "m1": -4.49
+      "m1": -4.45
     },
     "priceSource": "Yahoo Finance (MAHACOAL.BO)",
     "size": 8981.12,
@@ -423,7 +423,7 @@
   "matangirubber": {
     "allot": "2026-12-04",
     "close": "2026-12-03",
-    "cmp": 148.21,
+    "cmp": 148.65,
     "cmpAt": "2026-12-28",
     "coreBusiness": "Over 35 years of experience delivering high-quality products to leading tyre companies. 35+ · Total combined covered area of Matangi Group's manufacturing plants across locations. 190K MGI is one of the oldest Butyl rubber inner tube manufacturing companies in India established in 1997 with its plant at Malanpur near Gwalior (M.P.). 3 weeks ago - The…",
     "founded": "1997",
@@ -436,8 +436,8 @@
     "lastSeen": "2026-12-22",
     "list": "2026-12-08",
     "listPrice": 154.99,
-    "listingGain": -22,
-    "listingGainPct": -12.79,
+    "listingGain": -17.01,
+    "listingGainPct": -9.89,
     "lot": 87,
     "low": 163,
     "name": "Matangi Rubber",
@@ -445,7 +445,7 @@
     "open": "2026-12-01",
     "overviewSource": "Search",
     "perf": {
-      "w1": -13.83
+      "w1": -13.58
     },
     "priceSource": "Yahoo Finance (MATANGI.NS)",
     "size": 125.16,
@@ -465,7 +465,7 @@
   "mehtahitechindustries": {
     "allot": "2026-12-11",
     "close": "2026-12-08",
-    "cmp": 240.0,
+    "cmp": 239.9,
     "cmpAt": "2026-12-28",
     "coreBusiness": "2 weeks ago - The company in question is Mehta Hitech Industries, an Ahmedabad business that makes laser cutters, CNC routers and digital… 2 weeks ago - operates in the CNC machinery, laser equipment and digital printing segments, catering to customers across multiple industries. Founded · 1989 Industry · Metalworking Machinery, not elsewhere classified 2…",
     "gmp": 24,
@@ -476,15 +476,15 @@
     "lastSeen": "2026-12-28",
     "list": "2026-12-15",
     "listPrice": 253.1,
-    "listingGain": 4,
-    "listingGainPct": 1.67,
+    "listingGain": 13.1,
+    "listingGainPct": 5.46,
     "lot": 60,
     "low": 240,
     "name": "Mehta Hitech Industries",
     "open": "2026-12-08",
     "overviewSource": "Search",
     "perf": {
-      "w1": 0.0
+      "w1": -0.04
     },
     "priceSource": "Yahoo Finance (MEHTAHITEC.NS)",
     "size": 153.5,
@@ -504,7 +504,7 @@
   "milestonegears": {
     "allot": "2026-12-11",
     "close": "2026-12-08",
-    "cmp": 252.72,
+    "cmp": 252.12,
     "cmpAt": "2026-12-28",
     "coreBusiness": "Design and Development Milestone group leads in lean manufacturing with a skilled engineering team using advanced design software to develop precision transmission components for multiple sectors. Milestone is a diversified group with interests in automotive component manufacturing, renewable energy generation and development of clean technologies. The…",
     "founded": "1984",
@@ -516,15 +516,15 @@
     "lastSeen": "2026-12-28",
     "list": "2026-12-15",
     "listPrice": 259.05,
-    "listingGain": 28.01,
-    "listingGainPct": 12.62,
+    "listingGain": 37.05,
+    "listingGainPct": 16.69,
     "lot": 67,
     "low": 222,
     "name": "Milestone Gears",
     "open": "2026-12-08",
     "overviewSource": "Search",
     "perf": {
-      "w1": 13.84
+      "w1": 13.57
     },
     "priceSource": "Yahoo Finance (MILEGEARS.NS)",
     "size": 975,
@@ -544,7 +544,7 @@
   "monomarkengineering": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
-    "cmp": 97.92,
+    "cmp": 97.32,
     "cmpAt": "2026-12-28",
     "coreBusiness": "Our business operations broadly comprise the following segments: I. Industrial Operations and Maintenance (“O&M”) services, II. Metal Fabrication solutions, and III. Industrial Project Execution services. Monomark Engineering was Founded by Mr. Narendra Chordia in 1985 Leading Comprehensive Operation and Maintenance providers for process plants. Expertise…",
     "founded": "2005",
@@ -556,16 +556,16 @@
     "id": "monomarkengineering",
     "lastSeen": "2026-12-22",
     "list": "2026-12-09",
-    "listPrice": 99.0,
-    "listingGain": 31.98,
-    "listingGainPct": 49.2,
+    "listPrice": 99,
+    "listingGain": 34,
+    "listingGainPct": 52.31,
     "lot": 225,
     "low": 60,
     "name": "Monomark Engineering (India)",
     "open": "2026-12-02",
     "overviewSource": "Search",
     "perf": {
-      "w1": 50.65
+      "w1": 49.72
     },
     "priceSource": "Yahoo Finance (MONOMARK.NS)",
     "size": 175.5,
@@ -625,7 +625,7 @@
   "sillvertonindustries": {
     "allot": "2026-12-21",
     "close": "2026-12-18",
-    "cmp": 71.11,
+    "cmp": 70.41,
     "cmpAt": "2026-12-28",
     "coreBusiness": "Sillverton Industries is a packaging solution company located in Muzaffarnagar, Uttar Pradesh. We have a diverse product portfolio to meet the varying needs of our customers. Engineered for strength and durability, our secondary packaging paper is ideal for corrugated boxes and industrial wraps. Specializing in high-performance base papers for flexible…",
     "gmp": 10,
@@ -636,8 +636,8 @@
     "lastSeen": "2026-12-28",
     "list": "2026-12-23",
     "listPrice": 71.61,
-    "listingGain": -0.49,
-    "listingGainPct": -0.68,
+    "listingGain": -0.39,
+    "listingGainPct": -0.54,
     "lot": 208,
     "low": 72,
     "name": "Sillverton Industries",
@@ -662,7 +662,7 @@
   "socialworthtechnologies": {
     "allot": "2026-12-15",
     "close": "2026-12-10",
-    "cmp": 201.84,
+    "cmp": 201.31,
     "cmpAt": "2026-12-28",
     "coreBusiness": "1 week ago - Its primary product segments include personal loans for consumption needs and purpose-driven financing at the point of purchase… …point-of-sale checkout financing to middle-income Indian borrowers across healthcare, education, insurance, travel, solar, and e-commerce. What industry is Social Worth Technologies in? Social Worth Technologies’s…",
     "gmp": 1.5,
@@ -673,15 +673,15 @@
     "lastSeen": "2026-12-28",
     "list": "2026-12-17",
     "listPrice": 212.01,
-    "listingGain": 27.09,
-    "listingGainPct": 15.13,
+    "listingGain": 33.01,
+    "listingGainPct": 18.44,
     "lot": 83,
     "low": 179,
     "name": "Social Worth Technologies",
     "open": "2026-12-10",
     "overviewSource": "Search",
     "perf": {
-      "w1": 12.76
+      "w1": 12.46
     },
     "priceSource": "Yahoo Finance (FIBE.NS)",
     "size": 1418.81,
@@ -702,7 +702,7 @@
   "svatantramicrofin": {
     "allot": "2026-12-21",
     "close": "2026-12-18",
-    "cmp": 111.95,
+    "cmp": 112.05,
     "cmpAt": "2026-12-28",
     "coreBusiness": "4 days ago - Founded by Ananya Birla, who serves as its Chairperson and Non-Executive Director, the company began operations with an… 3 days ago - Svatantra Microfinance is a seed company based in Mumbai (India), founded in 2012 by Ananya Birla. 3 days ago - Its primary segments are microfinance loans—group loans through the joint liability group model and…",
     "founded": "2012",
@@ -743,7 +743,7 @@
   "swarababyproducts": {
     "allot": "2026-12-07",
     "close": "2026-12-04",
-    "cmp": 108.51,
+    "cmp": 107.89,
     "cmpAt": "2026-12-28",
     "coreBusiness": "Nov 10, 2026 · Swara Baby Products is a seed company based in Dhar (India), founded in 2002 by Ritum Jain and Rahul Bubna. It operates as a Manufacturer of baby diapers, adult diapers, and sanitary hygiene products. Learn about Swara Baby Products Limited, its group companies, leadership and values, and how the Group manufactures hygiene products from…",
     "founded": "2002",
@@ -755,15 +755,15 @@
     "lastSeen": "2026-12-28",
     "list": "2026-12-09",
     "listPrice": 106.9,
-    "listingGain": -15.55,
-    "listingGainPct": -14.01,
+    "listingGain": -4.1,
+    "listingGainPct": -3.69,
     "lot": 135,
     "low": 105,
     "name": "Swara Baby Products",
     "open": "2026-12-02",
     "overviewSource": "Search",
     "perf": {
-      "w1": -2.24
+      "w1": -2.8
     },
     "priceSource": "Yahoo Finance (SWARA.NS)",
     "size": 799.88,
@@ -784,7 +784,7 @@
   "tmctransformers": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 781.4,
+    "cmp": 786.25,
     "cmpAt": "2026-12-28",
     "coreBusiness": "We are one of the few transformer manufacturers in India with the requisite capabilities and certifications to cater to all major high-growth end-user sectors, including Railways, Renewables, Metro, Industrials, and Discoms. Heartiest congratulations to TMC Transformers India Ltd. on its successful IPO and prestigious listing on NSE & BSE. This remarkable…",
     "founded": "2009",
@@ -825,7 +825,7 @@
   "travelstacktech": {
     "allot": "2026-12-09",
     "close": "2026-12-08",
-    "cmp": 147.01,
+    "cmp": 147.46,
     "cmpAt": "2026-12-28",
     "coreBusiness": "Oct 17, 2026 · Explore the financials, shareholding structure, board members, legal insights, employee data, and much more in the complete profile of TRAVELSTACK TECH LIMITED. 4 days ago · Travelstack Tech Limited is an Indian travel technology company operating TravelPlus, a corporate travel management platform focused primarily on hotel bookings for…",
     "founded": "2009",
@@ -836,16 +836,16 @@
     "id": "travelstacktech",
     "lastSeen": "2026-12-28",
     "list": "2026-12-11",
-    "listPrice": 150.0,
-    "listingGain": -20.48,
-    "listingGainPct": -11.7,
+    "listPrice": 150,
+    "listingGain": -25,
+    "listingGainPct": -14.29,
     "lot": 85,
     "low": 166,
     "name": "Travelstack Tech",
     "open": "2026-12-04",
     "overviewSource": "Search",
     "perf": {
-      "w1": -15.99
+      "w1": -15.74
     },
     "priceSource": "Yahoo Finance (TRAVELPLUS.NS)",
     "size": 662.65,
@@ -865,7 +865,7 @@
   "veritasfinance": {
     "allot": "2026-12-14",
     "close": "2026-12-09",
-    "cmp": 290.9,
+    "cmp": 291.5,
     "cmpAt": "2026-12-28",
     "coreBusiness": "D. Arulmany is the Founder and Managing Director & CEO of Veritas Finance. Arul has more than two decades of experience most of which is in the financial services industry. May 28, 2026 - …Cholamandalam DBS and has been credited with many new initiatives and has driven the company’s foray into Light Commercial Vehicles, Three Wheeler Finance among other…",
     "founded": "2015",
@@ -877,8 +877,8 @@
     "lastSeen": "2026-12-28",
     "list": "2026-12-16",
     "listPrice": 300.45,
-    "listingGain": -41.9,
-    "listingGainPct": -11.94,
+    "listingGain": -50.55,
+    "listingGainPct": -14.4,
     "lot": 42,
     "low": 351,
     "name": "Veritas Finance",
@@ -886,7 +886,7 @@
     "open": "2026-12-09",
     "overviewSource": "Search",
     "perf": {
-      "w1": -17.12
+      "w1": -16.95
     },
     "priceSource": "Yahoo Finance (VERITASFIN.NS)",
     "size": 1183.57,
