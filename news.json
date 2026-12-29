@@ -1,6 +1,19 @@
 {
- "fetchedAt": "2026-12-29T12:26:27+05:30",
+ "fetchedAt": "2026-12-29T13:31:10+05:30",
  "items": [
+  {
+   "date": "2026-12-29T12:53+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Oswal Cables IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
+  },
   {
    "date": "2026-12-29T12:18+05:30",
    "ids": [],
@@ -131,6 +144,17 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTZGw0cnBlbWNOaGs5ZHBGNGlBVHViRnZDU2w3U3pnUEsxanU4cHFVcFZpdjcyTm5WTXJuSkl4SC16Y3htU281UXI4RjdRQ1NmWktHMzZBdWFRQkFieEI3YXpNaEI2MWJfZENLbnZR?oc=5"
   },
   {
+   "date": "2026-12-29T10:53+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Multibagg AI",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Live IPO subscription data for Mainboard & SME",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kQ1JWMW5aQWp4UlFrV0lfR3FqQXFmRWFsM0VzMkV1UnJkcFVVeUFVYnFIM0ZJUk5TTEVYSE14T3VDMjNxd2J5ZXBPbVppblVnOUY5d2lQdEg5dHNtWVJ2Vms5ZlZ4SzZpSFE?oc=5"
+  },
+  {
    "date": "2026-12-29T10:45+05:30",
    "ids": [
     "shriramfoodindustry"
@@ -156,17 +180,17 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNnR5SG5pX0Z4VXRnUjFCREhDVUxOZEZEdjdUOEhzSHBUTk9ET0xSSVlfcnA2REF2QXp0amI1SW9mS3MtTmRZX1FmS2thR3lwM05PNVBGdUxWX1NVSWFDeHJvQXdHeHE3NFgxdmNXVFlGWHZ0Mjh5STBVOEtCcENLLVFucw?oc=5"
   },
   {
-   "date": "2026-12-29T09:54+05:30",
+   "date": "2026-12-29T09:04+05:30",
    "ids": [
-    "oswalcables"
+    "shriramfoodindustry"
    ],
    "kind": "news",
-   "source": "IPO Watch",
+   "source": "Univest",
    "tags": [
-    "Allotment"
+    "Subscription"
    ],
-   "title": "Oswal Cables IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
+   "title": "Shriram Food Industry IPO Day 2: Subscription Status on 29 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRi1GUkVRbERCWGFYSkJUdXgyX0ZQNFkzWGl4STZkNE9LTEp0eGxiejQ2VC0zTWQtRER1Rk1wYkNWbnFNa0oyMmJlSW9DTW80QnBfTGFtYjZPcFdWOWY5YW1Kc0tfZzlPYkVjRzV6SkFIeUIzU3pFYWNHUlV0RXUwcEdSR1BhaUxXUnQ3SmR3X2dqd1FNVDNuQ2dpdDh0aDA2cGxVS0xud2dkdw?oc=5"
   },
   {
    "date": "2026-12-29T09:04+05:30",
@@ -701,6 +725,19 @@
    "tags": [
     "Subscription"
    ],
+   "title": "Oswal Cables IPO Subscription Status: Subscribed 0.84x",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qbWRQZ01ramFkZlZ5d3ZoaGZWa0lKU1Q4c25NeWR3ejk1Q1NleFpTRTJKOGhJYzlEdlFNT3B4V3ZpSU5zclBCaGgyOXVZaUhTRjhxampqcWg3T2FfWVF4OWNlczNnX1Bi?oc=5"
+  },
+  {
+   "date": "2026-12-28T14:08+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Subscription"
+   ],
    "title": "Oswal Cables IPO Subscription Status: Subscribed 0.42x",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qbWRQZ01ramFkZlZ5d3ZoaGZWa0lKU1Q4c25NeWR3ejk1Q1NleFpTRTJKOGhJYzlEdlFNT3B4V3ZpSU5zclBCaGgyOXVZaUhTRjhxampqcWg3T2FfWVF4OWNlczNnX1Bi?oc=5"
   },
@@ -1048,6 +1085,17 @@
   {
    "date": "2026-12-28T10:58+05:30",
    "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "Moneycontrol.com",
+   "tags": [],
+   "title": "Oswal Cables IPO booked 8% so far on Day 1; retail investors lead demand",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObjdLZUZZbUptamx2NGlOM0ZzWDR3QWd5U0haek1fX2dwR09fY0F1b1NBZnFCdWh4Zk9GTkJmTld4bGx5NVpWZVJhOFJWemNCRHZBd3pjRWxIaDUwMnFHMkZNY3dRLWVyMzdjbEhfZEp5Y3Myd2xjbktlMnZUWGZ5aWtQaEIwTTJfMS1PYWhtd0QtNlg2YmVKc25oN2RyVXl6dmFMRk1CejcwcUM1SWxDSkUzQmY5dEdFWGJxVUo4aS05bC0wbUVYcnlXZ9IB0AFBVV95cUxOdGRaeFllS3Npck1xQ1drcGMxMlpiSGRDdFA5b0VFb05URG1XSkhGTHJTOTY4Z1hNR210cTk4NVU3emdRSEhkTGpyUy04LVcydFc5eGhDNzUzQnZlbEdnaE1Pa3VFRldJVXJSdjZCWXRCUnRmb055QVptOFM3WUR2MTN0ZnZNUVhCbXQ3QTVsRGd6Z05xSUdNWGlTMXF4YkhaRFkxN01qM0g5Y3JaWmFXT3h4c001WmlnczN1d2Fjc3l6TGhwRWRsb0xuTnV6YVhU?oc=5"
+  },
+  {
+   "date": "2026-12-28T10:58+05:30",
+   "ids": [
     "krishnabuildspace"
    ],
    "kind": "news",
@@ -1057,17 +1105,6 @@
    ],
    "title": "Krishna Buildspace IPO allotment out today; check status on BSE, NSE, registrar",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVU1McjFld3RDQnFNV2hlb0QzMS00ekRtTk13Ym1zNXFka3h5Z3ozalloWmNQcmtmcGE4Nk5sV2ZwNEJCdE4xWFRrN2FGSUo2aVhJdm9tTlEyamwzTzYzenluaWpkOGxPZWF6b2xvZlkzQXBzb09zc1BJcnc0WHpNN0JBY0ZSenhuUkxONy1HODk0czBqTFRkNjNxeGt3Unc3SHNVMHRn?oc=5"
-  },
-  {
-   "date": "2026-12-28T10:58+05:30",
-   "ids": [
-    "oswalcables"
-   ],
-   "kind": "news",
-   "source": "Moneycontrol.com",
-   "tags": [],
-   "title": "Oswal Cables IPO booked 8% so far on Day 1; retail investors lead demand",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObjdLZUZZbUptamx2NGlOM0ZzWDR3QWd5U0haek1fX2dwR09fY0F1b1NBZnFCdWh4Zk9GTkJmTld4bGx5NVpWZVJhOFJWemNCRHZBd3pjRWxIaDUwMnFHMkZNY3dRLWVyMzdjbEhfZEp5Y3Myd2xjbktlMnZUWGZ5aWtQaEIwTTJfMS1PYWhtd0QtNlg2YmVKc25oN2RyVXl6dmFMRk1CejcwcUM1SWxDSkUzQmY5dEdFWGJxVUo4aS05bC0wbUVYcnlXZ9IB0AFBVV95cUxOdGRaeFllS3Npck1xQ1drcGMxMlpiSGRDdFA5b0VFb05URG1XSkhGTHJTOTY4Z1hNR210cTk4NVU3emdRSEhkTGpyUy04LVcydFc5eGhDNzUzQnZlbEdnaE1Pa3VFRldJVXJSdjZCWXRCUnRmb055QVptOFM3WUR2MTN0ZnZNUVhCbXQ3QTVsRGd6Z05xSUdNWGlTMXF4YkhaRFkxN01qM0g5Y3JaWmFXT3h4c001WmlnczN1d2Fjc3l6TGhwRWRsb0xuTnV6YVhU?oc=5"
   },
   {
    "date": "2026-12-28T10:57+05:30",
@@ -1105,6 +1142,19 @@
    ],
    "title": "Shriram Food Industry IPO Day 1: Subscription Status, Timeline & Key Issue Details",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWHdEblhxREtmVnNXWHRoTEU4bHRQdzBDSXREZEVDNmlyd1daTkpTUjFuWTZac1FjdVRZclU5M19aR1FPRGV6N01lV3A2Rm8yVERneTRoNnVLQ2xNdklHR1lRLTJXOUladmc4ZnZwcU00NHE5cWt1STdMNjVYSjkyb0RWTDdCVXN5VEs5Tk5wSjBBOUIxNnZ1RTVFYnBtZGI3N3p1eXNRQQ?oc=5"
+  },
+  {
+   "date": "2026-12-28T10:55+05:30",
+   "ids": [
+    "shriramfoodindustry"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Shriram Food Industry IPO Subscription Status: Subscribed 4.17x",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pSzFSc2l3QUc0a3p0TFkxbTlPUklrallyTHp3MWY2b0JyR1NVLWJVbktrbExYU181Zk9ST00tc1otYXpSN2hoOXI0bGVrMzhjM3RjVkdzWThnLWlpSVZhV0dadU1RZEEtcFZxWUhodzcxQXpJ?oc=5"
   },
   {
    "date": "2026-12-28T10:55+05:30",
@@ -1800,50 +1850,6 @@
    ],
    "title": "Sagar Defence IPO: Five Major Concerns Investors Need To Know Ahead Of Listing",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeFFISTVOM2hRS2QxV2tzZnkxaFJ6MjVES3k4cUNkX3I5OC1zNXZxY3BldnV3bkpVUlJzRkdBNEJMSktLRkRJT1QweF9zR29kVnV5R18xd2haQ3BvZzVra01EcWpaNUk0V29jMHRKelZxQkZhMHNKdERHbVdoMlpvMy1SZ2swVWV3a1ZHZThTLUlQaWo1UE5meGVxaGVxNURYeTlZRlduS2ZId3lJQTlTandtUXRwX05fZXgtVlNB0gHGAUFVX3lxTFBjU1I5dkZkREE4enBzUXNCNFdtU0lMbEI1SzNPak9ldEdvcWc3dkFUN3NaX09FQnJ6ME55a1RPNlVCaHZpampJQlBkcjhSaVpGZ3VsaXotVk1qYjZZRDVpcFdJYzhOZWN2RHRTTG9nS24tSzlqenVtam5sZlhOd25lbF96VElsNEdBMUd4SmxLYm8xQjR4RTZuMXI0bXBEQ1V2SHNuQ2FBaUxWQlFTZFdnOV8tbUVheUthbE1xdzluTkJfbEF2Zw?oc=5"
-  },
-  {
-   "date": "2026-12-28T07:17+05:30",
-   "ids": [
-    "oswalcables"
-   ],
-   "kind": "news",
-   "source": "NDTV Profit",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Oswal Cables IPO Opens Today: 10 Key Things To Know Before You Subscribe; Read Anand Rathi's Report",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPXzBvNk5sb1NfLTRYN1FORWxYbTZBYkRMZ3h0TkpVbTFQc3lSVGRBZmdwMmR0LXRSWWUwMnZyekdRaHlqOUdIcEsxYXFvMWlXekNvOW1RMElvZ0VSMndvNHlacnBNN3pZbUYzZXZia2U1Y05rajRkMEUxMnA5VnNLUUhvaEFSTVhUa3V0N2ZoYThUa2hueFlYSmRrNHM1cmFEakRQVWRsTXU1U2RPX1RXUGd1QU5Ob2tfVzJIVjVMNGd0OWpjSHF2LVVRcUx0Y1pZQUJJYUtjRQ?oc=5"
-  },
-  {
-   "date": "2026-12-28T07:09+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "Business Today",
-   "tags": [],
-   "title": "IPOs this week: 3 issues to raise over ₹1,000 crore; Anjali Labtech, Sagar Defence among 5 listings",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZWdEU2Fhb3Y1SmNtT0FUYVNlVWI4VzZTWm9QS1lNOU9VZjVxVDc1eEQ1UFdJbTRLcXFUOHZBRVZaOEtOckhxaDE3VzdvRkJaVXducTUtQUt2YjhtT0FGNDMtU3NIRVhCZ2xtOU1MY3FYTXZxSWwzd096VG8wcG5fUXAtYVBCek1mY2RCLUFwU2hHVHk4OURWTTdlMkxvUGV3T2ZqQVpfTzlDVFVMZGNsclBfdVZta3pITGZ1UGNsNXZpZS1pYmthbmdBbDNBQlhid0JVS2FfNXQ2MkN1OHB1alNISkdVbG9idC03cVRXTm5yc1h5aGJHaXB1SzXSAYICQVVfeXFMTXhPZ1VwOEs4cDBHWFlJZE45bmZfUm1hUTNaUG1RYUYxZnk5VVFpdDV1ZjJGLVJMVlhpb29KY3pyeVdoNVBMenc0QVRPLU54LU9DYkhQR1RmRXc1a3lSTjlBemZ0QkJQUm5ObUM5OFRCdTdVenN0VE1pWkw1VTRPNENYUU5qcWxBbjVaNXJQd0VWRHJSdzV6QjNsODJIZlEySHRMWktRNVlkTXUxNmZ2bWRoeld3bGdYX1psNHpfbnFWeVpzS0VBc2RqZ1dTZkpxM1RObGVZNnBLSExQLUR5ZHZ4TVNwZkRNblpJcW9HLW5zUjVYQy1DUnE4X1hVcVVFR1dn?oc=5"
-  },
-  {
-   "date": "2026-12-28T06:43+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "The Economic Times",
-   "tags": [],
-   "title": "IPO rush continues: 4 issues to raise around Rs 1,000 crore in final week of 2026",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUGVmZW11UTktNXFEWUNXUUxYTHR0eV9ZQ1VqcDAzU2FNVDVSMzh6LVVhU0pXUHlMVHAtc2pWb1AzN1I1NEFscjFJZFQ4TVd1c1lYN1FIT3FYLUZiVVN6R1Q3bGVzSHhvcjMzU3FVal8zZUtuVnBkUjZTal9Ea0lNNnA4LUtaUnFFNDRlNlNuMElNV25WYTYtV3BzWGZaTzdyU2RWN1V2VDNodFg3eG9XX3VZWXZ6SDZaaW1aVU9tcEpsc1laWjVTNnBYa3B6OTMxdWJKMmZXQ185cVo0eDRXOGN0Umk1d9IB6wFBVV95cUxQOEw5aVc1dGtGN1l3dkFvN0RfellZSF9NejZ3cHhELVJKVFhaRFBILXNRbDNLcV9UN3VINi1tai1LUTlZVmZsbFZIekljY3RlcFJXeU1MYWFBa0U1RUhBbWxtQlI4M1lMcG9hV2FjZk5EU0FGQW9FRmdGOW5JNEJVaTUtUmp2YmJuR25XNmluRHlZNUp4TjFVUlpwaWU5V3lCV3hIQXQ1THhVNW5HZVloa0V4S3pIZ0VTVkhQeXNZeFkxaW90YklmeW9BRDVFR0Z2am12MHIwelZhdkd3R1MtcFBiQ1U2OEdPd3pR?oc=5"
-  },
-  {
-   "date": "2026-12-28T06:42+05:30",
-   "ids": [
-    "batterysmart"
-   ],
-   "kind": "news",
-   "source": "The Financial Express",
-   "tags": [],
-   "title": "Battery Smart IPO: ₹1,650-cr issue plans debt payoff, LFP batteries – Check key risks",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb2tMbnJNcnNDYzkzVE41dU1uOGlxMGVGbWNsanpLdFhQdWRWN1hRUTJuY3hkMGZ0OXZQME40MVNRLW4wS3pvNGlJcmlkdU9pMk5VWTVRRUZORHdRUWNLMVRnUUhaWUZ0aGJKeEZJT0d0VFVqT1dDek5uZml0bVVLdlhKMTVkVldDazAzcENWeEV1LWJnWFU3eFFsVHRock1aLVJZclpnd3RoNXJUb1RORDhOOTdzaTB2NDM0ZERObEdUcEt6LUNiQ1lJZWNsekVFZGZv0gHaAUFVX3lxTE9ZcEJpeUtlTENjWHdibDNlb1d2b21jUmFmVkkyUFo4S2NFUHYydndLVWUzQ0t0ak83Z3lwaXVtM1dYYkxNSkhIeTgxZE9HQXc3UnFvMmVVdXhCbWpwUGF4RUMtc3J3TDExSHU3b1psdWk2UG5pRHBnSEpVNUdmZ1dyX18zNkU2cjFXUVV5YTBoTzQ2VnFaUVVKaFRvM1JDbnZDcl93Y003bjJrZWQ2X1BUTEc4VWZEaGpydXdxTGxDMWFWcmFZa1p0QllCcHFIWTRxcndVamFocm1n?oc=5"
   }
  ]
 }
