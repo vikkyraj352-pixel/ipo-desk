@@ -151,7 +151,7 @@
     {
       "allot": "2026-12-22",
       "close": "2026-12-21",
-      "cmp": 505.0,
+      "cmp": 505,
       "cmpAt": "2026-12-29",
       "coreBusiness": "5 days ago - headquartered in Gurgaon, India is a foreign direct investment company formed to brew and market Carlsberg beer in India. 1 day ago - Its core business is brewing, marketing and distributing internationally recognised beer brands across India and across price tiers. 5 days ago - The company operates through a network of seven owned breweries…",
       "gmp": null,
@@ -733,15 +733,15 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 435,
-      "sub": 1.24,
+      "sub": 1.37,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 1.25,
-        "nii": 1.98,
+        "bnii": 1.47,
+        "nii": 2.33,
         "qib": 0.46,
-        "retail": 1.6,
-        "shareholder": 1.98,
-        "snii": 2.02
+        "retail": 1.72,
+        "shareholder": 2.33,
+        "snii": 2.33
       },
       "url": "https://ipowatch.in/oswal-cables-ipo-details/"
     },
@@ -803,16 +803,16 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 150.43,
-      "sub": 5.23,
+      "sub": 5.65,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 17.66,
-        "employee": 3.67,
-        "nii": 2.68,
-        "qib": 15.74,
-        "retail": 2.03,
-        "shareholder": 2.68,
-        "snii": 2.71
+        "bnii": 19.08,
+        "employee": 3.75,
+        "nii": 2.99,
+        "qib": 15.81,
+        "retail": 2.17,
+        "shareholder": 2.99,
+        "snii": 2.99
       },
       "url": "https://ipowatch.in/shriram-food-industry-ipo-details/"
     },
@@ -1062,15 +1062,15 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 429.07,
-      "sub": 3.01,
+      "sub": 3.26,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 10.44,
-        "nii": 3.86,
-        "qib": 0.78,
-        "retail": 2.05,
-        "shareholder": 3.86,
-        "snii": 3.95
+        "bnii": 11.29,
+        "nii": 4.45,
+        "qib": 0.79,
+        "retail": 2.2,
+        "shareholder": 4.45,
+        "snii": 4.45
       },
       "url": "https://ipowatch.in/transline-technologies-ipo-details/"
     },
@@ -1184,5 +1184,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-29T16:03:18+05:30"
+  "updatedAt": "2026-12-29T16:55:20+05:30"
 }
