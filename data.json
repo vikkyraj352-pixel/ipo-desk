@@ -733,7 +733,7 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 435,
-      "sub": 1.4,
+      "sub": 1.41,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 1.53,
@@ -803,16 +803,16 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 150.43,
-      "sub": 5.73,
+      "sub": 5.74,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 19.22,
-        "employee": 3.82,
-        "nii": 3.08,
+        "employee": 3.85,
+        "nii": 3.11,
         "qib": 15.81,
-        "retail": 2.23,
-        "shareholder": 3.08,
-        "snii": 3.08
+        "retail": 2.24,
+        "shareholder": 3.11,
+        "snii": 3.11
       },
       "url": "https://ipowatch.in/shriram-food-industry-ipo-details/"
     },
@@ -1049,9 +1049,9 @@
       "close": "2026-12-30",
       "coreBusiness": "Transline Technologies, founded in 2001, delivers AI video surveillance, HRMS & security solutions to 500+ clients across India with 450+ professionals. Transline Technologies delivers AI-powered video surveillance, analytics & security solutions for retail, government, banking & other industries across India. Mr. Arun Gupta founded Transline in 2001 with a…",
       "founded": "2001",
-      "gmp": 5,
+      "gmp": 4,
       "gmpSources": {
-        "IPOGyani": 5
+        "IPOGyani": 4
       },
       "high": 265,
       "id": "translinetechnologies",
@@ -1062,15 +1062,15 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 429.07,
-      "sub": 3.3,
+      "sub": 3.31,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 11.41,
-        "nii": 4.56,
+        "nii": 4.57,
         "qib": 0.79,
         "retail": 2.25,
-        "shareholder": 4.56,
-        "snii": 4.56
+        "shareholder": 4.57,
+        "snii": 4.57
       },
       "url": "https://ipowatch.in/transline-technologies-ipo-details/"
     },
@@ -1184,5 +1184,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-29T17:35:27+05:30"
+  "updatedAt": "2026-12-29T18:26:32+05:30"
 }
