@@ -897,9 +897,9 @@
       "close": "2026-12-24",
       "coreBusiness": "He founded our Company in 1992 and has been associated with our Company ever since. He holds a bachelor’s degree in commerce from C. S. J. M. University, Kanpur. Founded in 1992, we are one of the leading manufacturers, of certain specialty chemical intermediates such as MCA, Sulphonamides and NAPSA based on Aromatic Amines and Sulphonamides and Amino…",
       "founded": "1992",
-      "gmp": 9.5,
+      "gmp": 10.25,
       "gmpSources": {
-        "IPOGyani": 9.5
+        "IPOGyani": 10.25
       },
       "high": 142,
       "id": "supreetchemicals",
@@ -1049,9 +1049,9 @@
       "close": "2026-12-30",
       "coreBusiness": "Transline Technologies, founded in 2001, delivers AI video surveillance, HRMS & security solutions to 500+ clients across India with 450+ professionals. Transline Technologies delivers AI-powered video surveillance, analytics & security solutions for retail, government, banking & other industries across India. Mr. Arun Gupta founded Transline in 2001 with a…",
       "founded": "2001",
-      "gmp": 4,
+      "gmp": 2.75,
       "gmpSources": {
-        "IPOGyani": 4
+        "IPOGyani": 2.75
       },
       "high": 265,
       "id": "translinetechnologies",
@@ -1184,5 +1184,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-29T19:20:57+05:30"
+  "updatedAt": "2026-12-29T20:07:39+05:30"
 }
