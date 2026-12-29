@@ -425,9 +425,9 @@
       "close": "2026-12-24",
       "coreBusiness": "Krishna BuildSpace Ltd. is shaping India’s future through purpose-driven infrastructure. Every project is an effort to build value—empowering communities, embracing technology, and fostering sustainability. Our focus on innovation, quality, and meaningful partnerships helps us drive real progress and lasting transformation across sectors. Founded in 1995…",
       "founded": "1995",
-      "gmp": 2,
+      "gmp": 3,
       "gmpSources": {
-        "IPOGyani": 2
+        "IPOGyani": 3
       },
       "high": 136,
       "id": "krishnabuildspace",
@@ -733,15 +733,15 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 435,
-      "sub": 1.37,
+      "sub": 1.4,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 1.47,
-        "nii": 2.33,
+        "bnii": 1.53,
+        "nii": 2.42,
         "qib": 0.46,
-        "retail": 1.72,
-        "shareholder": 2.33,
-        "snii": 2.33
+        "retail": 1.76,
+        "shareholder": 2.42,
+        "snii": 2.42
       },
       "url": "https://ipowatch.in/oswal-cables-ipo-details/"
     },
@@ -803,16 +803,16 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 150.43,
-      "sub": 5.65,
+      "sub": 5.73,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 19.08,
-        "employee": 3.75,
-        "nii": 2.99,
+        "bnii": 19.22,
+        "employee": 3.82,
+        "nii": 3.08,
         "qib": 15.81,
-        "retail": 2.17,
-        "shareholder": 2.99,
-        "snii": 2.99
+        "retail": 2.23,
+        "shareholder": 3.08,
+        "snii": 3.08
       },
       "url": "https://ipowatch.in/shriram-food-industry-ipo-details/"
     },
@@ -897,9 +897,9 @@
       "close": "2026-12-24",
       "coreBusiness": "He founded our Company in 1992 and has been associated with our Company ever since. He holds a bachelor’s degree in commerce from C. S. J. M. University, Kanpur. Founded in 1992, we are one of the leading manufacturers, of certain specialty chemical intermediates such as MCA, Sulphonamides and NAPSA based on Aromatic Amines and Sulphonamides and Amino…",
       "founded": "1992",
-      "gmp": 8,
+      "gmp": 9.5,
       "gmpSources": {
-        "IPOGyani": 8
+        "IPOGyani": 9.5
       },
       "high": 142,
       "id": "supreetchemicals",
@@ -1062,15 +1062,15 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 429.07,
-      "sub": 3.26,
+      "sub": 3.3,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 11.29,
-        "nii": 4.45,
+        "bnii": 11.41,
+        "nii": 4.56,
         "qib": 0.79,
-        "retail": 2.2,
-        "shareholder": 4.45,
-        "snii": 4.45
+        "retail": 2.25,
+        "shareholder": 4.56,
+        "snii": 4.56
       },
       "url": "https://ipowatch.in/transline-technologies-ipo-details/"
     },
@@ -1184,5 +1184,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-29T16:55:20+05:30"
+  "updatedAt": "2026-12-29T17:35:27+05:30"
 }

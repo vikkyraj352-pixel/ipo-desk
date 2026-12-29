@@ -1,6 +1,40 @@
 {
  "altiustelecominfrastructuretrustinvit": {
-  "fetchedAt": "2026-12-28T17:03:35+05:30",
+  "fetchedAt": "2026-12-29T17:35:27+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    null,
+    null,
+    null
+   ],
+   "netWorth": [
+    null,
+    null,
+    null
+   ],
+   "pat": [
+    1119.2,
+    839.9,
+    1106.6
+   ],
+   "revenue": [
+    13350.9,
+    19623.7,
+    24426.1
+   ],
+   "totalDebt": [
+    null,
+    null,
+    null
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
   "offer": {
    "size": 500.0
   },
@@ -9,6 +43,14 @@
    "founded": null,
    "founders": null,
    "overviewSource": "Search"
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Investment in our Portfolio Asset(s) towards funding capital expenditure requirements : - Cr",
+     "02 General Purposes : - Cr"
+    ]
+   }
   },
   "source": "IPO Watch",
   "url": "https://ipowatch.in/altius-telecom-infrastructure-trust-invit-ipo-details/"
@@ -104,7 +146,7 @@
   }
  },
  "applcontainers": {
-  "fetchedAt": "2026-12-29T16:03:18+05:30",
+  "fetchedAt": "2026-12-29T17:35:27+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -202,12 +244,111 @@
   }
  },
  "aragenlifesciences": {
-  "fetchedAt": "2026-12-28T17:02:35+05:30",
+  "fetchedAt": "2026-12-29T17:35:27+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    444.09,
+    472.4,
+    593.77
+   ],
+   "eps": [
+    null,
+    null,
+    11.94
+   ],
+   "netWorth": [
+    1295.4,
+    2058.8,
+    2308.31
+   ],
+   "pat": [
+    160.1,
+    180.38,
+    257.64
+   ],
+   "revenue": [
+    1674.68,
+    1870.29,
+    2225.59
+   ],
+   "roce": [
+    null,
+    null,
+    18.18
+   ],
+   "roe": [
+    null,
+    null,
+    11.75
+   ],
+   "totalDebt": [
+    645.47,
+    477.48,
+    447.3
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
+  "offer": {
+   "retailPercent": 35.0
+  },
   "overview": {
    "coreBusiness": "Aragen is a fully integrated, technology-led CRDMO supporting discovery, development and manufacturing for small molecules and biologics through an integrated India–US delivery model. Dec 3, 2026 · Aragen is a series B company based in Hyderabad (India), founded in 2001. It operates as a Provider of drug discovery, clinical development, manufacturing, and…",
    "founded": "2001",
    "founders": null,
    "overviewSource": "Search"
+  },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Repayment and/or pre-payment, in part or full of certain borrowings availed by our Company and Material Subsidiaries : 385.00 Cr",
+     "02 Capital expenditure to be incurred by the Company for purchase of new equipment and machinery for the facilities in Hyderabad : 154.00 Cr",
+     "03 Capital expenditure to be incurred by one of our Material Subsidiaries, namely Aragen Biologics Private Limited for purchase of new equipment and machinery for the facility in Bengaluru, Karnataka : 71.00 Cr",
+     "04 General corporate purposes : - Cr"
+    ]
+   }
+  },
+  "source": "IPO Watch",
+  "url": "https://ipowatch.in/aragen-life-sciences-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 107.47,
+   "eps": 11.94,
+   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "fy": "FY2026",
+   "peers": [
+    {
+     "eps": 7.87,
+     "evEbitda": null,
+     "name": "Syngene International Ltd",
+     "nav": 122.81,
+     "pb": null,
+     "pe": 49.03,
+     "ronw": 6.62
+    },
+    {
+     "eps": 10.55,
+     "evEbitda": null,
+     "name": "Anthem Biosciences Ltd",
+     "nav": 54.3,
+     "pb": null,
+     "pe": 77.58,
+     "ronw": 21.68
+    },
+    {
+     "eps": 16.63,
+     "evEbitda": null,
+     "name": "Sai Life Sciences Ltd",
+     "nav": 118.38,
+     "pb": null,
+     "pe": 80.04,
+     "ronw": 15.13
+    }
+   ]
   }
  },
  "atombergtechnologies": {
@@ -285,9 +426,53 @@
   }
  },
  "batterysmart": {
-  "fetchedAt": "2026-12-28T17:03:35+05:30",
+  "fetchedAt": "2026-12-29T17:35:27+05:30",
+  "financials": {
+   "basis": "Restated figures as published by IPO Watch from the RHP",
+   "ebitda": [
+    -13.64,
+    -29.21,
+    -9.48
+   ],
+   "eps": [
+    null,
+    null,
+    -6.12
+   ],
+   "netWorth": [
+    281.69,
+    420.94,
+    407.64
+   ],
+   "pat": [
+    -143.62,
+    -275.7,
+    -280.08
+   ],
+   "revenue": [
+    170.22,
+    266.25,
+    339.74
+   ],
+   "roe": [
+    null,
+    null,
+    -68.71
+   ],
+   "totalDebt": [
+    426.39,
+    600.03,
+    705.58
+   ],
+   "unit": "₹ crore (as shown by IPO Watch)",
+   "years": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ]
+  },
   "offer": {
-   "size": 1650.0
+   "retailPercent": 10.0
   },
   "overview": {
    "coreBusiness": "Five years ago, it all started with one — Vijay Mahto, who gave us our first ₹100 for a battery swap at a small shop in Janakpuri. Since then, we’ve completed 75 million swaps and built a... Established in 2019, Battery Smart simplifies EV adoption, making it economical and easily accessible. With our first swapping station launched in June 2020, we have…",
@@ -295,8 +480,23 @@
    "founders": null,
    "overviewSource": "Search"
   },
+  "prosCons": {
+   "disclosed": {
+    "proceeds": [
+     "01 Investment in the Subsidiary, Upgrid Electrilease Private Limited (“UEPL”), for repayment/prepayment of certain of its outstanding borrowings including accrued interest thereon, prepayment charges/penalty and redemption of non-convertible debentures (“NCDs”) issued by it, in part or full; : 772.00 Cr",
+     "02 Investment in the Subsidiary, UEPL, for the purchase of batteries; and : 500.00 Cr",
+     "03 General corporate purposes : - Cr"
+    ]
+   }
+  },
   "source": "IPO Watch",
-  "url": "https://ipowatch.in/battery-smart-ipo-details/"
+  "url": "https://ipowatch.in/battery-smart-ipo-details/",
+  "valuation": {
+   "bookValuePerShare": 8.68,
+   "eps": -6.12,
+   "epsBasis": "As shown in IPO Watch's KPI table (basis not confirmed against the upper band)",
+   "fy": "FY2026"
+  }
  },
  "carlsbergindia": {
   "fetchedAt": "2026-12-26T08:48:45+05:30",
@@ -669,7 +869,7 @@
   }
  },
  "hindustancocacola": {
-  "fetchedAt": "2026-12-28T17:02:35+05:30",
+  "fetchedAt": "2026-12-29T17:35:27+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
@@ -730,7 +930,7 @@
   }
  },
  "hotelpolotowers": {
-  "fetchedAt": "2026-12-29T16:03:18+05:30",
+  "fetchedAt": "2026-12-29T17:35:27+05:30",
   "financials": {
    "basis": "Restated figures as published by IPO Watch from the RHP",
    "ebitda": [
