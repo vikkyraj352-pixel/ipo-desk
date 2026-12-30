@@ -1,6 +1,29 @@
 {
- "fetchedAt": "2026-12-30T12:54:42+05:30",
+ "fetchedAt": "2026-12-30T13:56:16+05:30",
  "items": [
+  {
+   "date": "2026-12-30T13:29+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Autocar Professional",
+   "tags": [
+    "SEBI",
+    "DRHP/RHP"
+   ],
+   "title": "MoveInSync IPO DRHP Filed With SEBI; Fresh Issue Up To Rs 320 Cr",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQW5HZXBFOENoV2x0UC05RVNfbGtIM2JVdzJKZVU3b2xvOXplekYwdlBzRVRGN2dSYWphWm12TkVZUGxqQmNYelpRaFNkOEJGWGFFdk1DNHJjQTdVYkR0T1NZUnd3NjJwMHluYlprdk5IMnFGbDZtMHB3TDhkeG5FN3EtaWM5czJNRE1wb2lZQjZseXNGcWZybmpzd0VBQkxjMzJv0gGrAUFVX3lxTE1UT09wYkRsVmt5d0E4Z3luUTkwc2x1cHZua2trM3FBNE9YNGZUbWpyS1JZc2gtOV9KdWlQQnRiOE1MRHh1T2dzcUNTazBKdlRseUw5WTdTa3dpQVZmc0RzSjRQa0hLZkZkVWxublVTU0NnU1FLVXJzb2o1em5pbThJeUlSV1BMdUhIci1PUGJGVmRhSEh4bFNva2c4S1JoSGtUMjRIZ0RlQUZUTQ?oc=5"
+  },
+  {
+   "date": "2026-12-30T13:13+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "The Economic Times",
+   "tags": [
+    "Listing"
+   ],
+   "title": "Sagar Defence shares wipe out listing gains, tumble 10%. Did valuation concerns bite?",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbVZNR1dEczR6MkxZZjEyeF94ZFFqNDU3cDgzRUpJbl8xVjlOSTh5ak5vRlBsN0RSWUVWZFFnOHNrLXFDWVFudkhtVy1PeFBwb3RRRktCSFo1dkRnUnJaRWZvYUFyV0o1ZEY5Z1BsRzgzMjJnclI4V0s1cHBod0hadU94YnJYRHQ2WUFkaWZMZ0w2R3FNa2NqTWxVZ0FzTHdra0NMellMOWZrRzFiR21GNDZUTUtoX2hIU2lNTlR0c1RkQndFXy13Y2Nza09wNkdPQzRuSFhiaXNmaTZIbzAycV91VDgxNWw5UmpB0gHwAUFVX3lxTE1FZGZIWFV2anVzQWs4dWdoQjlQRTBpQWdJR09mMlVfVlpTaDZhdWctcXVSY1owWWpTY2k2bi1DTTNLQkwxN2FIM082TWRQbG1GUTUtSTdCRFJOcW14cWpLMThaR1RsdzA3OGNzY0RpY2NmR0ZBZVZZUnFWX1kzWFJkejFFeV93TXJoUGxiTndKMjNYSTVka3VzMjR2anMyT2dNX0JfTFpDUklSVERUaHI1RUY4WjZMVjN5UlBzYUNjZGlQcUdoemREbnUyT1dVUlcza0ZtUURoQTBvODdNS21VNlUzOXdfeGFPenU3b3RkZg?oc=5"
+  },
   {
    "date": "2026-12-30T12:37+05:30",
    "ids": [
@@ -109,8 +132,32 @@
    "kind": "news",
    "source": "Zee Business",
    "tags": [],
+   "title": "Oswal Cables IPO Last Day: Strong retail, NII response recorded—See what the market guru recommends",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVm9Ick1VSll6bTVmYjJUMXh6Wi1kZGxEbVdiS2tERjRVMGpGLUdrZWowVE9MSnlSYUM3cTBfUTNWOTRrSkR5cXpCd1RzWVhxMEJUV0hFRjdwQ0lVMjZMaVl2cl9TRDlwRHlrem9yd252RXQ2YnY0Q3U3Y3lzZ1RYREhfR3JGSzIzeEMzMWpfWEVrNUcweE5ubUN1NzB0OUlUYzhjTF9kRGFzS0dwbXhJWDhNcDVJanpJQzc4LW9BUGFEaEJmUjZ2OUtqOWZuRHQwelJvVk4xOGpIWVlMVWc?oc=5"
+  },
+  {
+   "date": "2026-12-30T11:49+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "Zee Business",
+   "tags": [],
    "title": "Oswal Cables IPO Last Day: Strong retail, NII response, but QIBs lag; what does Anil Singhvi recommend?",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVm9Ick1VSll6bTVmYjJUMXh6Wi1kZGxEbVdiS2tERjRVMGpGLUdrZWowVE9MSnlSYUM3cTBfUTNWOTRrSkR5cXpCd1RzWVhxMEJUV0hFRjdwQ0lVMjZMaVl2cl9TRDlwRHlrem9yd252RXQ2YnY0Q3U3Y3lzZ1RYREhfR3JGSzIzeEMzMWpfWEVrNUcweE5ubUN1NzB0OUlUYzhjTF9kRGFzS0dwbXhJWDhNcDVJanpJQzc4LW9BUGFEaEJmUjZ2OUtqOWZuRHQwelJvVk4xOGpIWVlMVWc?oc=5"
+  },
+  {
+   "date": "2026-12-30T11:44+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "scanx.trade",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Oswal Cables IPO Day 2: Subscribed 2.16x; sHNI demand leads at 4.35x",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeFpMLVNfWUs4NmdzZmctNjRWQ1dWNW5aMGp4ZkY5a2RFeGRRVUpSR1Y1azRPY1l2UXM5dmtpaTNLdzhXTDQycFRUZ1RBSkxFSHBBOE9EbDdMdXhxY1ZvZmJ4aS1rS2htRVVpa2ZMbUdYVWE0N0dueF9UYlpKRTVsanpDS05GQV9fSHJtblZzV0puOWZjQ09DVkRISlNoZTd2bjE3RjI1dUpyWkZIYmZSUkFKbFN4bWxkdl9HZVd3c08wWm54QzRhZGhSUHdheTJjel9n?oc=5"
   },
   {
    "date": "2026-12-30T11:44+05:30",
@@ -268,7 +315,7 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOEJwdWJQYkdBU3QwSUpEdDdZZW53UmdUdkxTU3pIZUttMzg1M2t1SHdSVTN2UTF4YTQ2NG1KYkFmQS15aHA1YWN0UEVVem94WnJxazYwdXRORDVWNUdXQ0lZMkxqVmszMVNyMER1TVBLR05mbUtyRHBLZzU0d1VLZFJRLXI3STV0RzUtQVMtQWo2dEpOam4yUDVLdWt1dUJBeE93b1JqR3dOTkE1cS03dTFPY9IBwAFBVV95cUxPaXl3alpmVEN0V2RrM2lTVTdZUXRPLXFuc0pKQy1jMXdJSmtsMjJXTnJyVUM3bi1sTzB2d2d1c0RpM3l0WTUwTnNob0ZFWWltWW9GRTVzZTU3MHQ4QzhKUVFIT3A3MVZQeHEyS05LTm1VVnlPMmZTWkQyZmc2SlVuUG1mcENHLUpKeGxMSFB4a0FjSDVEa1NQeDhPTTRINndPcndaLU9GSUI5N0FLMHZUNnhpRzZhLWxXbmZxNXV0WC0?oc=5"
   },
   {
-   "date": "2026-12-30T10:28+05:30",
+   "date": "2026-12-30T10:30+05:30",
    "ids": [],
    "kind": "news",
    "source": "BW Disrupt",
@@ -392,7 +439,7 @@
     "Subscription"
    ],
    "title": "Sagar Defence Shares List At 7% Premium On BSE, NSE, But IPO's 1.74x Subscription Tells A Different Story",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNMFljN0YzMmx5blo2a3Bhd2RTMTdDdkk5NHJ5Tnl4VmxDWFZ4ZG12N0lHcFVwOUxfSkhnWFFWNl8zb1dvbkxyOF9BTnFabWpJdWJQZmlEZnNxXzhFdVpKaVotU2NpUm1iM2oybFJkRzlYVjhsbU02WEp1cEhkaHdkOTExc1BfT0pqM2p3WXpVcHVTWTdONGU1aDFEOTR0WExoQ0ZiZ0R1eGxZcEJEa1Mtc1gzdUdDV29WWHR1aGZvQXlOR3FtdlQzdzlNajFPc3NhWHRoalpwWVNzTWdhOGJwTzF1Qzh0QVJtYzNBUUZvZkU3VVktYTZiRzRJMHRwVjA0cVdIQ3FPTmUxRDljZk56UVI2MmtxaDlaMXJiWUdDaw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNMFljN0YzMmx5blo2a3Bhd2RTMTdDdkk5NHJ5Tnl4VmxDWFZ4ZG12N0lHcFVwOUxfSkhnWFFWNl8zb1dvbkxyOF9BTnFabWpJdWJQZmlEZnNxXzhFdVpKaVotU2NpUm1iM2oybFJkRzlYVjhsbU02WEp1cEhkaHdkOTExc1BfT0pqM2p3WXpVcHVTWTdONGU1aDFEOTR0WExoQ0ZiZ0R1eGxZcEJEa1Mtc1gzdUdDV29WWHR1aGZvQXlOR3FtdlQzdzlNajFPc3NhWHRoalpwWVNzTWdhOGJwTzF1Qzh0QVJtYzNBUUZvZkU3VVktYTZiRzRJMHRwVjA0cVdIQ3FPTmUxRDljZk56UVI2MmtxaDlaMXJiWUdDa9IBpwJBVV95cUxOX1hpNnYxeWoxZlpQVEhzUDdpNFVraHFxZkN0RmtVWDltOHFDN3p3UHBrbXRENVhoUTBGdFVnVm16S25lSk1JSG4tTGJwVk5hSXgzbDdidXA2X1Rmc19sbV9vYW5UdGFxQmVicy1PamkxQmlWUHFMUlJEOE5wUGkyT2dPOWdzZ1M0U2dmN1BEQ2tXR0V2SGE0eU1Eczg3bmJib3VwdUhSN01JbTFCWDFzM1gxSndLNUF0bDdSMi16b1Y0YWt0RTZrNzdEZlRaZFlTMHFiQWtHc0tWQl9BU0RINGJ0NmhDaEc2YlVVMkthNkhxYU5rWGlXTmoxY0NsdjVCYjlGZFpPN0pQcDQ2TFYxd2xJUUo0R1VmNWFqZDdZSGFRVHZLQnc4?oc=5"
   },
   {
    "date": "2026-12-30T09:50+05:30",
@@ -1806,54 +1853,6 @@
    ],
    "title": "Oswal Cables Ltd IPO - Date, Price, GMP, Details",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sQ2J4R09YemNnZUM3bzg0aEZtZGJUeExHbnRfUWh1WXdGaVN2SF9EM3RwUXc3eW1Yak54TWZzcDlpUWRyVzRVcTdBbkxkMENkX3hzR0hQNlNFZGtQQ1MxY082RmJBbkRvb2dQalhsX1IzZw?oc=5"
-  },
-  {
-   "date": "2026-12-28T13:30+05:30",
-   "ids": [
-    "oswalcables"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Oswal Cables IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMGx0d1JwQUxSWEpVSVFveE5oZVkxaU94ZDI2MUVOWXB6RDY5NFJWTXFKZy1tOUhhSEhvNHlDbmw1UHVLajlWS1JuT2lzQVlwS2ozWC1iYm0?oc=5"
-  },
-  {
-   "date": "2026-12-28T13:30+05:30",
-   "ids": [
-    "oswalcables"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [],
-   "title": "Oswal Cables IPO Analysis: Apply or Avoid?",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pYnJKeVFXSnphQkZLRHF6VEJTakdGdEhZYVI2NFZHZU94QlMyOFA2Rk8wSDdtQ0hlcG5tZlQtQTdLbnUwMlZHTkZONndzcG9ZMmxHNFZhaEQyY2lxOXNrRURn?oc=5"
-  },
-  {
-   "date": "2026-12-28T13:26+05:30",
-   "ids": [
-    "aragenlifesciences"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Aragen Life Sciences IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VSXdiMVBLektoSVRHaWN2VkUwQWFjbVFTcF94bWo3U3dCcl9wUlVSd3dVVEQyeG9URi1jUnktVFIwcDdNLVRhTnhralY2MkYyUnV5TWstTy1XLVRyX0lobHZXSQ?oc=5"
-  },
-  {
-   "date": "2026-12-28T13:20+05:30",
-   "ids": [
-    "anjalilabtech"
-   ],
-   "kind": "news",
-   "source": "Fortune India",
-   "tags": [],
-   "title": "Lab-grown diamond maker Anjali LabTech makes sparkling debut, shares jump 58%",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNencyZmZuTUFjQmRSWmU4ZlNjaDNDYlZGYjN2WGhFMm1yS1FPUC1sbHZvRDhnX0ppcy1vSjkzMkdjTHdDU3RzMlFoMFJVcERQYjhzUFhwTmxUdEZXQ0V2LUNzSkppem5kTHRGY2Q2alhIS2NtX0RlOEE1ejB4Y3JFVWxQSFdub2xxNjRuaWlwV3otUko4d3FUZi1JSndfVzhzZC1GTWZncGRNVzlpNkQxZUxnMkFyU2kxVlRHYktuM2PSAc4BQVVfeXFMUGlvVHRuMkxJOTk2V3dPZGthMjZHbUxLcmRxaFlobVpyUXdFRHhEY0xCcF94OGtkNDUzVlhqdWxPbUd1M0hpUmF4YmVMSUFFeGF3N3JHOXNodG9vTElJQzQzOWRpMXBMd1FDVGdxN1pHdzFmUlNhN3FpRTJGdG9FWWNFeGxVTm1YRDFXaUJVeHkxN2lmaWhpd18tOGYxd2lnaExWNlZNM0xqU2pJMjNRaFBuNHN3azdJVzducUNjTmZxRHNDUzRiNFVHWW5YNkE?oc=5"
   }
  ]
 }
