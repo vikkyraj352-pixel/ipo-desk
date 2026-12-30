@@ -4686,6 +4686,18 @@
      "shareholder": 2.42,
      "snii": 2.46
     }
+   ],
+   [
+    "2026-12-30T10:56+05:30",
+    1.98,
+    {
+     "bnii": 2.73,
+     "nii": 3.88,
+     "qib": 0.47,
+     "retail": 2.34,
+     "shareholder": 3.88,
+     "snii": 3.83
+    }
    ]
   ],
   "sagardefenceengineering": [
@@ -5039,6 +5051,19 @@
      "shareholder": 2.63,
      "snii": 2.63
     }
+   ],
+   [
+    "2026-12-30T10:56+05:30",
+    1.84,
+    {
+     "bnii": 1.42,
+     "employee": 3.89,
+     "nii": 2.63,
+     "qib": 1.47,
+     "retail": 2.98,
+     "shareholder": 2.63,
+     "snii": 2.63
+    }
    ]
   ],
   "shriramfoodindustry": [
@@ -5287,6 +5312,19 @@
      "retail": 2.24,
      "shareholder": 3.11,
      "snii": 3.16
+    }
+   ],
+   [
+    "2026-12-30T10:56+05:30",
+    6.94,
+    {
+     "bnii": 20.66,
+     "employee": 5.08,
+     "nii": 4.8,
+     "qib": 15.85,
+     "retail": 3.12,
+     "shareholder": 4.8,
+     "snii": 4.69
     }
    ]
   ],
@@ -6609,6 +6647,18 @@
      "shareholder": 4.57,
      "snii": 4.63
     }
+   ],
+   [
+    "2026-12-30T10:56+05:30",
+    4.44,
+    {
+     "bnii": 15.07,
+     "nii": 7.01,
+     "qib": 0.79,
+     "retail": 3.08,
+     "shareholder": 7.01,
+     "snii": 6.95
+    }
    ]
   ],
   "travelstacktech": [
@@ -6983,5 +7033,5 @@
    ]
   ]
  },
- "updatedAt": "2026-12-30T10:00:30+05:30"
+ "updatedAt": "2026-12-30T10:56:44+05:30"
 }
