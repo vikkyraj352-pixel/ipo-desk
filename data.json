@@ -720,9 +720,9 @@
     {
       "close": "2026-12-30",
       "coreBusiness": "July 23, 2026 - Late Shri Laxmi Chand Talera Founder, Oswal Cables …City of Jaipur, Oswal Cables is a premier manufacturer of ACSR, AAC, AAAC conductors, LT XLPE/PVC cables, and distribution transformers. February 25, 2026 - The company specializes in aluminum conductors (AAC, ACSR), aerial bunched cables and transformers for critical energy infrastructure.…",
-      "gmp": 2,
+      "gmp": 1.5,
       "gmpSources": {
-        "IPOGyani": 2
+        "IPOGyani": 1.5
       },
       "high": 106,
       "id": "oswalcables",
@@ -733,15 +733,15 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 435,
-      "sub": 5.8,
+      "sub": 6.05,
       "subNote": "From InvestorGain subscription",
       "subs": {
-        "bnii": 14.87,
-        "nii": 13.33,
+        "bnii": 14.89,
+        "nii": 13.92,
         "qib": 1.46,
-        "retail": 4.61,
-        "shareholder": 13.33,
-        "snii": 13.33
+        "retail": 5.03,
+        "shareholder": 13.92,
+        "snii": 13.87
       },
       "url": "https://ipowatch.in/oswal-cables-ipo-details/"
     },
@@ -803,16 +803,16 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 150.43,
-      "sub": 12.04,
+      "sub": 12.46,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 29.97,
-        "employee": 8.88,
-        "nii": 13.86,
+        "employee": 9.17,
+        "nii": 14.08,
         "qib": 23.03,
-        "retail": 6.7,
-        "shareholder": 13.86,
-        "snii": 13.86
+        "retail": 7.27,
+        "shareholder": 14.08,
+        "snii": 14.07
       },
       "url": "https://ipowatch.in/shriram-food-industry-ipo-details/"
     },
@@ -1066,15 +1066,15 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 429.07,
-      "sub": 11.71,
+      "sub": 12.13,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 42.58,
-        "nii": 23.48,
+        "nii": 24.05,
         "qib": 1.64,
-        "retail": 6.97,
-        "shareholder": 23.48,
-        "snii": 23.48
+        "retail": 7.73,
+        "shareholder": 24.05,
+        "snii": 23.99
       },
       "url": "https://ipowatch.in/transline-technologies-ipo-details/"
     },
@@ -1188,5 +1188,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-30T16:11:07+05:30"
+  "updatedAt": "2026-12-30T16:55:24+05:30"
 }
