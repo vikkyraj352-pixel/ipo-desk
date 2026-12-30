@@ -733,15 +733,15 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 435,
-      "sub": 6.05,
+      "sub": 6.09,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 14.89,
-        "nii": 13.92,
+        "nii": 13.99,
         "qib": 1.46,
-        "retail": 5.03,
-        "shareholder": 13.92,
-        "snii": 13.87
+        "retail": 5.09,
+        "shareholder": 13.99,
+        "snii": 13.99
       },
       "url": "https://ipowatch.in/oswal-cables-ipo-details/"
     },
@@ -803,16 +803,16 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 150.43,
-      "sub": 12.46,
+      "sub": 12.53,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 29.97,
-        "employee": 9.17,
-        "nii": 14.08,
+        "employee": 9.24,
+        "nii": 14.1,
         "qib": 23.03,
-        "retail": 7.27,
-        "shareholder": 14.08,
-        "snii": 14.07
+        "retail": 7.36,
+        "shareholder": 14.1,
+        "snii": 14.1
       },
       "url": "https://ipowatch.in/shriram-food-industry-ipo-details/"
     },
@@ -1066,15 +1066,15 @@
       "open": "2026-12-28",
       "overviewSource": "Search",
       "size": 429.07,
-      "sub": 12.13,
+      "sub": 12.2,
       "subNote": "From InvestorGain subscription",
       "subs": {
         "bnii": 42.58,
-        "nii": 24.05,
+        "nii": 24.11,
         "qib": 1.64,
-        "retail": 7.73,
-        "shareholder": 24.05,
-        "snii": 23.99
+        "retail": 7.85,
+        "shareholder": 24.11,
+        "snii": 24.11
       },
       "url": "https://ipowatch.in/transline-technologies-ipo-details/"
     },
@@ -1188,5 +1188,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-30T16:55:24+05:30"
+  "updatedAt": "2026-12-30T17:31:51+05:30"
 }
