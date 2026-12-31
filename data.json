@@ -432,6 +432,8 @@
       "high": 136,
       "id": "krishnabuildspace",
       "lastSeen": "2026-12-31",
+      "listPrice": 138.99,
+      "listingPrice": 138.99,
       "lot": 110,
       "low": 129,
       "name": "Krishna Buildspace",
@@ -767,6 +769,8 @@
       "high": 98,
       "id": "sagardefenceengineering",
       "lastSeen": "2026-12-31",
+      "listPrice": 105,
+      "listingPrice": 105,
       "lot": 153,
       "low": 93,
       "name": "Sagar Defence Engineering",
@@ -906,6 +910,8 @@
       "high": 142,
       "id": "supreetchemicals",
       "lastSeen": "2026-12-31",
+      "listPrice": 153,
+      "listingPrice": 153,
       "lot": 105,
       "low": 134,
       "name": "Supreet Chemicals",
@@ -1188,5 +1194,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-31T08:09:17+05:30"
+  "updatedAt": "2026-12-31T08:59:59+05:30"
 }
