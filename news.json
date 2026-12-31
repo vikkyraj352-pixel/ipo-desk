@@ -1,6 +1,28 @@
 {
- "fetchedAt": "2026-12-31T17:01:42+05:30",
+ "fetchedAt": "2026-12-31T18:47:23+05:30",
  "items": [
+  {
+   "date": "2026-12-31T18:31+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Kotak Neo",
+   "tags": [],
+   "title": "Upcoming IPOs in 2027: Tata Sons, MSEDCL, PhonePe and Coca-Cola among 14 big listings in India's ₹3.56 lakh crore pipeline.",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbHlBZTEyWDljV0MwbnB3Qlc3TGJCZDNGVXFfUWVmQUJ1WDcxVzg3R285VnNGMnNHbTV5U1hTbm5KQVZzZExockc3dk9HRUwtNk9EWkNKbHdEOWZyeTJTdENQY2QwMWVxUFdpN3hIVU9ieU5XMjZDcV9LUEtSbzh6SEVvZEMyZWR2Nlp2cXBCd1RxRUdhaDgzcGJLaFlHWFp2eXJhRUQ4YXcxSFhQdFItZ0NTYklCcG9FaFU1eDM0OFQyNTM4dnN6S25RVDRaeVctamNyRTRKckZlMjBI?oc=5"
+  },
+  {
+   "date": "2026-12-31T17:04+05:30",
+   "ids": [
+    "oswalcables"
+   ],
+   "kind": "news",
+   "source": "FlipItMoney",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Oswal Cables IPO Allotment: How to Check Status Online on BSE, NSE, MUFG Intime",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeE5UdUpyQ0t5T1k1TUc4NmFfTG11c3FHRUJxWmN4WnBqZk5rT1gyUDR5WFBpMWw4ZjhKSkJLT1g3ZC1YUlppelRWczZ1elU0VGNxa3hiUjJsSFVaVWkyN3NPRTRmQ29HRTlZbHRPbklJYUhTLUZ4YzN2Y2FIMjVrMjBvRjNoUFE3X19mUUVxdmw5blI3d3BiZ3lZT3Z2ZEFVYmF6akNB?oc=5"
+  },
   {
    "date": "2026-12-31T16:54+05:30",
    "ids": [
@@ -11,6 +33,19 @@
    "tags": [],
    "title": "Battery Smart secures BlueGreen Ventures Fund I’s first investment before 2027 IPO",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUmswWWg2X3NBcWZiQWU2RkxldWhuT003bnRGemtHalNWYkdDalQ0YzlsbThQOUk5NFRiZkRUZDFzcERjeVROb2gzbjJaUHAtUmdBcXR0SDhFTlJfUUdKT2s3VXdIYk4tT3J1NVFiRHVGWHR4alJNMmVEbWo4eWZQUDR3T3kzbnZUT0FKQkpXRi1ucEtiYVFGZ1U5ak1ueUxNYzYzQVRZV3JDTWhWWWdR?oc=5"
+  },
+  {
+   "date": "2026-12-31T16:47+05:30",
+   "ids": [
+    "shriramfoodindustry"
+   ],
+   "kind": "news",
+   "source": "The Financial Express",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Shriram Food Industry IPO allotment: Check status online on BSE, NSE and MUFG Intime",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQTRHeDdReHNNVlZWYUNvSE1ZMVdJM0dGbTNaVVJ3cGlQOXJ6LTBWejB3Zmg0WlFiMXNnVnhNU2FDX3o4eE1aLVFPSVpLSFFHMmlVcWVaQzFac2Q2SVhzbFRZX0Ztc0M0dDJPaVhPZTd3Nmp0ZjJPN3dJYm9SX2Q0RjJDUWNBTU9OeGNzdllpempHRF9FVzBGc3JTY3Q0VEQ2UkctQkJQRERhVkVCbGNTY0FMdjBURlJ0LUZrcTZuRFJzZHlyZThwVVhJVHVoVlFNTTdvbGRPa9IB3gFBVV95cUxNSC1sbXdidWM5c0pNLU5tV3RKUk1oZldUTm1KRmcyN21aaFpjY3piVFNEb1BYcXJ3Q1FfYzlNU1QxMnRTalZtTXd3Skc4VTJmSWtDRmdBOHhTbU9ZVU5BYllCd0hzM0lYSndWMzhsZC1QNEFFT1NMUEI3S1BsMW9Tc1VYMFNxTjlvZlloTmJfZUlkVHRBSkU5Z1ZnQmxkdXp5M1RiSFlZODdGb2htRjVQZDdPV2ZQWmdIQjF6YzhCa1lJdE15Zm5OdVI0TWFlWW9zYUdEUW1OZVVJbEROUkE?oc=5"
   },
   {
    "date": "2026-12-31T16:35+05:30",
@@ -1061,7 +1096,7 @@
     "supreetchemicals"
    ],
    "kind": "news",
-   "source": "Rediff MoneyWiz",
+   "source": "Rediff Money",
    "tags": [
     "Listing"
    ],
@@ -1789,47 +1824,6 @@
    ],
    "title": "Shriram Food IPO subscribed 2.82 times on day one; Transline Technologies booked 1.63 times while Oswal Cables gets 42 per cent",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOQXdqMmlqTEo1Y0cxNmZEZWtFU0hEQ3o1dlEtVVMxWVRQU0M0RFM3Tk9zZk5ZZXJkd3JCMHdrNlYtVjBYMGZJc1Ywc2t0eUlIMGpwbk5ia3FsWEVITlZhSUt3Nk1YUFViSVpoaVRjenJydVY2cGc1OGZqT0VNc21JQ1pmd2NrZUNLZEZIUDFlT1NqV1NnLUctZmVqQ3RULWZPQVFZQ180UXpjVEVGeVkzcnFuUDVRSHJyMWE1Ri1jOXpQaWFPdnhuT3FNUFNLNjJHVzhVOTRPQmx5ZEU5NVN6MHllaDBRLV9vMkE4bDdiV09FN3ZmYWRFalpLbGdqSm03dW5FZ3dINExLdw?oc=5"
-  },
-  {
-   "date": "2026-12-29T19:32+05:30",
-   "ids": [
-    "krishnabuildspace",
-    "supreetchemicals"
-   ],
-   "kind": "news",
-   "source": "Howl.Link",
-   "tags": [
-    "Listing",
-    "GMP"
-   ],
-   "title": "Listing day strategy of 3 IPOs | Sagar Defence | Krishna Buildspace | Supreet chemicals | IPO GMP",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5WYlkwb3VtMnJoaTRYUTJmQzV1UTAxbjVxaExYNllBUGNfT21KWGgweXNKMEJLWTdGTkdV?oc=5"
-  },
-  {
-   "date": "2026-12-29T18:27+05:30",
-   "ids": [
-    "shriramfoodindustry"
-   ],
-   "kind": "news",
-   "source": "Flickonclick",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Shriram Food Industry IPO Subscription Status: Booming 5.5x",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9acng3MURLc2FwcUhEQTBzZkxxemU2d012UXNUNlEzUWU4REhWMFFnR25mTmpiSmhpdGV1anBoZXE5akI0a2NFRlNJNmdhdTdmdUs1YWwtT0w2MnY2OVMwQ0VvNVh5WXNnWFd0SVE4Y0xBRnZZ?oc=5"
-  },
-  {
-   "date": "2026-12-29T18:15+05:30",
-   "ids": [
-    "shriramfoodindustry"
-   ],
-   "kind": "news",
-   "source": "The Week",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "​Shriram Food Industry IPO subscribed 5.71 times on Day 2",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTmNUTWptS24zSUMyT3JyOXhhYzNrNjRpOVVJd25aZ0djOEVMbUNxQmZQcmNFRjlZOURPMmFGZ2xQbl9XU1REZFdLcnN6bzE0M21wd2NGT1U0eVJsSFpWUk9tamVmRktKR2ZNYmNRTGhxQ2ZXbkFlcmViaVZiMGlzTGNoZUpuSVRSTFktLUtTVTVYUjRzV2FiaTFVYUxtZldkaGZUa1Z5VFdtYUlLQ3puRy1xOHJIbEVu0gG-AUFVX3lxTFByTzlHRTB4a09UcmlPMlZLNF9jZzVZTENlYUxkX2xzSmZ2NW5JSzd4NXBtOFc4cWItQ3NIeVgzMDB5eUh4RUdoMnc2VTg1NHdZSDZxSEpTcDVtNTlmVWowNGRpSG81WGpQQmFQR2lsMThJTEVDU2QxRTMweGxwR0JYbWl5VWtJMDVNLTRWbEhRWWtNdGRfcGZaNUl2TkJ3ZThSOUhrZURDXzZyY3otOGxCaTlBRmVXREVNU0NkZXc?oc=5"
   }
  ]
 }
