@@ -726,9 +726,9 @@
     {
       "close": "2026-12-30",
       "coreBusiness": "July 23, 2026 - Late Shri Laxmi Chand Talera Founder, Oswal Cables …City of Jaipur, Oswal Cables is a premier manufacturer of ACSR, AAC, AAAC conductors, LT XLPE/PVC cables, and distribution transformers. February 25, 2026 - The company specializes in aluminum conductors (AAC, ACSR), aerial bunched cables and transformers for critical energy infrastructure.…",
-      "gmp": 1,
+      "gmp": 2,
       "gmpSources": {
-        "IPOGyani": 1
+        "IPOGyani": 2
       },
       "high": 106,
       "id": "oswalcables",
@@ -1198,5 +1198,5 @@
       "url": "https://ipowatch.in/veritas-finance-ipo-details/"
     }
   ],
-  "updatedAt": "2026-12-31T16:20:40+05:30"
+  "updatedAt": "2026-12-31T17:01:42+05:30"
 }
