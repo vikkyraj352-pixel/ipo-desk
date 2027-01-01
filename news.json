@@ -1,6 +1,18 @@
 {
- "fetchedAt": "2027-01-01T17:49:54+05:30",
+ "fetchedAt": "2027-01-01T18:50:30+05:30",
  "items": [
+  {
+   "date": "2027-01-01T18:06+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "Hindusthan Samachar English",
+   "tags": [
+    "SEBI",
+    "DRHP/RHP"
+   ],
+   "title": "Chartered Speed Files DRHP with SEBI for Rs. 600-Crore IPO, Plans Fresh Issue and Promoter Stake Sale",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX0ZabnV5UDIyOXRlZ1N0SW16RGw4dTBDNV93OE83ZWIwN0dNLUNkTGlqSGpwcnB1NTVLSm5XOHI4STlub0tLZUVueElfZEFXbnpob2NBUDk3X2tFUWlIVE42alBKVlUtc0IyX3FiU0xGaEUzRUdsaXUwVjlLOUtjX01DQUxEUlRvenFzU3BuUQ?oc=5"
+  },
   {
    "date": "2027-01-01T17:10+05:30",
    "ids": [
@@ -41,6 +53,15 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaDNEWF9HRDd2OHBaLURHaUlDM1lzVkhUS1c5LXk3Tm1wTktxUEFmMVplVnppMHJ0aWFuOGotNlMySm1fY1o2RFNUZTdCZ01MQzVaVnVFU2k4SEFTTTRnNV91YklQYzlvR2VHanFtWWJmTDd0bjNnY3o0QnFLbExBZDdWbnN4ZVlpMF9YSjFCa2tyOUZjSDEw?oc=5"
   },
   {
+   "date": "2027-01-01T15:38+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [],
+   "title": "Upcoming IPOs in 2027: 10 Biggest IPOs to Watch",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iekVlbC1tZDVpYXlGYXlMSFlCNmtDNjFiS2R4V214M0haXzVKUVNaZHhOZ2dlS0xjd0hVaFI4VU9wY1Jwc0VPT1JIekxGSnF0WDZNNEhORmJKQ0wtVWF0RHN5TVN3X2VXMmJtTkhuSEVyZmM4YjlZaE94SQ?oc=5"
+  },
+  {
    "date": "2027-01-01T15:21+05:30",
    "ids": [
     "aragenlifesciences"
@@ -52,15 +73,6 @@
    ],
    "title": "Aragen Life Sciences IPO Date, Review, Price, Allotment Details",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VSXdiMVBLektoSVRHaWN2VkUwQWFjbVFTcF94bWo3U3dCcl9wUlVSd3dVVEQyeG9URi1jUnktVFIwcDdNLVRhTnhralY2MkYyUnV5TWstTy1XLVRyX0lobHZXSQ?oc=5"
-  },
-  {
-   "date": "2027-01-01T15:15+05:30",
-   "ids": [],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [],
-   "title": "Upcoming IPOs in 2027: 10 Biggest IPOs to Watch",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iekVlbC1tZDVpYXlGYXlMSFlCNmtDNjFiS2R4V214M0haXzVKUVNaZHhOZ2dlS0xjd0hVaFI4VU9wY1Jwc0VPT1JIekxGSnF0WDZNNEhORmJKQ0wtVWF0RHN5TVN3X2VXMmJtTkhuSEVyZmM4YjlZaE94SQ?oc=5"
   },
   {
    "date": "2027-01-01T15:05+05:30",
@@ -1799,17 +1811,6 @@
    "tags": [],
    "title": "Sagar Defence Engineering valued at $2.3 billion after India market debut",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmFlUlN1b20yQzNGRm9TYWJYNFFXVmhzdnJjLWF1T1NpM04yU1dDeE9YQlRCNXNhcks2RFBlV3FfMUszWXgxUFZ1V3p5bHdGYlREMkpiSER5SWJ3NGtiUGdENl9rTHR0amVlLWJsQTBKM3g0V3ZrbGdxTWdHam1wcnl0STZGUmI2SDF3Zll5aDZnOWdieVRVcWw0TGc3OC1pLXJ1M3hPdHJhclBlT3FVQ2c3Zi1KTHc?oc=5"
-  },
-  {
-   "date": "2026-12-30T10:24+05:30",
-   "ids": [
-    "krishnabuildspace"
-   ],
-   "kind": "news",
-   "source": "Kotak Neo",
-   "tags": [],
-   "title": "Krishna Buildspace Shares Begin Trading at Over 2% Premium; IPO Drew Strong Investor Interest",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOEdTZzBrejkxM0w0Mi1NcmtRMGJweDVqazB0RTBGaG80RVlyd3Z5X0piR0NxX09SZXRNdVBVUDRtT2dnV20wWDFMMHp5XzllM3JzN0djUnk3VzRhU2xkQ2VHVHdKVzNDekZocTZQY0F5aWNBLW8zSXdpdVp5UjNyd25yUURMSTBTUnMxQk5keVZjTXM0R1hlVlp0NXRHbktldno5RDVSQUI2YVVVSmxnUkM0RUxDNjNpNzZwRm5oUzF3blAxcTFKTWN2eU8tNHg0?oc=5"
   }
  ]
 }
