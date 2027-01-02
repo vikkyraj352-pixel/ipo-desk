@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T08:05:44+05:30",
+ "fetchedAt": "2027-01-02T09:35:39+05:30",
  "items": [
   {
    "date": "2027-01-01T21:31+05:30",
@@ -143,17 +143,6 @@
    ],
    "title": "Transline Technologies IPO Subscription Status: Subscribed 12.20x",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2dWFDUzBaRTJOOFQ1S0o1RXhkOExIMlY2Mk5kYU9Va0x0bC12bkZ5M240bjU1QjNUeGlpRzA3dXhuTlVFOWlhWjNkSF9XbU1rNlJtSm8zQl85dElMSlEwN0FYODFOQ2NaeWxIb2JDYTBiak5TTlE?oc=5"
-  },
-  {
-   "date": "2026-12-31T22:39+05:30",
-   "ids": [
-    "translinetechnologies"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [],
-   "title": "Transline Technologies IPO Analysis: Apply or Avoid?",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6ZzV0UTQxdGZRSk5sOEh0VjlmeW1SakJURm1Xbmwxa2VobG5vQkEzM0JSdTFPNTYwa3BvX3BxMmxyalQtd2hrSDljVW5LN0NYLWpyS29WNXVjbmlsRDcyR2QxR2FBNmw4YlNhanlpNA?oc=5"
   },
   {
    "date": "2026-12-31T21:53+05:30",
@@ -1300,6 +1289,30 @@
   },
   {
    "date": "2026-12-30T13:30+05:30",
+   "ids": [],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Pine Labs IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yWi1NNy1WdFd1Y2VtUUlUcU1DOFYtT2lMV290cGNwNkJfZ0JqSGVkeFNhWnZ3UEhMZEJ5R2M0dU1uOEI4WkRzVW82TTJNbWtUWThwVg?oc=5"
+  },
+  {
+   "date": "2026-12-30T13:30+05:30",
+   "ids": [
+    "krishnabuildspace"
+   ],
+   "kind": "news",
+   "source": "IndiaIPO",
+   "tags": [
+    "Announcement"
+   ],
+   "title": "Krishna Buildspace IPO: Dates, Price Band, Details & Review",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00VFR3UUliM0VxX2VyN1Vzb2YtYTJ6bGJvaWFZNWZocTBQa0FJbHc4LWx1OW9ncmlsRFZKWTlmX3p4RTVUMXZnNjdwU2s3UWltRkczWDY5MFljdUd5WnBSMWFyVUlKdmc?oc=5"
+  },
+  {
+   "date": "2026-12-30T13:30+05:30",
    "ids": [
     "shriramfoodindustry"
    ],
@@ -1323,6 +1336,17 @@
    ],
    "title": "Transline Technologies IPO Date, Review, Price, Allotment Details",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5"
+  },
+  {
+   "date": "2026-12-30T13:30+05:30",
+   "ids": [
+    "translinetechnologies"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [],
+   "title": "Transline Technologies IPO Analysis: Apply or Avoid?",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6ZzV0UTQxdGZRSk5sOEh0VjlmeW1SakJURm1Xbmwxa2VobG5vQkEzM0JSdTFPNTYwa3BvX3BxMmxyalQtd2hrSDljVW5LN0NYLWpyS29WNXVjbmlsRDcyR2QxR2FBNmw4YlNhanlpNA?oc=5"
   },
   {
    "date": "2026-12-30T13:29+05:30",
@@ -1789,30 +1813,6 @@
    ],
    "title": "Krishna Buildspace makes decent market debut with shares listing 3% higher",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVdlbWotSnd4WU45Q1RVNHpWWlhrNmg5eHBoX0lzR3puM01EbF9kbjd4VDdZbEFSVFIyZld6TW4yWjlwUUpiajVLbVVwTzNFbmo2NFltc29DZTY4WHpDUnNkVlRkT1dYdFlBc3VNVTkyb0lGbTFzcFZuSVdpSUswUWFsaVpmQTVLb3V3NEtaWk9CQXBEbnpydFhJZGVxTVZUb0E?oc=5"
-  },
-  {
-   "date": "2026-12-30T10:48+05:30",
-   "ids": [
-    "krishnabuildspace"
-   ],
-   "kind": "news",
-   "source": "HDFC Sky",
-   "tags": [],
-   "title": "Krishna Buildspace Shares Rise 2.21% On NSE Debut",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2RMWWxCaFMwUXMwSHNDR0ZSRHo3NTl3Y3g5Wkl3ZGxlcFFxOU5oMk9YSXFJTUluRUpmQzluN2ViT1RsVVRfMWp2eTVOUFAwa0NudEdGcHBaU3R6RFlGeGZsblowQXAtc0hQLThUNUl5d21lQlNlMFlHQTQyTFJhWGpVdUZlMU0?oc=5"
-  },
-  {
-   "date": "2026-12-30T10:47+05:30",
-   "ids": [
-    "supreetchemicals"
-   ],
-   "kind": "news",
-   "source": "FlipItMoney",
-   "tags": [
-    "Listing"
-   ],
-   "title": "Supreet Chemicals lists at 9% premium over IPO price on BSE and NSE",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaG92NXM3aThDakVQYjdtdTEyRVBzM3ZaVXh3RVJzMnBhYlBocHFVOWlYMmV2UHJmM3RFMHFzekkxY3ZWY1FGaXpGUnQ5T3BhZkY3QVdnT184R0RGcmVCUDc3b3lvdTB3MW00elBvTkRBcUxqMllNdWpud0c4aG5QeHdyN2xsRTU1ZUQ1dm9NX3piNkNDNzhmbQ?oc=5"
   }
  ]
 }
