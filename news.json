@@ -1,6 +1,17 @@
 {
- "fetchedAt": "2027-01-02T13:57:36+05:30",
+ "fetchedAt": "2027-01-02T15:13:16+05:30",
  "items": [
+  {
+   "date": "2027-01-02T15:10+05:30",
+   "ids": [
+    "translinetechnologies"
+   ],
+   "kind": "news",
+   "source": "Upstox",
+   "tags": [],
+   "title": "TRANSLINE TECHNOLOGIES L Share Price",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HMmRQSXdBT00wd0VBbXlpb052cTU3dkswR2xNRHpGbGVzMkNGWGRtejVCUnRSaTNDWXpHZ1kxTUFhNDBqNEd5UVB4aE9uRDg0eVc1blVhaVFhQ0RCWkxnNjl0c2t2cmtSZWRNVEE4a1k?oc=5"
+  },
   {
    "date": "2027-01-02T13:30+05:30",
    "ids": [
@@ -1796,17 +1807,6 @@
    ],
    "title": "Shriram Food Industry IPO Subscription Status: Subscribed 7.00x",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pSzFSc2l3QUc0a3p0TFkxbTlPUklrallyTHp3MWY2b0JyR1NVLWJVbktrbExYU181Zk9ST00tc1otYXpSN2hoOXI0bGVrMzhjM3RjVkdzWThnLWlpSVZhV0dadU1RZEEtcFZxWUhodzcxQXpJ?oc=5"
-  },
-  {
-   "date": "2026-12-30T11:03+05:30",
-   "ids": [
-    "krishnabuildspace"
-   ],
-   "kind": "news",
-   "source": "Kotak Neo",
-   "tags": [],
-   "title": "Krishna Buildspace Share Price Today Live NSE/BSE Graph & Chart",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WRjIzVFRpZWJfd3dBei05ZkJuZmF1Ri1WWVpVTWlXZjlCNGJVeXhMYUFlTTJjQVJSUERxcGhwTFRBUmpYcXV6cEJoUTdDV0doQ2xGQkIyWEVScU1yYmpFX3UzNkVuajhHZE9UeWFfODY?oc=5"
   }
  ]
 }
