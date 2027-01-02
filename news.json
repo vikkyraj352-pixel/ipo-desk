@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T16:20:15+05:30",
+ "fetchedAt": "2027-01-02T17:20:32+05:30",
  "items": [
   {
    "date": "2027-01-02T15:10+05:30",
@@ -882,6 +882,19 @@
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEppZmZLSzZoX28xam4tSllEcWV5dXJEbk5xTUlHRnhoenBjX0taNTZYeHRkZVY3SC1TbXlOWXhoVGJ1dWxCWUwwSFZiVXo0SWJrekpCU3FEYzlkUVNrYnBZY2xxdnAzZWRXcWN0NzdQSktVdmU2YWN4Y3F3N3dia1EyejFwUEhPR2JDSDRsdWEtY0FuX3dXQVN5aVBmVF9LVFhFR0k1MkpDbGVRY1UwV2lZYjM1U1RZNlpMVFoteWNiQ0pIZS1xZUxGN3BxZ1VGUHZMRkhSODk2Y1dhdmfSAeMBQVVfeXFMUExuWkd4ajFuMXFfNFotb0ROMWZFWlBfNi1GQXVnRzlLOWpSVVktZEVNTUV2eW1LYXJYb3lBU25YazJrcUMtYlloWVZPMF9iZDVldHM4VGgwMlZ2WEJZM1pJT1ZfOURjTG5hTW1JOU5DT3RHYTREeUpWdEx0dnQwLTNTWHRoMWx2T0JDNGNwR2xhSWxTbXFqM0o0Mm02bnlGT3ZQZlJQRzZsaVREX2NpUkJUMGtNSWtxd1NXZ2IyMVBUWjhRNThBUXJKVXNBdF83LWtBR29zckhzSFk2OFVnYnJKYUk?oc=5"
   },
   {
+   "date": "2026-12-30T20:41+05:30",
+   "ids": [
+    "translinetechnologies"
+   ],
+   "kind": "news",
+   "source": "Rediff Money",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Transline Technologies IPO Subscribed 12.20 Times",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSHJVNWZUVnV6NEN4RDZEUU5CVzhzeWRyUVBaSGpHbUoybGRwaTJmZEJTRktnVTNtaFp5cDFPSUJJd0Q2UjZRcmhJbVc3d29LVURqVE0yb0JkQUlmU0RDX3B4UllfWGRZdzRVZERmX01GUlZQaGNBSVpPME90bExwRDR6WHRzZDg1VEVrbTRHbHpjWkppd2ktUnBITVN4QXRwNnVN0gGoAUFVX3lxTE1NSEhfSHJzR1VOdmNFelJMZTZFNUFOTzdaX0dzeHg2Z1ZxOW9wbGtHVFlhV1otTkdKMUZKQ25xNDZKeE9hREd6dEFQdUFyWUZ2YmFidmFkanY1bWZwLVd1MERFVF9pdWZ4b2pDV2VvN2R6UUdiMC1JZGtaLW00bDB2NDNsS2RlcmJuMHRIMDFFOWJIc0w3RTRiZkh4dUFLR000ZUp2cE8xaQ?oc=5"
+  },
+  {
    "date": "2026-12-30T20:32+05:30",
    "ids": [],
    "kind": "news",
@@ -902,19 +915,6 @@
    ],
    "title": "Shriram Food Industry IPO receives 12.51 times subscription on final day",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ2VCaGdSSG5LWlNSTjdzcFk0UG1NOVZwaThHV1R4dUFtd1JXWmVjZC1yYmVwYkp0dVQ1S09oWkx4bXR5WmNBU2hZb0hudVZCeXFZakZIRnU0ZGVFT0pwSEY4eWlNQ1BEY0IwcGtFUUpiRzJZRTRzaXlUZWR6ODJMbkFEd1VISzVCU0JKZzJYT01jSjlMdFZTUi1Yc3RQMklXOUcwbG1TNkZkMU1mbExScHNxQmt0cHh1cjlqYW1naUh4dWVMSjJoUGdwS3VXQdIB0wFBVV95cUxQczFpTmlHeEZDVjExNllwR2NKUERCaVdsS0JSVldpM3dsV1hmd1Z2ejQzYlp6NXJKdUE2TUJXbzZnZHNUcmQzcDFxREZYMzhkRzlZYmlla0pYRThnT1V6WTdIRWVlZUNiV3l3UFVnc1pnRUp3cGxMeDNFWHpKeW1neS1sTzFtTU9ZVVFLbGpYcFJEWWdMRE9lZ1BMZjhLZ0hXdV9hOXc5eTRBRFhoTF9ib3k5S1pGbWZMLTdzd0hYNlgyYnhDUzlkOFRIMDdkT3JPODZz?oc=5"
-  },
-  {
-   "date": "2026-12-30T20:30+05:30",
-   "ids": [
-    "translinetechnologies"
-   ],
-   "kind": "news",
-   "source": "The Week",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Transline Technologies' IPO subscribed 12.20 times",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZEU3TnRCMFIxU3k5N1N1VWJfMlpOZlJYSWV6VmJpZGowSHJINzdhRVBxSldPYTZ4RU1fTDdfbVJNakowWHRSbmxzQV9iTnRGWUFaS1czV2s2aTBZUlloTzFXOUZmZ0tvNUxadk1jUUlaLWFkS0xzRkdaR09JNWsycWQ0M28teVowNDZTVEF4NmVYMmI2aEdNTXc2Vkx2ekpVRkZFVmFDd3cxeGY4akNwZndpNjbSAbQBQVVfeXFMUGRFN050QjBSMVN5OTdTdVViXzJaTmZSWEllelZiaWRqMEhySDc3YUVQcUpXT2E2eEVNX0w3X21STWpKMFh0Um5sc0FfYk50RllBWktXM1drNmkwWVJZaE8xVzlGZmdLbzVMWnZNY1FJWi1hZEtMc0ZHWkdPSTVrMnFkNDNvLXlaMDQ2U1RBeDZlWDJiNmhHTU13NlZMdnpKVUZGRVZhQ3d3MXhmOGpDcGZ3aTY2?oc=5"
   },
   {
    "date": "2026-12-30T20:17+05:30",
@@ -1358,19 +1358,6 @@
   {
    "date": "2026-12-30T13:30+05:30",
    "ids": [
-    "shriramfoodindustry"
-   ],
-   "kind": "news",
-   "source": "IPO Watch",
-   "tags": [
-    "Allotment"
-   ],
-   "title": "Shriram Food Industry IPO Date, Review, Price, Allotment Details",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pTEtickxqRlZhdGgxb1pCZVFva2hoLTJHY0FKelNwYkU1R3lLcGp5dFd6LUF4ZzdGRUFVck5aZ2ZDSmhiVS1rejN1Q2FpYk52dENkQks4TkZqTFFfWmFFSDlGQzE?oc=5"
-  },
-  {
-   "date": "2026-12-30T13:30+05:30",
-   "ids": [
     "translinetechnologies"
    ],
    "kind": "news",
@@ -1391,6 +1378,19 @@
    "tags": [],
    "title": "Transline Technologies IPO Analysis: Apply or Avoid?",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6ZzV0UTQxdGZRSk5sOEh0VjlmeW1SakJURm1Xbmwxa2VobG5vQkEzM0JSdTFPNTYwa3BvX3BxMmxyalQtd2hrSDljVW5LN0NYLWpyS29WNXVjbmlsRDcyR2QxR2FBNmw4YlNhanlpNA?oc=5"
+  },
+  {
+   "date": "2026-12-30T13:30+05:30",
+   "ids": [
+    "shriramfoodindustry"
+   ],
+   "kind": "news",
+   "source": "IPO Watch",
+   "tags": [
+    "Allotment"
+   ],
+   "title": "Shriram Food Industry IPO Date, Review, Price, Allotment Details",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pTEtickxqRlZhdGgxb1pCZVFva2hoLTJHY0FKelNwYkU1R3lLcGp5dFd6LUF4ZzdGRUFVck5aZ2ZDSmhiVS1rejN1Q2FpYk52dENkQks4TkZqTFFfWmFFSDlGQzE?oc=5"
   },
   {
    "date": "2026-12-30T13:29+05:30",
@@ -1670,19 +1670,6 @@
   {
    "date": "2026-12-30T11:44+05:30",
    "ids": [
-    "shriramfoodindustry"
-   ],
-   "kind": "news",
-   "source": "scanx.trade",
-   "tags": [
-    "Subscription"
-   ],
-   "title": "Shriram Food Industry IPO Day 2: Subscribed 12.5x; QIB demand surges to 23.03x",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYVJfUlBPbHB2WHA4NTAwRmJqM2M2WktMdGF5dWR6SGdMcGM4OEpSU2lNVU5tczlPSUt5SGp2UUdfaWxpR2Z5bkk3WHNSVjJycG9NZ3libmtyN3pIQ0tRUE01aXR4YUh4LU1hSkczQkFiVk1tdFB0QzdNQ1FIazdKN3owak5keDdDQ1QybkI5LVlZa0dpTXZrbmJqdkNaLXRHdkFtcEVlUE80cl9PaldHSlVwYTVmRE9CUmhoZGhDWFIzOVNEVEpXM1lnRmtPZzUwMWRGZE1faw?oc=5"
-  },
-  {
-   "date": "2026-12-30T11:44+05:30",
-   "ids": [
     "translinetechnologies"
    ],
    "kind": "news",
@@ -1692,6 +1679,19 @@
    ],
    "title": "Transline Technologies IPO Day 2: Subscribed 12.19x; bHNI demand surges to 42.58x",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc0tPNXMxUHNfa0FNN2JtdEhSVWdzNlVORXZBN1dKcjhLZTQ1eS1xRy05LTJuczdlNEFKdUk4U0w2Z1FVcnRiNVFtOFNUQjA0NnlwbHFlVUU0cDZsZUwzRGpNZFNYVVV4TDNteks1Z2w2b3M0aDVhRHFiRTRaS0dONkJZVGhwSll4WnpZdWozNWdDWnFwcTZiUUwySHpRYzZ4Q1c2NTFzbnZZaWI5Z3N2NER0R1RyZmlkcFRMQ2l1NGNUNDU2NUNuaVdsSHA1S1JQOEI2Vg?oc=5"
+  },
+  {
+   "date": "2026-12-30T11:44+05:30",
+   "ids": [
+    "shriramfoodindustry"
+   ],
+   "kind": "news",
+   "source": "scanx.trade",
+   "tags": [
+    "Subscription"
+   ],
+   "title": "Shriram Food Industry IPO Day 2: Subscribed 12.5x; QIB demand surges to 23.03x",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYVJfUlBPbHB2WHA4NTAwRmJqM2M2WktMdGF5dWR6SGdMcGM4OEpSU2lNVU5tczlPSUt5SGp2UUdfaWxpR2Z5bkk3WHNSVjJycG9NZ3libmtyN3pIQ0tRUE01aXR4YUh4LU1hSkczQkFiVk1tdFB0QzdNQ1FIazdKN3owak5keDdDQ1QybkI5LVlZa0dpTXZrbmJqdkNaLXRHdkFtcEVlUE80cl9PaldHSlVwYTVmRE9CUmhoZGhDWFIzOVNEVEpXM1lnRmtPZzUwMWRGZE1faw?oc=5"
   },
   {
    "date": "2026-12-30T11:44+05:30",
